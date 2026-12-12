@@ -1,0 +1,30 @@
+# Isolated environments and caches
+.venv/
+.conda/
+.cache/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+# External source, datasets, generated runs
+/upstream/*
+!/upstream/.gitkeep
+/data/*
+!/data/.gitkeep
+/runs/*
+!/runs/.gitkeep
+/work/tmp/
+# Weights and large media
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.mp4
+*.avi
+*.mov
+# Credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
