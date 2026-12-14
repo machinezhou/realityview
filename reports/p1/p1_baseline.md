@@ -86,3 +86,5 @@ python work/scripts/bounded_run.py --name p1_follow_h3_repeat --seconds 3600 -- 
 ```
 
 本轮完成三项有边界的基线/视角实验，运行功能通过，P1画质验收仍不放行。后续根因定位保留为下一轮，不将这次观察升级为已经证明的缺陷来源。
+
+后续已完成[填洞函数级隔离实验](ground_fill_diagnostic.md)：关闭未改善总体画质，保留原设置；详见专项报告与当前STATUS。
