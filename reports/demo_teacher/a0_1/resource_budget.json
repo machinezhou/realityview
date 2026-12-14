@@ -1,0 +1,9 @@
+{
+  "current_disk_bytes": 16045441024,
+  "environment_copy_estimate": 7937118208,
+  "extra_packages_and_build_allowance_bytes": 6000000000,
+  "data_and_outputs_allowance_bytes": 3000000000,
+  "total_peak_estimate": 32982559232,
+  "limit_bytes": 50000000000,
+  "method": "Conservative duplicate environment + 6GB package/build + 3GB data/output, not measured future peak"
+}
