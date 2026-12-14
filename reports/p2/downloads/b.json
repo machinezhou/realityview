@@ -1,0 +1,20 @@
+{
+  "command": [
+    "work/tmp/s5cmd",
+    "--no-sign-request",
+    "--numworkers",
+    "16",
+    "cp",
+    "--exclude",
+    "*stereo_front_*",
+    "s3://argoverse/datasets/av2/sensor/val/02a00399-3857-444e-8db3-a8f58489c394/*",
+    "data/av2/02a00399-3857-444e-8db3-a8f58489c394/"
+  ],
+  "started_unix": 1797213152.897182,
+  "timeout_s": 600,
+  "gpu_measurement": "nvidia-smi whole-device used MiB, includes desktop; sampled every 2 s",
+  "exit_code": 0,
+  "elapsed_s": 201.91418518400133,
+  "stop_reason": null,
+  "last_project_disk_bytes": 15147360256
+}

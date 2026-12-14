@@ -1,0 +1,485 @@
+{
+  "checked_at": "2026-12-14T06:37:33.901254+00:00",
+  "method": "Existing local inventory size check, full OpenCV video decode, YAML comparison, pose recomputation; no GPU rendering",
+  "inventory_files": 4797,
+  "inventory_bytes": 1896802904,
+  "missing_or_size_mismatch": [],
+  "runs": {
+    "original_follow": {
+      "run": "runs/20261214_084743_p1_follow_10s",
+      "report": "reports/p1/follow",
+      "decoded_frames": 200,
+      "fps": 20.0,
+      "canvas": [
+        1920,
+        1080
+      ],
+      "video_sha256": "3b69993f260421ef53cfa36b5d04053fa13a4078361a22cd328ad430458cbb2b",
+      "config_diff": {
+        "log_path": [
+          "/home/lawson/projects/realityview/data/av2/d5fa4d54-74ba-369c-a758-636441ad7f07",
+          "data/av2/d5fa4d54-74ba-369c-a758-636441ad7f07"
+        ]
+      },
+      "exit_code": 0,
+      "elapsed_s": 50.514205297000444,
+      "sampled_whole_gpu_peak_mib": 10283.0,
+      "ticks_delivered": 200,
+      "ticks_dropped": 0,
+      "missing_frames": {
+        "ring_front_center": 0,
+        "ring_front_left": 1,
+        "ring_front_right": 1,
+        "ring_side_left": 1,
+        "ring_side_right": 1,
+        "ring_rear_left": 1,
+        "ring_rear_right": 0
+      },
+      "skew_ms": {
+        "ring_front_center": {
+          "mean": 0.0,
+          "max": 0.0,
+          "min": 0.0
+        },
+        "ring_front_left": {
+          "mean": 12.501776633165829,
+          "max": 12.501791,
+          "min": 12.501766
+        },
+        "ring_front_right": {
+          "mean": 37.47597185929648,
+          "max": 37.475985,
+          "min": 37.47596
+        },
+        "ring_side_left": {
+          "mean": 27.5142776482412,
+          "max": 27.514291,
+          "min": 27.514264
+        },
+        "ring_side_right": {
+          "mean": 22.44472199497487,
+          "max": 22.444735,
+          "min": 22.44471
+        },
+        "ring_rear_left": {
+          "mean": 42.49894444221105,
+          "max": 42.498956,
+          "min": 42.49893
+        },
+        "ring_rear_right": {
+          "mean": 7.486027145,
+          "max": 7.48604,
+          "min": 7.486013
+        }
+      },
+      "mean_residual": 0.9895505309104919,
+      "pct_gt10_approx": 0.5186575718327169,
+      "pct_gt20": 0.08785731110833991
+    },
+    "original_tour": {
+      "run": "runs/20261214_084519_p1_tour_10s",
+      "report": "reports/p1/tour",
+      "decoded_frames": 200,
+      "fps": 20.0,
+      "canvas": [
+        1920,
+        1080
+      ],
+      "video_sha256": "f484e915858be3efd7cd163c44af33fa6baa45b653008a1c8a22f7458498aaad",
+      "config_diff": {
+        "log_path": [
+          "/home/lawson/projects/realityview/data/av2/d5fa4d54-74ba-369c-a758-636441ad7f07",
+          "data/av2/d5fa4d54-74ba-369c-a758-636441ad7f07"
+        ]
+      },
+      "exit_code": 0,
+      "elapsed_s": 50.517639910999605,
+      "sampled_whole_gpu_peak_mib": 10065.0,
+      "ticks_delivered": 200,
+      "ticks_dropped": 0,
+      "missing_frames": {
+        "ring_front_center": 0,
+        "ring_front_left": 1,
+        "ring_front_right": 1,
+        "ring_side_left": 1,
+        "ring_side_right": 1,
+        "ring_rear_left": 1,
+        "ring_rear_right": 0
+      },
+      "skew_ms": {
+        "ring_front_center": {
+          "mean": 0.0,
+          "max": 0.0,
+          "min": 0.0
+        },
+        "ring_front_left": {
+          "mean": 12.501776633165829,
+          "max": 12.501791,
+          "min": 12.501766
+        },
+        "ring_front_right": {
+          "mean": 37.47597185929648,
+          "max": 37.475985,
+          "min": 37.47596
+        },
+        "ring_side_left": {
+          "mean": 27.5142776482412,
+          "max": 27.514291,
+          "min": 27.514264
+        },
+        "ring_side_right": {
+          "mean": 22.44472199497487,
+          "max": 22.444735,
+          "min": 22.44471
+        },
+        "ring_rear_left": {
+          "mean": 42.49894444221105,
+          "max": 42.498956,
+          "min": 42.49893
+        },
+        "ring_rear_right": {
+          "mean": 7.486027145,
+          "max": 7.48604,
+          "min": 7.486013
+        }
+      },
+      "mean_residual": 1.7857664823532104,
+      "pct_gt10_approx": 2.7750544108871753,
+      "pct_gt20": 0.8051190921561292
+    },
+    "a": {
+      "run": "runs/20261214_095613_p2_a_follow",
+      "report": "reports/p2/a",
+      "decoded_frames": 200,
+      "fps": 20.0,
+      "canvas": [
+        1920,
+        1080
+      ],
+      "video_sha256": "ed28eaea5cfa1a078a139c920662cf2eb639e848c3f6dbb3479983e1145ec6c7",
+      "config_diff": {
+        "log_path": [
+          "/home/lawson/projects/realityview/data/av2/d5fa4d54-74ba-369c-a758-636441ad7f07",
+          "data/av2/02678d04-cc9f-3148-9f95-1ba66347dff9"
+        ]
+      },
+      "exit_code": 0,
+      "elapsed_s": 36.41405131200008,
+      "sampled_whole_gpu_peak_mib": 10501.0,
+      "ticks_delivered": 200,
+      "ticks_dropped": 0,
+      "missing_frames": {
+        "ring_front_center": 0,
+        "ring_front_left": 0,
+        "ring_front_right": 0,
+        "ring_side_left": 0,
+        "ring_side_right": 0,
+        "ring_rear_left": 0,
+        "ring_rear_right": 0
+      },
+      "skew_ms": {
+        "ring_front_center": {
+          "mean": 0.0,
+          "max": 0.0,
+          "min": 0.0
+        },
+        "ring_front_left": {
+          "mean": 12.50177706,
+          "max": 12.501788,
+          "min": 12.501767
+        },
+        "ring_front_right": {
+          "mean": 37.475971655,
+          "max": 37.475983,
+          "min": 37.475962
+        },
+        "ring_side_left": {
+          "mean": 27.514277214999996,
+          "max": 27.514287,
+          "min": 27.514267
+        },
+        "ring_side_right": {
+          "mean": 22.444721745000002,
+          "max": 22.444732,
+          "min": 22.444712
+        },
+        "ring_rear_left": {
+          "mean": 42.498943704999995,
+          "max": 42.498956,
+          "min": 42.498934
+        },
+        "ring_rear_right": {
+          "mean": 7.48602674,
+          "max": 7.486037,
+          "min": 7.486017
+        }
+      },
+      "mean_residual": 1.3104286193847656,
+      "pct_gt10_approx": 1.4468619994183327,
+      "pct_gt20": 0.26298305413531753
+    },
+    "b": {
+      "run": "runs/20261214_095656_p2_b_follow",
+      "report": "reports/p2/b",
+      "decoded_frames": 200,
+      "fps": 20.0,
+      "canvas": [
+        1920,
+        1080
+      ],
+      "video_sha256": "d85bf61d5571330e763d1a5ca5e51a52df1f249266cae679f180f871d2c3f135",
+      "config_diff": {
+        "log_path": [
+          "/home/lawson/projects/realityview/data/av2/d5fa4d54-74ba-369c-a758-636441ad7f07",
+          "data/av2/02a00399-3857-444e-8db3-a8f58489c394"
+        ]
+      },
+      "exit_code": 0,
+      "elapsed_s": 32.375694521000696,
+      "sampled_whole_gpu_peak_mib": 10206.0,
+      "ticks_delivered": 200,
+      "ticks_dropped": 0,
+      "missing_frames": {
+        "ring_front_center": 0,
+        "ring_front_left": 0,
+        "ring_front_right": 1,
+        "ring_side_left": 0,
+        "ring_side_right": 0,
+        "ring_rear_left": 1,
+        "ring_rear_right": 0
+      },
+      "skew_ms": {
+        "ring_front_center": {
+          "mean": 0.0,
+          "max": 0.0,
+          "min": 0.0
+        },
+        "ring_front_left": {
+          "mean": 12.501776835000001,
+          "max": 12.501792,
+          "min": 12.501762
+        },
+        "ring_front_right": {
+          "mean": 37.475971206030145,
+          "max": 37.475984,
+          "min": 37.47596
+        },
+        "ring_side_left": {
+          "mean": 27.514276689999996,
+          "max": 27.514291,
+          "min": 27.514264
+        },
+        "ring_side_right": {
+          "mean": 22.444721515,
+          "max": 22.444735,
+          "min": 22.444707
+        },
+        "ring_rear_left": {
+          "mean": 42.49894357286432,
+          "max": 42.498957,
+          "min": 42.49893
+        },
+        "ring_rear_right": {
+          "mean": 7.4860266,
+          "max": 7.48604,
+          "min": 7.486015
+        }
+      },
+      "mean_residual": 1.4345567226409912,
+      "pct_gt10_approx": 1.7348083758156876,
+      "pct_gt20": 0.3809043798755733
+    },
+    "a_tour": {
+      "run": "runs/20261214_095742_p2_a_tour",
+      "report": "reports/p2/a_tour",
+      "decoded_frames": 200,
+      "fps": 20.0,
+      "canvas": [
+        1920,
+        1080
+      ],
+      "video_sha256": "43510813482fa2be9793c73c0466b24c569e5a16618d3847971f7f9b9ccbed50",
+      "config_diff": {
+        "log_path": [
+          "/home/lawson/projects/realityview/data/av2/d5fa4d54-74ba-369c-a758-636441ad7f07",
+          "data/av2/02678d04-cc9f-3148-9f95-1ba66347dff9"
+        ]
+      },
+      "exit_code": 0,
+      "elapsed_s": 36.41860616800113,
+      "sampled_whole_gpu_peak_mib": 10023.0,
+      "ticks_delivered": 200,
+      "ticks_dropped": 0,
+      "missing_frames": {
+        "ring_front_center": 0,
+        "ring_front_left": 0,
+        "ring_front_right": 0,
+        "ring_side_left": 0,
+        "ring_side_right": 0,
+        "ring_rear_left": 0,
+        "ring_rear_right": 0
+      },
+      "skew_ms": {
+        "ring_front_center": {
+          "mean": 0.0,
+          "max": 0.0,
+          "min": 0.0
+        },
+        "ring_front_left": {
+          "mean": 12.50177706,
+          "max": 12.501788,
+          "min": 12.501767
+        },
+        "ring_front_right": {
+          "mean": 37.475971655,
+          "max": 37.475983,
+          "min": 37.475962
+        },
+        "ring_side_left": {
+          "mean": 27.514277214999996,
+          "max": 27.514287,
+          "min": 27.514267
+        },
+        "ring_side_right": {
+          "mean": 22.444721745000002,
+          "max": 22.444732,
+          "min": 22.444712
+        },
+        "ring_rear_left": {
+          "mean": 42.498943704999995,
+          "max": 42.498956,
+          "min": 42.498934
+        },
+        "ring_rear_right": {
+          "mean": 7.48602674,
+          "max": 7.486037,
+          "min": 7.486017
+        }
+      },
+      "mean_residual": 2.398355007171631,
+      "pct_gt10_approx": 4.687120258276512,
+      "pct_gt20": 1.1265726538360283
+    },
+    "b_tour": {
+      "run": "runs/20261214_095824_p2_b_tour",
+      "report": "reports/p2/b_tour",
+      "decoded_frames": 200,
+      "fps": 20.0,
+      "canvas": [
+        1920,
+        1080
+      ],
+      "video_sha256": "22cbbdac21738931bdb69c6a611c3a4398ed6b6bf54827c8e67b5cc288613c33",
+      "config_diff": {
+        "log_path": [
+          "/home/lawson/projects/realityview/data/av2/d5fa4d54-74ba-369c-a758-636441ad7f07",
+          "data/av2/02a00399-3857-444e-8db3-a8f58489c394"
+        ]
+      },
+      "exit_code": 0,
+      "elapsed_s": 30.365106736000598,
+      "sampled_whole_gpu_peak_mib": 9632.0,
+      "ticks_delivered": 200,
+      "ticks_dropped": 0,
+      "missing_frames": {
+        "ring_front_center": 0,
+        "ring_front_left": 0,
+        "ring_front_right": 1,
+        "ring_side_left": 0,
+        "ring_side_right": 0,
+        "ring_rear_left": 1,
+        "ring_rear_right": 0
+      },
+      "skew_ms": {
+        "ring_front_center": {
+          "mean": 0.0,
+          "max": 0.0,
+          "min": 0.0
+        },
+        "ring_front_left": {
+          "mean": 12.501776835000001,
+          "max": 12.501792,
+          "min": 12.501762
+        },
+        "ring_front_right": {
+          "mean": 37.475971206030145,
+          "max": 37.475984,
+          "min": 37.47596
+        },
+        "ring_side_left": {
+          "mean": 27.514276689999996,
+          "max": 27.514291,
+          "min": 27.514264
+        },
+        "ring_side_right": {
+          "mean": 22.444721515,
+          "max": 22.444735,
+          "min": 22.444707
+        },
+        "ring_rear_left": {
+          "mean": 42.49894357286432,
+          "max": 42.498957,
+          "min": 42.49893
+        },
+        "ring_rear_right": {
+          "mean": 7.4860266,
+          "max": 7.48604,
+          "min": 7.486015
+        }
+      },
+      "mean_residual": 2.564546585083008,
+      "pct_gt10_approx": 5.42033629163409,
+      "pct_gt20": 1.5452484377381497
+    }
+  },
+  "pose_recomputation": [
+    {
+      "log": "d5fa4d54-74ba-369c-a758-636441ad7f07",
+      "window": "[first front-center frame, +10s)",
+      "start_ns": 315977165199927214,
+      "pose_samples": 1681,
+      "distance_3d_m": 75.2643602267585,
+      "heading_change_deg": 1.6226619560553626,
+      "original_record": {
+        "name": "original",
+        "log": "d5fa4d54-74ba-369c-a758-636441ad7f07",
+        "first_camera_timestamp": 315977165199927214,
+        "pose_samples": 1680,
+        "distance_m": 75.22741016302521,
+        "yaw_change_deg": 1.597822101219286
+      }
+    },
+    {
+      "log": "02678d04-cc9f-3148-9f95-1ba66347dff9",
+      "window": "[first front-center frame, +10s)",
+      "start_ns": 315969904399927214,
+      "pose_samples": 1669,
+      "distance_3d_m": 103.25987239858766,
+      "heading_change_deg": -0.2926799666832255,
+      "original_record": {
+        "name": "a",
+        "log": "02678d04-cc9f-3148-9f95-1ba66347dff9",
+        "first_camera_timestamp": 315969904399927214,
+        "pose_samples": 1669,
+        "distance_m": 103.25987239858766,
+        "yaw_change_deg": -0.29267996668320007
+      }
+    },
+    {
+      "log": "02a00399-3857-444e-8db3-a8f58489c394",
+      "window": "[first front-center frame, +10s)",
+      "start_ns": 315966070549927210,
+      "pose_samples": 1689,
+      "distance_3d_m": 53.358306803126354,
+      "heading_change_deg": -89.69114356919575,
+      "original_record": {
+        "name": "b",
+        "log": "02a00399-3857-444e-8db3-a8f58489c394",
+        "first_camera_timestamp": 315966070549927210,
+        "pose_samples": 1689,
+        "distance_m": 53.358306803126354,
+        "yaw_change_deg": -89.69114356919576
+      }
+    }
+  ]
+}

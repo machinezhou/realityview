@@ -6,7 +6,11 @@
 
 开始前读[根 README](../README.md)、[P2 设计](design/p2/README.md)、[P2 状态](design/p2/STATUS.md)、[新路线](design/demo_teacher/README.md)。
 
-## 下一次执行顺序
+## 当前恢复入口（最新）
+
+P2已完成本地证据恢复、解码/配置/数据审计与失效分类，限定PASS。原先缺失的scene_selection.json已找到并归档，无需重建或重复下载/渲染。当前执行[A0-1计划](../reports/demo_teacher/a0/preflight.md)：先最小隔离环境预算与AV2转换适配，再模型smoke。OmniRe/DGGT尚未运行；不将静态检查写成GPU实测。
+
+## 历史执行顺序（P2部分已完成）
 
 1. 在 /home/lawson/projects/realityview 核对分支、工作树、当前 HEAD 和本地新增报告；若 main 已前移，先对比状态，不覆盖更新。保留用户未提交文件，不重置工作树。
 2. 核对现有进程、实际磁盘占用、下载完整性和可用显存，遵守既有目录外只读授权范围；不结束用户程序。不要把云端文档更新理解为本机工作树已更新。

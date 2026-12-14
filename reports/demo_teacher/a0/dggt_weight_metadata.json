@@ -1,0 +1,63 @@
+{
+  "source": "https://huggingface.co/api/models/xiaomi-research/dggt?blobs=true",
+  "sha": "735ac9a6486057b1eb886c33a8c6dc79e0b43214",
+  "gated": false,
+  "cardData": {
+    "license": "cc-by-nc-4.0"
+  },
+  "files": [
+    {
+      "rfilename": ".gitattributes",
+      "size": 1519
+    },
+    {
+      "rfilename": "README.md",
+      "size": 33
+    },
+    {
+      "rfilename": "model_difix.pkl",
+      "size": 5202557190,
+      "lfs": {
+        "sha256": "3eee37d1e595ab5a4750b10ea5e6ee2eaa2507b47f2c3c5d49886023f7d2f9ff",
+        "size": 5202557190,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "model_latest_argoverse.pt",
+      "size": 5411266402,
+      "lfs": {
+        "sha256": "3a2687bdc72f3287de8d283959a9059d2f8b308e1dce6dc60958aec7a9f36e8e",
+        "size": 5411266402,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "model_latest_nuscenes.pt",
+      "size": 5411266466,
+      "lfs": {
+        "sha256": "fd15644b3a878849470cbf5f0f9eae39167cfec1b853092898ae754c4f3acde9",
+        "size": 5411266466,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "model_latest_waymo.pt",
+      "size": 5411266466,
+      "lfs": {
+        "sha256": "352652738a5480b8d3ee9dd521ce07b528e5a297bd3feca4d07427dac6d87def",
+        "size": 5411266466,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "segformer.b5.1024x1024.city.160k.pth",
+      "size": 1016455151,
+      "lfs": {
+        "sha256": "daa9f3500a32ce17d4ce1a89ee91b01a87c2179d0203d9394dc4e5ce526f15b4",
+        "size": 1016455151,
+        "pointerSize": 135
+      }
+    }
+  ]
+}

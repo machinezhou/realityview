@@ -1,0 +1,26 @@
+[
+  {
+    "name": "original",
+    "log": "d5fa4d54-74ba-369c-a758-636441ad7f07",
+    "first_camera_timestamp": 315977165199927214,
+    "pose_samples": 1680,
+    "distance_m": 75.22741016302521,
+    "yaw_change_deg": 1.597822101219286
+  },
+  {
+    "name": "a",
+    "log": "02678d04-cc9f-3148-9f95-1ba66347dff9",
+    "first_camera_timestamp": 315969904399927214,
+    "pose_samples": 1669,
+    "distance_m": 103.25987239858766,
+    "yaw_change_deg": -0.29267996668320007
+  },
+  {
+    "name": "b",
+    "log": "02a00399-3857-444e-8db3-a8f58489c394",
+    "first_camera_timestamp": 315966070549927210,
+    "pose_samples": 1689,
+    "distance_m": 53.358306803126354,
+    "yaw_change_deg": -89.69114356919576
+  }
+]

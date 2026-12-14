@@ -1,0 +1,22 @@
+{
+  "command": [
+    "/home/lawson/projects/realityview/.conda/envs/realityview/bin/python",
+    "work/scripts/run_p0.py",
+    "--config",
+    "work/configs/av2_light_p1_10s.yaml",
+    "--log_path",
+    "data/av2/02a00399-3857-444e-8db3-a8f58489c394",
+    "--headless",
+    "--azimuth",
+    "0",
+    "--name",
+    "p2_b_follow"
+  ],
+  "started_unix": 1797213415.463847,
+  "timeout_s": 3600,
+  "gpu_measurement": "nvidia-smi whole-device used MiB, includes desktop; sampled every 2 s",
+  "exit_code": 0,
+  "elapsed_s": 32.375694521000696,
+  "stop_reason": null,
+  "last_project_disk_bytes": 15600541696
+}

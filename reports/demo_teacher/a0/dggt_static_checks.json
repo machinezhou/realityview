@@ -1,0 +1,38 @@
+{
+  "method": "AST only; minimal local argparse demonstration; no model/GPU inference",
+  "declared_destinations": [
+    "ckpt_path",
+    "depth",
+    "diffusion",
+    "image_dir",
+    "images",
+    "input_views",
+    "intervals",
+    "metrics",
+    "mode",
+    "output_path",
+    "scene_names",
+    "sequence_length",
+    "start_idx"
+  ],
+  "used_args_attributes": [
+    "ckpt_path",
+    "depth",
+    "difix",
+    "image_dir",
+    "images",
+    "input_views",
+    "intervals",
+    "metrics",
+    "mode",
+    "output_path",
+    "scene_names",
+    "sequence_length",
+    "start_idx"
+  ],
+  "undeclared_attributes": [
+    "difix"
+  ],
+  "namespace_check": "'Namespace' object has no attribute 'difix'",
+  "model_execution": "NOT_RUN"
+}

@@ -1,0 +1,14 @@
+[
+  {
+    "file": "model_latest_argoverse.pt",
+    "status": 200,
+    "content_length": "5411266402",
+    "downloaded": false
+  },
+  {
+    "file": "segformer.b5.1024x1024.city.160k.pth",
+    "status": 200,
+    "content_length": "1016455151",
+    "downloaded": false
+  }
+]

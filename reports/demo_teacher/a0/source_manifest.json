@@ -1,0 +1,86 @@
+[
+  {
+    "repository": "xiaomi-research/dggt",
+    "commit": "a3276d2bbe4cbb03bcc117830b1836110a27adeb",
+    "path": "NOTICE",
+    "url": "https://github.com/xiaomi-research/dggt/blob/a3276d2bbe4cbb03bcc117830b1836110a27adeb/NOTICE",
+    "snapshot_sha256": "11304f0d0430accd6b8dc6f0c2813fff627de74b552c7a8a5c84768e4ea5f91c"
+  },
+  {
+    "repository": "xiaomi-research/dggt",
+    "commit": "a3276d2bbe4cbb03bcc117830b1836110a27adeb",
+    "path": "datasets/ArgoVerse2.md",
+    "url": "https://github.com/xiaomi-research/dggt/blob/a3276d2bbe4cbb03bcc117830b1836110a27adeb/datasets/ArgoVerse2.md",
+    "snapshot_sha256": "0424b76f5d071bf873b71379b3637751bca8b80139d94f2dcbd5b2b6f1970d5d"
+  },
+  {
+    "repository": "xiaomi-research/dggt",
+    "commit": "a3276d2bbe4cbb03bcc117830b1836110a27adeb",
+    "path": "datasets/dataset.py",
+    "url": "https://github.com/xiaomi-research/dggt/blob/a3276d2bbe4cbb03bcc117830b1836110a27adeb/datasets/dataset.py",
+    "snapshot_sha256": "6db987c2e6c7e2db6ea040ab25aad83de595677cf206f3f27d00e32f2a2597a3"
+  },
+  {
+    "repository": "xiaomi-research/dggt",
+    "commit": "a3276d2bbe4cbb03bcc117830b1836110a27adeb",
+    "path": "dggt/models/vggt.py",
+    "url": "https://github.com/xiaomi-research/dggt/blob/a3276d2bbe4cbb03bcc117830b1836110a27adeb/dggt/models/vggt.py",
+    "snapshot_sha256": "a48d8e50cb6e52e3cafdacac37b4e1dd419cbbcff6e22855319823055a8e9135"
+  },
+  {
+    "repository": "xiaomi-research/dggt",
+    "commit": "a3276d2bbe4cbb03bcc117830b1836110a27adeb",
+    "path": "inference.py",
+    "url": "https://github.com/xiaomi-research/dggt/blob/a3276d2bbe4cbb03bcc117830b1836110a27adeb/inference.py",
+    "snapshot_sha256": "b577443247b04cf2e2182365b2774eff370d174bf51f7f29f116183264df68f2"
+  },
+  {
+    "repository": "xiaomi-research/dggt",
+    "commit": "a3276d2bbe4cbb03bcc117830b1836110a27adeb",
+    "path": "requirements.txt",
+    "url": "https://github.com/xiaomi-research/dggt/blob/a3276d2bbe4cbb03bcc117830b1836110a27adeb/requirements.txt",
+    "snapshot_sha256": "88fe3b759079efc512f250a718277a09506491f62847d48e4dcac3445939a59e"
+  },
+  {
+    "repository": "ziyc/drivestudio",
+    "commit": "e59bda4fa681f829dbb1d65f0de582b0f633c450",
+    "path": "LICENSE",
+    "url": "https://github.com/ziyc/drivestudio/blob/e59bda4fa681f829dbb1d65f0de582b0f633c450/LICENSE",
+    "snapshot_sha256": "476d19aaf5ede227bf98eb93c0ba0e9137a9fa5b935991daceeec2d4d8fa268a"
+  },
+  {
+    "repository": "ziyc/drivestudio",
+    "commit": "e59bda4fa681f829dbb1d65f0de582b0f633c450",
+    "path": "configs/datasets/argoverse/7cams.yaml",
+    "url": "https://github.com/ziyc/drivestudio/blob/e59bda4fa681f829dbb1d65f0de582b0f633c450/configs/datasets/argoverse/7cams.yaml",
+    "snapshot_sha256": "c4897edd7f0a0dea08c7eb8a2119f8be1c400e2369ebb762e7b8e0d511ad0f4d"
+  },
+  {
+    "repository": "ziyc/drivestudio",
+    "commit": "e59bda4fa681f829dbb1d65f0de582b0f633c450",
+    "path": "configs/omnire.yaml",
+    "url": "https://github.com/ziyc/drivestudio/blob/e59bda4fa681f829dbb1d65f0de582b0f633c450/configs/omnire.yaml",
+    "snapshot_sha256": "d81eca66082a7a0dcbe429a94162f5e1dd6e2087e26c77acaa5f01c7030c7a33"
+  },
+  {
+    "repository": "ziyc/drivestudio",
+    "commit": "e59bda4fa681f829dbb1d65f0de582b0f633c450",
+    "path": "datasets/argoverse/argoverse_preprocess.py",
+    "url": "https://github.com/ziyc/drivestudio/blob/e59bda4fa681f829dbb1d65f0de582b0f633c450/datasets/argoverse/argoverse_preprocess.py",
+    "snapshot_sha256": "f39d58444b39d0e53b3e8dc06394044f42e2e165a0c4b51823f5798492061df4"
+  },
+  {
+    "repository": "ziyc/drivestudio",
+    "commit": "e59bda4fa681f829dbb1d65f0de582b0f633c450",
+    "path": "docs/ArgoVerse.md",
+    "url": "https://github.com/ziyc/drivestudio/blob/e59bda4fa681f829dbb1d65f0de582b0f633c450/docs/ArgoVerse.md",
+    "snapshot_sha256": "21de0b8f3afd5da7f079e7bc4c5d894bd32fbaa305a2774398fa4705debf2a1f"
+  },
+  {
+    "repository": "ziyc/drivestudio",
+    "commit": "e59bda4fa681f829dbb1d65f0de582b0f633c450",
+    "path": "requirements.txt",
+    "url": "https://github.com/ziyc/drivestudio/blob/e59bda4fa681f829dbb1d65f0de582b0f633c450/requirements.txt",
+    "snapshot_sha256": "a8c9e40db999774137c2311c1f52a91a7bbdb83d63715f71b773ad8e9cd49860"
+  }
+]
