@@ -1,0 +1,1 @@
+20261214_085242_p1_follow_h3: mean 1.05  popping>10: far half 0.61%  near half 1.02%  popping>20: 0.18%

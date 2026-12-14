@@ -1,0 +1,24 @@
+{
+  "command": [
+    "python",
+    "work/scripts/run_view.py",
+    "--camera-height",
+    "3",
+    "--config",
+    "work/configs/av2_light_p1_10s.yaml",
+    "--log_path",
+    "data/av2/d5fa4d54-74ba-369c-a758-636441ad7f07",
+    "--headless",
+    "--azimuth",
+    "0",
+    "--name",
+    "p1_follow_h3"
+  ],
+  "started_unix": 1797209561.4159489,
+  "timeout_s": 3600,
+  "gpu_measurement": "nvidia-smi whole-device used MiB, includes desktop; sampled every 2 s",
+  "exit_code": 0,
+  "elapsed_s": 50.518173367999225,
+  "stop_reason": null,
+  "last_project_disk_bytes": 13193310208
+}

@@ -1,0 +1,1 @@
+20261214_084519_p1_tour_10s: mean 1.79  popping>10: far half 3.84%  near half 1.71%  popping>20: 0.81%
