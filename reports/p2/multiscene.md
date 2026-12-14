@@ -14,7 +14,7 @@ P1按工程基线放行，保留已知画质缺陷。新增AV2 val清单排序�
 
 ## 冻结条件
 
-上游commit80a0db0812f22ba6ab5bfdb43d74a93427f7ce4b，项目独立CUDA环境和Depth Anything V2 Small revision5426e4f0f36572d16453bbda7a8389317b1bef99不变。三段统一work/configs/av2_light_p1_10s.yaml，200 ticks、固定跟随5.5m/12m、--azimuth 0；仅通过--log_path改变数据。ground_fill、模板、天空与稳定功能均沿用原设置，refine:null，无生成式补全。原场景复用已验证基线，不重复运行。
+上游commit80a0db0812f22ba6ab5bfdb43d74a93427f7ce4b，项目独立CUDA环境和Depth Anything V2 Small revision5426e4f0f36572d16453bbda7a8389317b1bef99不变。三场景统一work/configs/av2_light_p1_10s.yaml，200 ticks、相机5.5m/12m；分别执行--azimuth 0固定跟随和--tour环绕两种统一轨迹，仅通过--log_path改变场景数据。ground_fill、模板、天空与稳定功能均沿用原设置，refine:null，无生成式补全。原场景复用已验证基线，不重复运行。
 
 新下载排除不用的双目相机：A共2398文件980667543字节；B共2399文件916135361字节。work/configs/p2-data-inventory.json保存S3对象key、大小和ETag。批处理在逐文件大小核验后才运行，每次渲染1小时上限、项目50GB上限，下载分别600秒上限。命令、真实耗时和采样显存保存在各execution/resources记录；下载时间独立于渲染。
 
@@ -28,6 +28,7 @@ P1按工程基线放行，保留已知画质缺陷。新增AV2 val清单排序�
 source work/scripts/project_env.sh
 export HF_HUB_OFFLINE=1
 python work/scripts/run_p2_batch.py
+python work/scripts/run_p2_batch.py --view tour
 ```
 
 批处理使用固定命名；重跑前应改用新的运行名和报告目录，避免覆盖已有证据。运行脚本保留上游不变，执行完整解码、上游video_check及相同光流残差统计。光流残差不是对象popping率，不是GT质量分数。P2目标是可复现对照与失效分类，不要求此阶段修完画质。
@@ -82,3 +83,7 @@ A无缺帧计数；B的ring_front_right及ring_rear_left各记录1次缺帧。�
 A0首个数据窗口沿用原商业街前2秒：已有P0/P1完整输入审计且适合隔离环境/坐标问题，选择理由不是画质最好。扩大时保留A树木/桥面及B转弯两个挑战场景，不换成更容易的数据。展示候选可考虑A-follow 1–3秒与B-follow 4–7秒，但都仍有明显缺陷，不能当作最终展示片放行。
 
 归档说明：reports/p2/*/resources.csv仅将CRLF规范为LF，数值未改；runs/中的原始资源日志保留原字节。
+
+## 里程碑归档补充
+
+新增四次运行摘要见[summary.json](summary.json)。精选[B固定跟随转弯视频](../../milestones/p2/README.md)作为“多场景验证完成”里程碑，保留画质限制。此归档不改变已更新的Demo/Teacher路线。用户随后要求审视新的分享链接，尚未取得该链接正文；不根据旧路线推断新方案。

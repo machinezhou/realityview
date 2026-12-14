@@ -1,0 +1,46 @@
+[
+  {
+    "case": "a",
+    "elapsed_s": 36.41405131200008,
+    "gpu_peak_mib": 10501.0,
+    "mean": 1.3104286193847656,
+    "pct_gt10": 1.4459530143686523,
+    "pct_gt20": 0.26298305413531753,
+    "run": "/home/lawson/projects/realityview/runs/20261214_095613_p2_a_follow",
+    "frames": 200,
+    "config_equal_except_log": true
+  },
+  {
+    "case": "b",
+    "elapsed_s": 32.375694521000696,
+    "gpu_peak_mib": 10206.0,
+    "mean": 1.4345567226409912,
+    "pct_gt10": 1.7334940627121695,
+    "pct_gt20": 0.3809043798755733,
+    "run": "/home/lawson/projects/realityview/runs/20261214_095656_p2_b_follow",
+    "frames": 200,
+    "config_equal_except_log": true
+  },
+  {
+    "case": "a_tour",
+    "elapsed_s": 36.41860616800113,
+    "gpu_peak_mib": 10023.0,
+    "mean": 2.398355007171631,
+    "pct_gt10": 4.682826204431143,
+    "pct_gt20": 1.1265726538360283,
+    "run": "/home/lawson/projects/realityview/runs/20261214_095742_p2_a_tour",
+    "frames": 200,
+    "config_equal_except_log": true
+  },
+  {
+    "case": "b_tour",
+    "elapsed_s": 30.365106736000598,
+    "gpu_peak_mib": 9632.0,
+    "mean": 2.564546585083008,
+    "pct_gt10": 5.416597386761996,
+    "pct_gt20": 1.5452484377381497,
+    "run": "/home/lawson/projects/realityview/runs/20261214_095824_p2_b_tour",
+    "frames": 200,
+    "config_equal_except_log": true
+  }
+]
