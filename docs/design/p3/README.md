@@ -1,5 +1,7 @@
 # P3：Camera-Only 评估
 
+> 2026-12-14 调度更新：本页保留为原专题设计。Camera-Only 评估后移，不是离线 Demo 或 Teacher 的前置。按 B 路线需求启动；其输入审计规则继续有效。执行顺序以[新路线](../demo_teacher/README.md)为准，下方旧“阶段入口”中的线性前置关系已被替代。状态仍 NOT_STARTED，实验 NOT_RUN。
+
 上级契约：[根 README](../../../README.md)。状态：[STATUS.md](STATUS.md)。
 
 ## 阶段入口

@@ -1,5 +1,7 @@
 # P5：受控生成式增强
 
+> 2026-12-14 调度更新：本页保留为原专题设计。由可评估的 A1 几何基线触发，不再必须等待旧 P4 PASS。不强制引入生成修复，先保留 raw/refined 对照。执行顺序以[新路线](../demo_teacher/README.md)为准，下方旧“阶段入口”中的线性前置关系已被替代。状态仍 NOT_STARTED，实验 NOT_RUN。
+
 上级契约：[根 README](../../../README.md)。状态：[STATUS.md](STATUS.md)。
 
 ## 阶段入口
