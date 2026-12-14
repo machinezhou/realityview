@@ -31,3 +31,6 @@ __pycache__/
 !.env.example
 *.pem
 *.key
+
+!/milestones/p1/
+!/milestones/p1/geometry-oracle-follow-10s.mp4

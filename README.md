@@ -6,10 +6,10 @@
 
 ## 当前工作入口
 
-- 当前阶段：**P1 / IN_PROGRESS**。
-- 已完成：独立环境与 GPU 验证、单个 AV2 log、40 ticks 第三人称视频；[运行报告](reports/p0/p0_run.md)。P1 已完成 10 秒环绕/跟随及相机高度对照，画质尚未验收通过；[P1 报告](reports/p1/p1_baseline.md)。
-- 当前专项设计：[P1 视觉质量基线](docs/design/p1/README.md)。
-- 当前进度与交接：[P1 STATUS](docs/design/p1/STATUS.md)。
+- 当前阶段：**P2 / IN_PROGRESS**。
+- 已完成：独立环境与 GPU 验证、单个 AV2 log、40 ticks 第三人称视频；[运行报告](reports/p0/p0_run.md)。P1 已完成 10 秒环绕/跟随及相机高度对照，工程基线已放行，画质缺陷保留；[P1 报告](reports/p1/p1_baseline.md)。
+- 当前专项设计：[P2 多场景验证](docs/design/p2/README.md)。
+- 当前进度与交接：[P2 STATUS](docs/design/p2/STATUS.md)。
 - 已通过阶段视频：[P0 Geometry Oracle，40帧/2秒](milestones/p0/geometry-oracle-40ticks.mp4)，来源与限制见 [P0 报告](reports/p0/p0_run.md)。
 - GitHub：<https://github.com/machinezhou/realityview>，本地 main 关联 origin/main，使用 SSH 同步。
 
