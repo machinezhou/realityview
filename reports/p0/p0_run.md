@@ -26,7 +26,8 @@ python work/scripts/bounded_run.py --name p0_render_repeat --seconds 3600 -- pyt
 
 ## 产物与证据
 
-- 视频：runs/20261214_082431_p0_av2_light_5070ti/demo.mp4。
+- 原始视频：runs/20261214_082431_p0_av2_light_5070ti/demo.mp4。
+- 已同步里程碑副本：[P0 Geometry Oracle 视频](../../milestones/p0/geometry-oracle-40ticks.mp4)，字节级一致；SHA-256 见 milestones/p0/README.md。
 - 原始运行日志、配置、metrics 与 snapshots：同目录。
 - 资源与进程记录：runs/p0_render_20261214/。
 - 轻量归档：[metrics](p0_metrics.json)、[execution](p0_execution.json)、[resources](p0_resources.csv)、[视频探测](p0_video_probe.json)。

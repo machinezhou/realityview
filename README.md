@@ -10,6 +10,7 @@
 - 已完成：独立环境与 GPU 验证、单个 AV2 log、40 ticks 第三人称视频；[运行报告](reports/p0/p0_run.md)。P1 已完成 10 秒环绕/跟随及相机高度对照，画质尚未验收通过；[P1 报告](reports/p1/p1_baseline.md)。
 - 当前专项设计：[P1 视觉质量基线](docs/design/p1/README.md)。
 - 当前进度与交接：[P1 STATUS](docs/design/p1/STATUS.md)。
+- 已通过阶段视频：[P0 Geometry Oracle，40帧/2秒](milestones/p0/geometry-oracle-40ticks.mp4)，来源与限制见 [P0 报告](reports/p0/p0_run.md)。
 - GitHub：<https://github.com/machinezhou/realityview>，本地 main 关联 origin/main，使用 SSH 同步。
 
 ## 全局约束
@@ -86,7 +87,7 @@ realityview/
 └── reports/p0…p6/            # 环境、实验、视觉、许可报告
 ```
 
-目录骨架已创建，`.venv/` 在 P0 安装时创建，不能将空目录当作已建环境。Git 不保存空目录，用 .gitkeep 保留需要共享的骨架。代码、设计、配置和轻量报告同步 GitHub；原始数据、模型权重、环境、缓存、大型视频和上游副本不提交。每次提交前检查文件清单。
+目录骨架已创建，`.venv/` 在 P0 安装时创建，不能将空目录当作已建环境。Git 不保存空目录，用 .gitkeep 保留需要共享的骨架。代码、设计、配置和轻量报告同步 GitHub；原始数据、模型权重、环境、缓存、大型运行视频和上游副本不提交；经用户授权、阶段验收通过的里程碑视频可精选提交到 `milestones/`，附来源、许可和验收记录。每次提交前检查文件清单。
 
 ## 文档维护与恢复规则
 
