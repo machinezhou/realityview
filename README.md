@@ -6,8 +6,8 @@
 
 ## 当前工作入口
 
-- 当前阶段：**P0 / NOT_STARTED**。
-- 已完成：树形设计、工作区骨架、Git 忽略规则；尚未安装环境、下载数据或运行模型。
+- 当前阶段：**P0 / PASS**。
+- 已完成：独立环境与 GPU 验证、单个 AV2 log、40 ticks 第三人称视频；[运行报告](reports/p0/p0_run.md)。P1 尚未启动。
 - 当前专项设计：[P0 环境与短视频](docs/design/p0/README.md)。
 - 当前进度与交接：[P0 STATUS](docs/design/p0/STATUS.md)。
 - GitHub：<https://github.com/machinezhou/realityview>，本地 main 关联 origin/main，使用 SSH 同步。

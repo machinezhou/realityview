@@ -1,0 +1,5 @@
+channels:
+  - conda-forge
+channel_priority: strict
+register_envs: false
+notify_outdated_conda: false

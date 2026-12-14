@@ -1,0 +1,104 @@
+{
+  "log_id": "d5fa4d54-74ba-369c-a758-636441ad7f07",
+  "device": "cuda",
+  "geometry": "LiDAR-depth oracle (stand-in for photos-only predictor [B])",
+  "render": [
+    960,
+    540
+  ],
+  "tick_rate_hz": 19.99999960000001,
+  "speed": 1.0,
+  "achieved_rate_hz": 4.652054427250219,
+  "harness": {
+    "ticks_total": 40,
+    "ticks_delivered": 40,
+    "ticks_dropped": 0,
+    "missing_frames": {
+      "ring_front_center": 0,
+      "ring_front_left": 1,
+      "ring_front_right": 1,
+      "ring_side_left": 1,
+      "ring_side_right": 1,
+      "ring_rear_left": 1,
+      "ring_rear_right": 0
+    },
+    "skew_ms": {
+      "ring_front_center": {
+        "mean": 0.0,
+        "max": 0.0,
+        "min": 0.0
+      },
+      "ring_front_left": {
+        "mean": 12.501775743589743,
+        "max": 12.501791,
+        "min": 12.501766
+      },
+      "ring_front_right": {
+        "mean": 37.475971743589746,
+        "max": 37.475979,
+        "min": 37.47596
+      },
+      "ring_side_left": {
+        "mean": 27.514278538461546,
+        "max": 27.514288,
+        "min": 27.514268
+      },
+      "ring_side_right": {
+        "mean": 22.444721512820504,
+        "max": 22.444733,
+        "min": 22.44471
+      },
+      "ring_rear_left": {
+        "mean": 42.498944179487175,
+        "max": 42.498954,
+        "min": 42.498933
+      },
+      "ring_rear_right": {
+        "mean": 7.486027174999999,
+        "max": 7.48604,
+        "min": 7.486013
+      }
+    }
+  },
+  "latency_ms": {
+    "decode": {
+      "n": 40,
+      "p50": 10.262371999942843,
+      "p95": 11.195005950276027,
+      "max": 11.718322999513475,
+      "mean": 10.230076475068017
+    },
+    "geometry": {
+      "n": 20,
+      "p50": 282.0568454999375,
+      "p95": 403.6060076000023,
+      "max": 1767.2127440000622,
+      "mean": 341.37050509998517
+    },
+    "render": {
+      "n": 40,
+      "p50": 24.81306150002638,
+      "p95": 28.93988484997853,
+      "max": 174.43505899973388,
+      "mean": 28.95188294999116
+    },
+    "tick_total": {
+      "n": 40,
+      "p50": 127.03636949981956,
+      "p95": 365.7694425995487,
+      "max": 1797.6104990002568,
+      "mean": 210.0061547250789
+    },
+    "compose": {
+      "n": 40,
+      "p50": 15.226793500005442,
+      "p95": 18.24792735005758,
+      "max": 18.503065999539103,
+      "mean": 15.388645649954924
+    }
+  },
+  "gaussians_final": {
+    "static": 1278349,
+    "dynamic": 220040
+  }
+}
