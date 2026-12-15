@@ -1,0 +1,12 @@
+{
+  "url": "https://gcd.cs.columbia.edu/checkpoints/pardom_gradual_rgb.ckpt",
+  "etag": "\"5146d2cc5-61306cecda6f6\"",
+  "source_bytes": 21817535685,
+  "model_storage_bytes": 9618143804,
+  "tensors": 2479,
+  "storage_entries": 2479,
+  "transfer_bytes": 9618459970,
+  "chunks": 1494,
+  "metadata_sha256": "0552190925792bd45736a5623abe336874ad5a5b92c4996d3b468aae859e693e",
+  "optimizer_excluded": true
+}
