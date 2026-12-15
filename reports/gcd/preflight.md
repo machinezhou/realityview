@@ -1,5 +1,7 @@
 # GCD最小推理预检
 
+本文保留准备阶段记录；最终运行与验收结论见[review.md](review.md)。
+
 ## 来源与范围
 
 - 上游： https://github.com/basilevh/gcd ，commit `761569f3d25f9abff448729d85c94ec710f18df2`。
@@ -34,3 +36,5 @@ P0环境不改，关键文件哈希核对见baseline_integrity.json。原未使�
 先将官方仓库检出到上述commit，应用 `work/patches/gcd-no-redundant-loss-download.patch`。source work/scripts/gcd_env.sh 后，下载器 `python work/scripts/fetch_gcd_weights.py` 会续传并生成元数据清单；`python work/scripts/run_gcd.py --inspect` 核对结构。必须等weight_manifest.json的complete及all_storage_crc_verified为true后再推理。
 
 正式官方样本使用 `python work/scripts/bounded_run.py --name gcd_official_14_monitor --seconds 3600 -- python work/scripts/run_gcd.py --name gcd_official_14`。监控目录与产物目录不同，均拒绝覆盖旧实验。AV2在官方检查后单独运行，参数 `--input data/av2/d5fa4d54-74ba-369c-a758-636441ad7f07/sensors/cameras/ring_front_center --stride 2 --name gcd_av2_14`，同样使用独立的3600秒监控目录。
+
+模型语义核对：本次指定的pardom_gradual_rgb训练配置为move_time=13、interpol_sine、camera_control=none，14帧逐步转换到固定的后上方目标（位置[-8,0,8]，朝向[5.60,0,1.55]）。固定的是预设目标与轨迹，不是全片相机偏移恒定。全程固定目标视角对应上游direct模型（move_time=0），本轮不另下载。G1仅验证指定gradual模型的生成链路，不冒充全程固定Follow验收。

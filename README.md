@@ -8,9 +8,10 @@
 
 - 当前：[Generation-first设计](docs/design/generation_first/README.md) → [状态](docs/design/generation_first/STATUS.md)。
 - 执行指令：[AGENTS.md](AGENTS.md)；交接：[docs/CODEX_HANDOFF.md](docs/CODEX_HANDOFF.md)。
-- 首项：GCD固定版本、单个ParallelDomain RGB权重、隔离环境、14帧最小推理。优先官方输入样本，再用已有AV2前视RGB做零样本检查。
+- 已完成G1：官方样本与AV2 RGB零样本均生成14帧，每段完整运行约20.4秒。见[首次审查](reports/gcd/review.md)和[工程里程碑视频](milestones/g1/README.md)。
+- G2暂不通过：能抬升视角，但车体、建筑及行人细节失真；不能据此认定真实场景准确。
 - 暂停：Geometry Oracle优化、OmniRe/DGGT、显式深度/点云/动态分离、重建Teacher及Student蒸馏。它们不再是主线前置。
-- 当前未证明：GCD本机可运行、真实场景忠实度、长视频、高清、实时性、自由Orbit；不能把论文展示当成本项目结果。
+- 当前未证明：真实场景忠实度、长视频、高清、实时性、自由Orbit；不能把论文展示当成本项目结果。
 
 ## 实验顺序
 
@@ -43,3 +44,5 @@ GCD是能力探针，不预先定为最终架构。14帧/低分辨率试验不�
 既有里程碑：[P0](milestones/p0/README.md)、[P1](milestones/p1/README.md)、[P2](milestones/p2/README.md)。它们使用AV2额外几何输入，不能混称GCD或Camera-only成果。
 
 GCD官方实现：https://github.com/basilevh/gcd 。代码、权重、依赖和样本许可分别核对；保留上游声明，不把代码许可替代权重许可。
+
+模型语义核对：本次指定的pardom_gradual_rgb训练配置为move_time=13、interpol_sine、camera_control=none，14帧逐步转换到固定的后上方目标（位置[-8,0,8]，朝向[5.60,0,1.55]）。固定的是预设目标与轨迹，不是全片相机偏移恒定。全程固定目标视角对应上游direct模型（move_time=0），本轮不另下载。G1仅验证指定gradual模型的生成链路，不冒充全程固定Follow验收。

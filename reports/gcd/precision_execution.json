@@ -1,0 +1,16 @@
+{
+  "command": [
+    "python",
+    "work/scripts/run_gcd.py",
+    "--name",
+    "gcd_official_fp32",
+    "--fp32-weights"
+  ],
+  "started_unix": 1797297018.0508006,
+  "timeout_s": 3600,
+  "gpu_measurement": "nvidia-smi whole-device used MiB, includes desktop; sampled every 2 s",
+  "exit_code": 0,
+  "elapsed_s": 20.421256851999942,
+  "stop_reason": null,
+  "last_project_disk_bytes": 33774268416
+}

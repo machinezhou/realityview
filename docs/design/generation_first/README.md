@@ -9,3 +9,5 @@ G1范围：固定官方basilevh/gcd commit；核对pardom_gradual_rgb权重、�
 G2分别评估：自车构图、道路连续与标线、交通参与者数量和位置、运动连续性、时间闪烁、视角转换程度和幻觉。官方目标视频若有则做配对比较；AV2没有真实Chase GT，不报真实GT PSNR。弱场景忠实度即使视觉好看也记录失败。
 
 不假定现有模型支持自由Orbit或多摄像头，也不假定16GB显存足够。总预算和记录要求见根README。当前精确状态见STATUS.md。
+
+模型语义核对：本次指定的pardom_gradual_rgb训练配置为move_time=13、interpol_sine、camera_control=none，14帧逐步转换到固定的后上方目标（位置[-8,0,8]，朝向[5.60,0,1.55]）。固定的是预设目标与轨迹，不是全片相机偏移恒定。全程固定目标视角对应上游direct模型（move_time=0），本轮不另下载。G1仅验证指定gradual模型的生成链路，不冒充全程固定Follow验收。

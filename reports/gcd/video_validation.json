@@ -1,0 +1,24 @@
+{
+  "official": {
+    "decoded_frames": 14,
+    "comparison_shape": [
+      768,
+      256
+    ],
+    "fps": 10,
+    "duration_s": 1.4,
+    "frame_std_min": 25.462065787344752,
+    "video_sha256": "b1e198db4e08694411f4caeef7f61580d46088de74226e0f89d14d2260957016"
+  },
+  "av2": {
+    "decoded_frames": 14,
+    "comparison_shape": [
+      768,
+      256
+    ],
+    "fps": 10,
+    "duration_s": 1.4,
+    "frame_std_min": 56.802161846326214,
+    "video_sha256": "b080cf7d666360f290bca5c1dc2a52af4fabd354ff7e16a6d84a3f2c2763c449"
+  }
+}

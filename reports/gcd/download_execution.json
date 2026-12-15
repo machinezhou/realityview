@@ -1,0 +1,17 @@
+{
+  "command": [
+    "python",
+    "work/scripts/fetch_gcd_weights.py",
+    "--workers",
+    "16",
+    "--seconds",
+    "3500"
+  ],
+  "started_unix": 1797295871.0870357,
+  "timeout_s": 3600,
+  "gpu_measurement": "nvidia-smi whole-device used MiB, includes desktop; sampled every 2 s",
+  "exit_code": 0,
+  "elapsed_s": 961.295222663,
+  "stop_reason": null,
+  "last_project_disk_bytes": 33538134016
+}

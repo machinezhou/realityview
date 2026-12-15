@@ -1,0 +1,5 @@
+{
+  "comparison": "FP16 vs FP32 parameter controls, both FP16 autocast, decoded H264 RGB; not a GT quality metric",
+  "mean_abs_error_0_255": 0.7364288814484127,
+  "p99_abs_error_0_255": 4.0
+}

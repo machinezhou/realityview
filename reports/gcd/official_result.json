@@ -1,0 +1,46 @@
+{
+  "input": "upstream/gcd/eval/gradio_examples/pd_scn00506.mp4",
+  "input_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+  ],
+  "input_sha256": {
+    "upstream/gcd/eval/gradio_examples/pd_scn00506.mp4": "54a758e43ba1e466980acc96d90afe370e2c9efa7ffca21791843a920f5ce612"
+  },
+  "timestamps_ns": [],
+  "crop": "center crop to 3:2 then bilinear resize",
+  "original_shape": [
+    480,
+    640,
+    3
+  ],
+  "source_fps": 10.0,
+  "fps_id": 10,
+  "frames": 14,
+  "resolution": [
+    384,
+    256
+  ],
+  "seed": 1234,
+  "steps": 25,
+  "dtype": "float16 parameters and autocast",
+  "attention": "upstream torch SDPA",
+  "ema": false,
+  "decode_chunk": 14,
+  "elapsed_s": 16.81220261300018,
+  "peak_allocated_bytes": 9819110400,
+  "peak_reserved_bytes": 13392412672,
+  "weights_sha256": "fd55a2bbcb0a48bf6732c54f6ecd15cc3e6acfe2d61b6b9422081e917814a8a6"
+}

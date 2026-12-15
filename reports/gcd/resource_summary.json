@@ -1,0 +1,16 @@
+{
+  "project_disk_bytes_after_runs": 33775632384,
+  "project_limit_bytes": 50000000000,
+  "download_resume_and_conversion_s": 961.295222663,
+  "dependency_resume_log_span_s": 78,
+  "installation_timing_note": "Estimate from new log birth time to last modification; prior interrupted install duration not reconstructed.",
+  "conversion_peak_estimate_bytes": 43400000000,
+  "conversion_peak_note": "Conservative current project plus deleted temporary model ranges; not a sampled instantaneous peak.",
+  "inference_process_seconds": {
+    "official": 20.411369985,
+    "av2": 20.441947247,
+    "official_fp32_parameter_control": 20.421256852
+  },
+  "inference_limit_seconds_each": 3600,
+  "resource_downgrade_retries": 0
+}

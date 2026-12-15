@@ -1,7 +1,9 @@
 # Codex交接：Generation-first
 
-当前执行入口为根README → AGENTS.md → docs/design/generation_first/README.md、STATUS.md。2026-12-14用户粘贴完整方案并要求审视后直接执行，已明确选择端到端主线、GCD先行和旧分支backup。
+当前入口：根README → AGENTS.md → docs/design/generation_first/README.md、STATUS.md → reports/gcd/review.md。
 
-backup指向6f97c67，保留旧源码/报告及OmniRe未提交准备；原数据/模型/环境留在本地。旧P3–P6及Demo/Teacher的下一步不再生效。不要重新恢复旧安装或Teacher开发。
+2026-12-14按用户完整方案切换主线；旧代码与未提交OmniRe准备保存到远端backup `6f97c67`，原数据和P0环境保留。新主线已提交推送，不重建/强推分支。旧P3–P6和Demo/Teacher下一步均冻结。
 
-下一项：读取G1最新状态和reports/gcd记录，核对实际磁盘/进程/权重完整性，完成GCD最小推理及效果检查。保持50GB、单次1小时、不动P0及外部环境约束。不要将待验证能力写为成功。
+2026-12-15完成GCD官方及AV2 RGB两段14帧推理，以及一个官方样本FP32权重精度对照。G1运行PASS；G2画质暂不验收。权重已完整下载并校验，不要重新下载、重新安装或重复执行同名目录。结果在runs/gcd_official_14、gcd_av2_14、gcd_official_fp32；轻量证据和两段工程里程碑已归档。
+
+指定gradual模型在14帧中逐渐抬升，不等于全程固定Follow。输出细节失真不是仅由本次半精度参数造成；仍不能把全部问题归因于模型训练，尚无原作者栈逐位复现。下一步按失败证据决定有界实验，不能自动扩大到CARLA/训练或恢复几何Teacher。保持50GB、单次3600秒、最多两轮有依据降配、不动P0及外部环境约束。不要把未验收能力改成成功。

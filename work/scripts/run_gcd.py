@@ -3,9 +3,10 @@ import argparse, gc, hashlib, json, os
 from pathlib import Path
 import sys, time
 ROOT=Path(__file__).resolve().parents[2]
-p=argparse.ArgumentParser();p.add_argument('--inspect',action='store_true');p.add_argument('--input',default='upstream/gcd/eval/gradio_examples/pd_scn00506.mp4');p.add_argument('--name',default='gcd_official_14');p.add_argument('--seed',type=int,default=1234);p.add_argument('--stride',type=int,default=1);p.add_argument('--fps-id',type=int,default=10);a=p.parse_args()
+p=argparse.ArgumentParser();p.add_argument('--inspect',action='store_true');p.add_argument('--fp32-weights',action='store_true');p.add_argument('--input',default='upstream/gcd/eval/gradio_examples/pd_scn00506.mp4');p.add_argument('--name',default='gcd_official_14');p.add_argument('--seed',type=int,default=1234);p.add_argument('--stride',type=int,default=1);p.add_argument('--fps-id',type=int,default=10);a=p.parse_args()
 sys.path[:0]=[str(ROOT/'upstream/gcd/gcd-model'),str(ROOT/'upstream/gcd/gcd-model/scripts')]
 import torch, numpy as np, cv2
+import imageio.v2 as imageio
 from omegaconf import OmegaConf
 from sgm.util import instantiate_from_config
 import eval_utils
@@ -39,7 +40,7 @@ torch.manual_seed(a.seed);np.random.seed(a.seed);torch.cuda.reset_peak_memory_st
 model=instantiate_from_config(cfg.model).eval()
 sd=torch.load(weights,map_location='cpu',weights_only=True,mmap=True)['state_dict']
 model.load_state_dict(sd,strict=True);del sd
-model=model.to(device='cuda',dtype=torch.float16);gc.collect()
+model=model.to(device='cuda',dtype=torch.float32 if a.fp32_weights else torch.float16);gc.collect()
 input_path=ROOT/a.input
 frames=[];indices=[i*a.stride for i in range(14)];input_files=[];timestamps=[]
 if input_path.is_dir():
@@ -62,14 +63,12 @@ video=eval_utils.common.resize_video(np.asarray(frames),256,384).astype(np.float
 bundle=eval_utils.expand_model_bundle([model,train,cfg,'cuda','pardom_gradual_rgb'],train,False)
 batch=eval_utils.construct_batch(video.transpose(0,3,1,2),0,0,0,14,a.fps_id,127,.02,False,bundle,'cuda')
 batch.pop('jpg',None) # no fabricated ground-truth tensor or metric
-with torch.inference_mode(),torch.autocast('cuda',dtype=torch.float16):
+with torch.inference_mode(),torch.autocast('cuda',dtype=torch.float16,cache_enabled=not a.fp32_weights):
  result=model.sample_video(batch,enter_ema=False)['sampled_video']
 assert torch.isfinite(result).all();rendered=(result.permute(0,2,3,1).float().cpu().numpy()*255).round().clip(0,255).astype('uint8')
 for name,arr in [('input',np.rint(video*255).astype('uint8')),('output',rendered),('comparison',np.concatenate([np.rint(video*255).astype('uint8'),rendered],axis=2))]:
- writer=cv2.VideoWriter(str(out/f'{name}.mp4'),cv2.VideoWriter_fourcc(*'mp4v'),a.fps_id,(arr.shape[2],arr.shape[1]))
- assert writer.isOpened()
- for frame in arr:writer.write(cv2.cvtColor(frame,cv2.COLOR_RGB2BGR))
- writer.release()
+ imageio.mimwrite(out/f'{name}.mp4',arr,fps=a.fps_id,codec='libx264',pixelformat='yuv420p',quality=8)
+
 OmegaConf.save(cfg,out/'config.yaml')
-info={'input':a.input,'input_indices':indices,'input_sha256':input_hashes,'timestamps_ns':timestamps,'crop':'center crop to 3:2 then bilinear resize','original_shape':list(frames[0].shape),'source_fps':srcfps,'fps_id':a.fps_id,'frames':14,'resolution':[384,256],'seed':a.seed,'steps':25,'dtype':'float16 parameters and autocast','attention':'upstream torch SDPA','ema':False,'decode_chunk':14,'elapsed_s':time.monotonic()-start,'peak_allocated_bytes':torch.cuda.max_memory_allocated(),'peak_reserved_bytes':torch.cuda.max_memory_reserved(),'weights_sha256':meta['output_sha256']}
+info={'input':a.input,'input_indices':indices,'input_sha256':input_hashes,'timestamps_ns':timestamps,'crop':'center crop to 3:2 then bilinear resize','original_shape':list(frames[0].shape),'source_fps':srcfps,'fps_id':a.fps_id,'frames':14,'resolution':[384,256],'seed':a.seed,'steps':25,'dtype':'float32 parameters / float16 autocast without cache' if a.fp32_weights else 'float16 parameters and autocast','attention':'upstream torch SDPA','ema':False,'decode_chunk':14,'elapsed_s':time.monotonic()-start,'peak_allocated_bytes':torch.cuda.max_memory_allocated(),'peak_reserved_bytes':torch.cuda.max_memory_reserved(),'weights_sha256':meta['output_sha256']}
 (out/'result.json').write_text(json.dumps(info,indent=2)+'\n');print(json.dumps(info))

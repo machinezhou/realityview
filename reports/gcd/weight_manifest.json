@@ -8,5 +8,10 @@
   "transfer_bytes": 9618459970,
   "chunks": 1494,
   "metadata_sha256": "0552190925792bd45736a5623abe336874ad5a5b92c4996d3b468aae859e693e",
-  "optimizer_excluded": true
+  "optimizer_excluded": true,
+  "complete": true,
+  "all_storage_crc_verified": true,
+  "output_sha256": "fd55a2bbcb0a48bf6732c54f6ecd15cc3e6acfe2d61b6b9422081e917814a8a6",
+  "output_bytes": 9619064493,
+  "elapsed_s": 959.269672521
 }
