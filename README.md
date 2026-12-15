@@ -9,7 +9,7 @@
 - 当前：[Generation-first设计](docs/design/generation_first/README.md) → [状态](docs/design/generation_first/STATUS.md)。
 - 执行指令：[AGENTS.md](AGENTS.md)；交接：[docs/CODEX_HANDOFF.md](docs/CODEX_HANDOFF.md)。
 - 已完成G1：官方样本与AV2 RGB零样本均生成14帧，每段完整运行约20.4秒。见[首次审查](reports/gcd/review.md)和[工程里程碑视频](milestones/g1/README.md)。
-- G2推进中：用户认可当前视觉方向，下一项为固定Follow与更长时序。车体、建筑及行人细节失真仍记录，真实场景准确性尚未证明。
+- G2已跑通固定Follow及64帧/6.4秒连续窗口，见[视频](milestones/g2/README.md)和[审查](reports/gcd_direct/review.md)。自车身份跨窗口漂移，长期一致性未通过；下一步优先处理时序约束。
 - 暂停：Geometry Oracle优化、OmniRe/DGGT、显式深度/点云/动态分离、重建Teacher及Student蒸馏。它们不再是主线前置。
 - 当前未证明：真实场景忠实度、长视频、高清、实时性、自由Orbit；不能把论文展示当成本项目结果。
 

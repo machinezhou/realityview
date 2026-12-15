@@ -1,0 +1,16 @@
+{
+  "comparison": {
+    "frames": 64,
+    "fps": 10.0,
+    "duration_s": 6.4,
+    "sha256": "ff80238d8b5e4fdfb48e1491dc7cd5040c5a9eb739f5f80a9da4abe8d25c1e96"
+  },
+  "comparison_blended": {
+    "frames": 64,
+    "fps": 10.0,
+    "duration_s": 6.4,
+    "sha256": "2094ad18ad4761a730ab2a7ecdae54d2c39127f6703094a872b544d7b479e24e"
+  },
+  "unique_source_frames": 64,
+  "input_span_s": 6.300000006
+}

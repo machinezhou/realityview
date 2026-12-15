@@ -12,5 +12,10 @@
   "reused_storage_entries": 1058,
   "reused_storage_bytes": 3519669396,
   "memory_transfer": true,
-  "projected_project_peak_bytes": 44396491836
+  "projected_project_peak_bytes": 44396491836,
+  "complete": true,
+  "all_storage_crc_verified": true,
+  "output_sha256": "8c6ed373b643811e9977a39b900e43297670de470b17dd6d9e8dd2306af62ac7",
+  "output_bytes": 9619062008,
+  "elapsed_s": 1882.4685315200004
 }

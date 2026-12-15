@@ -1,0 +1,7 @@
+{
+  "baseline": "runs/gcd_official_14/output.mp4",
+  "new": "runs/gcd_gradual_regression/output.mp4",
+  "baseline_sha256": "c4ae6f17aa5fc08f8aeedd70a418ca4325dd59dfd18d2fb2dbba049d1f721324",
+  "new_sha256": "c4ae6f17aa5fc08f8aeedd70a418ca4325dd59dfd18d2fb2dbba049d1f721324",
+  "byte_identical": true
+}

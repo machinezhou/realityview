@@ -1,0 +1,50 @@
+no module 'xformers'. Processing without...
+no module 'xformers'. Processing without...
+VideoTransformerBlock is using checkpointing
+VideoTransformerBlock is using checkpointing
+VideoTransformerBlock is using checkpointing
+VideoTransformerBlock is using checkpointing
+VideoTransformerBlock is using checkpointing
+VideoTransformerBlock is using checkpointing
+VideoTransformerBlock is using checkpointing
+VideoTransformerBlock is using checkpointing
+VideoTransformerBlock is using checkpointing
+VideoTransformerBlock is using checkpointing
+VideoTransformerBlock is using checkpointing
+VideoTransformerBlock is using checkpointing
+VideoTransformerBlock is using checkpointing
+VideoTransformerBlock is using checkpointing
+VideoTransformerBlock is using checkpointing
+VideoTransformerBlock is using checkpointing
+conditioner_config.params.emb_models[3].params.disable_encoder_autocast: False
+conditioner_config.params.emb_models[3].params.en_and_decode_n_samples_a_time: 
+14
+No pretrained weights loaded for model 'ViT-H-14'. Model initialized randomly.
+Initialized embedder #0: FrozenOpenCLIPImagePredictionEmbedder with 683800065 
+params. Trainable: False
+Initialized embedder #1: ConcatTimestepEmbedderND with 0 params. Trainable: 
+False
+Initialized embedder #2: ConcatTimestepEmbedderND with 0 params. Trainable: 
+False
+Autoencoder ckpt is None, skipping!
+Autoencoder ckpt is None, skipping!
+Initialized embedder #3: VideoPredictionEmbedderWithEncoder with 83653863 
+params. Trainable: False
+Initialized embedder #4: ConcatTimestepEmbedderND with 0 params. Trainable: 
+False
+Autoencoder ckpt is None, skipping!
+/home/lawson/projects/realityview/.conda/envs/gcd/lib/python3.12/site-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/home/lawson/projects/realityview/.conda/envs/gcd/lib/python3.12/site-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=None`.
+  warnings.warn(msg)
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+/home/lawson/projects/realityview/upstream/gcd/gcd-model/sgm/util.py:54: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(
+/home/lawson/projects/realityview/.conda/envs/gcd/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1263: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/lawson/projects/realityview/.conda/envs/gcd/lib/python3.12/site-packages/torch/utils/checkpoint.py:232: UserWarning: None of the inputs have requires_grad=True. Gradients will be None
+  check_backward_validity(args)
+/home/lawson/projects/realityview/.conda/envs/gcd/lib/python3.12/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.
+  self.gen = func(*args, **kwds)
+Completed window 1/1
+{"variant": "direct", "input": "data/av2/d5fa4d54-74ba-369c-a758-636441ad7f07/sensors/cameras/ring_front_center", "input_indices": [0, 2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26], "input_sha256": {"data/av2/d5fa4d54-74ba-369c-a758-636441ad7f07/sensors/cameras/ring_front_center/315977165199927214.jpg": "356a1d092d39a9f9484226362c1a52dd7d68c657a85b7744279f635d3c1b5d84", "data/av2/d5fa4d54-74ba-369c-a758-636441ad7f07/sensors/cameras/ring_front_center/315977165299927208.jpg": "65f3a6eecc3e26ed469ea282ba787da0f1b60ffa093da0142240e0fe6a9ed364", "data/av2/d5fa4d54-74ba-369c-a758-636441ad7f07/sensors/cameras/ring_front_center/315977165399927221.jpg": "83fbac2412ea9fa65d117fa54a068e41550ff263240ad5f0ca00510f08c6f297", "data/av2/d5fa4d54-74ba-369c-a758-636441ad7f07/sensors/cameras/ring_front_center/315977165499927218.jpg": "4f45406f6a2b3a1ea50ebf8d3b4a2971da0b69279488d14f567c16180636bd7a", "data/av2/d5fa4d54-74ba-369c-a758-636441ad7f07/sensors/cameras/ring_front_center/315977165599927223.jpg": "0b3837e6745ebe3f2f2ded9091b5763ebb5a146e09bab17e24837010f7879e9a", "data/av2/d5fa4d54-74ba-369c-a758-636441ad7f07/sensors/cameras/ring_front_center/315977165699927220.jpg": "d821d1f748c00e62c9ca60ed85ec8ef18c2ca50d852e6a7f0405f49758715eae", "data/av2/d5fa4d54-74ba-369c-a758-636441ad7f07/sensors/cameras/ring_front_center/315977165799927217.jpg": "47526889285489f63d782644a9031ca2ae6e8a6f4af3f645fb80a58daaef81a9", "data/av2/d5fa4d54-74ba-369c-a758-636441ad7f07/sensors/cameras/ring_front_center/315977165899927218.jpg": "e7b2518158e370bb4d90ee3d1b8035cf3ed4a96c2fcfc2ccbbbe6dbe8e61645b", "data/av2/d5fa4d54-74ba-369c-a758-636441ad7f07/sensors/cameras/ring_front_center/315977165999927219.jpg": "095da8f8da2384e50caa9c12b99f5f8129125d3926d7535d7fffd25de5616d8e", "data/av2/d5fa4d54-74ba-369c-a758-636441ad7f07/sensors/cameras/ring_front_center/315977166099927216.jpg": "67bae1fc6b767393d8e6228058530ce363cbc511c2163d8d339d9a8b1d5ab89d", "data/av2/d5fa4d54-74ba-369c-a758-636441ad7f07/sensors/cameras/ring_front_center/315977166199927213.jpg": "617468763791f16afa138124849a7afbf37169285777acba66e3f8ffb309934a", "data/av2/d5fa4d54-74ba-369c-a758-636441ad7f07/sensors/cameras/ring_front_center/315977166299927223.jpg": "3b799c6abe53c3fa66c6f729d469a9a84350d79b3f3827ead3b465d7e883860d", "data/av2/d5fa4d54-74ba-369c-a758-636441ad7f07/sensors/cameras/ring_front_center/315977166399927210.jpg": "609390844808ef360375f55243612f3390cd646cecb6a3e4687bb13361dd811d", "data/av2/d5fa4d54-74ba-369c-a758-636441ad7f07/sensors/cameras/ring_front_center/315977166499927216.jpg": "52a6f99587659f2523f04b7181b6393fd7a14c42b823313da3345b499cc2db5c"}, "timestamps_ns": [315977165199927214, 315977165299927208, 315977165399927221, 315977165499927218, 315977165599927223, 315977165699927220, 315977165799927217, 315977165899927218, 315977165999927219, 315977166099927216, 315977166199927213, 315977166299927223, 315977166399927210, 315977166499927216], "crop": "center crop to 3:2 then bilinear resize", "original_shape": [2048, 1550, 3], "source_fps": 19.999999200000033, "fps_id": 10, "frames": 14, "window_frames": 14, "window_runs": [{"window": 0, "start_frame": 0, "end_frame_inclusive": 13, "elapsed_s": 8.176009303002502}], "resolution": [384, 256], "seed": 1234, "steps": 25, "dtype": "float16 parameters and autocast", "attention": "upstream torch SDPA", "ema": false, "decode_chunk": 14, "elapsed_s": 16.575113494000107, "peak_allocated_bytes": 9819110400, "peak_reserved_bytes": 13392412672, "weights_sha256": "8c6ed373b643811e9977a39b900e43297670de470b17dd6d9e8dd2306af62ac7"}
