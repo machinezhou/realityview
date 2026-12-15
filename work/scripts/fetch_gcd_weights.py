@@ -83,7 +83,7 @@ if not args.memory_transfer and progress.exists():
  saved=json.loads(progress.read_text());assert saved['etag']==etag;done=set(saved['done'])
 used=int(subprocess.check_output(['du','-sB1',str(ROOT)],text=True).split()[0]);remaining=sum(b-a for j,(a,b) in enumerate(chunks) if j not in done)
 projected=used+model_bytes+1_000_000_000+(0 if args.memory_transfer else remaining)
-if projected>50_000_000_000:raise RuntimeError('projected download + final weights exceeds 50GB')
+if projected>json.loads((ROOT/'work/configs/resource_limits.json').read_text())['project_disk_bytes']:raise RuntimeError('projected download + final weights exceeds 300GB')
 if args.memory_transfer:
  available=int(next(x.split()[1] for x in Path('/proc/meminfo').read_text().splitlines() if x.startswith('MemAvailable:')))*1024
  if available < 2*model_bytes+4_000_000_000:raise RuntimeError('insufficient RAM for memory transfer')

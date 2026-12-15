@@ -9,7 +9,7 @@
 - 当前：[Generation-first设计](docs/design/generation_first/README.md) → [状态](docs/design/generation_first/STATUS.md)。
 - 执行指令：[AGENTS.md](AGENTS.md)；交接：[docs/CODEX_HANDOFF.md](docs/CODEX_HANDOFF.md)。
 - 已完成G1：官方样本与AV2 RGB零样本均生成14帧，每段完整运行约20.4秒。见[首次审查](reports/gcd/review.md)和[工程里程碑视频](milestones/g1/README.md)。
-- G2已跑通固定Follow及64帧/6.4秒连续窗口，见[视频](milestones/g2/README.md)和[审查](reports/gcd_direct/review.md)。[G2.1历史约束](reports/gcd_history/review.md)未解决身份漂移，已停止GCD优化；[G3可行性](reports/g3_carla/feasibility.md)已评估，当前安装受50GB预算阻碍。
+- G2已跑通固定Follow及64帧/6.4秒连续窗口，见[视频](milestones/g2/README.md)和[审查](reports/gcd_direct/review.md)。[G2.1历史约束](reports/gcd_history/review.md)未解决身份漂移，已停止GCD优化；[G3可行性](reports/g3_carla/feasibility.md)已评估，现按用户授权进入G3：300GB预算、六路同步环视输入和Follow真值，320组冒烟验证。
 - 暂停：Geometry Oracle优化、OmniRe/DGGT、显式深度/点云/动态分离、重建Teacher及Student蒸馏。它们不再是主线前置。
 - 当前未证明：真实场景忠实度、长视频、高清、实时性、自由Orbit；不能把论文展示当成本项目结果。
 
@@ -25,13 +25,13 @@
 | G5 | 轻量模型/非扩散/部署 | 以实际质量和延迟决定，不预设架构 |
 | G6 | 真实域迁移 | 后续按失败证据推进 |
 
-GCD是能力探针，不预先定为最终架构。14帧/低分辨率试验不等于15–30秒、960×540目标达标；生成逼真也不等于未观测区域真实。先不训练、不装CARLA、不下载完整训练集。
+GCD是能力探针，不预先定为最终架构。14帧/低分辨率试验不等于15–30秒、960×540目标达标；生成逼真也不等于未观测区域真实。GCD冻结；G3已授权CARLA及小规模配对训练，不下载完整训练集。
 
 ## 资源和隔离
 
 1. 全部实验文件、环境、模型、缓存、临时文件留在 `/home/lawson/projects/realityview`。不改系统、不改或复用SO-101/LeRobot环境。
 2. 保留P0环境 `.conda/envs/realityview`；GCD使用独立项目环境。安装前设置项目内所有缓存，记录依赖和适配，不照抄不兼容的旧CUDA栈。
-3. 总项目上限 **50,000,000,000字节**；单次模型实验最多 **3600秒**，包括加载/初始化/编译。安装与下载单独记录耗时，但同样计入磁盘。不得自动清理用户数据或反复重启绕过限制。
+3. 总项目上限 **300,000,000,000字节**；单次模型实验最多 **3600秒**，包括加载/初始化/编译。安装与下载单独记录耗时，但同样计入磁盘。不得自动清理用户数据或反复重启绕过限制。
 4. 首轮使用 `pardom_gradual_rgb.ckpt`；用户要求继续并加长后，追加官方 `pardom_direct_rgb.ckpt` 验证固定目标，保留原模型；下载前核对真实长度、可用空间和临时峰值。不购买算力/API，不新增硬件，不下载全量数据。
 5. 最多两轮有依据的降配后复盘；缺包/接口兼容修复与模型效果调整分别记录。不为架构完整性增加模块。
 6. 固定源码commit、模型URL/长度/hash、输入帧/时间戳、配置、随机种子、补丁、许可证、耗时、显存及日志。无运行结果明确写NOT_RUN。

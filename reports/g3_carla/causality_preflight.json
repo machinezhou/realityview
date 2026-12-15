@@ -1,0 +1,7 @@
+{
+  "no_future_read": true,
+  "first_frame_repeated": true,
+  "shape_backward_pass": true,
+  "params": 2018419,
+  "note": "Loader perturbation test; not learned capability."
+}

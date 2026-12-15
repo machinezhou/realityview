@@ -10,15 +10,19 @@ import time
 
 p = argparse.ArgumentParser()
 p.add_argument('--name', required=True)
+p.add_argument('--kind', choices=['model','setup'], default='model')
 p.add_argument('--seconds', type=int, default=3600)
 p.add_argument('command', nargs=argparse.REMAINDER)
 a = p.parse_args()
 cmd = a.command[1:] if a.command[:1] == ['--'] else a.command
 root = Path(__file__).resolve().parents[2]
+limits = json.loads((root/'work/configs/resource_limits.json').read_text())
+if a.kind == 'model' and a.seconds > limits['model_experiment_seconds']:
+    raise SystemExit('Model experiment exceeds configured wall-time limit')
 out = root / 'runs' / a.name
 out.mkdir(parents=True, exist_ok=False)
 start = time.monotonic()
-meta = {'command':cmd, 'started_unix':time.time(), 'timeout_s':a.seconds,
+meta = {'command':cmd,'kind':a.kind, 'started_unix':time.time(), 'timeout_s':a.seconds,'project_disk_limit_bytes':limits['project_disk_bytes'],
         'gpu_measurement':'nvidia-smi whole-device used MiB, includes desktop; sampled every 2 s'}
 (out/'execution.json').write_text(json.dumps(meta, indent=2))
 reason = None
@@ -39,7 +43,7 @@ with (out/'stdout.log').open('w') as log, (out/'resources.csv').open('w') as str
         if elapsed-last_disk_check >= 60:
             disk_bytes = int(subprocess.check_output(['du','-sB1',str(root)],text=True,timeout=30).split()[0])
             last_disk_check = elapsed
-        if elapsed >= a.seconds or disk_bytes >= 50_000_000_000:
+        if elapsed >= a.seconds or disk_bytes >= limits['project_disk_bytes']:
             reason = 'TIME_LIMIT' if elapsed >= a.seconds else 'DISK_LIMIT'
             os.killpg(proc.pid, signal.SIGINT)
             try: proc.wait(timeout=20)

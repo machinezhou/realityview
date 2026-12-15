@@ -1,0 +1,13 @@
+{
+  "project_disk_limit_bytes": 300000000000,
+  "initial_project_bytes": 43444076544,
+  "package_bytes": 8386636048,
+  "conservative_unpacked_budget_bytes": 40000000000,
+  "environment_budget_bytes": 20000000000,
+  "artifact_budget_bytes": 5000000000,
+  "reserve_bytes": 20000000000,
+  "retained_range_parts_bytes": 8386636048,
+  "projected_peak_bytes": 145217348640,
+  "model_limit_rejection_3601_seconds": "PASS",
+  "scope": "download/unpack are setup, not model experiments"
+}
