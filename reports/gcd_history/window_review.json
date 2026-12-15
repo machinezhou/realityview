@@ -1,0 +1,26 @@
+{
+  "method": "14-frame windows, step 10, overlap 4; shared noise per global frame; raw midpoint cuts; no blend saved for history experiment",
+  "seam_frame_indices": [
+    12,
+    22,
+    32,
+    42,
+    52
+  ],
+  "raw_seam_mean_abs_difference": [
+    4.815077039930555,
+    5.709387885199653,
+    7.161519368489583,
+    6.444939507378472,
+    6.450168185763889
+  ],
+  "raw_all_transition_median": 6.048770480685764,
+  "overlap_pair_mae": [
+    1.113221287727356,
+    1.204246997833252,
+    1.173491358757019,
+    1.0180805921554565,
+    1.0652223825454712
+  ],
+  "warning": "Pixel differences include real motion; neither spatial accuracy nor a GT metric."
+}

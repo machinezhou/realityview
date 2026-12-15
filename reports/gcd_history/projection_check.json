@@ -1,0 +1,9 @@
+{
+  "PASS": [
+    "network sees sigma-matched history",
+    "sigma0 returns exact known latents",
+    "unknown positions retain sampler updates",
+    "input not mutated",
+    "call count tracked"
+  ]
+}

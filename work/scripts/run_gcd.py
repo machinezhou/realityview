@@ -3,9 +3,10 @@ import argparse, gc, hashlib, json, os
 from pathlib import Path
 import sys, time
 ROOT=Path(__file__).resolve().parents[2]
-p=argparse.ArgumentParser();p.add_argument('--inspect',action='store_true');p.add_argument('--windows',type=int,default=1);p.add_argument('--variant',choices=['gradual','direct'],default='gradual');p.add_argument('--fp32-weights',action='store_true');p.add_argument('--input',default='upstream/gcd/eval/gradio_examples/pd_scn00506.mp4');p.add_argument('--name',default='gcd_official_14');p.add_argument('--seed',type=int,default=1234);p.add_argument('--stride',type=int,default=1);p.add_argument('--fps-id',type=int,default=10);a=p.parse_args()
+p=argparse.ArgumentParser();p.add_argument('--inspect',action='store_true');p.add_argument('--windows',type=int,default=1);p.add_argument('--variant',choices=['gradual','direct'],default='gradual');p.add_argument('--fp32-weights',action='store_true');p.add_argument('--input',default='upstream/gcd/eval/gradio_examples/pd_scn00506.mp4');p.add_argument('--name',default='gcd_official_14');p.add_argument('--seed',type=int,default=1234);p.add_argument('--stride',type=int,default=1);p.add_argument('--fps-id',type=int,default=10);p.add_argument('--history-constraint',action='store_true');a=p.parse_args()
 assert 1<=a.windows<=10
 if a.windows>1:assert a.variant=='direct', 'Do not stitch repeated gradual camera ramps'
+if a.history_constraint:assert a.variant=='direct' and a.windows==6
 total_frames=14+10*(a.windows-1)
 sys.path[:0]=[str(ROOT/'upstream/gcd/gcd-model'),str(ROOT/'upstream/gcd/gcd-model/scripts')]
 import torch, numpy as np, cv2
@@ -69,6 +70,10 @@ bundle=eval_utils.expand_model_bundle([model,train,cfg,'cuda',f'pardom_{a.varian
 def write_video(name,arr):
  imageio.mimwrite(out/f'{name}.mp4',arr,fps=a.fps_id,codec='libx264',pixelformat='yuv420p',quality=8)
 window_outputs=[];window_info=[]
+if a.history_constraint:
+ from gcd_history import HistoryProjection
+ history_projection=HistoryProjection(model.sampler)
+ previous_z=None
 if a.windows>1:
  generator=torch.Generator(device='cuda').manual_seed(a.seed)
  global_latent=torch.randn((total_frames,4,32,48),generator=generator,device='cuda')
@@ -81,8 +86,18 @@ for w in range(a.windows):
  if a.windows>1:
   batch['cond_frames']=batch['cond_frames_without_noise']+global_cond[begin:begin+14]*.02
   extra['initial_noise']=global_latent[begin:begin+14]
+ if a.history_constraint and w>0:history_projection.set_history(previous_z[-4:],global_latent[begin:begin+4])
  with torch.inference_mode(),torch.autocast('cuda',dtype=torch.float16,cache_enabled=not a.fp32_weights):
-  result=model.sample_video(batch,enter_ema=False,**extra)['sampled_video']
+  sampled=model.sample_video(batch,enter_ema=False,**extra)
+  result=sampled['sampled_video']
+  if a.history_constraint:
+   current_z=sampled['sampled_z'].detach()
+   if w>0:
+    assert history_projection.calls==25
+    assert torch.equal(current_z[:4],previous_z[-4:])
+   previous_z=current_z.clone()
+   torch.save(previous_z.cpu(),out/f'window_{w:02d}_latents.pt')
+  del sampled
  assert torch.isfinite(result).all() and tuple(result.shape)==(14,3,256,384)
  rendered=result.permute(0,2,3,1).float().cpu().numpy()*255
  window_outputs.append(rendered)
@@ -104,11 +119,12 @@ raw=raw.round().clip(0,255).astype('uint8');blend=blend.round().clip(0,255).asty
 input_u8=np.rint(video*255).astype('uint8')
 write_video('input',input_u8);write_video('output',raw);write_video('comparison',np.concatenate([input_u8,raw],axis=2))
 if a.windows>1:
- write_video('output_blended',blend);write_video('comparison_blended',np.concatenate([input_u8,blend],axis=2))
+ if not a.history_constraint:
+  write_video('output_blended',blend);write_video('comparison_blended',np.concatenate([input_u8,blend],axis=2))
  seams=[w*10+2 for w in range(1,a.windows)]
  transition=np.abs(raw[1:].astype(float)-raw[:-1].astype(float)).mean(axis=(1,2,3))
- (out/'window_review.json').write_text(json.dumps({'method':'14-frame windows, step 10, overlap 4; shared noise per global frame; raw midpoint cuts plus separately saved linear overlap blend','seam_frame_indices':seams,'raw_seam_mean_abs_difference':[float(transition[i-1]) for i in seams],'raw_all_transition_median':float(np.median(transition)),'overlap_pair_mae':[float(np.abs(window_outputs[w-1][-4:]-window_outputs[w][:4]).mean()) for w in range(1,a.windows)],'warning':'Pixel differences include real motion; neither spatial accuracy nor a GT metric.'},indent=2)+'\n')
+ (out/'window_review.json').write_text(json.dumps({'method':'14-frame windows, step 10, overlap 4; shared noise per global frame; raw midpoint cuts' + ('; history latent projection; no postprocessing blend' if a.history_constraint else '; separately saved linear overlap blend'),'seam_frame_indices':seams,'raw_seam_mean_abs_difference':[float(transition[i-1]) for i in seams],'raw_all_transition_median':float(np.median(transition)),'overlap_pair_mae':[float(np.abs(window_outputs[w-1][-4:]-window_outputs[w][:4]).mean()) for w in range(1,a.windows)],'warning':'Pixel differences include real motion; neither spatial accuracy nor a GT metric.'},indent=2)+'\n')
 
 OmegaConf.save(cfg,out/'config.yaml')
-info={'variant':a.variant,'input':a.input,'input_indices':indices,'input_sha256':input_hashes,'timestamps_ns':timestamps,'crop':'center crop to 3:2 then bilinear resize','original_shape':list(frames[0].shape),'source_fps':srcfps,'fps_id':a.fps_id,'frames':total_frames,'window_frames':14,'window_runs':window_info,'resolution':[384,256],'seed':a.seed,'steps':25,'dtype':'float32 parameters / float16 autocast without cache' if a.fp32_weights else 'float16 parameters and autocast','attention':'upstream torch SDPA','ema':False,'decode_chunk':14,'elapsed_s':time.monotonic()-start,'peak_allocated_bytes':torch.cuda.max_memory_allocated(),'peak_reserved_bytes':torch.cuda.max_memory_reserved(),'weights_sha256':meta['output_sha256']}
+info={'history_constraint':a.history_constraint,'history_method':'Euler EDM known latent projection: previous last4 + sigma * shared noise' if a.history_constraint else None,'variant':a.variant,'input':a.input,'input_indices':indices,'input_sha256':input_hashes,'timestamps_ns':timestamps,'crop':'center crop to 3:2 then bilinear resize','original_shape':list(frames[0].shape),'source_fps':srcfps,'fps_id':a.fps_id,'frames':total_frames,'window_frames':14,'window_runs':window_info,'resolution':[384,256],'seed':a.seed,'steps':25,'dtype':'float32 parameters / float16 autocast without cache' if a.fp32_weights else 'float16 parameters and autocast','attention':'upstream torch SDPA','ema':False,'decode_chunk':14,'elapsed_s':time.monotonic()-start,'peak_allocated_bytes':torch.cuda.max_memory_allocated(),'peak_reserved_bytes':torch.cuda.max_memory_reserved(),'weights_sha256':meta['output_sha256']}
 (out/'result.json').write_text(json.dumps(info,indent=2)+'\n');print(json.dumps(info))

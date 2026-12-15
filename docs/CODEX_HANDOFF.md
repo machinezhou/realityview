@@ -11,3 +11,5 @@
 后续用户认可观感并要求继续加长，G2已开始准备direct固定视角模型。当前最新状态见STATUS和reports/gcd_direct；不得依据上段“只保留首轮结果”停止已授权的连续视频实验。新增下载不动旧权重，需先检查weight_manifest.complete再运行。长片入口run_gcd.py --variant direct --windows 6，配合AV2目录、stride 2及独立运行名，仍以bounded_run限制3600秒。
 
 2026-12-15最新：direct权重complete=true且全部CRC通过，两个模型均保留，切勿重下。direct AV2短片及64帧均已完成，分别runs/gcd_direct_av2_14、runs/gcd_direct_av2_64。轻量证据reports/gcd_direct，精选视频milestones/g2。工程连续链路PASS；自车末段由深色变浅色，长期身份一致性FAIL。下一步先审查现有模型的跨窗口历史条件能力，再决定有界对照；共享噪声和后期融合已证明不足，不重复堆时长。项目约43.4GB，余量约6.6GB，不启动训练/CARLA。
+
+最新覆盖（G2.1，2026-12-15）：用户授权的一次历史条件实验已完成。runs/gcd_history_av2_64保留原始视频/各窗口latent，reports/gcd_history保存对照审查。64帧/seed1234/配置与G2相同，首窗口逐字节一致；后续4帧潜变量在25步EDM中钳制，未融合。约束只延后身份漂移，判FAIL并停止GCD优化，禁止自动重试调参。G3可行性已完成：CARLA官方安装约20GB，剩余额度约6.56GB，BLOCKED_BUDGET，未安装/训练；参考reports/g3_carla/feasibility.md。旧段落中的“下一步历史约束”已完成，不再重复执行。

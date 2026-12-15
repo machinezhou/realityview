@@ -1,0 +1,19 @@
+{
+  "saved_latent_overlap_exact_equal": [
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "sampler_calls_per_later_window_asserted_during_run": 25,
+  "note": "Mechanical constraint verification, not a quality score.",
+  "latent_sha256": {
+    "window_04_latents.pt": "24445b48bbb1c1e3c56c22cd8c26ee91250a437ae8c1b99c826edfb3a97bd621",
+    "window_00_latents.pt": "72e2264ee944b0c93740334388b8a5350d35b7e73fa6ed9064db1b6674f74b8d",
+    "window_03_latents.pt": "a5cb0fb9266e6627d0fc21a5082265c99d433e669ab4a668aa23a8fbaef184b0",
+    "window_01_latents.pt": "4dd97bbaa3be4967735b418152d8fa6bc0ac8f1bc26dbb4a25c82633020a69df",
+    "window_02_latents.pt": "b7050533c216f67f1867bf74ca73010817fb15c9b0eccf49765ab6d88182bb5f",
+    "window_05_latents.pt": "a73cc50568d780c98babc8306d0e7fbcceda624af08c8eac29bee6eee3b444d4"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "identical_control_fields": [
+    "input",
+    "input_indices",
+    "input_sha256",
+    "timestamps_ns",
+    "crop",
+    "original_shape",
+    "fps_id",
+    "frames",
+    "resolution",
+    "seed",
+    "steps",
+    "dtype",
+    "attention",
+    "ema",
+    "decode_chunk",
+    "weights_sha256"
+  ],
+  "config_byte_identical": true,
+  "window0_byte_identical": true,
+  "frames": 64,
+  "fps": 10,
+  "duration_s": 6.4,
+  "no_blended_output": true,
+  "baseline_sha256": "de175af99bab60a292c2ed024d95250ea4ff04cc7847f56c320e08cb57ce77eb",
+  "history_sha256": "918aee60a299203b9783df2c3a45a55da5fe06bb56017c820df2ebeab5e909fd",
+  "note": "same timestamp pixel MAE measures change, not quality",
+  "same_timestamp_mae": 4.573185231950548
+}
