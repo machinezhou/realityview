@@ -9,7 +9,7 @@
 - 当前：[Generation-first设计](docs/design/generation_first/README.md) → [状态](docs/design/generation_first/STATUS.md)。
 - 执行指令：[AGENTS.md](AGENTS.md)；交接：[docs/CODEX_HANDOFF.md](docs/CODEX_HANDOFF.md)。
 - 已完成G1：官方样本与AV2 RGB零样本均生成14帧，每段完整运行约20.4秒。见[首次审查](reports/gcd/review.md)和[工程里程碑视频](milestones/g1/README.md)。
-- G2暂不通过：能抬升视角，但车体、建筑及行人细节失真；不能据此认定真实场景准确。
+- G2推进中：用户认可当前视觉方向，下一项为固定Follow与更长时序。车体、建筑及行人细节失真仍记录，真实场景准确性尚未证明。
 - 暂停：Geometry Oracle优化、OmniRe/DGGT、显式深度/点云/动态分离、重建Teacher及Student蒸馏。它们不再是主线前置。
 - 当前未证明：真实场景忠实度、长视频、高清、实时性、自由Orbit；不能把论文展示当成本项目结果。
 
@@ -32,7 +32,7 @@ GCD是能力探针，不预先定为最终架构。14帧/低分辨率试验不�
 1. 全部实验文件、环境、模型、缓存、临时文件留在 `/home/lawson/projects/realityview`。不改系统、不改或复用SO-101/LeRobot环境。
 2. 保留P0环境 `.conda/envs/realityview`；GCD使用独立项目环境。安装前设置项目内所有缓存，记录依赖和适配，不照抄不兼容的旧CUDA栈。
 3. 总项目上限 **50,000,000,000字节**；单次模型实验最多 **3600秒**，包括加载/初始化/编译。安装与下载单独记录耗时，但同样计入磁盘。不得自动清理用户数据或反复重启绕过限制。
-4. 当前只考虑一个 `pardom_gradual_rgb.ckpt`；下载前核对真实长度、可用空间和临时峰值。不购买算力/API，不新增硬件，不下载全量数据。
+4. 首轮使用 `pardom_gradual_rgb.ckpt`；用户要求继续并加长后，追加官方 `pardom_direct_rgb.ckpt` 验证固定目标，保留原模型；下载前核对真实长度、可用空间和临时峰值。不购买算力/API，不新增硬件，不下载全量数据。
 5. 最多两轮有依据的降配后复盘；缺包/接口兼容修复与模型效果调整分别记录。不为架构完整性增加模块。
 6. 固定源码commit、模型URL/长度/hash、输入帧/时间戳、配置、随机种子、补丁、许可证、耗时、显存及日志。无运行结果明确写NOT_RUN。
 7. GitHub同步已授权；只提交代码、设计和轻量证据。经阶段验收的精选视频可上传，附来源与限制。权重、数据、环境、缓存不提交；不强推，不覆盖未提交成果。
@@ -45,4 +45,4 @@ GCD是能力探针，不预先定为最终架构。14帧/低分辨率试验不�
 
 GCD官方实现：https://github.com/basilevh/gcd 。代码、权重、依赖和样本许可分别核对；保留上游声明，不把代码许可替代权重许可。
 
-模型语义核对：本次指定的pardom_gradual_rgb训练配置为move_time=13、interpol_sine、camera_control=none，14帧逐步转换到固定的后上方目标（位置[-8,0,8]，朝向[5.60,0,1.55]）。固定的是预设目标与轨迹，不是全片相机偏移恒定。全程固定目标视角对应上游direct模型（move_time=0），本轮不另下载。G1仅验证指定gradual模型的生成链路，不冒充全程固定Follow验收。
+模型语义核对：本次指定的pardom_gradual_rgb训练配置为move_time=13、interpol_sine、camera_control=none，14帧逐步转换到固定的后上方目标（位置[-8,0,8]，朝向[5.60,0,1.55]）。固定的是预设目标与轨迹，不是全片相机偏移恒定。全程固定目标视角对应上游direct模型（move_time=0），首轮未下载，后续G2为固定Follow追加验证。G1仅验证指定gradual模型的生成链路，不冒充全程固定Follow验收。

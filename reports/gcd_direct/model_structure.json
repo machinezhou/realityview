@@ -1,0 +1,8 @@
+{
+  "mode": "metadata-only, no learned inference",
+  "torch": "2.11.0+cu130",
+  "missing": [],
+  "unexpected": [],
+  "shape_mismatch": [],
+  "tensors": 2479
+}

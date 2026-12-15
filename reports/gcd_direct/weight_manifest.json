@@ -1,0 +1,16 @@
+{
+  "url": "https://gcd.cs.columbia.edu/checkpoints/pardom_direct_rgb.ckpt",
+  "etag": "\"5146d2cc5-6129ea6beed9a\"",
+  "source_bytes": 21817535685,
+  "model_storage_bytes": 9618143804,
+  "tensors": 2479,
+  "storage_entries": 2479,
+  "transfer_bytes": 6098655406,
+  "chunks": 1164,
+  "metadata_sha256": "7750ec702a0d8ce419dc43cbaa0dd1809f43d3de26db69c68f49b84bd57f56ab",
+  "optimizer_excluded": true,
+  "reused_storage_entries": 1058,
+  "reused_storage_bytes": 3519669396,
+  "memory_transfer": true,
+  "projected_project_peak_bytes": 44396491836
+}

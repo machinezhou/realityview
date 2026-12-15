@@ -1,0 +1,20 @@
+{
+  "input_frames": 64,
+  "first_timestamp_ns": 315977165199927214,
+  "last_timestamp_ns": 315977171499927220,
+  "observation_span_s": 6.300000006,
+  "playback_s_at_10fps": 6.4,
+  "minimum_step_ns": 99999986,
+  "maximum_step_ns": 100000013,
+  "window_starts": [
+    0,
+    10,
+    20,
+    30,
+    40,
+    50
+  ],
+  "native_window_frames": 14,
+  "overlap_frames": 4,
+  "source_stride": 2
+}

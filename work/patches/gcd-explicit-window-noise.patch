@@ -1,0 +1,27 @@
+--- a/gcd-model/sgm/models/diffusion.py
++++ b/gcd-model/sgm/models/diffusion.py
+@@ -502,11 +502,11 @@
+ 
+         return log
+ 
+-    def sample_video(self, batch, enter_ema=False, limit_batch=False):
++    def sample_video(self, batch, enter_ema=False, limit_batch=False, initial_noise=None):
+         if enter_ema:
+             with self.ema_scope('Sampling'):
+                 return self.sample_video(
+-                    batch, enter_ema=False, limit_batch=limit_batch)
++                    batch, enter_ema=False, limit_batch=limit_batch, initial_noise=initial_noise)
+ 
+         if isinstance(limit_batch, int) and limit_batch >= 1:
+             # Only take and process first K (usually = 1) examples in batch to reduce VRAM.
+@@ -538,7 +538,9 @@
+         F = 8
+         (Hl, Wl) = (Hp // F, Wp // F)
+         latent_shape = (BT, Cl, Hl, Wl)
+-        latent_noise = torch.randn(latent_shape, device=batch['cond_frames'].device)
++        latent_noise = (torch.randn(latent_shape, device=batch['cond_frames'].device)
++                        if initial_noise is None else initial_noise.clone())
++        assert tuple(latent_noise.shape) == latent_shape
+         # (Tcm, 4, Hl, Wl) = (14, 4, 72, 128) tensor of float32.
+ 
+         samples_z = self.sampler(denoiser, latent_noise, cond=c, uc=uc).detach()
