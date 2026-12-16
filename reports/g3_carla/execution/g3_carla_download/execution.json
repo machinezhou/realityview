@@ -1,0 +1,14 @@
+{
+  "command": [
+    "python",
+    "work/scripts/fetch_carla.py"
+  ],
+  "started_unix": 1797340871.5354667,
+  "timeout_s": 14400,
+  "project_disk_limit_bytes": 300000000000,
+  "gpu_measurement": "nvidia-smi whole-device used MiB, includes desktop; sampled every 2 s",
+  "exit_code": -15,
+  "elapsed_s": 419.03560175700113,
+  "stop_reason": null,
+  "last_project_disk_bytes": 51639623680
+}

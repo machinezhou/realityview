@@ -1,0 +1,38 @@
+{
+  "views": [
+    "front",
+    "front_right",
+    "rear_right",
+    "rear",
+    "rear_left",
+    "front_left"
+  ],
+  "history": [
+    -1,
+    0
+  ],
+  "future_frames": false,
+  "steps": 600,
+  "batch_size": 4,
+  "seed": 1234,
+  "lr": 0.001,
+  "loss": "L1 + 0.1 temporal delta L1",
+  "params": 2018419,
+  "resolution": [
+    384,
+    256
+  ],
+  "manifest_sha256": "e617745d109ec9358fe06a86ca5bf2e89231e2330cdad9a99e2b8cc8b36f60cf",
+  "train_scenes": [
+    "train0",
+    "train1",
+    "train2"
+  ],
+  "val_scenes": [
+    "val0"
+  ],
+  "test_scenes": [
+    "test0"
+  ],
+  "model": "six-stage CNN + 256-wide global bottleneck + RGB decoder; no skips, geometry or pretrained weights"
+}

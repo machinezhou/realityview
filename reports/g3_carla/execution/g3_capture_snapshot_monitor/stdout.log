@@ -1,0 +1,18 @@
+SERVER 0.9.15
+WORLD_READY train0
+TRAFFIC_READY train0 17
+SENSORS_READY train0
+Traceback (most recent call last):
+  File "/home/lawson/projects/realityview/work/scripts/collect_g3.py", line 43, in <module>
+    for _ in range(40):tick()
+  File "/home/lawson/projects/realityview/work/scripts/collect_g3.py", line 37, in tick
+    im=q.get(timeout=60)
+  File "/home/lawson/projects/realityview/.conda/envs/g3_carla/lib/python3.10/queue.py", line 179, in get
+    raise Empty
+_queue.Empty
+Traceback (most recent call last):
+  File "/home/lawson/projects/realityview/work/scripts/run_g3_capture.py", line 27, in <module>
+    subprocess.run([str(r/'.conda/envs/g3_carla/bin/python'),str(r/'work/scripts/collect_g3.py')],cwd=r,env=env,check=True)
+  File "/home/lawson/projects/realityview/.conda/envs/g3_carla/lib/python3.10/subprocess.py", line 526, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/home/lawson/projects/realityview/.conda/envs/g3_carla/bin/python', '/home/lawson/projects/realityview/work/scripts/collect_g3.py']' returned non-zero exit status 1.

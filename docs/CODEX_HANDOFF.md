@@ -1,5 +1,6 @@
 # 当前执行优先级（2026-12-15 G3）
 
+2026-12-16最新：G3完成320组六路环视+Follow同步采集和600步端到端训练；工程链路PASS，独立场景泛化、时序质量FAIL，暂不扩量。详见 `reports/g3_carla/review.md`。 历史待执行描述不再生效，不重复下载/安装/训练。
 用户已解除50GB阻碍，现行总项目300GB、单次模型实验3600秒。GCD优化冻结。正式执行CARLA六路同步环视RGB + Follow RGB，320组冒烟配对学习；禁止未来帧、显式几何/Teacher，独立场景验证与输入依赖测试。下文为保留历史，旧“不得安装/训练”“BLOCKED_BUDGET”不再生效。当前限制见AGENTS.md及work/configs/resource_limits.json。
 
 # Codex交接：Generation-first

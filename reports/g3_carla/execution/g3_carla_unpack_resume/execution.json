@@ -1,0 +1,15 @@
+{
+  "command": [
+    "python",
+    "work/scripts/watch_g3_install.py"
+  ],
+  "kind": "setup",
+  "started_unix": 1797382648.589486,
+  "timeout_s": 15000,
+  "project_disk_limit_bytes": 300000000000,
+  "gpu_measurement": "nvidia-smi whole-device used MiB, includes desktop; sampled every 2 s",
+  "exit_code": 0,
+  "elapsed_s": 317.842098305,
+  "stop_reason": null,
+  "last_project_disk_bytes": 82979897344
+}

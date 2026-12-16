@@ -1,0 +1,21 @@
+{
+  "command": [
+    "python",
+    "work/scripts/train_g3.py",
+    "--name",
+    "g3_six_rgb",
+    "--views",
+    "6",
+    "--steps",
+    "600"
+  ],
+  "kind": "model",
+  "started_unix": 1797387958.7081845,
+  "timeout_s": 3600,
+  "project_disk_limit_bytes": 300000000000,
+  "gpu_measurement": "nvidia-smi whole-device used MiB, includes desktop; sampled every 2 s",
+  "exit_code": 0,
+  "elapsed_s": 46.69760674600002,
+  "stop_reason": null,
+  "last_project_disk_bytes": 89282011136
+}

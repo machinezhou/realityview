@@ -1,0 +1,32 @@
+SERVER 0.9.15
+WORLD_READY train0
+TRAFFIC_READY train0 17
+SENSORS_READY train0
+STREAM_QUEUES train0 {'front': 10, 'front_right': 10, 'rear_right': 10, 'rear': 10, 'rear_left': 10, 'front_left': 10, 'follow': 10}
+WARMUP_READY train0
+CAPTURED train0
+WORLD_READY train1
+TRAFFIC_READY train1 17
+SENSORS_READY train1
+STREAM_QUEUES train1 {'front': 10, 'front_right': 10, 'rear_right': 10, 'rear': 10, 'rear_left': 10, 'front_left': 10, 'follow': 10}
+WARMUP_READY train1
+CAPTURED train1
+WORLD_READY train2
+TRAFFIC_READY train2 17
+SENSORS_READY train2
+STREAM_QUEUES train2 {'front': 10, 'front_right': 10, 'rear_right': 10, 'rear': 10, 'rear_left': 10, 'front_left': 10, 'follow': 10}
+WARMUP_READY train2
+CAPTURED train2
+WORLD_READY val0
+TRAFFIC_READY val0 16
+SENSORS_READY val0
+STREAM_QUEUES val0 {'front': 10, 'front_right': 10, 'rear_right': 10, 'rear': 10, 'rear_left': 10, 'front_left': 10, 'follow': 10}
+WARMUP_READY val0
+CAPTURED val0
+WORLD_READY test0
+TRAFFIC_READY test0 17
+SENSORS_READY test0
+STREAM_QUEUES test0 {'front': 10, 'front_right': 10, 'rear_right': 10, 'rear': 10, 'rear_left': 10, 'front_left': 10, 'follow': 10}
+WARMUP_READY test0
+CAPTURED test0
+COMPLETE 320 synchronized groups

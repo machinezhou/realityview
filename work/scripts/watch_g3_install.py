@@ -3,7 +3,7 @@ from pathlib import Path
 import time,subprocess
 r=Path(__file__).resolve().parents[2];start=time.monotonic()
 while not (r/'reports/g3_carla/setup/package.json').exists():
- status=r/'runs/g3_carla_download_parallel/execution.json'
+ status=r/'runs/g3_carla_download_resume/execution.json'
  if status.exists():
   import json
   m=json.loads(status.read_text())

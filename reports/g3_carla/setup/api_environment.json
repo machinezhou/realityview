@@ -1,0 +1,6 @@
+{
+  "python": "3.10.22 | packaged by conda-forge | (main, Oct  6 2026, 23:02:24) [GCC 14.4.0]",
+  "client_version": "0.9.15",
+  "numpy": "1.26.4",
+  "pillow": "11.3.0"
+}

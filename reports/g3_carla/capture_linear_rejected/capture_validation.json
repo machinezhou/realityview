@@ -1,0 +1,40 @@
+{
+  "status": "PASS",
+  "groups": 320,
+  "images": 2240,
+  "same_frame_all_seven": true,
+  "all_hashes_verified": true,
+  "heldout_maps_disjoint": true,
+  "scenes": {
+    "train0": {
+      "split": "train",
+      "town": "Town01",
+      "groups": 64,
+      "follow_temporal_mae_255": 5.214808280716077
+    },
+    "train1": {
+      "split": "train",
+      "town": "Town01",
+      "groups": 64,
+      "follow_temporal_mae_255": 7.773026669887428
+    },
+    "train2": {
+      "split": "train",
+      "town": "Town01",
+      "groups": 64,
+      "follow_temporal_mae_255": 11.311293021711723
+    },
+    "val0": {
+      "split": "val",
+      "town": "Town02",
+      "groups": 64,
+      "follow_temporal_mae_255": 10.58626194437555
+    },
+    "test0": {
+      "split": "test",
+      "town": "Town03",
+      "groups": 64,
+      "follow_temporal_mae_255": 10.170417207048473
+    }
+  }
+}

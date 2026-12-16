@@ -1,0 +1,253 @@
+{
+  "train0": {
+    "split": "train",
+    "normal": {
+      "mae": 0.06725754588842392,
+      "psnr": 19.055418181903516,
+      "temporal_delta_mae": 0.0290017481893301,
+      "predicted_motion_mae": 0.003874902380630374,
+      "target_motion_mae": 0.028156356886029243
+    },
+    "train_mean": {
+      "mae": 0.1190531775355339,
+      "psnr": 15.599403744505837,
+      "temporal_delta_mae": 0.028156351298093796,
+      "predicted_motion_mae": 0.0,
+      "target_motion_mae": 0.028156356886029243
+    },
+    "zero": {
+      "mae": 0.10686271637678146,
+      "psnr": 15.312632288614953,
+      "temporal_delta_mae": 0.028156351298093796,
+      "predicted_motion_mae": 0.0,
+      "target_motion_mae": 0.028156356886029243
+    },
+    "past_lag8_input": {
+      "mae": 0.07532718777656555,
+      "psnr": 18.16026469667356,
+      "temporal_delta_mae": 0.02946925349533558,
+      "predicted_motion_mae": 0.0036354863550513983,
+      "target_motion_mae": 0.028156356886029243
+    },
+    "other_scene_input": {
+      "mae": 0.19526593387126923,
+      "psnr": 11.455972383557311,
+      "temporal_delta_mae": 0.028156351298093796,
+      "predicted_motion_mae": 0.0,
+      "target_motion_mae": 0.028156356886029243
+    },
+    "zero_output_change": 0.07906485348939896,
+    "past_lag8_output_change": 0.028656641021370888,
+    "other_scene_output_change": 0.17893502116203308
+  },
+  "train1": {
+    "split": "train",
+    "normal": {
+      "mae": 0.08328168839216232,
+      "psnr": 17.488092489753065,
+      "temporal_delta_mae": 0.033887289464473724,
+      "predicted_motion_mae": 0.0035273872781544924,
+      "target_motion_mae": 0.032911378890275955
+    },
+    "train_mean": {
+      "mae": 0.13532178103923798,
+      "psnr": 14.669933843448186,
+      "temporal_delta_mae": 0.032911382615566254,
+      "predicted_motion_mae": 0.0,
+      "target_motion_mae": 0.032911378890275955
+    },
+    "zero": {
+      "mae": 0.1657053381204605,
+      "psnr": 12.298994107574764,
+      "temporal_delta_mae": 0.032911382615566254,
+      "predicted_motion_mae": 0.0,
+      "target_motion_mae": 0.032911378890275955
+    },
+    "past_lag8_input": {
+      "mae": 0.0838889330625534,
+      "psnr": 17.443814266849312,
+      "temporal_delta_mae": 0.033870819956064224,
+      "predicted_motion_mae": 0.0031458339653909206,
+      "target_motion_mae": 0.032911378890275955
+    },
+    "other_scene_input": {
+      "mae": 0.1928703486919403,
+      "psnr": 11.484872270115806,
+      "temporal_delta_mae": 0.032911382615566254,
+      "predicted_motion_mae": 0.0,
+      "target_motion_mae": 0.032911378890275955
+    },
+    "zero_output_change": 0.1341545283794403,
+    "past_lag8_output_change": 0.012178688310086727,
+    "other_scene_output_change": 0.16649024188518524
+  },
+  "train2": {
+    "split": "train",
+    "normal": {
+      "mae": 0.11879803240299225,
+      "psnr": 15.169096469028444,
+      "temporal_delta_mae": 0.07660803198814392,
+      "predicted_motion_mae": 0.009724798612296581,
+      "target_motion_mae": 0.07443677634000778
+    },
+    "train_mean": {
+      "mae": 0.16413886845111847,
+      "psnr": 13.368864514701801,
+      "temporal_delta_mae": 0.07443677634000778,
+      "predicted_motion_mae": 0.0,
+      "target_motion_mae": 0.07443677634000778
+    },
+    "zero": {
+      "mae": 0.1639300286769867,
+      "psnr": 12.868748704670061,
+      "temporal_delta_mae": 0.07443677634000778,
+      "predicted_motion_mae": 0.0,
+      "target_motion_mae": 0.07443677634000778
+    },
+    "past_lag8_input": {
+      "mae": 0.13052445650100708,
+      "psnr": 14.399440951353393,
+      "temporal_delta_mae": 0.07730906456708908,
+      "predicted_motion_mae": 0.00893566943705082,
+      "target_motion_mae": 0.07443677634000778
+    },
+    "other_scene_input": {
+      "mae": 0.18426363170146942,
+      "psnr": 12.064839955121709,
+      "temporal_delta_mae": 0.07443677634000778,
+      "predicted_motion_mae": 0.0,
+      "target_motion_mae": 0.07443677634000778
+    },
+    "zero_output_change": 0.11395800113677979,
+    "past_lag8_output_change": 0.06640785187482834,
+    "other_scene_output_change": 0.1399196833372116
+  },
+  "val0": {
+    "split": "val",
+    "normal": {
+      "mae": 0.1342412680387497,
+      "psnr": 14.875589714082011,
+      "temporal_delta_mae": 0.04407506808638573,
+      "predicted_motion_mae": 0.005973966792225838,
+      "target_motion_mae": 0.04211987555027008
+    },
+    "train_mean": {
+      "mae": 0.1711646467447281,
+      "psnr": 13.506881163308888,
+      "temporal_delta_mae": 0.04211987927556038,
+      "predicted_motion_mae": 0.0,
+      "target_motion_mae": 0.04211987555027008
+    },
+    "zero": {
+      "mae": 0.1589987874031067,
+      "psnr": 13.748160104071157,
+      "temporal_delta_mae": 0.04211987927556038,
+      "predicted_motion_mae": 0.0,
+      "target_motion_mae": 0.04211987555027008
+    },
+    "past_lag8_input": {
+      "mae": 0.13584309816360474,
+      "psnr": 14.787674924438534,
+      "temporal_delta_mae": 0.04383062198758125,
+      "predicted_motion_mae": 0.005473730619996786,
+      "target_motion_mae": 0.04211987555027008
+    },
+    "other_scene_input": {
+      "mae": 0.16683274507522583,
+      "psnr": 13.38528274207776,
+      "temporal_delta_mae": 0.04211987927556038,
+      "predicted_motion_mae": 0.0,
+      "target_motion_mae": 0.04211987555027008
+    },
+    "zero_output_change": 0.0824102833867073,
+    "past_lag8_output_change": 0.03125467523932457,
+    "other_scene_output_change": 0.08552579581737518,
+    "inference_camera_ablation": {
+      "front_only": {
+        "metrics": {
+          "mae": 0.25778430700302124,
+          "psnr": 9.817393640555903,
+          "temporal_delta_mae": 0.04270268231630325,
+          "predicted_motion_mae": 0.0021316749043762684,
+          "target_motion_mae": 0.04211987555027008
+        },
+        "output_change": 0.20241978764533997
+      },
+      "front_three": {
+        "metrics": {
+          "mae": 0.13374169170856476,
+          "psnr": 14.931961992212013,
+          "temporal_delta_mae": 0.043479446321725845,
+          "predicted_motion_mae": 0.004872101824730635,
+          "target_motion_mae": 0.04211987555027008
+        },
+        "output_change": 0.04174553602933884
+      }
+    },
+    "ablation_note": "Fixed six-view trained weights; masked inputs, NOT separately trained 1/3-view models."
+  },
+  "test0": {
+    "split": "test",
+    "normal": {
+      "mae": 0.24841457605361938,
+      "psnr": 10.470233064784198,
+      "temporal_delta_mae": 0.04664761945605278,
+      "predicted_motion_mae": 0.014637447893619537,
+      "target_motion_mae": 0.03743265941739082
+    },
+    "train_mean": {
+      "mae": 0.2091514617204666,
+      "psnr": 11.849537245129723,
+      "temporal_delta_mae": 0.03743266314268112,
+      "predicted_motion_mae": 0.0,
+      "target_motion_mae": 0.03743265941739082
+    },
+    "zero": {
+      "mae": 0.24062949419021606,
+      "psnr": 10.651476274411529,
+      "temporal_delta_mae": 0.03743266314268112,
+      "predicted_motion_mae": 0.0,
+      "target_motion_mae": 0.03743265941739082
+    },
+    "past_lag8_input": {
+      "mae": 0.24848757684230804,
+      "psnr": 10.478928779887237,
+      "temporal_delta_mae": 0.04586867243051529,
+      "predicted_motion_mae": 0.013209749944508076,
+      "target_motion_mae": 0.03743265941739082
+    },
+    "other_scene_input": {
+      "mae": 0.23698756098747253,
+      "psnr": 10.915218908123798,
+      "temporal_delta_mae": 0.03743266314268112,
+      "predicted_motion_mae": 0.0,
+      "target_motion_mae": 0.03743265941739082
+    },
+    "zero_output_change": 0.06717293709516525,
+    "past_lag8_output_change": 0.05500514805316925,
+    "other_scene_output_change": 0.09998471289873123,
+    "inference_camera_ablation": {
+      "front_only": {
+        "metrics": {
+          "mae": 0.24904853105545044,
+          "psnr": 10.43579569844156,
+          "temporal_delta_mae": 0.04072926193475723,
+          "predicted_motion_mae": 0.006007135845720768,
+          "target_motion_mae": 0.03743265941739082
+        },
+        "output_change": 0.12440914660692215
+      },
+      "front_three": {
+        "metrics": {
+          "mae": 0.25222131609916687,
+          "psnr": 10.386952001407113,
+          "temporal_delta_mae": 0.044072844088077545,
+          "predicted_motion_mae": 0.011420438066124916,
+          "target_motion_mae": 0.03743265941739082
+        },
+        "output_change": 0.07619652897119522
+      }
+    },
+    "ablation_note": "Fixed six-view trained weights; masked inputs, NOT separately trained 1/3-view models."
+  }
+}

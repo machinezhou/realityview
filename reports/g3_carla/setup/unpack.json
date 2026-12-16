@@ -1,0 +1,22 @@
+{
+  "uncompressed_file_bytes": 20205989874,
+  "members": 36163,
+  "elapsed_s": 92.62223513800001,
+  "license_files": [
+    "LICENSE",
+    "Plugins/testpilot/testpilot/testpilot0.5/panda/LICENSE",
+    "Plugins/testpilot/testpilot/testpilot0.5/pyextra/Jinja2-2.9.6.dist-info/LICENSE.txt",
+    "Plugins/testpilot/testpilot/testpilot0.5/pyextra/werkzeug/debug/shared/FONT_LICENSE",
+    "Plugins/testpilot/testpilot/testpilot0.5/pyextra/gunicorn-19.8.1.dist-info/LICENSE.txt",
+    "Plugins/testpilot/testpilot/testpilot0.5/phonelibs/qpoases/LICENSE.txt",
+    "Plugins/testpilot/testpilot/testpilot0.5/tools/LICENSE",
+    "Plugins/testpilot/testpilot/testpilot0.5/selfdrive/visiond/LICENSE.libyuv",
+    "Plugins/testpilot/testpilot/testpilot0.5/selfdrive/visiond/LICENSE.opencv",
+    "Plugins/testpilot/testpilot/testpilot0.5/selfdrive/visiond/LICENSE.boringssl",
+    "Plugins/testpilot/LICENSE",
+    "Plugins/LICENSE",
+    "Plugins/telecarla/LICENSE",
+    "Plugins/carlaviz/backend/third_party/LibCarla/source/third-party/pugixml/LICENSE.md",
+    "Plugins/carlaviz/backend/third_party/xviz/LICENSE.md"
+  ]
+}

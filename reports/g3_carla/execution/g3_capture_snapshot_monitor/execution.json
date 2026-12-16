@@ -1,0 +1,15 @@
+{
+  "command": [
+    ".conda/envs/g3_carla/bin/python",
+    "work/scripts/run_g3_capture.py"
+  ],
+  "kind": "model",
+  "started_unix": 1797387617.390717,
+  "timeout_s": 3600,
+  "project_disk_limit_bytes": 300000000000,
+  "gpu_measurement": "nvidia-smi whole-device used MiB, includes desktop; sampled every 2 s",
+  "exit_code": 1,
+  "elapsed_s": 67.1350023519999,
+  "stop_reason": null,
+  "last_project_disk_bytes": 88778670080
+}

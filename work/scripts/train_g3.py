@@ -55,6 +55,15 @@ for n,(split,x,y) in scenes.items():
  # Counterfactual donor is a fixed training-scene first frame, never a future frame.
  donor=next(k for k in train if k!=n);other=predict(scenes[donor][1][:1].expand_as(x))
  results[n]={'split':split,'normal':metrics(pred,y),'train_mean':metrics(base,y),'zero':metrics(zero,y),'past_lag8_input':metrics(shuffled,y),'other_scene_input':metrics(other,y),'zero_output_change':F.l1_loss(zero,pred).item(),'past_lag8_output_change':F.l1_loss(shuffled,pred).item(),'other_scene_output_change':F.l1_loss(other,pred).item()}
+ if a.views==6 and split!='train':
+  ablations={}
+  for label,keep in [('front_only',['front']),('front_three',['front_left','front','front_right'])]:
+   masked=x.clone()
+   for j,v in enumerate(selected):
+    if v not in keep:masked[:,j*3:(j+1)*3]=0
+   ablated=predict(masked);ablations[label]={'metrics':metrics(ablated,y),'output_change':F.l1_loss(ablated,pred).item()}
+  results[n]['inference_camera_ablation']=ablations
+  results[n]['ablation_note']='Fixed six-view trained weights; masked inputs, NOT separately trained 1/3-view models.'
  def u8(t):return (t.permute(0,2,3,1).numpy()*255).round().clip(0,255).astype('uint8')
  # Presentation: front (if selected), paired target, model; no blending.
  idx=selected.index('front');front=x[:,idx*3:(idx+1)*3]
