@@ -1,0 +1,90 @@
+{
+  "status": "INFERENCE_PASS; quality requires review",
+  "adapter_sha256": "802477d5f74d48a37ad7918c0b4f8afe9f987eae8321e3fb46d9da5e8137bb9a",
+  "weights_sha256": "8c6ed373b643811e9977a39b900e43297670de470b17dd6d9e8dd2306af62ac7",
+  "metrics": {
+    "val0": {
+      "mae": 0.1238340511918068,
+      "psnr": 14.841275215148926,
+      "temporal_delta_mae": 0.06602002680301666,
+      "input_checks": {
+        "correct": {
+          "mae": 0.12410783767700195,
+          "psnr": 14.903210639953613,
+          "temporal_delta_mae": 0.05578843876719475
+        },
+        "front_repeat": {
+          "mae": 0.12699951231479645,
+          "psnr": 14.784194946289062,
+          "temporal_delta_mae": 0.05820175260305405
+        },
+        "wrong_scene": {
+          "mae": 0.21010510623455048,
+          "psnr": 11.189484596252441,
+          "temporal_delta_mae": 0.05275816470384598
+        },
+        "nonfront_change": 0.024813808580072656
+      }
+    },
+    "test0": {
+      "mae": 0.14493341743946075,
+      "psnr": 13.452545166015625,
+      "temporal_delta_mae": 0.05948590487241745,
+      "input_checks": {
+        "correct": {
+          "mae": 0.14522449672222137,
+          "psnr": 13.337183952331543,
+          "temporal_delta_mae": 0.060386523604393005
+        },
+        "front_repeat": {
+          "mae": 0.13803881406784058,
+          "psnr": 14.090814590454102,
+          "temporal_delta_mae": 0.05978464335203171
+        },
+        "wrong_scene": {
+          "mae": 0.23298880457878113,
+          "psnr": 10.579854965209961,
+          "temporal_delta_mae": 0.056642018258571625
+        },
+        "nonfront_change": 0.03339722458536366
+      }
+    }
+  },
+  "elapsed_s": 164.66372740299994,
+  "peak_allocated_bytes": 9926024704,
+  "seed": 1234,
+  "steps": 25,
+  "resolution": [
+    384,
+    256
+  ],
+  "guidance": [
+    1.0,
+    1.5
+  ],
+  "temporal_protocol": "Original full14-frame offline windows; no history constraints or blending",
+  "views": [
+    "front",
+    "front_right",
+    "rear_right",
+    "rear",
+    "rear_left",
+    "front_left"
+  ],
+  "gt_conditioning": false,
+  "probe_only": false,
+  "arm": {
+    "name": "low_lr",
+    "views": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "crossview": false,
+    "learning_rate": 1e-05
+  },
+  "checkpoint": "last"
+}

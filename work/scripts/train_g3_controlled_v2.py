@@ -4,7 +4,7 @@ from g3_controlled_v2 import *
 p=argparse.ArgumentParser();p.add_argument('--arm',required=True);a=p.parse_args();arm=next(x for x in CONFIG['arms'] if x['name']==a.arm);a.name='g3_v2_'+a.arm;a.steps=CONFIG['training_steps'];a.data=CONFIG['data']
 out=ROOT/'runs'/a.name;out.mkdir(exist_ok=False);start=time.monotonic();torch.manual_seed(1234);np.random.seed(1234)
 limits=json.loads((ROOT/'work/configs/resource_limits.json').read_text());deadline=limits['model_experiment_seconds']-180
-result={'status':'STARTED','configuration':vars(a),'seed':1234,'optimizer':'Adam','lr':1e-4,'validation_seed':4321,'validation_global_step':0,'max_internal_seconds':deadline,'base_commit':'761569f3d25f9abff448729d85c94ec710f18df2'}
+result={'status':'STARTED','configuration':vars(a),'seed':1234,'optimizer':'Adam','lr':arm.get('learning_rate',CONFIG['learning_rate']),'validation_seed':4321,'validation_global_step':0,'max_internal_seconds':deadline,'base_commit':'761569f3d25f9abff448729d85c94ec710f18df2'}
 try:
  model,bundle,cfg,meta=load_model();old,info=setup(model,arm);result.update(info);result['weights_sha256']=meta['output_sha256'];torch.cuda.reset_peak_memory_stats()
  encoded,hashes=cached_dataset(model,bundle,[ROOT/p for p in a.data]);result['manifest_sha256']=hashes
@@ -12,7 +12,7 @@ try:
  sample=next(iter(encoded.values()));feats,z=window(sample,0)
  result['interface_checks']=check_interfaces(model,old,feats);del old
  loss_cfg=OmegaConf.load(ROOT/'upstream/gcd/gcd-model/configs/train_pardom_rgb.yaml').model.params.loss_fn_config;loss_fn=instantiate_from_config(loss_cfg)
- params=[p for p in model.parameters() if p.requires_grad];optimizer=torch.optim.Adam(params,lr=CONFIG['learning_rate']);scaler=torch.amp.GradScaler('cuda',init_scale=128.)
+ params=[p for p in model.parameters() if p.requires_grad];optimizer=torch.optim.Adam(params,lr=result['lr']);scaler=torch.amp.GradScaler('cuda',init_scale=128.)
  versions={n:p._version for n,p in model.named_parameters() if not p.requires_grad}
  before={n:p.detach().clone() for n,p in model.named_parameters() if p.requires_grad}
  keys=[(name,i) for name,d in encoded.items() if d['split']=='train' for i in [0,14,28,42,50]]
@@ -26,7 +26,7 @@ try:
   torch.set_rng_state(cpu);torch.cuda.set_rng_state(gpu);return float(np.mean(scores))
  torch.manual_seed(1234);np.random.seed(1234)  # Training RNG is independent of feature-cache hits.
  model.model.train();model.six_fusion.train();best=validate();result['initial_validation_loss']=best;stale=0;curve=[]
- if arm.get('spatial'):
+ if arm.get('spatial') or a.arm=='low_lr':
   control=json.loads((ROOT/'reports/g3_controlled_v2/g3_v2_six/result.json').read_text())
   assert abs(best-control['initial_validation_loss'])<1e-5
  save_adapter(model,out/'adapter.pt');result['selected_step']=0

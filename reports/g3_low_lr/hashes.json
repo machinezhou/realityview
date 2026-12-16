@@ -1,0 +1,9 @@
+{
+  "work/scripts/run_g3_low_lr.py": "a3bf1f02ddf060827f5f98df84e8b55ffbe465bc178049241f0e6500b5915f7a",
+  "work/scripts/g3_controlled_v2.py": "6258b19a122c1ae19898666f4de6606d40ea73ccf76fa9d69c6f692fbd088af5",
+  "work/scripts/train_g3_controlled_v2.py": "97cb10a035c14e906b0ee4fb453e5aceb69f66a8af60d149e9db9b395fb234c0",
+  "work/scripts/eval_g3_controlled_v2.py": "0aa0d6a4e1658cfd15a8d5456a4699c22b1ab625a61ff6d9914722a8aac8bfc7",
+  "work/scripts/g3_six_adapter.py": "12aad4b9875056c4cebd07caa4b1116a46caead17a82d769ac5e15ca06816a43",
+  "work/configs/g3_controlled_v2.json": "cbd235198199de597cf8f01dab49acf3b8ba9eb7db2772dafef1fdf0e9fe9e19",
+  "runs/g3_six_expanded/adapter.pt": "960c7a67ea67db4c52fe93f94411ef8d5a7cd7df3194476fdf0a553d1eedee6b"
+}

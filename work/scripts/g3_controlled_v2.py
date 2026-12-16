@@ -3,6 +3,9 @@ from g3_six_adapter import *
 import torch.nn.functional as F
 CONFIG=json.loads((ROOT/'work/configs/g3_controlled_v2.json').read_text())
 
+six = next(a for a in CONFIG['arms'] if a['name']=='six')
+CONFIG['arms'].append(dict(six, name='low_lr', learning_rate=1e-5))
+
 class CameraCrossAttention(nn.Module):
  def __init__(self):
   super().__init__();d=64
