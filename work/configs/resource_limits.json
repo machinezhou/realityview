@@ -2,5 +2,6 @@
   "project_disk_bytes": 300000000000,
   "model_experiment_seconds": 3600,
   "updated": "2026-12-16",
-  "authorization": "G3 pretrained-first offline GCD Direct baseline and feasible single-view PEFT; no new capture"
+  "authorization": "G3 six-view pretrained adaptation; after pipeline PASS expand training to 1280 total groups and bounded substantial fine-tuning",
+  "max_resource_downgrades": 2
 }

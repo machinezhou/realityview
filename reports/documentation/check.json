@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "markdown_files": 63,
+  "local_links_checked": 161,
+  "broken_links": [],
+  "active_conflicts": [],
+  "active_files": [
+    "README.md",
+    "AGENTS.md",
+    "STATUS.md",
+    "docs/design/README.md",
+    "docs/design/generation_first/README.md",
+    "docs/design/generation_first/g3/README.md"
+  ]
+}
