@@ -9,7 +9,7 @@ for name in ['g3_six_adapter_smoke','g3_six_adapter_smoke_eval','g3_six_expanded
   dst=out/(name+suffix);dst.mkdir(exist_ok=True)
   for pattern in ['*.json','*.csv','stdout.log','*_review.jpg']:
    for p in src.glob(pattern):
-    if p.suffix=='.log':(dst/p.name).write_text('\n'.join(x.rstrip() for x in p.read_text(errors='replace').splitlines())+'\n')
+    if p.suffix in ['.log','.csv']:(dst/p.name).write_text('\n'.join(x.rstrip() for x in p.read_text(errors='replace').splitlines())+'\n')
     else:shutil.copy2(p,dst/p.name)
 base=json.loads((r/'reports/gcd/baseline_integrity.json').read_text());assert all(hashlib.sha256((r/p).read_bytes()).hexdigest()==h for p,h in base['files'].items())
 (out/'integrity.json').write_text(json.dumps({'p0_unchanged':True,'files':base['files'],'original_320_manifest_sha256':hashlib.sha256((r/'data/carla/g3_smoke_v1/manifest.json').read_bytes()).hexdigest()},indent=2)+'\n')
