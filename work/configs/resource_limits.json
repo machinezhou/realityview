@@ -1,7 +1,7 @@
 {
   "project_disk_bytes": 300000000000,
-  "model_experiment_seconds": 3600,
+  "model_experiment_seconds": 14400,
   "updated": "2026-12-16",
-  "authorization": "G3 approved controlled expansion to 2944 groups; matched six-view A/B, frozen reference",
+  "authorization": "G3 scale: 180/20/20 scenes, matched and extended training, fixed six-view GCD",
   "max_resource_downgrades": 2
 }

@@ -1,0 +1,206 @@
+{
+  "scale_cache_monitor": {
+    "command": [
+      "/home/lawson/projects/realityview/.conda/envs/g3_train/bin/python",
+      "work/scripts/scale_eval.py",
+      "cache"
+    ],
+    "kind": "model",
+    "started_unix": 1797426290.7297926,
+    "timeout_s": 14400,
+    "project_disk_limit_bytes": 300000000000,
+    "gpu_measurement": "nvidia-smi whole-device used MiB, includes desktop; sampled every 2 s",
+    "exit_code": 0,
+    "elapsed_s": 1879.6137838159993,
+    "stop_reason": null,
+    "last_project_disk_bytes": 112885493760
+  },
+  "scale_capture": {
+    "command": [
+      ".conda/envs/g3_carla/bin/python",
+      "work/scripts/run_g3_capture.py",
+      "--scale",
+      "--name",
+      "scale_server",
+      "--capture-config",
+      "work/configs/g3_scale.json"
+    ],
+    "kind": "setup",
+    "started_unix": 1797420215.5402284,
+    "timeout_s": 14400,
+    "project_disk_limit_bytes": 300000000000,
+    "gpu_measurement": "nvidia-smi whole-device used MiB, includes desktop; sampled every 2 s",
+    "exit_code": 1,
+    "elapsed_s": 24.551907264001784,
+    "stop_reason": null,
+    "last_project_disk_bytes": 96012091392
+  },
+  "scale_capture2": {
+    "command": [
+      ".conda/envs/g3_carla/bin/python",
+      "work/scripts/run_g3_capture.py",
+      "--scale",
+      "--name",
+      "scale_server2",
+      "--capture-config",
+      "work/configs/g3_scale.json"
+    ],
+    "kind": "setup",
+    "started_unix": 1797420290.5517945,
+    "timeout_s": 14400,
+    "project_disk_limit_bytes": 300000000000,
+    "gpu_measurement": "nvidia-smi whole-device used MiB, includes desktop; sampled every 2 s",
+    "exit_code": 1,
+    "elapsed_s": 965.0471603449987,
+    "stop_reason": null,
+    "last_project_disk_bytes": 98422116352
+  },
+  "scale_capture3": {
+    "command": [
+      ".conda/envs/g3_carla/bin/python",
+      "work/scripts/scale_batches.py"
+    ],
+    "kind": "setup",
+    "started_unix": 1797421291.9097798,
+    "timeout_s": 13410,
+    "project_disk_limit_bytes": 300000000000,
+    "gpu_measurement": "nvidia-smi whole-device used MiB, includes desktop; sampled every 2 s",
+    "exit_code": 1,
+    "elapsed_s": 330.72910400399996,
+    "stop_reason": null,
+    "last_project_disk_bytes": 99176583168
+  },
+  "scale_capture4": {
+    "command": [
+      ".conda/envs/g3_carla/bin/python",
+      "work/scripts/scale_batches.py"
+    ],
+    "kind": "setup",
+    "started_unix": 1797421642.0824187,
+    "timeout_s": 13079,
+    "project_disk_limit_bytes": 300000000000,
+    "gpu_measurement": "nvidia-smi whole-device used MiB, includes desktop; sampled every 2 s",
+    "exit_code": 0,
+    "elapsed_s": 4619.078702869003,
+    "stop_reason": null,
+    "last_project_disk_bytes": 111121539072
+  },
+  "scale_full_eval_monitor": {
+    "command": [
+      "python",
+      "work/scripts/scale_eval.py",
+      "full"
+    ],
+    "kind": "model",
+    "started_unix": 1797445523.1981807,
+    "timeout_s": 14400,
+    "project_disk_limit_bytes": 300000000000,
+    "gpu_measurement": "nvidia-smi whole-device used MiB, includes desktop; sampled every 2 s",
+    "exit_code": 0,
+    "elapsed_s": 2256.658496967999,
+    "stop_reason": null,
+    "last_project_disk_bytes": 115297124352
+  },
+  "scale_large_eval_monitor": {
+    "command": [
+      "python",
+      "work/scripts/scale_eval.py",
+      "large"
+    ],
+    "kind": "model",
+    "started_unix": 1797443271.1103976,
+    "timeout_s": 14400,
+    "project_disk_limit_bytes": 300000000000,
+    "gpu_measurement": "nvidia-smi whole-device used MiB, includes desktop; sampled every 2 s",
+    "exit_code": 0,
+    "elapsed_s": 2252.0517146290003,
+    "stop_reason": null,
+    "last_project_disk_bytes": 114783145984
+  },
+  "scale_large_monitor": {
+    "command": [
+      "/home/lawson/projects/realityview/.conda/envs/g3_train/bin/python",
+      "work/scripts/train_g3_controlled_v2.py",
+      "--arm",
+      "six",
+      "--scale",
+      "large"
+    ],
+    "kind": "model",
+    "started_unix": 1797434696.3842998,
+    "timeout_s": 14400,
+    "project_disk_limit_bytes": 300000000000,
+    "gpu_measurement": "nvidia-smi whole-device used MiB, includes desktop; sampled every 2 s",
+    "exit_code": 0,
+    "elapsed_s": 4055.0779285640006,
+    "stop_reason": null,
+    "last_project_disk_bytes": 113249595392
+  },
+  "scale_last_eval_monitor": {
+    "command": [
+      "python",
+      "work/scripts/scale_eval.py",
+      "last"
+    ],
+    "kind": "model",
+    "started_unix": 1797447779.8903496,
+    "timeout_s": 14400,
+    "project_disk_limit_bytes": 300000000000,
+    "gpu_measurement": "nvidia-smi whole-device used MiB, includes desktop; sampled every 2 s",
+    "exit_code": 0,
+    "elapsed_s": 2264.620294171,
+    "stop_reason": null,
+    "last_project_disk_bytes": 115793666048
+  },
+  "scale_reference_monitor": {
+    "command": [
+      "/home/lawson/projects/realityview/.conda/envs/g3_train/bin/python",
+      "work/scripts/scale_eval.py",
+      "reference"
+    ],
+    "kind": "model",
+    "started_unix": 1797438751.4909356,
+    "timeout_s": 14400,
+    "project_disk_limit_bytes": 300000000000,
+    "gpu_measurement": "nvidia-smi whole-device used MiB, includes desktop; sampled every 2 s",
+    "exit_code": 0,
+    "elapsed_s": 2239.918351229,
+    "stop_reason": null,
+    "last_project_disk_bytes": 113791766528
+  },
+  "scale_small_eval_monitor": {
+    "command": [
+      "python",
+      "work/scripts/scale_eval.py",
+      "small"
+    ],
+    "kind": "model",
+    "started_unix": 1797441010.533712,
+    "timeout_s": 14400,
+    "project_disk_limit_bytes": 300000000000,
+    "gpu_measurement": "nvidia-smi whole-device used MiB, includes desktop; sampled every 2 s",
+    "exit_code": 0,
+    "elapsed_s": 2260.5494631090005,
+    "stop_reason": null,
+    "last_project_disk_bytes": 114275479552
+  },
+  "scale_small_monitor": {
+    "command": [
+      "/home/lawson/projects/realityview/.conda/envs/g3_train/bin/python",
+      "work/scripts/train_g3_controlled_v2.py",
+      "--arm",
+      "six",
+      "--scale",
+      "small"
+    ],
+    "kind": "model",
+    "started_unix": 1797432649.4186585,
+    "timeout_s": 14400,
+    "project_disk_limit_bytes": 300000000000,
+    "gpu_measurement": "nvidia-smi whole-device used MiB, includes desktop; sampled every 2 s",
+    "exit_code": 0,
+    "elapsed_s": 2046.9328888,
+    "stop_reason": null,
+    "last_project_disk_bytes": 112958599168
+  }
+}

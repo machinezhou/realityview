@@ -1,0 +1,18 @@
+{
+  "work/scripts/collect_scale.py": "0cb724deb4d91c3d94185d1c96408de8210ca287e944f9d419f8d7b960689f9d",
+  "work/scripts/scale_report.py": "4b4ef7f69028bec81d8b434f3f5e989eb3b96d5932f3d600cd79264b84a4ee21",
+  "work/scripts/scale_batches.py": "86c830b83f51511626cfe41c16685835bd8405ebb94de77aecb723bf4ae7bb44",
+  "work/scripts/scale_freeze.py": "9943ae82ee5f49c7db1d7dd91fba06c1581e305cef588a81a0e6efa3d6b31402",
+  "work/scripts/scale_sequence.py": "bdf3176e1280ff942eb88ab7b2a057472af9322b3d0b0fe1a6a258e9671067e6",
+  "work/scripts/scale_eval.py": "7dc059fe9bbfd62a821bcb8410f37a226ca42150eda98e0d998b59be22fe42db",
+  "work/scripts/scale_capture_helpers.py": "8e00ee699ebed5d1e31ba7f3100b7fdb03ed3cbd71fbae32f30084001485142c",
+  "work/scripts/run_g3_capture.py": "debd332b367b910e3d640560d19ff55da8ef0ddcc97829c2df152757f47783bb",
+  "work/scripts/train_g3_controlled_v2.py": "446ae005f1e8ecc7d4feacd550859c448efe6409bdd00e3d7775727a21a375f1",
+  "work/scripts/bounded_run.py": "4611f289086feb4e60c37c2b4fa6282bcb24bd0e0b183cf42c453e0e05880cf9",
+  "work/scripts/g3_six_adapter.py": "ccd906c1daaa7f009be37bf9f2973ae8ade4e615749c3fd4e7135de208b18204",
+  "work/scripts/g3_controlled_v2.py": "6258b19a122c1ae19898666f4de6606d40ea73ccf76fa9d69c6f692fbd088af5",
+  "work/scripts/g3_gcd_common.py": "1484f9cd37d2b938fce87c23c13271655c29433aeb808c34ac72c6f4e4365525",
+  "work/scripts/g3_gcd_lora.py": "365ddd947404c06ee56f132990670d8799e012c82d66753d85bd2ab17c1c7674",
+  "work/configs/g3_scale.json": "c971aecaeef914107f5d09f3fa74eac87affa879b5c38ba266c2131e75bf54a7",
+  "work/configs/g3_controlled_v2.json": "cbd235198199de597cf8f01dab49acf3b8ba9eb7db2772dafef1fdf0e9fe9e19"
+}

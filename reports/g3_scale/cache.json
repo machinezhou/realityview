@@ -1,0 +1,26 @@
+{
+  "weights": "8c6ed373b643811e9977a39b900e43297670de470b17dd6d9e8dd2306af62ac7",
+  "scenes": {
+    "train_scale051": "PASS",
+    "train_scale062": "PASS",
+    "train_scale072": "PASS",
+    "train_scale083": "PASS",
+    "train_scale095": "PASS",
+    "train_scale107": "PASS",
+    "train_scale117": "PASS",
+    "train_scale129": "PASS",
+    "train_scale144": "PASS",
+    "train_scale154": "PASS",
+    "train_scale169": "PASS",
+    "train_scale184": "PASS",
+    "train_scale194": "PASS",
+    "train_scale204": "PASS",
+    "train_scale217": "PASS",
+    "train_scale227": "PASS",
+    "train_scale240": "PASS",
+    "val_scale001": "PASS",
+    "val_scale013": "PASS",
+    "train_scale253": "PASS"
+  },
+  "status": "PASS"
+}

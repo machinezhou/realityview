@@ -1,0 +1,18 @@
+SENSORS_READY test_scale042
+STREAM_QUEUES test_scale042 {'front': 10, 'id_front': 10, 'front_right': 10, 'id_front_right': 10, 'rear_right': 10, 'id_rear_right': 10, 'rear': 10, 'id_rear': 10, 'rear_left': 10, 'id_rear_left': 10, 'front_left': 10, 'id_front_left': 10, 'follow': 10, 'id_follow': 10}
+WARMUP_READY test_scale042
+terminate called after throwing an instance of 'carla::client::TimeoutException'
+  what():  time-out of 120000ms while waiting for the simulator, make sure the simulator is ready and connected to 127.0.0.1:2200
+Fatal Python error: Aborted
+
+Thread 0x0000774ff3fe3740 (most recent call first):
+  File "/home/lawson/projects/realityview/work/scripts/collect_scale.py", line 26 in capture
+  File "/home/lawson/projects/realityview/work/scripts/collect_scale.py", line 114 in <module>
+
+Extension modules: carla.libcarla, numpy.core._multiarray_umath, numpy.core._multiarray_tests, numpy.linalg._umath_linalg, numpy.fft._pocketfft_internal, numpy.random._common, numpy.random.bit_generator, numpy.random._bounded_integers, numpy.random._mt19937, numpy.random.mtrand, numpy.random._philox, numpy.random._pcg64, numpy.random._sfc64, numpy.random._generator, PIL._imaging, PIL._imagingmath (total: 16)
+Traceback (most recent call last):
+  File "/home/lawson/projects/realityview/work/scripts/run_g3_capture.py", line 29, in <module>
+    subprocess.run([str(r/'.conda/envs/g3_carla/bin/python'),str(r/'work/scripts'/('collect_scale.py' if args.scale else 'collect_g3.py'))]+(['--config',args.capture_config] if args.capture_config else []),cwd=r,env=env,check=True)
+  File "/home/lawson/projects/realityview/.conda/envs/g3_carla/lib/python3.10/subprocess.py", line 526, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/home/lawson/projects/realityview/.conda/envs/g3_carla/bin/python', '/home/lawson/projects/realityview/work/scripts/collect_scale.py', '--config', 'work/configs/g3_scale.json']' died with <Signals.SIGABRT: 6>.

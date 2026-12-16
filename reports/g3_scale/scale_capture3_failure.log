@@ -1,0 +1,18 @@
+STREAM_QUEUES train_scale056 {'front': 10, 'id_front': 10, 'front_right': 10, 'id_front_right': 10, 'rear_right': 10, 'id_rear_right': 10, 'rear': 10, 'id_rear': 10, 'rear_left': 10, 'id_rear_left': 10, 'front_left': 10, 'id_front_left': 10, 'follow': 10, 'id_follow': 10}
+WARMUP_READY train_scale056
+WORLD_READY train_scale057
+TRAFFIC_READY train_scale057 17
+SENSORS_READY train_scale057
+STREAM_QUEUES train_scale057 {'front': 10, 'id_front': 10, 'front_right': 10, 'id_front_right': 10, 'rear_right': 10, 'id_rear_right': 10, 'rear': 10, 'id_rear': 10, 'rear_left': 10, 'id_rear_left': 10, 'front_left': 10, 'id_front_left': 10, 'follow': 10, 'id_follow': 10}
+WARMUP_READY train_scale057
+ACCEPT train_scale057 0.5529022216796645 0
+Traceback (most recent call last):
+  File "/home/lawson/projects/realityview/work/scripts/run_g3_capture.py", line 14, in <module>
+    s=socket.socket();assert s.connect_ex(('127.0.0.1',2200))!=0;s.close()
+AssertionError
+Traceback (most recent call last):
+  File "/home/lawson/projects/realityview/work/scripts/scale_batches.py", line 7, in <module>
+    subprocess.run([sys.executable,'work/scripts/run_g3_capture.py','--scale','--name',
+  File "/home/lawson/projects/realityview/.conda/envs/g3_carla/lib/python3.10/subprocess.py", line 526, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/home/lawson/projects/realityview/.conda/envs/g3_carla/bin/python', 'work/scripts/run_g3_capture.py', '--scale', '--name', 'scale_batch_58', '--capture-config', 'work/configs/g3_scale.json']' returned non-zero exit status 1.

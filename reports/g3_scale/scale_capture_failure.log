@@ -1,0 +1,16 @@
+SERVER 0.9.15
+WORLD_READY val_scale000
+TRAFFIC_READY val_scale000 17
+SENSORS_READY val_scale000
+STREAM_QUEUES val_scale000 {'front': 10, 'id_front': 10, 'front_right': 10, 'id_front_right': 10, 'rear_right': 10, 'id_rear_right': 10, 'rear': 10, 'id_rear': 10, 'rear_left': 10, 'id_rear_left': 10, 'front_left': 10, 'id_front_left': 10, 'follow': 10, 'id_follow': 10}
+WARMUP_READY val_scale000
+Traceback (most recent call last):
+  File "/home/lawson/projects/realityview/work/scripts/collect_scale.py", line 105, in <module>
+    if qc['min_ego']==0 and attempts==1:raise RuntimeError('Check segmentation ID encoding')
+RuntimeError: Check segmentation ID encoding
+Traceback (most recent call last):
+  File "/home/lawson/projects/realityview/work/scripts/run_g3_capture.py", line 29, in <module>
+    subprocess.run([str(r/'.conda/envs/g3_carla/bin/python'),str(r/'work/scripts'/('collect_scale.py' if args.scale else 'collect_g3.py'))]+(['--config',args.capture_config] if args.capture_config else []),cwd=r,env=env,check=True)
+  File "/home/lawson/projects/realityview/.conda/envs/g3_carla/lib/python3.10/subprocess.py", line 526, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/home/lawson/projects/realityview/.conda/envs/g3_carla/bin/python', '/home/lawson/projects/realityview/work/scripts/collect_scale.py', '--config', 'work/configs/g3_scale.json']' returned non-zero exit status 1.

@@ -1,0 +1,12 @@
+{
+  "output":"data/carla/g3_scale",
+  "maps":{"Town02":["val",20],"Town03":["test",20],"Town05":["train",60],"Town10HD":["train",35],"Town01":["train",40],"Town04":["train",45]},
+  "max_candidates":340,
+  "seed":20261216,
+  "control_steps":3600,
+  "interval":900,
+  "max_steps":18000,
+  "min_steps":7200,
+  "patience":4,
+  "reserve_bytes":65000000000
+}

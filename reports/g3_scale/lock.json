@@ -1,0 +1,22 @@
+{
+  "models": {
+    "reference": {
+      "path": "runs/g3_six_expanded/adapter.pt",
+      "hash": "960c7a67ea67db4c52fe93f94411ef8d5a7cd7df3194476fdf0a553d1eedee6b"
+    },
+    "small": {
+      "path": "runs/scale_small/matched.pt",
+      "hash": "34590bc755cb9674e261a847af203ff38035d3fa48dd3aa8a04f262da2e3ca27"
+    },
+    "large": {
+      "path": "runs/scale_large/matched.pt",
+      "hash": "aec94f0504d60937fc9b36043f596720a0cfe5aac9edf3e53541b60568bb16c3"
+    },
+    "full": {
+      "path": "runs/scale_large/adapter.pt",
+      "hash": "87c55cda03f862f7182c621e076d875a2d35d9a2c6cf6475d0531f6fa0825aae"
+    }
+  },
+  "selected": "full",
+  "step": 2700
+}
