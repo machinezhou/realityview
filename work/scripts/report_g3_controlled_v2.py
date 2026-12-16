@@ -8,6 +8,7 @@ import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 R=Path(__file__).resolve().parents[2];O=R/'reports/g3_controlled_v2';C=json.loads((R/'work/configs/g3_controlled_v2.json').read_text())
+C['arms'] = [arm for arm in C['arms'] if not arm.get('spatial')]
 def read(p):return json.loads((R/p).read_text())
 assert read('runs/g3_controlled_v2_sequence.json')['stage']=='COMPLETE'
 assert hashlib.sha256((R/C['baseline']).read_bytes()).hexdigest()==C['baseline_sha256']

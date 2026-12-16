@@ -26,6 +26,9 @@ try:
   torch.set_rng_state(cpu);torch.cuda.set_rng_state(gpu);return float(np.mean(scores))
  torch.manual_seed(1234);np.random.seed(1234)  # Training RNG is independent of feature-cache hits.
  model.model.train();model.six_fusion.train();best=validate();result['initial_validation_loss']=best;stale=0;curve=[]
+ if arm.get('spatial'):
+  control=json.loads((ROOT/'reports/g3_controlled_v2/g3_v2_six/result.json').read_text())
+  assert abs(best-control['initial_validation_loss'])<1e-5
  save_adapter(model,out/'adapter.pt');result['selected_step']=0
  interval=CONFIG['validation_interval'];schedule=np.random.RandomState(CONFIG['seed']).randint(len(keys),size=a.steps).tolist();result['window_schedule_sha256']=hashlib.sha256(json.dumps(schedule).encode()).hexdigest()
  for step in range(1,a.steps+1):
@@ -45,6 +48,10 @@ try:
    changed=any(not torch.equal(p,before[n]) for n,p in model.named_parameters() if p.requires_grad)
    assert changed
    result['first_step']={'status':'PASS','trainable_parameters_updated':True,'frozen_parameters_unchanged':True,'finite_nonzero_gradients':True}
+   if arm.get('spatial'):
+    updated=[n for n,p in model.named_parameters() if '.transformer_blocks.' in n and 'time' not in n and 'lora_B' in n and not torch.equal(p,before[n])]
+    assert len(updated)==len(info['spatial_targets'])
+    result['first_step']['updated_spatial_projections']=len(updated)
    if arm['crossview']:
     assert not torch.equal(model.six_fusion.crossview.output.weight,before['six_fusion.crossview.output.weight'])
     result['first_step']['crossview_output_updated']=True

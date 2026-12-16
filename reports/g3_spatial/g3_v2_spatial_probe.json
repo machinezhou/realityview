@@ -1,0 +1,102 @@
+{
+  "status": "STARTED",
+  "configuration": {
+    "arm": "spatial",
+    "name": "g3_v2_spatial",
+    "steps": 1800,
+    "data": [
+      "data/carla/g3_smoke_v1",
+      "data/carla/g3_train_increment_v1"
+    ]
+  },
+  "seed": 1234,
+  "optimizer": "Adam",
+  "lr": 0.0001,
+  "validation_seed": 4321,
+  "validation_global_step": 0,
+  "max_internal_seconds": 3420,
+  "base_commit": "761569f3d25f9abff448729d85c94ec710f18df2",
+  "rank": 16,
+  "alpha": 1,
+  "peft_version": "0.22.0",
+  "adapted_linear_layers": 248,
+  "trainable_parameters": 11747328,
+  "total_parameters": 2416283273,
+  "fusion_parameters": 6291552,
+  "combined_trainable_parameters": 18837600,
+  "spatial_targets": [
+    "input_blocks.1.1.transformer_blocks.0.attn1.to_q",
+    "input_blocks.1.1.transformer_blocks.0.attn1.to_v",
+    "input_blocks.2.1.transformer_blocks.0.attn1.to_q",
+    "input_blocks.2.1.transformer_blocks.0.attn1.to_v",
+    "input_blocks.4.1.transformer_blocks.0.attn1.to_q",
+    "input_blocks.4.1.transformer_blocks.0.attn1.to_v",
+    "input_blocks.5.1.transformer_blocks.0.attn1.to_q",
+    "input_blocks.5.1.transformer_blocks.0.attn1.to_v",
+    "input_blocks.7.1.transformer_blocks.0.attn1.to_q",
+    "input_blocks.7.1.transformer_blocks.0.attn1.to_v",
+    "input_blocks.8.1.transformer_blocks.0.attn1.to_q",
+    "input_blocks.8.1.transformer_blocks.0.attn1.to_v",
+    "middle_block.1.transformer_blocks.0.attn1.to_q",
+    "middle_block.1.transformer_blocks.0.attn1.to_v",
+    "output_blocks.3.1.transformer_blocks.0.attn1.to_q",
+    "output_blocks.3.1.transformer_blocks.0.attn1.to_v",
+    "output_blocks.4.1.transformer_blocks.0.attn1.to_q",
+    "output_blocks.4.1.transformer_blocks.0.attn1.to_v",
+    "output_blocks.5.1.transformer_blocks.0.attn1.to_q",
+    "output_blocks.5.1.transformer_blocks.0.attn1.to_v",
+    "output_blocks.6.1.transformer_blocks.0.attn1.to_q",
+    "output_blocks.6.1.transformer_blocks.0.attn1.to_v",
+    "output_blocks.7.1.transformer_blocks.0.attn1.to_q",
+    "output_blocks.7.1.transformer_blocks.0.attn1.to_v",
+    "output_blocks.8.1.transformer_blocks.0.attn1.to_q",
+    "output_blocks.8.1.transformer_blocks.0.attn1.to_v",
+    "output_blocks.9.1.transformer_blocks.0.attn1.to_q",
+    "output_blocks.9.1.transformer_blocks.0.attn1.to_v",
+    "output_blocks.10.1.transformer_blocks.0.attn1.to_q",
+    "output_blocks.10.1.transformer_blocks.0.attn1.to_v",
+    "output_blocks.11.1.transformer_blocks.0.attn1.to_q",
+    "output_blocks.11.1.transformer_blocks.0.attn1.to_v"
+  ],
+  "arm": {
+    "name": "spatial",
+    "views": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "crossview": false,
+    "spatial": true
+  },
+  "baseline_sha256": "960c7a67ea67db4c52fe93f94411ef8d5a7cd7df3194476fdf0a553d1eedee6b",
+  "weights_sha256": "8c6ed373b643811e9977a39b900e43297670de470b17dd6d9e8dd2306af62ac7",
+  "manifest_sha256": {
+    "data/carla/g3_smoke_v1": "e617745d109ec9358fe06a86ca5bf2e89231e2330cdad9a99e2b8cc8b36f60cf",
+    "data/carla/g3_train_increment_v1": "5e1617472ddd8e9d690436e7a1a3c783e44b2189f6929ce8e871f4cfae1bbe6f"
+  },
+  "interface_checks": {
+    "six_initial_equivalence": "PASS",
+    "missing_view_isolation": "PASS",
+    "active_views": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "initial_validation_loss": 0.27873646318912504,
+  "selected_step": 0,
+  "window_schedule_sha256": "99f5a0384ad03d0f18c40a6d6f60f0dd1827ce2c7ec5d14afba3f82406811563",
+  "first_step": {
+    "status": "PASS",
+    "trainable_parameters_updated": true,
+    "frozen_parameters_unchanged": true,
+    "finite_nonzero_gradients": true,
+    "updated_spatial_projections": 32
+  }
+}

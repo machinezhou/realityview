@@ -44,6 +44,24 @@ def setup(model,arm):
  model.six_fusion=ControlledFusion(arm['views'],arm['crossview']).cuda().float()
  missing,unexpected=model.six_fusion.load_state_dict(old.state_dict(),strict=False)
  assert not unexpected and all(x.startswith('crossview.') for x in missing)
+ if arm.get('spatial'):
+  from peft.tuners.lora.layer import Linear
+  from peft import LoraConfig
+  net=model.model.diffusion_model
+  targets=[(n,m) for n,m in net.named_modules() if '.transformer_blocks.' in n
+           and 'time' not in n and n.endswith(('.attn1.to_q','.attn1.to_v')) and isinstance(m,nn.Linear)]
+  assert targets
+  for n,m in targets:
+   parent,key=n.rsplit('.',1)
+   layer=Linear(m,'default',LoraConfig(r=16,lora_alpha=1,lora_dropout=0.),r=16,lora_alpha=1)
+   for k,v in layer.named_parameters():
+    if 'lora_' in k:
+     v.data=v.data.float()
+     v.requires_grad_(True)
+    else:assert not v.requires_grad
+   assert torch.count_nonzero(layer.lora_B['default'].weight)==0
+   setattr(net.get_submodule(parent),key,layer)
+  info['spatial_targets']=[n for n,m in targets]
  info.update(arm=arm,baseline_sha256=CONFIG['baseline_sha256'],combined_trainable_parameters=sum(p.numel() for p in model.parameters() if p.requires_grad))
  return old,info
 

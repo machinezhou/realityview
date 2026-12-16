@@ -1,0 +1,135 @@
+no module 'xformers'. Processing without...
+no module 'xformers'. Processing without...
+VideoTransformerBlock is using checkpointing
+VideoTransformerBlock is using checkpointing
+VideoTransformerBlock is using checkpointing
+VideoTransformerBlock is using checkpointing
+VideoTransformerBlock is using checkpointing
+VideoTransformerBlock is using checkpointing
+VideoTransformerBlock is using checkpointing
+VideoTransformerBlock is using checkpointing
+VideoTransformerBlock is using checkpointing
+VideoTransformerBlock is using checkpointing
+VideoTransformerBlock is using checkpointing
+VideoTransformerBlock is using checkpointing
+VideoTransformerBlock is using checkpointing
+VideoTransformerBlock is using checkpointing
+VideoTransformerBlock is using checkpointing
+VideoTransformerBlock is using checkpointing
+conditioner_config.params.emb_models[3].params.disable_encoder_autocast: False
+conditioner_config.params.emb_models[3].params.en_and_decode_n_samples_a_time:
+14
+No pretrained weights loaded for model 'ViT-H-14'. Model initialized randomly.
+Initialized embedder #0: FrozenOpenCLIPImagePredictionEmbedder with 683800065
+params. Trainable: False
+Initialized embedder #1: ConcatTimestepEmbedderND with 0 params. Trainable:
+False
+Initialized embedder #2: ConcatTimestepEmbedderND with 0 params. Trainable:
+False
+Autoencoder ckpt is None, skipping!
+Autoencoder ckpt is None, skipping!
+Initialized embedder #3: VideoPredictionEmbedderWithEncoder with 83653863
+params. Trainable: False
+Initialized embedder #4: ConcatTimestepEmbedderND with 0 params. Trainable:
+False
+Autoencoder ckpt is None, skipping!
+/home/lawson/projects/realityview/.conda/envs/g3_train/lib/python3.12/site-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/home/lawson/projects/realityview/.conda/envs/g3_train/lib/python3.12/site-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=None`.
+  warnings.warn(msg)
+/home/lawson/projects/realityview/.conda/envs/g3_train/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1263: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/lawson/projects/realityview/.conda/envs/g3_train/lib/python3.12/site-packages/torch/utils/checkpoint.py:232: UserWarning: None of the inputs have requires_grad=True. Gradients will be None
+  check_backward_validity(args)
+/home/lawson/projects/realityview/.conda/envs/g3_train/lib/python3.12/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.
+  self.gen = func(*args, **kwds)
+=> focal loss at 20 | loss_top: tensor[14] x∈[0.241, 0.247] μ=0.243 σ=0.002 grad
+[38;2;127;127;127m(non-leaf)[0m MeanBackward1 cuda:0 | loss_mean: tensor[14]
+x∈[0.240, 0.246] μ=0.243 σ=0.002 grad [38;2;127;127;127m(non-leaf)[0m
+MeanBackward1 cuda:0
+=> focal loss at 40 | loss_top: tensor[14] x∈[0.335, 0.384] μ=0.355 σ=0.016 grad
+[38;2;127;127;127m(non-leaf)[0m MeanBackward1 cuda:0 | loss_mean: tensor[14]
+x∈[0.333, 0.381] μ=0.352 σ=0.016 grad [38;2;127;127;127m(non-leaf)[0m
+MeanBackward1 cuda:0
+=> focal loss at 60 | loss_top: tensor[14] x∈[0.010, 0.014] μ=0.011 σ=0.001 grad
+[38;2;127;127;127m(non-leaf)[0m MeanBackward1 cuda:0 | loss_mean: tensor[14]
+x∈[0.010, 0.014] μ=0.011 σ=0.001 grad [38;2;127;127;127m(non-leaf)[0m
+MeanBackward1 cuda:0
+=> focal loss at 100 | loss_top: tensor[14] x∈[0.335, 0.411] μ=0.374 σ=0.025
+grad [38;2;127;127;127m(non-leaf)[0m MeanBackward1 cuda:0 | loss_mean:
+tensor[14] x∈[0.329, 0.404] μ=0.367 σ=0.024 grad [38;2;127;127;127m(non-leaf)[0m
+MeanBackward1 cuda:0
+=> focal loss at 200 | loss_top: tensor[14] x∈[0.238, 0.254] μ=0.246 σ=0.004
+grad [38;2;127;127;127m(non-leaf)[0m MeanBackward1 cuda:0 | loss_mean:
+tensor[14] x∈[0.229, 0.245] μ=0.237 σ=0.004 grad [38;2;127;127;127m(non-leaf)[0m
+MeanBackward1 cuda:0
+=> focal loss at 300 | loss_top: tensor[14] x∈[0.238, 0.253] μ=0.245 σ=0.004
+grad [38;2;127;127;127m(non-leaf)[0m MeanBackward1 cuda:0 | loss_mean:
+tensor[14] x∈[0.225, 0.239] μ=0.232 σ=0.003 grad [38;2;127;127;127m(non-leaf)[0m
+MeanBackward1 cuda:0
+{"step": 300, "scene": "train_extra11", "window_start": 50, "loss": 0.24422311782836914, "grad_norm": 0.2464403510093689, "validation_loss": 0.28645928800106046}
+=> focal loss at 400 | loss_top: tensor[14] x∈[0.256, 0.307] μ=0.270 σ=0.018
+grad [38;2;127;127;127m(non-leaf)[0m MeanBackward1 cuda:0 | loss_mean:
+tensor[14] x∈[0.237, 0.285] μ=0.251 σ=0.016 grad [38;2;127;127;127m(non-leaf)[0m
+MeanBackward1 cuda:0
+=> focal loss at 500 | loss_top: tensor[14] x∈[0.174, 0.197] μ=0.184 σ=0.006
+grad [38;2;127;127;127m(non-leaf)[0m MeanBackward1 cuda:0 | loss_mean:
+tensor[14] x∈[0.159, 0.179] μ=0.168 σ=0.006 grad [38;2;127;127;127m(non-leaf)[0m
+MeanBackward1 cuda:0
+=> focal loss at 600 | loss_top: tensor[14] x∈[0.146, 0.165] μ=0.152 σ=0.006
+grad [38;2;127;127;127m(non-leaf)[0m MeanBackward1 cuda:0 | loss_mean:
+tensor[14] x∈[0.130, 0.147] μ=0.136 σ=0.005 grad [38;2;127;127;127m(non-leaf)[0m
+MeanBackward1 cuda:0
+{"step": 600, "scene": "train_extra14", "window_start": 28, "loss": 0.17006024718284607, "grad_norm": 0.16276468336582184, "validation_loss": 0.29020239114761354}
+=> focal loss at 700 | loss_top: tensor[14] x∈[0.316, 0.341] μ=0.328 σ=0.008
+grad [38;2;127;127;127m(non-leaf)[0m MeanBackward1 cuda:0 | loss_mean:
+tensor[14] x∈[0.277, 0.298] μ=0.287 σ=0.007 grad [38;2;127;127;127m(non-leaf)[0m
+MeanBackward1 cuda:0
+=> focal loss at 800 | loss_top: tensor[14] x∈[0.362, 0.436] μ=0.392 σ=0.021
+grad [38;2;127;127;127m(non-leaf)[0m MeanBackward1 cuda:0 | loss_mean:
+tensor[14] x∈[0.310, 0.374] μ=0.336 σ=0.018 grad [38;2;127;127;127m(non-leaf)[0m
+MeanBackward1 cuda:0
+=> focal loss at 900 | loss_top: tensor[14] x∈[0.204, 0.231] μ=0.215 σ=0.008
+grad [38;2;127;127;127m(non-leaf)[0m MeanBackward1 cuda:0 | loss_mean:
+tensor[14] x∈[0.171, 0.194] μ=0.181 σ=0.007 grad [38;2;127;127;127m(non-leaf)[0m
+MeanBackward1 cuda:0
+{"step": 900, "scene": "train_extra04", "window_start": 28, "loss": 0.2264297753572464, "grad_norm": 0.12166781723499298, "validation_loss": 0.2807953178882599}
+=> focal loss at 1000 | loss_top: tensor[14] x∈[0.010, 0.013] μ=0.011 σ=0.001
+grad [38;2;127;127;127m(non-leaf)[0m MeanBackward1 cuda:0 | loss_mean:
+tensor[14] x∈[0.008, 0.010] μ=0.009 σ=0.001 grad [38;2;127;127;127m(non-leaf)[0m
+MeanBackward1 cuda:0
+=> focal loss at 1100 | loss_top: tensor[14] x∈[0.118, 0.140] μ=0.126 σ=0.006
+grad [38;2;127;127;127m(non-leaf)[0m MeanBackward1 cuda:0 | loss_mean:
+tensor[14] x∈[0.095, 0.113] μ=0.102 σ=0.005 grad [38;2;127;127;127m(non-leaf)[0m
+MeanBackward1 cuda:0
+=> focal loss at 1200 | loss_top: tensor[14] x∈[0.202, 0.240] μ=0.216 σ=0.011
+grad [38;2;127;127;127m(non-leaf)[0m MeanBackward1 cuda:0 | loss_mean:
+tensor[14] x∈[0.159, 0.189] μ=0.170 σ=0.008 grad [38;2;127;127;127m(non-leaf)[0m
+MeanBackward1 cuda:0
+{"step": 1200, "scene": "train_extra10", "window_start": 50, "loss": 0.22121168673038483, "grad_norm": 0.14005272090435028, "validation_loss": 0.2838613301515579}
+=> focal loss at 1300 | loss_top: tensor[14] x∈[0.219, 0.275] μ=0.241 σ=0.016
+grad [38;2;127;127;127m(non-leaf)[0m MeanBackward1 cuda:0 | loss_mean:
+tensor[14] x∈[0.169, 0.211] μ=0.185 σ=0.012 grad [38;2;127;127;127m(non-leaf)[0m
+MeanBackward1 cuda:0
+=> focal loss at 1400 | loss_top: tensor[14] x∈[0.136, 0.163] μ=0.146 σ=0.008
+grad [38;2;127;127;127m(non-leaf)[0m MeanBackward1 cuda:0 | loss_mean:
+tensor[14] x∈[0.102, 0.123] μ=0.110 σ=0.006 grad [38;2;127;127;127m(non-leaf)[0m
+MeanBackward1 cuda:0
+=> focal loss at 1500 | loss_top: tensor[14] x∈[0.279, 0.289] μ=0.284 σ=0.002
+grad [38;2;127;127;127m(non-leaf)[0m MeanBackward1 cuda:0 | loss_mean:
+tensor[14] x∈[0.205, 0.212] μ=0.209 σ=0.002 grad [38;2;127;127;127m(non-leaf)[0m
+MeanBackward1 cuda:0
+{"step": 1500, "scene": "train_extra10", "window_start": 14, "loss": 0.27982035279273987, "grad_norm": 0.2799800932407379, "validation_loss": 0.28698867857456206}
+=> focal loss at 1600 | loss_top: tensor[14] x∈[0.464, 0.537] μ=0.495 σ=0.029
+grad [38;2;127;127;127m(non-leaf)[0m MeanBackward1 cuda:0 | loss_mean:
+tensor[14] x∈[0.333, 0.385] μ=0.356 σ=0.021 grad [38;2;127;127;127m(non-leaf)[0m
+MeanBackward1 cuda:0
+=> focal loss at 1700 | loss_top: tensor[14] x∈[0.082, 0.099] μ=0.088 σ=0.005
+grad [38;2;127;127;127m(non-leaf)[0m MeanBackward1 cuda:0 | loss_mean:
+tensor[14] x∈[0.058, 0.069] μ=0.062 σ=0.003 grad [38;2;127;127;127m(non-leaf)[0m
+MeanBackward1 cuda:0
+=> focal loss at 1800 | loss_top: tensor[14] x∈[0.261, 0.277] μ=0.268 σ=0.004
+grad [38;2;127;127;127m(non-leaf)[0m MeanBackward1 cuda:0 | loss_mean:
+tensor[14] x∈[0.179, 0.189] μ=0.183 σ=0.003 grad [38;2;127;127;127m(non-leaf)[0m
+MeanBackward1 cuda:0
+{"step": 1800, "scene": "train_extra07", "window_start": 0, "loss": 0.2680303454399109, "grad_norm": 0.1953122913837433, "validation_loss": 0.2825938582420349}

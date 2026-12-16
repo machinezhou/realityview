@@ -3,6 +3,7 @@ from pathlib import Path
 import json,subprocess,hashlib,time,os,sys
 R=Path(__file__).resolve().parents[2];os.chdir(R)
 C=json.loads((R/'work/configs/g3_controlled_v2.json').read_text());L=json.loads((R/'work/configs/resource_limits.json').read_text());status=R/'runs/g3_controlled_v2_sequence.json'
+C['arms'] = [arm for arm in C['arms'] if not arm.get('spatial')]
 assert not status.exists(),'Do not restart an existing controlled experiment'
 assert hashlib.sha256((R/C['baseline']).read_bytes()).hexdigest()==C['baseline_sha256']
 assert int(subprocess.check_output(['du','-sB1',str(R)]).split()[0])+C['additional_disk_estimate_bytes']<L['project_disk_bytes']

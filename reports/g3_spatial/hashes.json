@@ -1,0 +1,8 @@
+{
+  "work/scripts/run_g3_spatial.py": "0557934d755bacd32fd067a4c247514818393e4ca6c97663c6a597971368af0f",
+  "work/scripts/g3_controlled_v2.py": "c08444be1c243b8e578063ca62328c8eee1f45322be60fa375321aa47863fe0a",
+  "work/scripts/train_g3_controlled_v2.py": "886d9513dec311743a7e31a7f6cb3c8eb47119b1230011c1e1fb9653006fd5a4",
+  "work/scripts/eval_g3_controlled_v2.py": "0aa0d6a4e1658cfd15a8d5456a4699c22b1ab625a61ff6d9914722a8aac8bfc7",
+  "work/scripts/g3_six_adapter.py": "12aad4b9875056c4cebd07caa4b1116a46caead17a82d769ac5e15ca06816a43",
+  "work/configs/g3_controlled_v2.json": "cbd235198199de597cf8f01dab49acf3b8ba9eb7db2772dafef1fdf0e9fe9e19"
+}

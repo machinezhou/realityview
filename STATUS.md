@@ -1,8 +1,5 @@
 # 当前状态
 
-- 当前专项：[G3固定数据续训与受控对照](docs/design/generation_first/g3/README.md)。本轮已完成，无运行中的训练或评估；1280组及场景划分不变。
-- 工程PASS：单/三/六路和条件注意力四分支各1800步、相同训练窗口序列；最佳点及统一末点推理完成。没有扩量，没有更换GCD预训练骨干。
-- 质量未达标：六路续训和注意力分支均未刷新验证最佳，选回第0步。六路末点测试略改善但验证退化；多视图收益不稳定，条件注意力未带来稳定收益。详见[本轮报告](reports/g3_controlled_v2/review.md)。
-- 保留原基线：runs/g3_six_expanded/adapter.pt，hash960c7a67…eedee6b；本轮分支及失败例独立保留。未依靠测试集晋升模型。
-- 下一步：基于当前证据，单独设计空间相关层LoRA或续训优化策略的受控验证，不能同时改二者；本轮空间LoRA仅审查可行性、NOT_RUN，不自动继续加步数或扩量。
-- 资源无阻碍；P0、基线、数据清单完整性PASS，限制仍见[唯一配置](work/configs/resource_limits.json)。
+[G3 空间 LoRA](docs/design/generation_first/g3/README.md) 训练和独立推理完成，工程 PASS，稳定质量提升 FAIL。[对照报告](reports/g3_spatial/review.md)显示验证最佳仍为第 0 步，保留 runs/g3_six_expanded/adapter.pt。现有 1280 组数据不变，无运行中任务。
+
+下一步可在原六路融合与时间 LoRA 上单独验证较低续训学习率，沿用相同抽样顺序和预算，检查重启优化器后的验证退化。当前未启动，无资源阻碍。
