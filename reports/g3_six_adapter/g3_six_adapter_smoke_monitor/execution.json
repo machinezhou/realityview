@@ -1,0 +1,17 @@
+{
+  "command": [
+    "python",
+    "work/scripts/train_g3_six_adapter.py",
+    "--name",
+    "g3_six_adapter_smoke"
+  ],
+  "kind": "model",
+  "started_unix": 1797393231.115133,
+  "timeout_s": 3600,
+  "project_disk_limit_bytes": 300000000000,
+  "gpu_measurement": "nvidia-smi whole-device used MiB, includes desktop; sampled every 2 s",
+  "exit_code": 0,
+  "elapsed_s": 89.3733241280006,
+  "stop_reason": null,
+  "last_project_disk_bytes": 89974071296
+}

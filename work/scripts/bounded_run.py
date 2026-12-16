@@ -11,12 +11,13 @@ import time
 p = argparse.ArgumentParser()
 p.add_argument('--name', required=True)
 p.add_argument('--kind', choices=['model','setup'], default='model')
-p.add_argument('--seconds', type=int, default=3600)
+p.add_argument('--seconds', type=int)
 p.add_argument('command', nargs=argparse.REMAINDER)
 a = p.parse_args()
 cmd = a.command[1:] if a.command[:1] == ['--'] else a.command
 root = Path(__file__).resolve().parents[2]
 limits = json.loads((root/'work/configs/resource_limits.json').read_text())
+if a.seconds is None: a.seconds = limits['model_experiment_seconds']
 if a.kind == 'model' and a.seconds > limits['model_experiment_seconds']:
     raise SystemExit('Model experiment exceeds configured wall-time limit')
 out = root / 'runs' / a.name

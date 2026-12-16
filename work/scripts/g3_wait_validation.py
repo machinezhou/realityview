@@ -8,4 +8,4 @@ for _ in range(370):
  time.sleep(10)
 else:raise SystemExit('No completion; validation not started')
 assert info['exit_code']==0
-raise SystemExit(subprocess.call(['python','work/scripts/bounded_run.py','--name','g3_gcd_fixed_validation_monitor','--seconds','3600','--','python','work/scripts/g3_gcd_validate_adapter.py']))
+raise SystemExit(subprocess.call(['python','work/scripts/bounded_run.py','--name','g3_gcd_fixed_validation_monitor','--','python','work/scripts/g3_gcd_validate_adapter.py']))

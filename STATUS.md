@@ -1,7 +1,8 @@
 # 当前状态
 
-- 当前专项：[G3六路适配与扩量](docs/design/generation_first/g3/README.md)。文档树重整完成，引用和职责冲突检查PASS。
-- 已有：320组同步六路CARLA配对数据；GCD Direct零样本和单路LoRA链路PASS，单路画质未达标。[证据](reports/g3_gcd_pretrained/review.md)。不重复下载或采集已有数据。
-- 当前实验：六路条件适配NOT_RUN；累计1280组增量采集NOT_RUN；充分微调NOT_RUN。单路画质不是前置门槛。
-- 下一步：在现有数据上执行六路冒烟，工程通过后新增训练数据并充分微调，完成独立场景及输入对照。
-- 阻碍：无。运行前核对进程、产物和[资源配置](work/configs/resource_limits.json)。
+- 文档重整PASS：树形设计、唯一STATUS和资源配置已生效，历史设计/交接/CNN执行计划已归档；[整理记录](reports/documentation/reorganization.md)。
+- 当前专项：[G3六路预训练适配](docs/design/generation_first/g3/README.md)。六路训练、保存/加载和独立推理工程PASS；未恢复自研CNN或G2.1历史约束。
+- 现有320组保留；新增960组通过同步/hash/独立场景校验，累计1280组。扩大微调完成1200步，最佳验证点为1200步。所有控制进程已结束，无待运行任务。
+- 画质目标尚未通过：测试MAE较Direct降低26.15%，时序误差仍高1.01%；额外五路收益不稳定。结果、资源、失败例和视频见[报告](reports/g3_six_adapter/review.md)。
+- 下一步：在现有数据上设计六路融合/相机条件的受控改进及单/三/六路对照，优先解决额外视图收益和结构/时序问题；未启动新一轮训练或继续扩量，不以无限续训替代诊断。
+- 阻碍：无资源阻碍，当前限制是质量和稳定多视图收益。资源只读[唯一配置](work/configs/resource_limits.json)。

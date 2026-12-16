@@ -1,0 +1,182 @@
+no module 'xformers'. Processing without...
+no module 'xformers'. Processing without...
+VideoTransformerBlock is using checkpointing
+VideoTransformerBlock is using checkpointing
+VideoTransformerBlock is using checkpointing
+VideoTransformerBlock is using checkpointing
+VideoTransformerBlock is using checkpointing
+VideoTransformerBlock is using checkpointing
+VideoTransformerBlock is using checkpointing
+VideoTransformerBlock is using checkpointing
+VideoTransformerBlock is using checkpointing
+VideoTransformerBlock is using checkpointing
+VideoTransformerBlock is using checkpointing
+VideoTransformerBlock is using checkpointing
+VideoTransformerBlock is using checkpointing
+VideoTransformerBlock is using checkpointing
+VideoTransformerBlock is using checkpointing
+VideoTransformerBlock is using checkpointing
+conditioner_config.params.emb_models[3].params.disable_encoder_autocast: False
+conditioner_config.params.emb_models[3].params.en_and_decode_n_samples_a_time:
+14
+No pretrained weights loaded for model 'ViT-H-14'. Model initialized randomly.
+Initialized embedder #0: FrozenOpenCLIPImagePredictionEmbedder with 683800065
+params. Trainable: False
+Initialized embedder #1: ConcatTimestepEmbedderND with 0 params. Trainable:
+False
+Initialized embedder #2: ConcatTimestepEmbedderND with 0 params. Trainable:
+False
+Autoencoder ckpt is None, skipping!
+Autoencoder ckpt is None, skipping!
+Initialized embedder #3: VideoPredictionEmbedderWithEncoder with 83653863
+params. Trainable: False
+Initialized embedder #4: ConcatTimestepEmbedderND with 0 params. Trainable:
+False
+Autoencoder ckpt is None, skipping!
+/home/lawson/projects/realityview/.conda/envs/g3_train/lib/python3.12/site-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/home/lawson/projects/realityview/.conda/envs/g3_train/lib/python3.12/site-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=None`.
+  warnings.warn(msg)
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+/home/lawson/projects/realityview/upstream/gcd/gcd-model/sgm/util.py:54: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+/home/lawson/projects/realityview/.conda/envs/g3_train/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1263: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/lawson/projects/realityview/.conda/envs/g3_train/lib/python3.12/site-packages/torch/utils/checkpoint.py:232: UserWarning: None of the inputs have requires_grad=True. Gradients will be None
+  check_backward_validity(args)
+/home/lawson/projects/realityview/.conda/envs/g3_train/lib/python3.12/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.
+  self.gen = func(*args, **kwds)
+=> focal loss at 20 | loss_top: tensor[14] x∈[0.073, 0.098] μ=0.080 σ=0.007 grad
+[38;2;127;127;127m(non-leaf)[0m MeanBackward1 cuda:0 | loss_mean: tensor[14]
+x∈[0.073, 0.098] μ=0.079 σ=0.007 grad [38;2;127;127;127m(non-leaf)[0m
+MeanBackward1 cuda:0
+{"step": 20, "scene": "train2", "window_start": 0, "loss": 0.18750812113285065, "grad_norm": 0.08470914512872696, "validation_loss": 0.3208753615617752}
+=> focal loss at 40 | loss_top: tensor[14] x∈[0.121, 0.143] μ=0.128 σ=0.006 grad
+[38;2;127;127;127m(non-leaf)[0m MeanBackward1 cuda:0 | loss_mean: tensor[14]
+x∈[0.120, 0.142] μ=0.127 σ=0.006 grad [38;2;127;127;127m(non-leaf)[0m
+MeanBackward1 cuda:0
+{"step": 40, "scene": "train2", "window_start": 50, "loss": 0.23919250071048737, "grad_norm": 0.08620340377092361, "validation_loss": 0.3066717505455017}
+=> focal loss at 60 | loss_top: tensor[14] x∈[0.156, 0.195] μ=0.168 σ=0.011 grad
+[38;2;127;127;127m(non-leaf)[0m MeanBackward1 cuda:0 | loss_mean: tensor[14]
+x∈[0.155, 0.193] μ=0.166 σ=0.011 grad [38;2;127;127;127m(non-leaf)[0m
+MeanBackward1 cuda:0
+{"step": 60, "scene": "train0", "window_start": 14, "loss": 0.2079697698354721, "grad_norm": 0.10268522799015045, "validation_loss": 0.309074330329895}

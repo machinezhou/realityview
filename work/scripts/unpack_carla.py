@@ -4,7 +4,7 @@ import tarfile,json,time,subprocess
 root=Path(__file__).resolve().parents[2];archive=root/'data/carla/packages/CARLA_0.9.15.tar.gz';dest=root/'upstream/carla-0.9.15';dest.mkdir(exist_ok=False);start=time.monotonic()
 with tarfile.open(archive,'r:gz') as t:
  members=t.getmembers();total=sum(m.size for m in members)
- assert int(subprocess.check_output(['du','-sB1',str(root)]).split()[0])+total+10_000_000_000<300_000_000_000
+ assert int(subprocess.check_output(['du','-sB1',str(root)]).split()[0])+total+10_000_000_000<json.loads((root/'work/configs/resource_limits.json').read_text())['project_disk_bytes']
  for m in members:
   path=(dest/m.name).resolve();assert path.is_relative_to(dest.resolve()),m.name
   if m.issym():assert (path.parent/m.linkname).resolve().is_relative_to(dest.resolve()),m.name

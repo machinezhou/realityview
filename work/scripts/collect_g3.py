@@ -1,13 +1,17 @@
 """320 synchronized six-view RGB + Follow pairs; no model-side geometry."""
-import carla,queue,json,time,hashlib,math,random
+import carla,queue,json,time,hashlib,math,random,argparse
 from pathlib import Path
 import numpy as np
 from PIL import Image
-ROOT=Path(__file__).resolve().parents[2];OUT=ROOT/'data/carla/g3_smoke_v1';OUT.mkdir(exist_ok=False)
+ROOT=Path(__file__).resolve().parents[2]
+parser=argparse.ArgumentParser();parser.add_argument('--config');args=parser.parse_args()
+capture_cfg=json.loads((ROOT/args.config).read_text()) if args.config else {}
+OUT=(ROOT/capture_cfg.get('output','data/carla/g3_smoke_v1')).resolve();assert OUT.is_relative_to(ROOT);OUT.mkdir(exist_ok=False)
 client=carla.Client('127.0.0.1',2200,worker_threads=2);client.set_timeout(120)
 assert client.get_server_version().startswith('0.9.15')
 rig=[('front',1.5,0,1.7,0,0),('front_right',1.2,.7,1.7,60,0),('rear_right',-1.2,.7,1.7,120,0),('rear',-1.5,0,1.7,180,0),('rear_left',-1.2,-.7,1.7,-120,0),('front_left',1.2,-.7,1.7,-60,0),('follow',-8,0,8,0,-25.4)]
 scenes=[('train0','train','Town01',0,101),('train1','train','Town01',30,102),('train2','train','Town01',60,103),('val0','val','Town02',0,201),('test0','test','Town03',0,301)]
+scenes=capture_cfg.get('scenes',scenes)
 meta={'carla_version':client.get_server_version(),'rig':rig,'fov':100,'follow_fov':90,'width':384,'height':256,'world_delta_seconds':.05,'sample_fps':10,'input_names':[x[0] for x in rig[:-1]],'target_name':'follow','scene_specs':scenes,'rgb_postprocess':True,'gamma':2.2,'motion_blur_intensity':0.0,'traffic_lights':'all green and frozen for smoke motion','frames':[],'capture_started':time.time()}
 for name,split,town,spawn_idx,seed in scenes:
  random.seed(seed);world=client.load_world(town);world.set_weather(carla.WeatherParameters.ClearNoon)
@@ -61,5 +65,5 @@ for name,split,town,spawn_idx,seed in scenes:
   for v in actors:
    if v.is_alive:v.destroy()
   settings.synchronous_mode=False;settings.fixed_delta_seconds=None;world.apply_settings(settings);tm.set_synchronous_mode(False)
-assert len(meta['frames'])==320
-meta['capture_finished']=time.time();(OUT/'manifest.json').write_text(json.dumps(meta,indent=2)+'\n');print('COMPLETE 320 synchronized groups',flush=True)
+assert len(meta['frames'])==64*len(scenes)
+meta['capture_finished']=time.time();(OUT/'manifest.json').write_text(json.dumps(meta,indent=2)+'\n');print(f'COMPLETE {len(meta["frames"])} synchronized groups',flush=True)

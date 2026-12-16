@@ -3,7 +3,7 @@ from pathlib import Path
 import concurrent.futures,requests,time,json,hashlib,subprocess
 root=Path(__file__).resolve().parents[2];dest=root/'data/carla/packages';dest.mkdir(parents=True,exist_ok=True)
 url='https://downloads.carlasim.com/Linux/CARLA_0.9.15.tar.gz';n=8386636048;etag='"29655993c45e331cbfc5e36ee10d5a52-125"';chunk=64*1024*1024;start=time.monotonic()
-assert int(subprocess.check_output(['du','-sB1',str(root)]).split()[0])+80_000_000_000<300_000_000_000
+assert int(subprocess.check_output(['du','-sB1',str(root)]).split()[0])+80_000_000_000<json.loads((root/'work/configs/resource_limits.json').read_text())['project_disk_bytes']
 parts=dest/'parts';parts.mkdir(exist_ok=True)
 def fetch(i):
  lo=i*chunk;hi=min(n,lo+chunk)-1;p=parts/f'{i:04d}'

@@ -21,5 +21,6 @@
   "docs/CODEX_HANDOFF.md": "docs/archive/2026-12-16/handoffs/CODEX_HANDOFF.md",
   "docs/design/generation_first/README.md": "docs/archive/2026-12-16/generation_first_prior/README.md",
   "docs/design/generation_first/STATUS.md": "docs/archive/2026-12-16/generation_first_prior/STATUS.md",
-  "docs/design/generation_first/G3_PRETRAINED.md": "docs/archive/2026-12-16/generation_first_prior/G3_PRETRAINED.md"
+  "docs/design/generation_first/G3_PRETRAINED.md": "docs/archive/2026-12-16/generation_first_prior/G3_PRETRAINED.md",
+  "reports/g3_carla/execution_plan.md": "docs/archive/2026-12-16/g3_cnn_execution_plan.md"
 }

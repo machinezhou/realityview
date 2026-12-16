@@ -1,0 +1,19 @@
+{
+  "command": [
+    "python",
+    "work/scripts/eval_g3_six_adapter.py",
+    "--name",
+    "g3_six_expanded_eval",
+    "--adapter",
+    "runs/g3_six_expanded/adapter.pt"
+  ],
+  "kind": "model",
+  "started_unix": 1797394667.7453582,
+  "timeout_s": 3600,
+  "project_disk_limit_bytes": 300000000000,
+  "gpu_measurement": "nvidia-smi whole-device used MiB, includes desktop; sampled every 2 s",
+  "exit_code": 0,
+  "elapsed_s": 176.45355759599988,
+  "stop_reason": null,
+  "last_project_disk_bytes": 91335946240
+}

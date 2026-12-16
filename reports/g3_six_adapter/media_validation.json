@@ -1,0 +1,13 @@
+{
+  "frames": 64,
+  "fps": 10,
+  "seconds": 6.4,
+  "panels": [
+    "Follow GT",
+    "Direct",
+    "Six smoke",
+    "Six expanded"
+  ],
+  "no_blending": true,
+  "video": "milestones/g3_six_adapter/gcd-six-view-adaptation-test.mp4"
+}

@@ -1,7 +1,9 @@
 """Start only the isolated CARLA instance, collect once, always stop owned process."""
-import subprocess,os,time,signal,socket,json
+import subprocess,os,time,signal,socket,json,argparse
 from pathlib import Path
-r=Path(__file__).resolve().parents[2];out=r/'runs/g3_carla_server_rgb';out.mkdir(exist_ok=False)
+r=Path(__file__).resolve().parents[2]
+parser=argparse.ArgumentParser();parser.add_argument('--name',default='g3_carla_server_rgb');parser.add_argument('--capture-config');args=parser.parse_args()
+out=r/'runs'/args.name;out.mkdir(exist_ok=False)
 server=r/'upstream/carla-0.9.15/CarlaUE4.sh';env=os.environ.copy();env['PYTHONFAULTHANDLER']='1';env['XDG_CONFIG_HOME']=str(r/'.cache/g3_carla/config');env['XDG_CACHE_HOME']=str(r/'.cache/g3_carla/cache');env['XDG_DATA_HOME']=str(r/'.cache/g3_carla/share')
 for key,folder in [('__GL_SHADER_DISK_CACHE_PATH','nvidia'),('CUDA_CACHE_PATH','cuda'),('MESA_SHADER_CACHE_DIR','mesa')]:env[key]=str(r/'.cache/g3_carla'/folder)
 for key in ['XDG_CONFIG_HOME','XDG_CACHE_HOME','XDG_DATA_HOME','__GL_SHADER_DISK_CACHE_PATH','CUDA_CACHE_PATH','MESA_SHADER_CACHE_DIR']:Path(env[key]).mkdir(parents=True,exist_ok=True)
@@ -24,7 +26,7 @@ with (out/'stdout.log').open('w') as log:
     print('SERVER',client.get_server_version(),flush=True);break
    except RuntimeError:time.sleep(2)
   else:raise TimeoutError('CARLA startup readiness timeout')
-  subprocess.run([str(r/'.conda/envs/g3_carla/bin/python'),str(r/'work/scripts/collect_g3.py')],cwd=r,env=env,check=True)
+  subprocess.run([str(r/'.conda/envs/g3_carla/bin/python'),str(r/'work/scripts/collect_g3.py')]+(['--config',args.capture_config] if args.capture_config else []),cwd=r,env=env,check=True)
  finally:
   if p.poll() is None:
    os.killpg(p.pid,signal.SIGTERM)

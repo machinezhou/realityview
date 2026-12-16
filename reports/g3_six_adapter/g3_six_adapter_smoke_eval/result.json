@@ -1,0 +1,76 @@
+{
+  "status": "INFERENCE_PASS; quality requires review",
+  "adapter_sha256": "b1ae28b090bfe34f4b23088d48b226e7ff89ff43d6c76726c22329a9bc48d124",
+  "weights_sha256": "8c6ed373b643811e9977a39b900e43297670de470b17dd6d9e8dd2306af62ac7",
+  "metrics": {
+    "val0": {
+      "mae": 0.13280540704727173,
+      "psnr": 14.416496276855469,
+      "temporal_delta_mae": 0.05840479955077171,
+      "input_checks": {
+        "correct": {
+          "mae": 0.13525374233722687,
+          "psnr": 14.109068870544434,
+          "temporal_delta_mae": 0.04885067790746689
+        },
+        "front_repeat": {
+          "mae": 0.1335120052099228,
+          "psnr": 14.219346046447754,
+          "temporal_delta_mae": 0.04928779602050781
+        },
+        "wrong_scene": {
+          "mae": 0.2255876362323761,
+          "psnr": 10.894026756286621,
+          "temporal_delta_mae": 0.043551210314035416
+        },
+        "nonfront_change": 0.009614927242598428
+      }
+    },
+    "test0": {
+      "mae": 0.1617581844329834,
+      "psnr": 12.876836776733398,
+      "temporal_delta_mae": 0.05880673974752426,
+      "input_checks": {
+        "correct": {
+          "mae": 0.15124377608299255,
+          "psnr": 13.412757873535156,
+          "temporal_delta_mae": 0.05721934884786606
+        },
+        "front_repeat": {
+          "mae": 0.15706183016300201,
+          "psnr": 13.169898986816406,
+          "temporal_delta_mae": 0.056032370775938034
+        },
+        "wrong_scene": {
+          "mae": 0.22748656570911407,
+          "psnr": 10.94033145904541,
+          "temporal_delta_mae": 0.04898708686232567
+        },
+        "nonfront_change": 0.0247241345811328
+      }
+    }
+  },
+  "elapsed_s": 171.43180411400135,
+  "peak_allocated_bytes": 9926024704,
+  "seed": 1234,
+  "steps": 25,
+  "resolution": [
+    384,
+    256
+  ],
+  "guidance": [
+    1.0,
+    1.5
+  ],
+  "temporal_protocol": "Original full14-frame offline windows; no history constraints or blending",
+  "views": [
+    "front",
+    "front_right",
+    "rear_right",
+    "rear",
+    "rear_left",
+    "front_left"
+  ],
+  "gt_conditioning": false,
+  "probe_only": false
+}

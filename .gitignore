@@ -51,3 +51,6 @@ __pycache__/
 
 !/milestones/g3_pretrained/
 !/milestones/g3_pretrained/gcd-single-view-peft-comparison.mp4
+
+!/milestones/g3_six_adapter/
+!/milestones/g3_six_adapter/gcd-six-view-adaptation-test.mp4

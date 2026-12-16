@@ -4,6 +4,7 @@
 
 - [旧P0–P6与Teacher设计树](2026-12-16/docs/design/)
 - [原始Kickoff](2026-12-16/kickoff/a429fc7f52dc1886b71779761bff1611.md)及[最初目录要求](2026-12-16/kickoff/说明.txt)
+- [从零CNN的旧执行计划](2026-12-16/g3_cnn_execution_plan.md)
 - [过时Generation-first设计](2026-12-16/generation_first_prior/README.md)
 - [合并前交接副本](2026-12-16/handoffs/CODEX_HANDOFF.md)：有效内容已合并入根STATUS及当前专项。
 

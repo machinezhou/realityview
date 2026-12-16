@@ -1,0 +1,19 @@
+{
+  "command": [
+    "/home/lawson/projects/realityview/.conda/envs/g3_carla/bin/python",
+    "work/scripts/run_g3_capture.py",
+    "--name",
+    "g3_six_increment_server",
+    "--capture-config",
+    "work/configs/g3_training_increment.json"
+  ],
+  "kind": "setup",
+  "started_unix": 1797393510.6882844,
+  "timeout_s": 3600,
+  "project_disk_limit_bytes": 300000000000,
+  "gpu_measurement": "nvidia-smi whole-device used MiB, includes desktop; sampled every 2 s",
+  "exit_code": 0,
+  "elapsed_s": 281.77416146500036,
+  "stop_reason": null,
+  "last_project_disk_bytes": 90910670848
+}

@@ -1,0 +1,52 @@
+{
+  "status": "TRAINING_PASS; standalone loaded inference required",
+  "configuration": {
+    "name": "g3_six_expanded",
+    "steps": 1200,
+    "data": [
+      "data/carla/g3_smoke_v1",
+      "data/carla/g3_train_increment_v1"
+    ],
+    "resume": "runs/g3_six_adapter_smoke/adapter.pt"
+  },
+  "seed": 1234,
+  "optimizer": "Adam",
+  "lr": 0.0001,
+  "validation_seed": 4321,
+  "validation_global_step": 0,
+  "max_internal_seconds": 3420,
+  "base_commit": "761569f3d25f9abff448729d85c94ec710f18df2",
+  "rank": 16,
+  "alpha": 1,
+  "peft_version": "0.22.0",
+  "adapted_linear_layers": 248,
+  "trainable_parameters": 11747328,
+  "total_parameters": 2416283273,
+  "fusion_parameters": 6291552,
+  "combined_trainable_parameters": 18038880,
+  "weights_sha256": "8c6ed373b643811e9977a39b900e43297670de470b17dd6d9e8dd2306af62ac7",
+  "manifest_sha256": {
+    "data/carla/g3_smoke_v1": "e617745d109ec9358fe06a86ca5bf2e89231e2330cdad9a99e2b8cc8b36f60cf",
+    "data/carla/g3_train_increment_v1": "5e1617472ddd8e9d690436e7a1a3c783e44b2189f6929ce8e871f4cfae1bbe6f"
+  },
+  "front_initialization_equivalence": "PASS",
+  "resume_sha256": "b1ae28b090bfe34f4b23088d48b226e7ff89ff43d6c76726c22329a9bc48d124",
+  "initial_validation_loss": 0.3066717505455017,
+  "selected_step": 1200,
+  "first_step": {
+    "status": "PASS",
+    "nonfront_latent_updated": true,
+    "nonfront_clip_updated": true,
+    "frozen_parameters_unchanged": true,
+    "finite_nonzero_gradients": true
+  },
+  "steps_completed": 1200,
+  "stop_reason": "STEP_BUDGET",
+  "last_adapter_sha256": "a1cd3a10712aa6bdd86922fa9b2c796ea70826dd7073edfe6234f660466b0050",
+  "adapter_sha256": "960c7a67ea67db4c52fe93f94411ef8d5a7cd7df3194476fdf0a553d1eedee6b",
+  "best_validation_loss": 0.27873646318912504,
+  "curve_points": 1200,
+  "elapsed_s": 858.4550944920011,
+  "peak_allocated_bytes": 7793204736,
+  "peak_reserved_bytes": 8535408640
+}

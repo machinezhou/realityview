@@ -16,6 +16,6 @@ for name,command in [
  ('g3_gcd_offline_lora',['python','work/scripts/g3_gcd_finetune.py']),
  ('g3_gcd_offline_adapted',['python','work/scripts/g3_gcd_baseline.py','--name','g3_gcd_offline_adapted','--adapter','runs/g3_gcd_offline_lora/adapter.pt'])]:
  save('RUNNING',run=name)
- code=subprocess.call(['python','work/scripts/bounded_run.py','--name',name+'_monitor','--seconds','3600','--',*command],cwd=root)
+ code=subprocess.call(['python','work/scripts/bounded_run.py','--name',name+'_monitor','--',*command],cwd=root)
  if code:save('STOP_FAILED',run=name,exit_code=code);raise SystemExit(code)
 save('COMPLETE')

@@ -1,0 +1,20 @@
+{
+  "pretrained_backbone": "GCD Direct; native VideoUNet, temporal modules, VAE and CLIP retained",
+  "views": ["front", "front_right", "rear_right", "rear", "rear_left", "front_left"],
+  "adapter": "zero-initialized residual 24-to-4 latent projection and 6144-to-1024 CLIP projection; native time-LoRA rank16 alpha1",
+  "gt_is_inference_input": false,
+  "offline_future_frames_allowed": true,
+  "original_groups": 320,
+  "planned_additional_training_groups": 960,
+  "original_validation_and_test_unchanged": true,
+  "smoke_steps": 60,
+  "expanded_steps_max": 1200,
+  "early_stop": "after at least400 steps, four validation checks without improvement",
+  "validation": "fixed CPU and CUDA seed4321, same five held-out Town02 windows, loss global_step0",
+  "test_usage": "evaluation only, never adapter selection",
+  "resource_limits_source": "work/configs/resource_limits.json",
+  "extra_disk_estimate_bytes": 10000000000,
+  "single_view_quality_gate": false,
+  "stage_gate": "finite training gradients, nonfront updates, frozen backbone, fresh-process loaded inference",
+  "resource_downgrades_used": 0
+}

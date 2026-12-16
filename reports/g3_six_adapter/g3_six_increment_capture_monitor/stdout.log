@@ -1,0 +1,92 @@
+SERVER 0.9.15
+WORLD_READY train_extra00
+TRAFFIC_READY train_extra00 17
+SENSORS_READY train_extra00
+STREAM_QUEUES train_extra00 {'front': 10, 'front_right': 10, 'rear_right': 10, 'rear': 10, 'rear_left': 10, 'front_left': 10, 'follow': 10}
+WARMUP_READY train_extra00
+CAPTURED train_extra00
+WORLD_READY train_extra01
+TRAFFIC_READY train_extra01 17
+SENSORS_READY train_extra01
+STREAM_QUEUES train_extra01 {'front': 10, 'front_right': 10, 'rear_right': 10, 'rear': 10, 'rear_left': 10, 'front_left': 10, 'follow': 10}
+WARMUP_READY train_extra01
+CAPTURED train_extra01
+WORLD_READY train_extra02
+TRAFFIC_READY train_extra02 17
+SENSORS_READY train_extra02
+STREAM_QUEUES train_extra02 {'front': 10, 'front_right': 10, 'rear_right': 10, 'rear': 10, 'rear_left': 10, 'front_left': 10, 'follow': 10}
+WARMUP_READY train_extra02
+CAPTURED train_extra02
+WORLD_READY train_extra03
+TRAFFIC_READY train_extra03 17
+SENSORS_READY train_extra03
+STREAM_QUEUES train_extra03 {'front': 10, 'front_right': 10, 'rear_right': 10, 'rear': 10, 'rear_left': 10, 'front_left': 10, 'follow': 10}
+WARMUP_READY train_extra03
+CAPTURED train_extra03
+WORLD_READY train_extra04
+TRAFFIC_READY train_extra04 17
+SENSORS_READY train_extra04
+STREAM_QUEUES train_extra04 {'front': 10, 'front_right': 10, 'rear_right': 10, 'rear': 10, 'rear_left': 10, 'front_left': 10, 'follow': 10}
+WARMUP_READY train_extra04
+CAPTURED train_extra04
+WORLD_READY train_extra05
+TRAFFIC_READY train_extra05 17
+SENSORS_READY train_extra05
+STREAM_QUEUES train_extra05 {'front': 10, 'front_right': 10, 'rear_right': 10, 'rear': 10, 'rear_left': 10, 'front_left': 10, 'follow': 10}
+WARMUP_READY train_extra05
+CAPTURED train_extra05
+WORLD_READY train_extra06
+TRAFFIC_READY train_extra06 16
+SENSORS_READY train_extra06
+STREAM_QUEUES train_extra06 {'front': 10, 'front_right': 10, 'rear_right': 10, 'rear': 10, 'rear_left': 10, 'front_left': 10, 'follow': 10}
+WARMUP_READY train_extra06
+CAPTURED train_extra06
+WORLD_READY train_extra07
+TRAFFIC_READY train_extra07 17
+SENSORS_READY train_extra07
+STREAM_QUEUES train_extra07 {'front': 10, 'front_right': 10, 'rear_right': 10, 'rear': 10, 'rear_left': 10, 'front_left': 10, 'follow': 10}
+WARMUP_READY train_extra07
+CAPTURED train_extra07
+WORLD_READY train_extra08
+TRAFFIC_READY train_extra08 17
+SENSORS_READY train_extra08
+STREAM_QUEUES train_extra08 {'front': 10, 'front_right': 10, 'rear_right': 10, 'rear': 10, 'rear_left': 10, 'front_left': 10, 'follow': 10}
+WARMUP_READY train_extra08
+CAPTURED train_extra08
+WORLD_READY train_extra09
+TRAFFIC_READY train_extra09 17
+SENSORS_READY train_extra09
+STREAM_QUEUES train_extra09 {'front': 10, 'front_right': 10, 'rear_right': 10, 'rear': 10, 'rear_left': 10, 'front_left': 10, 'follow': 10}
+WARMUP_READY train_extra09
+CAPTURED train_extra09
+WORLD_READY train_extra10
+TRAFFIC_READY train_extra10 17
+SENSORS_READY train_extra10
+STREAM_QUEUES train_extra10 {'front': 10, 'front_right': 10, 'rear_right': 10, 'rear': 10, 'rear_left': 10, 'front_left': 10, 'follow': 10}
+WARMUP_READY train_extra10
+CAPTURED train_extra10
+WORLD_READY train_extra11
+TRAFFIC_READY train_extra11 17
+SENSORS_READY train_extra11
+STREAM_QUEUES train_extra11 {'front': 10, 'front_right': 10, 'rear_right': 10, 'rear': 10, 'rear_left': 10, 'front_left': 10, 'follow': 10}
+WARMUP_READY train_extra11
+CAPTURED train_extra11
+WORLD_READY train_extra12
+TRAFFIC_READY train_extra12 17
+SENSORS_READY train_extra12
+STREAM_QUEUES train_extra12 {'front': 10, 'front_right': 10, 'rear_right': 10, 'rear': 10, 'rear_left': 10, 'front_left': 10, 'follow': 10}
+WARMUP_READY train_extra12
+CAPTURED train_extra12
+WORLD_READY train_extra13
+TRAFFIC_READY train_extra13 17
+SENSORS_READY train_extra13
+STREAM_QUEUES train_extra13 {'front': 10, 'front_right': 10, 'rear_right': 10, 'rear': 10, 'rear_left': 10, 'front_left': 10, 'follow': 10}
+WARMUP_READY train_extra13
+CAPTURED train_extra13
+WORLD_READY train_extra14
+TRAFFIC_READY train_extra14 17
+SENSORS_READY train_extra14
+STREAM_QUEUES train_extra14 {'front': 10, 'front_right': 10, 'rear_right': 10, 'rear': 10, 'rear_left': 10, 'front_left': 10, 'follow': 10}
+WARMUP_READY train_extra14
+CAPTURED train_extra14
+COMPLETE 960 synchronized groups

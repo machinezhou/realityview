@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "new_training_groups": 960,
+  "total_groups": 1280,
+  "new_images_verified": 6720,
+  "existing_manifest_unchanged": true,
+  "test_validation_maps_not_used_for_training": true,
+  "follow_frame_difference_255": {
+    "train_extra00": 11.578948020935059,
+    "train_extra01": 14.19174861907959,
+    "train_extra02": 7.051089286804199,
+    "train_extra03": 9.046257019042969,
+    "train_extra04": 8.734224319458008,
+    "train_extra05": 10.558209419250488,
+    "train_extra06": 12.418896675109863,
+    "train_extra07": 4.626256465911865,
+    "train_extra08": 3.739427089691162,
+    "train_extra09": 5.528034210205078,
+    "train_extra10": 4.997232913970947,
+    "train_extra11": 3.963674783706665,
+    "train_extra12": 3.2452919483184814,
+    "train_extra13": 4.000879287719727,
+    "train_extra14": 4.352334976196289
+  },
+  "manifest_sha256": "5e1617472ddd8e9d690436e7a1a3c783e44b2189f6929ce8e871f4cfae1bbe6f"
+}
