@@ -1,0 +1,17 @@
+{
+  "work/scripts/growth_check.py": "5bb1c80a69e1602e84c7868762f15e16da0659608cac4d4ecc076a46b8517f7c",
+  "work/scripts/growth_report.py": "0e764102f42542326fc1ad35a39543150e0b4cbb80707d5cf2ef108d1fa33f70",
+  "work/scripts/growth_sequence.py": "9c4eeef61e517b71caffb324ddfb7609bd0eec508e5e35fac2e9c9aaec953404",
+  "work/scripts/growth_eval.py": "ff7eadd0b00fbdf55d259a43bd623a5280369efc65cc488e9fed584bb58b1fef",
+  "work/scripts/collect_g3.py": "c783a02c363938605bc90add2eb402db8e42bdce386d095fe27e6fffbfdad091",
+  "work/scripts/run_g3_capture.py": "b22b5b72e4b465809728681c1f7ec78ae9cf107d273ab190af4d2bda87506c15",
+  "work/scripts/train_g3_controlled_v2.py": "02350ad472267724adcb20dc3ddf66f28802cea93ed05a87d27cf41bd00415f7",
+  "work/scripts/g3_six_adapter.py": "ccd906c1daaa7f009be37bf9f2973ae8ade4e615749c3fd4e7135de208b18204",
+  "work/scripts/g3_controlled_v2.py": "6258b19a122c1ae19898666f4de6606d40ea73ccf76fa9d69c6f692fbd088af5",
+  "work/scripts/g3_gcd_common.py": "1484f9cd37d2b938fce87c23c13271655c29433aeb808c34ac72c6f4e4365525",
+  "work/scripts/g3_gcd_lora.py": "365ddd947404c06ee56f132990670d8799e012c82d66753d85bd2ab17c1c7674",
+  "work/scripts/bounded_run.py": "4611f289086feb4e60c37c2b4fa6282bcb24bd0e0b183cf42c453e0e05880cf9",
+  "work/configs/g3_training_increment.json": "b6ecc9f2095696c397ee1412bebefac6a5a660f825834abcb42227be22fc4d08",
+  "work/configs/g3_controlled_v2.json": "cbd235198199de597cf8f01dab49acf3b8ba9eb7db2772dafef1fdf0e9fe9e19",
+  "work/configs/g3_growth.json": "b320c2796db9b213811e624de30493a5e4c9d988b3c1b37247c2084371c5cc43"
+}

@@ -1,0 +1,139 @@
+{
+  "capture": {
+    "command": [
+      ".conda/envs/g3_carla/bin/python",
+      "work/scripts/run_g3_capture.py",
+      "--name",
+      "growth_server",
+      "--capture-config",
+      "work/configs/g3_growth.json"
+    ],
+    "kind": "setup",
+    "started_unix": 1797413063.4676979,
+    "timeout_s": 3600,
+    "project_disk_limit_bytes": 300000000000,
+    "gpu_measurement": "nvidia-smi whole-device used MiB, includes desktop; sampled every 2 s",
+    "exit_code": 0,
+    "elapsed_s": 474.23614249399907,
+    "stop_reason": null,
+    "last_project_disk_bytes": 94657175552
+  },
+  "cache_monitor": {
+    "command": [
+      "/home/lawson/projects/realityview/.conda/envs/g3_train/bin/python",
+      "work/scripts/growth_eval.py",
+      "cache"
+    ],
+    "kind": "model",
+    "started_unix": 1797413554.3083994,
+    "timeout_s": 3600,
+    "project_disk_limit_bytes": 300000000000,
+    "gpu_measurement": "nvidia-smi whole-device used MiB, includes desktop; sampled every 2 s",
+    "exit_code": 0,
+    "elapsed_s": 308.6432393280011,
+    "stop_reason": null,
+    "last_project_disk_bytes": 94975111168
+  },
+  "A_monitor": {
+    "command": [
+      "/home/lawson/projects/realityview/.conda/envs/g3_train/bin/python",
+      "work/scripts/train_g3_controlled_v2.py",
+      "--arm",
+      "six",
+      "--growth",
+      "A"
+    ],
+    "kind": "model",
+    "started_unix": 1797413862.9822774,
+    "timeout_s": 3600,
+    "project_disk_limit_bytes": 300000000000,
+    "gpu_measurement": "nvidia-smi whole-device used MiB, includes desktop; sampled every 2 s",
+    "exit_code": 0,
+    "elapsed_s": 1042.717898840001,
+    "stop_reason": null,
+    "last_project_disk_bytes": 95047774208
+  },
+  "B_monitor": {
+    "command": [
+      "/home/lawson/projects/realityview/.conda/envs/g3_train/bin/python",
+      "work/scripts/train_g3_controlled_v2.py",
+      "--arm",
+      "six",
+      "--growth",
+      "B"
+    ],
+    "kind": "model",
+    "started_unix": 1797414905.7270343,
+    "timeout_s": 3600,
+    "project_disk_limit_bytes": 300000000000,
+    "gpu_measurement": "nvidia-smi whole-device used MiB, includes desktop; sampled every 2 s",
+    "exit_code": 0,
+    "elapsed_s": 1046.7921888240016,
+    "stop_reason": null,
+    "last_project_disk_bytes": 95192813568
+  },
+  "reference_monitor": {
+    "command": [
+      "/home/lawson/projects/realityview/.conda/envs/g3_train/bin/python",
+      "work/scripts/growth_eval.py",
+      "reference"
+    ],
+    "kind": "model",
+    "started_unix": 1797415952.5520053,
+    "timeout_s": 3600,
+    "project_disk_limit_bytes": 300000000000,
+    "gpu_measurement": "nvidia-smi whole-device used MiB, includes desktop; sampled every 2 s",
+    "exit_code": 0,
+    "elapsed_s": 821.6696054109998,
+    "stop_reason": null,
+    "last_project_disk_bytes": 95431823360
+  },
+  "A_end_monitor": {
+    "command": [
+      "/home/lawson/projects/realityview/.conda/envs/g3_train/bin/python",
+      "work/scripts/growth_eval.py",
+      "A_end"
+    ],
+    "kind": "model",
+    "started_unix": 1797416774.248673,
+    "timeout_s": 3600,
+    "project_disk_limit_bytes": 300000000000,
+    "gpu_measurement": "nvidia-smi whole-device used MiB, includes desktop; sampled every 2 s",
+    "exit_code": 0,
+    "elapsed_s": 813.5307374420008,
+    "stop_reason": null,
+    "last_project_disk_bytes": 95618772992
+  },
+  "A_best_monitor": {
+    "command": [
+      "/home/lawson/projects/realityview/.conda/envs/g3_train/bin/python",
+      "work/scripts/growth_eval.py",
+      "A_best"
+    ],
+    "kind": "model",
+    "started_unix": 1797417587.8101897,
+    "timeout_s": 3600,
+    "project_disk_limit_bytes": 300000000000,
+    "gpu_measurement": "nvidia-smi whole-device used MiB, includes desktop; sampled every 2 s",
+    "exit_code": 0,
+    "elapsed_s": 811.4630980090005,
+    "stop_reason": null,
+    "last_project_disk_bytes": 95804264448
+  },
+  "B_end_monitor": {
+    "command": [
+      "/home/lawson/projects/realityview/.conda/envs/g3_train/bin/python",
+      "work/scripts/growth_eval.py",
+      "B_end"
+    ],
+    "kind": "model",
+    "started_unix": 1797418399.3056922,
+    "timeout_s": 3600,
+    "project_disk_limit_bytes": 300000000000,
+    "gpu_measurement": "nvidia-smi whole-device used MiB, includes desktop; sampled every 2 s",
+    "exit_code": 0,
+    "elapsed_s": 811.495330056001,
+    "stop_reason": null,
+    "last_project_disk_bytes": 95985623040
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "weights": "8c6ed373b643811e9977a39b900e43297670de470b17dd6d9e8dd2306af62ac7",
+  "scenes": {
+    "train_grow1_0": [
+      0,
+      50
+    ],
+    "train_grow1_1": [
+      14,
+      50
+    ],
+    "train_grow1_2": [
+      28,
+      50
+    ],
+    "train_grow1_3": [
+      42,
+      50
+    ],
+    "train_grow1_4": [
+      0,
+      50
+    ],
+    "train_grow1_5": [
+      14,
+      50
+    ],
+    "train_grow1_6": [
+      28,
+      50
+    ],
+    "train_grow1_7": [
+      42,
+      50
+    ],
+    "train_grow1_8": [
+      0,
+      50
+    ],
+    "train_grow4_0": [
+      14,
+      50
+    ],
+    "train_grow4_1": [
+      28,
+      50
+    ],
+    "train_grow4_2": [
+      42,
+      50
+    ],
+    "train_grow4_3": [
+      0,
+      50
+    ],
+    "train_grow4_4": [
+      14,
+      50
+    ],
+    "train_grow4_5": [
+      28,
+      50
+    ],
+    "train_grow4_6": [
+      42,
+      50
+    ],
+    "train_grow4_7": [
+      0,
+      50
+    ],
+    "train_grow4_8": [
+      14,
+      50
+    ],
+    "val_grow2_0": [
+      28,
+      50
+    ],
+    "val_grow2_1": [
+      42,
+      50
+    ],
+    "val_grow2_2": [
+      0,
+      50
+    ],
+    "val_grow2_3": [
+      14,
+      50
+    ]
+  },
+  "status": "PASS"
+}

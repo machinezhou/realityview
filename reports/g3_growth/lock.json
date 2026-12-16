@@ -1,0 +1,25 @@
+{
+  "models": {
+    "reference": {
+      "path": "runs/g3_six_expanded/adapter.pt",
+      "hash": "960c7a67ea67db4c52fe93f94411ef8d5a7cd7df3194476fdf0a553d1eedee6b"
+    },
+    "A_end": {
+      "path": "runs/growth_A/last_adapter.pt",
+      "hash": "dd2e9943c0f2e2406d5e58541f0aa6f2bd20686a96eacaf1224122bab13ce79a"
+    },
+    "A_best": {
+      "path": "runs/growth_A/adapter.pt",
+      "hash": "950014d2d7a5e6eb75fd680450062e365934e70ec782b93c19fdf56fa13c2aa2"
+    },
+    "B_end": {
+      "path": "runs/growth_B/last_adapter.pt",
+      "hash": "98a811f33a1ec93df08f28a3d5138a154adc37111eef762b2aadc37319443447"
+    }
+  },
+  "selected": {
+    "A": "A_best",
+    "B": "B_end"
+  },
+  "primary": "A_end vs B_end on four new test scenes"
+}

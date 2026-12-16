@@ -1,13 +1,23 @@
 """Bounded six-view GCD adaptation with fixed CPU/GPU validation noise."""
 import argparse,time,traceback
 from g3_controlled_v2 import *
-p=argparse.ArgumentParser();p.add_argument('--arm',required=True);a=p.parse_args();arm=next(x for x in CONFIG['arms'] if x['name']==a.arm);a.name='g3_v2_'+a.arm;a.steps=CONFIG['training_steps'];a.data=CONFIG['data']
+p=argparse.ArgumentParser();p.add_argument('--arm',required=True);p.add_argument('--growth',choices=['A','B']);a=p.parse_args();arm=next(x for x in CONFIG['arms'] if x['name']==a.arm);a.name='g3_v2_'+a.arm;a.steps=CONFIG['training_steps'];a.data=CONFIG['data']
+if a.growth:
+ assert a.arm=='six'
+ a.name='growth_'+a.growth
+ a.data=[*a.data,'data/carla/g3_growth']
 out=ROOT/'runs'/a.name;out.mkdir(exist_ok=False);start=time.monotonic();torch.manual_seed(1234);np.random.seed(1234)
 limits=json.loads((ROOT/'work/configs/resource_limits.json').read_text());deadline=limits['model_experiment_seconds']-180
 result={'status':'STARTED','configuration':vars(a),'seed':1234,'optimizer':'Adam','lr':arm.get('learning_rate',CONFIG['learning_rate']),'validation_seed':4321,'validation_global_step':0,'max_internal_seconds':deadline,'base_commit':'761569f3d25f9abff448729d85c94ec710f18df2'}
 try:
  model,bundle,cfg,meta=load_model();old,info=setup(model,arm);result.update(info);result['weights_sha256']=meta['output_sha256'];torch.cuda.reset_peak_memory_stats()
  encoded,hashes=cached_dataset(model,bundle,[ROOT/p for p in a.data]);result['manifest_sha256']=hashes
+ if a.growth:
+  frozen=json.loads((ROOT/'reports/g3_growth/data.json').read_text())
+  assert frozen['status']=='PASS' and hashes==frozen['manifests']
+  if a.growth=='A':
+   encoded={k:v for k,v in encoded.items() if k not in frozen['routes'] or v['split']=='val'}
+  assert all(d['split'] in ('train','val') for d in encoded.values())
  model.conditioner.cpu();model.first_stage_model.cpu();model.lpips.cpu();gc.collect();torch.cuda.empty_cache()
  sample=next(iter(encoded.values()));feats,z=window(sample,0)
  result['interface_checks']=check_interfaces(model,old,feats);del old
@@ -17,12 +27,17 @@ try:
  before={n:p.detach().clone() for n,p in model.named_parameters() if p.requires_grad}
  keys=[(name,i) for name,d in encoded.items() if d['split']=='train' for i in [0,14,28,42,50]]
  vals=[(name,i) for name,d in encoded.items() if d['split']=='val' for i in [0,14,28,42,50]]
+ if a.growth:
+  assert len(vals)==25 and len(keys)==(90 if a.growth=='A' else 180)
+  result['validation_scenes']=list(dict.fromkeys(n for n,i in vals))
+  result['per_scene_loss']=[]
  def validate():
   cpu=torch.get_rng_state();gpu=torch.cuda.get_rng_state();torch.manual_seed(4321);scores=[]
   with torch.no_grad(),torch.autocast('cuda',dtype=torch.float16):
    for name,i in vals:
     f,z=window(encoded[name],i);c=model.six_fusion(f)
     scores.append(loss_fn._forward(model.model,model.denoiser,c,z,{'num_video_frames':14,'image_only_indicator':torch.zeros(1,14,device='cuda'),'global_step':0}).mean().item())
+  if a.growth:result['per_scene_loss'].append(np.mean(np.reshape(scores,(5,5)),axis=1).tolist())
   torch.set_rng_state(cpu);torch.cuda.set_rng_state(gpu);return float(np.mean(scores))
  torch.manual_seed(1234);np.random.seed(1234)  # Training RNG is independent of feature-cache hits.
  model.model.train();model.six_fusion.train();best=validate();result['initial_validation_loss']=best;stale=0;curve=[]
@@ -31,6 +46,15 @@ try:
   assert abs(best-control['initial_validation_loss'])<1e-5
  save_adapter(model,out/'adapter.pt');result['selected_step']=0
  interval=CONFIG['validation_interval'];schedule=np.random.RandomState(CONFIG['seed']).randint(len(keys),size=a.steps).tolist();result['window_schedule_sha256']=hashlib.sha256(json.dumps(schedule).encode()).hexdigest()
+ if a.growth:
+  # One shared shuffled window order per cycle, independent balanced scene permutations.
+  rng=np.random.RandomState(CONFIG['seed'])
+  count=len(keys)//5
+  windows=np.concatenate([rng.permutation(5) for _ in range(a.steps//5)])
+  scenes=np.concatenate([rng.permutation(count) for _ in range(a.steps//count)])
+  schedule=(5*scenes+windows).tolist()
+  result['window_schedule_sha256']=hashlib.sha256(windows.tobytes()).hexdigest()
+  (out/'schedule.json').write_text(json.dumps([keys[j] for j in schedule])+'\n')
  for step in range(1,a.steps+1):
   if time.monotonic()-start>deadline:result['stop_reason']='INTERNAL_TIME_LIMIT';break
   name,i=keys[schedule[step-1]];f,z=window(encoded[name],i);z=z.detach().requires_grad_(True)
