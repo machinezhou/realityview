@@ -1,0 +1,19 @@
+{
+  "command": [
+    "/home/lawson/projects/realityview/.conda/envs/g3_train/bin/python",
+    "work/scripts/eval_g3_controlled_v2.py",
+    "--arm",
+    "three",
+    "--checkpoint",
+    "last"
+  ],
+  "kind": "model",
+  "started_unix": 1797400890.9299185,
+  "timeout_s": 3600,
+  "project_disk_limit_bytes": 300000000000,
+  "gpu_measurement": "nvidia-smi whole-device used MiB, includes desktop; sampled every 2 s",
+  "exit_code": 0,
+  "elapsed_s": 172.39668250500108,
+  "stop_reason": null,
+  "last_project_disk_bytes": 92573859840
+}

@@ -1,0 +1,30 @@
+[
+  {
+    "repo": "cure-lab/MagicDrive",
+    "commit": "f6dd2e56da8a3a158c47e74a006c28d8aea13433",
+    "path": "magicdrive/networks/unet_2d_condition_multiview.py",
+    "url": "https://raw.githubusercontent.com/cure-lab/MagicDrive/f6dd2e56da8a3a158c47e74a006c28d8aea13433/magicdrive/networks/unet_2d_condition_multiview.py",
+    "sha256": "3645e94c89c92b27c89c136d1e966a0f26508c31d6794b577921015eafc2c449"
+  },
+  {
+    "repo": "cure-lab/MagicDrive",
+    "commit": "f6dd2e56da8a3a158c47e74a006c28d8aea13433",
+    "path": "magicdrive/networks/blocks.py",
+    "url": "https://raw.githubusercontent.com/cure-lab/MagicDrive/f6dd2e56da8a3a158c47e74a006c28d8aea13433/magicdrive/networks/blocks.py",
+    "sha256": "86fbae137154e2f08c24f44c36ef16ff4d6e46d1aa83e00ae4e3070d24c0b6d3"
+  },
+  {
+    "repo": "bytedance/MVDream",
+    "commit": "618f84476c88e04adaf588133be2830142b9956d",
+    "path": "mvdream/ldm/modules/diffusionmodules/openaimodel.py",
+    "url": "https://raw.githubusercontent.com/bytedance/MVDream/618f84476c88e04adaf588133be2830142b9956d/mvdream/ldm/modules/diffusionmodules/openaimodel.py",
+    "sha256": "5d4e0ede5351c47ba14e220f4de0bb2a5547bd0bf7fef1dee74964493ba7e8cd"
+  },
+  {
+    "repo": "bytedance/MVDream",
+    "commit": "618f84476c88e04adaf588133be2830142b9956d",
+    "path": "mvdream/ldm/modules/attention.py",
+    "url": "https://raw.githubusercontent.com/bytedance/MVDream/618f84476c88e04adaf588133be2830142b9956d/mvdream/ldm/modules/attention.py",
+    "sha256": "02c70daae6c8f54a1c298b6fcd15558d1671261db22f4161ecfea0ff2c7b7694"
+  }
+]

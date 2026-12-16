@@ -1,0 +1,20 @@
+[
+  {
+    "name": "g3_v2_six_last_eval",
+    "elapsed_s": 172.38379834499938,
+    "peak_whole_gpu_mib": 14396.0,
+    "exit_code": 0
+  },
+  {
+    "name": "g3_v2_three_last_eval",
+    "elapsed_s": 172.39668250500108,
+    "peak_whole_gpu_mib": 14392.0,
+    "exit_code": 0
+  },
+  {
+    "name": "g3_v2_crossview_last_eval",
+    "elapsed_s": 217.0951270330006,
+    "peak_whole_gpu_mib": 14391.0,
+    "exit_code": 0
+  }
+]

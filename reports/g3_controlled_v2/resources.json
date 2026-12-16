@@ -1,0 +1,50 @@
+[
+  {
+    "name": "g3_v2_six",
+    "elapsed_s": 1068.8811377309994,
+    "peak_whole_gpu_mib": 7095.0,
+    "exit_code": 0
+  },
+  {
+    "name": "g3_v2_six_eval",
+    "elapsed_s": 174.44119484800103,
+    "peak_whole_gpu_mib": 14765.0,
+    "exit_code": 0
+  },
+  {
+    "name": "g3_v2_single",
+    "elapsed_s": 1044.340376868,
+    "peak_whole_gpu_mib": 7076.0,
+    "exit_code": 0
+  },
+  {
+    "name": "g3_v2_single_eval",
+    "elapsed_s": 172.37033834499925,
+    "peak_whole_gpu_mib": 14426.0,
+    "exit_code": 0
+  },
+  {
+    "name": "g3_v2_three",
+    "elapsed_s": 1044.4498273960016,
+    "peak_whole_gpu_mib": 7058.0,
+    "exit_code": 0
+  },
+  {
+    "name": "g3_v2_three_eval",
+    "elapsed_s": 172.4007798929997,
+    "peak_whole_gpu_mib": 14426.0,
+    "exit_code": 0
+  },
+  {
+    "name": "g3_v2_crossview",
+    "elapsed_s": 1062.7963693010024,
+    "peak_whole_gpu_mib": 7172.0,
+    "exit_code": 0
+  },
+  {
+    "name": "g3_v2_crossview_eval",
+    "elapsed_s": 223.19923410200136,
+    "peak_whole_gpu_mib": 14414.0,
+    "exit_code": 0
+  }
+]

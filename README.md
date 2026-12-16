@@ -19,7 +19,7 @@ README.md                         总体目标、边界和架构
 ├── work/configs/resource_limits.json  唯一资源限制来源
 └── docs/design/README.md           专项设计索引
     └── generation_first/README.md  生成路线的接口与评价原则
-        └── g3/README.md            当前G3六路适配与扩量方案
+        └── g3/README.md            当前G3专项方案
 ```
 
 - [专项设计索引](docs/design/README.md) → [生成路线](docs/design/generation_first/README.md) → [G3专项](docs/design/generation_first/g3/README.md)

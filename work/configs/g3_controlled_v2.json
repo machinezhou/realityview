@@ -1,0 +1,21 @@
+{
+  "baseline": "runs/g3_six_expanded/adapter.pt",
+  "baseline_sha256": "960c7a67ea67db4c52fe93f94411ef8d5a7cd7df3194476fdf0a553d1eedee6b",
+  "data": ["data/carla/g3_smoke_v1", "data/carla/g3_train_increment_v1"],
+  "training_steps": 1800,
+  "validation_interval": 300,
+  "seed": 1234,
+  "validation_seed": 4321,
+  "learning_rate": 0.0001,
+  "arms": [
+    {"name": "six", "views": [0,1,2,3,4,5], "crossview": false},
+    {"name": "single", "views": [0], "crossview": false},
+    {"name": "three", "views": [0,1,5], "crossview": false},
+    {"name": "crossview", "views": [0,1,2,3,4,5], "crossview": true}
+  ],
+  "additional_disk_estimate_bytes": 5000000000,
+  "resource_limits_source": "work/configs/resource_limits.json",
+  "new_data": false,
+  "early_stopping": false,
+  "fairness": "Same baseline, steps, windows, RNG, loss, optimizer reset and checkpoint selection; camera availability only for first three arms. Crossview adds one residual condition module, time-LoRA unchanged."
+}

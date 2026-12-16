@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "checks": [
+    "six-view initial equivalence",
+    "missing-view isolation",
+    "attention shapes",
+    "finite backward"
+  ],
+  "test_input": "synthetic 6 views, 2 frames, 4x32x48 latents; actual-data checks also enforced at training start"
+}

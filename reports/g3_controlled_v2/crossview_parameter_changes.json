@@ -1,0 +1,27 @@
+{
+  "selected_step": 0,
+  "comparison_step": 1800,
+  "maximum_absolute_parameter_changes": {
+    "six_fusion.crossview.position": 0.015990469604730606,
+    "six_fusion.crossview.query.weight": 0.017329663038253784,
+    "six_fusion.crossview.query.bias": 0.014238495379686356,
+    "six_fusion.crossview.key_value.weight": 0.017156489193439484,
+    "six_fusion.crossview.key_value.bias": 0.011363357305526733,
+    "six_fusion.crossview.camera.0.weight": 0.01303255558013916,
+    "six_fusion.crossview.camera.0.bias": 0.011592976748943329,
+    "six_fusion.crossview.camera.2.weight": 0.014093698933720589,
+    "six_fusion.crossview.camera.2.bias": 0.011363636702299118,
+    "six_fusion.crossview.norm_q.weight": 0.014100909233093262,
+    "six_fusion.crossview.norm_q.bias": 0.01352168433368206,
+    "six_fusion.crossview.norm_k.weight": 0.017641007900238037,
+    "six_fusion.crossview.norm_k.bias": 0.013271735981106758,
+    "six_fusion.crossview.attention.in_proj_weight": 0.02385604940354824,
+    "six_fusion.crossview.attention.in_proj_bias": 0.03055882826447487,
+    "six_fusion.crossview.attention.out_proj.weight": 0.018598616123199463,
+    "six_fusion.crossview.attention.out_proj.bias": 0.017084253951907158,
+    "six_fusion.crossview.output.weight": 0.007577796466648579,
+    "six_fusion.crossview.output.bias": 0.0016066780081018806
+  },
+  "camera_weights_changed": true,
+  "attention_weights_changed": true
+}

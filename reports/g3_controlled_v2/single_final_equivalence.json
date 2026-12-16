@@ -1,0 +1,5 @@
+{
+  "status": "PASS",
+  "reason": "Selected step equals final 1800; every saved adapter tensor identical",
+  "reuse": "runs/g3_v2_single_eval"
+}

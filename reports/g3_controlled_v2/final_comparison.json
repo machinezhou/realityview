@@ -1,0 +1,304 @@
+{
+  "val0": {
+    "Baseline": {
+      "mae": 0.11193688958883286,
+      "psnr": 15.459592819213867,
+      "temporal_delta_mae": 0.05854470282793045,
+      "input_checks": {
+        "correct": {
+          "mae": 0.10774336755275726,
+          "psnr": 15.881092071533203,
+          "temporal_delta_mae": 0.04916486144065857
+        },
+        "front_repeat": {
+          "mae": 0.10978075116872787,
+          "psnr": 15.714306831359863,
+          "temporal_delta_mae": 0.050120849162340164
+        },
+        "wrong_scene": {
+          "mae": 0.20902606844902039,
+          "psnr": 11.430686950683594,
+          "temporal_delta_mae": 0.04415525123476982
+        },
+        "nonfront_change": 0.023060324390172734
+      },
+      "temporal_within_window": 0.05463768087916517,
+      "temporal_boundary": 0.11617331909977532,
+      "predicted_frame_change": 0.030455469677020112,
+      "gt_frame_change": 0.04211987692212301
+    },
+    "six": {
+      "mae": 0.11931470036506653,
+      "psnr": 15.454787254333496,
+      "temporal_delta_mae": 0.06575437635183334,
+      "input_checks": {
+        "correct": {
+          "mae": 0.1219918504357338,
+          "psnr": 15.265463829040527,
+          "temporal_delta_mae": 0.055617209523916245
+        },
+        "front_repeat": {
+          "mae": 0.1253117173910141,
+          "psnr": 15.028314590454102,
+          "temporal_delta_mae": 0.05706232786178589
+        },
+        "wrong_scene": {
+          "mae": 0.19940845668315887,
+          "psnr": 11.598234176635742,
+          "temporal_delta_mae": 0.05115952342748642
+        },
+        "nonfront_change": 0.026433602412319093
+      },
+      "temporal_within_window": 0.06187207060098639,
+      "temporal_boundary": 0.12301839857579316,
+      "predicted_frame_change": 0.04065232345349405,
+      "gt_frame_change": 0.04211987692212301
+    },
+    "single": {
+      "mae": 0.11458783596754074,
+      "psnr": 15.525651931762695,
+      "temporal_delta_mae": 0.06277807801961899,
+      "input_checks": {
+        "correct": {
+          "mae": 0.11449436098337173,
+          "psnr": 15.37252426147461,
+          "temporal_delta_mae": 0.05358613282442093
+        },
+        "front_repeat": {
+          "mae": 0.11449436098337173,
+          "psnr": 15.37252426147461,
+          "temporal_delta_mae": 0.05358613282442093
+        },
+        "wrong_scene": {
+          "mae": 0.19587615132331848,
+          "psnr": 11.663801193237305,
+          "temporal_delta_mae": 0.052718229591846466
+        },
+        "nonfront_change": 0.0
+      },
+      "temporal_within_window": 0.058995174758565735,
+      "temporal_boundary": 0.11857584037032784,
+      "predicted_frame_change": 0.037262129213905856,
+      "gt_frame_change": 0.04211987692212301
+    },
+    "three": {
+      "mae": 0.11663150787353516,
+      "psnr": 15.497279167175293,
+      "temporal_delta_mae": 0.06432664394378662,
+      "input_checks": {
+        "correct": {
+          "mae": 0.11920246481895447,
+          "psnr": 15.116778373718262,
+          "temporal_delta_mae": 0.05423664674162865
+        },
+        "front_repeat": {
+          "mae": 0.11779177933931351,
+          "psnr": 15.298683166503906,
+          "temporal_delta_mae": 0.05327405780553818
+        },
+        "wrong_scene": {
+          "mae": 0.1879461407661438,
+          "psnr": 12.035057067871094,
+          "temporal_delta_mae": 0.0526571199297905
+        },
+        "nonfront_change": 0.022634614148393732
+      },
+      "temporal_within_window": 0.06048611728652295,
+      "temporal_boundary": 0.12097440233417586,
+      "predicted_frame_change": 0.03892725004498327,
+      "gt_frame_change": 0.04211987692212301
+    },
+    "crossview": {
+      "mae": 0.1236499696969986,
+      "psnr": 15.167520523071289,
+      "temporal_delta_mae": 0.06765089184045792,
+      "input_checks": {
+        "correct": {
+          "mae": 0.12261118739843369,
+          "psnr": 15.267199516296387,
+          "temporal_delta_mae": 0.054397452622652054
+        },
+        "front_repeat": {
+          "mae": 0.1283985674381256,
+          "psnr": 14.871062278747559,
+          "temporal_delta_mae": 0.05571663752198219
+        },
+        "wrong_scene": {
+          "mae": 0.20318113267421722,
+          "psnr": 11.480409622192383,
+          "temporal_delta_mae": 0.053439125418663025
+        },
+        "nonfront_change": 0.030470283952339614
+      },
+      "camera_checks": {
+        "disabled": {
+          "mae": 0.12258497625589371,
+          "psnr": 15.267656326293945,
+          "temporal_delta_mae": 0.05438922718167305
+        },
+        "permuted": {
+          "mae": 0.12261083722114563,
+          "psnr": 15.266878128051758,
+          "temporal_delta_mae": 0.054396022111177444
+        },
+        "disabled_output_change": 0.000272890596125603,
+        "permuted_output_change": 0.0002492553824915383
+      },
+      "temporal_within_window": 0.06329095396103357,
+      "temporal_boundary": 0.13195992596528627,
+      "predicted_frame_change": 0.04263506940560753,
+      "gt_frame_change": 0.04211987692212301
+    }
+  },
+  "test0": {
+    "Baseline": {
+      "mae": 0.1362932026386261,
+      "psnr": 14.050411224365234,
+      "temporal_delta_mae": 0.054718758910894394,
+      "input_checks": {
+        "correct": {
+          "mae": 0.13034331798553467,
+          "psnr": 14.113826751708984,
+          "temporal_delta_mae": 0.052600450813770294
+        },
+        "front_repeat": {
+          "mae": 0.1237107440829277,
+          "psnr": 14.584062576293945,
+          "temporal_delta_mae": 0.052765969187021255
+        },
+        "wrong_scene": {
+          "mae": 0.2323913872241974,
+          "psnr": 10.760449409484863,
+          "temporal_delta_mae": 0.04956869035959244
+        },
+        "nonfront_change": 0.030094399142035284
+      },
+      "temporal_within_window": 0.04954054958424784,
+      "temporal_boundary": 0.13109729575695295,
+      "predicted_frame_change": 0.02672454678847812,
+      "gt_frame_change": 0.03743265996719868
+    },
+    "six": {
+      "mae": 0.13108979165554047,
+      "psnr": 14.503121376037598,
+      "temporal_delta_mae": 0.05444628745317459,
+      "input_checks": {
+        "correct": {
+          "mae": 0.12484562397003174,
+          "psnr": 14.607625961303711,
+          "temporal_delta_mae": 0.054868366569280624
+        },
+        "front_repeat": {
+          "mae": 0.12486474961042404,
+          "psnr": 14.869255065917969,
+          "temporal_delta_mae": 0.05456651374697685
+        },
+        "wrong_scene": {
+          "mae": 0.21985211968421936,
+          "psnr": 11.026992797851562,
+          "temporal_delta_mae": 0.056105658411979675
+        },
+        "nonfront_change": 0.026088972237115333
+      },
+      "temporal_within_window": 0.04947440055592771,
+      "temporal_boundary": 0.12778161075899547,
+      "predicted_frame_change": 0.02788010522134201,
+      "gt_frame_change": 0.03743265996719868
+    },
+    "single": {
+      "mae": 0.1326485276222229,
+      "psnr": 14.33984375,
+      "temporal_delta_mae": 0.057331375777721405,
+      "input_checks": {
+        "correct": {
+          "mae": 0.1344597041606903,
+          "psnr": 14.07443904876709,
+          "temporal_delta_mae": 0.06019870191812515
+        },
+        "front_repeat": {
+          "mae": 0.1344597041606903,
+          "psnr": 14.07443904876709,
+          "temporal_delta_mae": 0.06019870191812515
+        },
+        "wrong_scene": {
+          "mae": 0.22399650514125824,
+          "psnr": 10.836057662963867,
+          "temporal_delta_mae": 0.05726246163249016
+        },
+        "nonfront_change": 0.0
+      },
+      "temporal_within_window": 0.05259038603229663,
+      "temporal_boundary": 0.1272608871293743,
+      "predicted_frame_change": 0.03164307573555078,
+      "gt_frame_change": 0.03743265996719868
+    },
+    "three": {
+      "mae": 0.1320294737815857,
+      "psnr": 14.476818084716797,
+      "temporal_delta_mae": 0.055996499955654144,
+      "input_checks": {
+        "correct": {
+          "mae": 0.13071206212043762,
+          "psnr": 14.482182502746582,
+          "temporal_delta_mae": 0.05842255428433418
+        },
+        "front_repeat": {
+          "mae": 0.12760940194129944,
+          "psnr": 14.762396812438965,
+          "temporal_delta_mae": 0.05830935388803482
+        },
+        "wrong_scene": {
+          "mae": 0.22366204857826233,
+          "psnr": 10.867069244384766,
+          "temporal_delta_mae": 0.057091932743787766
+        },
+        "nonfront_change": 0.021942341932432694
+      },
+      "temporal_within_window": 0.05101891365472449,
+      "temporal_boundary": 0.1294158935546875,
+      "predicted_frame_change": 0.029970456637274892,
+      "gt_frame_change": 0.03743265996719868
+    },
+    "crossview": {
+      "mae": 0.13647156953811646,
+      "psnr": 14.23184871673584,
+      "temporal_delta_mae": 0.05534482002258301,
+      "input_checks": {
+        "correct": {
+          "mae": 0.1290954202413559,
+          "psnr": 14.293745994567871,
+          "temporal_delta_mae": 0.05530528351664543
+        },
+        "front_repeat": {
+          "mae": 0.12779991328716278,
+          "psnr": 14.5576810836792,
+          "temporal_delta_mae": 0.0545160211622715
+        },
+        "wrong_scene": {
+          "mae": 0.22685392200946808,
+          "psnr": 10.709543228149414,
+          "temporal_delta_mae": 0.05795852467417717
+        },
+        "nonfront_change": 0.024354330490876906
+      },
+      "camera_checks": {
+        "disabled": {
+          "mae": 0.12910425662994385,
+          "psnr": 14.293484687805176,
+          "temporal_delta_mae": 0.05531774461269379
+        },
+        "permuted": {
+          "mae": 0.12911298871040344,
+          "psnr": 14.292677879333496,
+          "temporal_delta_mae": 0.05531979352235794
+        },
+        "disabled_output_change": 0.00022745521277087223,
+        "permuted_output_change": 0.0002172655900467826
+      },
+      "temporal_within_window": 0.05016682424334346,
+      "temporal_boundary": 0.13172019675925925,
+      "predicted_frame_change": 0.028795629821180013,
+      "gt_frame_change": 0.03743265996719868
+    }
+  }
+}

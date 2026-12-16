@@ -1,0 +1,15 @@
+{
+  "work/scripts/report_g3_v2_final.py": "e1a98bb1725af12b74440aa1e81a1cfe3673266074549244ae318522818c73e1",
+  "work/scripts/eval_g3_controlled_v2.py": "0aa0d6a4e1658cfd15a8d5456a4699c22b1ab625a61ff6d9914722a8aac8bfc7",
+  "work/scripts/report_g3_controlled_v2.py": "805df4a08458bab9cefebd80b974caad876ab4443b0c1a1816db8e3bf77b74bc",
+  "work/scripts/eval_g3_v2_final_sequence.py": "6f9653f7330b01d6028e292d815dfdbf62cd641997e78e955b2ebf8b8b7e806c",
+  "work/scripts/train_g3_controlled_v2.py": "e605214c9986c0387d104ead916b105a2590ac7bc21656ddc28ec2587c165354",
+  "work/scripts/run_g3_controlled_v2.py": "81a2214d052f1a496649e239c11b4767eceb20075095206a656e39bda4dd201f",
+  "work/scripts/finalize_g3_controlled_v2.py": "2e4e55c136bb1668be7e38f08a2c1c12e0ba2f1565b57200433e6e86652585d3",
+  "work/scripts/g3_controlled_v2.py": "7bb83495e0729a55a76cbc04ede2291076db533f5f311c05b5405207ec8282f8",
+  "work/scripts/g3_six_adapter.py": "12aad4b9875056c4cebd07caa4b1116a46caead17a82d769ac5e15ca06816a43",
+  "work/scripts/g3_gcd_common.py": "1484f9cd37d2b938fce87c23c13271655c29433aeb808c34ac72c6f4e4365525",
+  "work/scripts/g3_gcd_lora.py": "365ddd947404c06ee56f132990670d8799e012c82d66753d85bd2ab17c1c7674",
+  "work/configs/g3_controlled_v2.json": "d2a8e11249477534a56c9c8032915c067acee8aafb9f29305385ce887eb1f27b",
+  "work/configs/resource_limits.json": "9978f70900037b22e0cf3951f4c03b94f0381ea4d8dc0af9148a7cc5690e4f4c"
+}

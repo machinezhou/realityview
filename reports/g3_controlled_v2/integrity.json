@@ -1,0 +1,12 @@
+{
+  "baseline_unchanged": true,
+  "baseline_sha256": "960c7a67ea67db4c52fe93f94411ef8d5a7cd7df3194476fdf0a553d1eedee6b",
+  "p0_unchanged": true,
+  "data_manifests_unchanged": {
+    "data/carla/g3_smoke_v1": "e617745d109ec9358fe06a86ca5bf2e89231e2330cdad9a99e2b8cc8b36f60cf",
+    "data/carla/g3_train_increment_v1": "5e1617472ddd8e9d690436e7a1a3c783e44b2189f6929ce8e871f4cfae1bbe6f"
+  },
+  "project_allocated_bytes": 92741828608,
+  "matched_steps": 1800,
+  "matched_schedule_sha256": "99f5a0384ad03d0f18c40a6d6f60f0dd1827ce2c7ec5d14afba3f82406811563"
+}
