@@ -1,0 +1,711 @@
+{
+  "status": "INFERENCE_PASS; quality requires review",
+  "metrics": {
+    "train0": {
+      "mae": 0.1614089012145996,
+      "psnr": 14.065350532531738,
+      "temporal_delta_mae": 0.043317701667547226
+    },
+    "train1": {
+      "mae": 0.18974876403808594,
+      "psnr": 12.564870834350586,
+      "temporal_delta_mae": 0.05293244495987892
+    },
+    "train2": {
+      "mae": 0.20815794169902802,
+      "psnr": 12.040104866027832,
+      "temporal_delta_mae": 0.09357916563749313
+    },
+    "val0": {
+      "mae": 0.19328880310058594,
+      "psnr": 12.617592811584473,
+      "temporal_delta_mae": 0.05243193730711937,
+      "input_checks": {
+        "zero": {
+          "metrics": {
+            "mae": 0.548805832862854,
+            "psnr": 4.418722152709961,
+            "temporal_delta_mae": 0.03609539568424225
+          },
+          "output_change_mae": 0.3879995375157441
+        },
+        "wrong_training_scene": {
+          "metrics": {
+            "mae": 0.17127272486686707,
+            "psnr": 13.271069526672363,
+            "temporal_delta_mae": 0.051266737282276154
+          },
+          "output_change_mae": 0.16808821496806187
+        },
+        "correct_input_metrics": {
+          "mae": 0.19375842809677124,
+          "psnr": 12.82018756866455,
+          "temporal_delta_mae": 0.045287322252988815
+        }
+      }
+    },
+    "test0": {
+      "mae": 0.18339061737060547,
+      "psnr": 12.5593900680542,
+      "temporal_delta_mae": 0.05426629260182381,
+      "input_checks": {
+        "zero": {
+          "metrics": {
+            "mae": 0.6544864177703857,
+            "psnr": 3.1712565422058105,
+            "temporal_delta_mae": 0.03948351368308067
+          },
+          "output_change_mae": 0.5409196394757989
+        },
+        "wrong_training_scene": {
+          "metrics": {
+            "mae": 0.23811845481395721,
+            "psnr": 10.606843948364258,
+            "temporal_delta_mae": 0.056457649916410446
+          },
+          "output_change_mae": 0.14018396923113863
+        },
+        "correct_input_metrics": {
+          "mae": 0.18201617896556854,
+          "psnr": 12.913200378417969,
+          "temporal_delta_mae": 0.0590110681951046
+        }
+      }
+    }
+  },
+  "elapsed_s": 311.52285706899966,
+  "peak_allocated_bytes": 9913089024,
+  "peak_reserved_bytes": 13486784512,
+  "seed": 1234,
+  "steps": 25,
+  "guidance": [
+    1.0,
+    1.5
+  ],
+  "resolution": [
+    384,
+    256
+  ],
+  "weights_sha256": "8c6ed373b643811e9977a39b900e43297670de470b17dd6d9e8dd2306af62ac7",
+  "data_manifest_sha256": "e617745d109ec9358fe06a86ca5bf2e89231e2330cdad9a99e2b8cc8b36f60cf",
+  "adapter": "runs/g3_gcd_offline_lora/adapter.pt",
+  "temporal_protocol": "Native bidirectional 14-frame offline windows. Starts 0,14,28,42,50; final overlapping window contributes last8 frames. Raw windows preserved; no blending; GT excluded from inference.",
+  "evaluated_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63
+  ],
+  "records": [
+    {
+      "scene": "train0",
+      "window_end": 13,
+      "input_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "max_input_timestamp": 5.697492377832532,
+      "target_timestamp": 5.697492377832532
+    },
+    {
+      "scene": "train0",
+      "window_end": 27,
+      "input_indices": [
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "max_input_timestamp": 7.097492398694158,
+      "target_timestamp": 7.097492398694158
+    },
+    {
+      "scene": "train0",
+      "window_end": 41,
+      "input_indices": [
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41
+      ],
+      "max_input_timestamp": 8.497492419555783,
+      "target_timestamp": 8.497492419555783
+    },
+    {
+      "scene": "train0",
+      "window_end": 55,
+      "input_indices": [
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55
+      ],
+      "max_input_timestamp": 9.897492440417409,
+      "target_timestamp": 9.897492440417409
+    },
+    {
+      "scene": "train0",
+      "window_end": 63,
+      "input_indices": [
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63
+      ],
+      "max_input_timestamp": 10.697492452338338,
+      "target_timestamp": 10.697492452338338
+    },
+    {
+      "scene": "train1",
+      "window_end": 13,
+      "input_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "max_input_timestamp": 5.649394394364208,
+      "target_timestamp": 5.649394394364208
+    },
+    {
+      "scene": "train1",
+      "window_end": 27,
+      "input_indices": [
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "max_input_timestamp": 7.049394415225834,
+      "target_timestamp": 7.049394415225834
+    },
+    {
+      "scene": "train1",
+      "window_end": 41,
+      "input_indices": [
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41
+      ],
+      "max_input_timestamp": 8.44939443608746,
+      "target_timestamp": 8.44939443608746
+    },
+    {
+      "scene": "train1",
+      "window_end": 55,
+      "input_indices": [
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55
+      ],
+      "max_input_timestamp": 9.849394456949085,
+      "target_timestamp": 9.849394456949085
+    },
+    {
+      "scene": "train1",
+      "window_end": 63,
+      "input_indices": [
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63
+      ],
+      "max_input_timestamp": 10.649394468870014,
+      "target_timestamp": 10.649394468870014
+    },
+    {
+      "scene": "train2",
+      "window_end": 13,
+      "input_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "max_input_timestamp": 5.66896314220503,
+      "target_timestamp": 5.66896314220503
+    },
+    {
+      "scene": "train2",
+      "window_end": 27,
+      "input_indices": [
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "max_input_timestamp": 7.068963163066655,
+      "target_timestamp": 7.068963163066655
+    },
+    {
+      "scene": "train2",
+      "window_end": 41,
+      "input_indices": [
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41
+      ],
+      "max_input_timestamp": 8.468963183928281,
+      "target_timestamp": 8.468963183928281
+    },
+    {
+      "scene": "train2",
+      "window_end": 55,
+      "input_indices": [
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55
+      ],
+      "max_input_timestamp": 9.868963204789907,
+      "target_timestamp": 9.868963204789907
+    },
+    {
+      "scene": "train2",
+      "window_end": 63,
+      "input_indices": [
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63
+      ],
+      "max_input_timestamp": 10.668963216710836,
+      "target_timestamp": 10.668963216710836
+    },
+    {
+      "scene": "val0",
+      "window_end": 13,
+      "input_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "max_input_timestamp": 5.507200135849416,
+      "target_timestamp": 5.507200135849416
+    },
+    {
+      "scene": "val0",
+      "window_end": 27,
+      "input_indices": [
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "max_input_timestamp": 6.907200156711042,
+      "target_timestamp": 6.907200156711042
+    },
+    {
+      "scene": "val0",
+      "window_end": 41,
+      "input_indices": [
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41
+      ],
+      "max_input_timestamp": 8.307200177572668,
+      "target_timestamp": 8.307200177572668
+    },
+    {
+      "scene": "val0",
+      "window_end": 55,
+      "input_indices": [
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55
+      ],
+      "max_input_timestamp": 9.707200198434293,
+      "target_timestamp": 9.707200198434293
+    },
+    {
+      "scene": "val0",
+      "window_end": 63,
+      "input_indices": [
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63
+      ],
+      "max_input_timestamp": 10.507200210355222,
+      "target_timestamp": 10.507200210355222
+    },
+    {
+      "scene": "test0",
+      "window_end": 13,
+      "input_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "max_input_timestamp": 5.940919731743634,
+      "target_timestamp": 5.940919731743634
+    },
+    {
+      "scene": "test0",
+      "window_end": 27,
+      "input_indices": [
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "max_input_timestamp": 7.340919752605259,
+      "target_timestamp": 7.340919752605259
+    },
+    {
+      "scene": "test0",
+      "window_end": 41,
+      "input_indices": [
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41
+      ],
+      "max_input_timestamp": 8.740919773466885,
+      "target_timestamp": 8.740919773466885
+    },
+    {
+      "scene": "test0",
+      "window_end": 55,
+      "input_indices": [
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55
+      ],
+      "max_input_timestamp": 10.14091979432851,
+      "target_timestamp": 10.14091979432851
+    },
+    {
+      "scene": "test0",
+      "window_end": 63,
+      "input_indices": [
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63
+      ],
+      "max_input_timestamp": 10.94091980624944,
+      "target_timestamp": 10.94091980624944
+    }
+  ]
+}

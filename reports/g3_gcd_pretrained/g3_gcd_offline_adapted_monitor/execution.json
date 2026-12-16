@@ -1,0 +1,19 @@
+{
+  "command": [
+    "python",
+    "work/scripts/g3_gcd_baseline.py",
+    "--name",
+    "g3_gcd_offline_adapted",
+    "--adapter",
+    "runs/g3_gcd_offline_lora/adapter.pt"
+  ],
+  "kind": "model",
+  "started_unix": 1797391135.023358,
+  "timeout_s": 3600,
+  "project_disk_limit_bytes": 300000000000,
+  "gpu_measurement": "nvidia-smi whole-device used MiB, includes desktop; sampled every 2 s",
+  "exit_code": 0,
+  "elapsed_s": 316.5726334160008,
+  "stop_reason": null,
+  "last_project_disk_bytes": 89926021120
+}

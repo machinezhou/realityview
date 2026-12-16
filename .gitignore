@@ -48,3 +48,6 @@ __pycache__/
 
 !/milestones/g3/
 !/milestones/g3/g3-six-view-paired-capture.mp4
+
+!/milestones/g3_pretrained/
+!/milestones/g3_pretrained/gcd-single-view-peft-comparison.mp4

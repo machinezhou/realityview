@@ -1,0 +1,31 @@
+{
+  "status": "TRAINING_PASS; image quality NOT_RUN",
+  "seed": 1234,
+  "steps_requested": 60,
+  "base": "pardom_direct_rgb",
+  "input": "front only",
+  "loss": "official StandardDiffusionLoss, mean over full14-frame window",
+  "lr": 0.0001,
+  "max_internal_seconds": 2400,
+  "rank": 16,
+  "alpha": 1,
+  "peft_version": "0.22.0",
+  "adapted_linear_layers": 248,
+  "trainable_parameters": 11747328,
+  "total_parameters": 2416283273,
+  "weights_sha256": "8c6ed373b643811e9977a39b900e43297670de470b17dd6d9e8dd2306af62ac7",
+  "amp_initial_scale": 128.0,
+  "first_step": {
+    "status": "PASS",
+    "changed_adapter_tensors": 216,
+    "nonzero_finite_gradients": true,
+    "frozen_parameter_versions_unchanged": true,
+    "elapsed_s": 20.19845033799902
+  },
+  "selected_step": 20,
+  "best_val_denoising_loss": 0.3060672998428345,
+  "adapter_sha256": "e892435b6e9cedf73dadfddb6cfde859ebd83d9cb4a3266b3808ae67930242e6",
+  "elapsed_s": 57.02278296499935,
+  "peak_allocated_bytes": 7796437504,
+  "peak_reserved_bytes": 8539602944
+}

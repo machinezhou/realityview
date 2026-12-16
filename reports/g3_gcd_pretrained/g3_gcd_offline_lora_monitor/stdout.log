@@ -1,0 +1,112 @@
+no module 'xformers'. Processing without...
+no module 'xformers'. Processing without...
+VideoTransformerBlock is using checkpointing
+VideoTransformerBlock is using checkpointing
+VideoTransformerBlock is using checkpointing
+VideoTransformerBlock is using checkpointing
+VideoTransformerBlock is using checkpointing
+VideoTransformerBlock is using checkpointing
+VideoTransformerBlock is using checkpointing
+VideoTransformerBlock is using checkpointing
+VideoTransformerBlock is using checkpointing
+VideoTransformerBlock is using checkpointing
+VideoTransformerBlock is using checkpointing
+VideoTransformerBlock is using checkpointing
+VideoTransformerBlock is using checkpointing
+VideoTransformerBlock is using checkpointing
+VideoTransformerBlock is using checkpointing
+VideoTransformerBlock is using checkpointing
+conditioner_config.params.emb_models[3].params.disable_encoder_autocast: False
+conditioner_config.params.emb_models[3].params.en_and_decode_n_samples_a_time:
+14
+No pretrained weights loaded for model 'ViT-H-14'. Model initialized randomly.
+Initialized embedder #0: FrozenOpenCLIPImagePredictionEmbedder with 683800065
+params. Trainable: False
+Initialized embedder #1: ConcatTimestepEmbedderND with 0 params. Trainable:
+False
+Initialized embedder #2: ConcatTimestepEmbedderND with 0 params. Trainable:
+False
+Autoencoder ckpt is None, skipping!
+Autoencoder ckpt is None, skipping!
+Initialized embedder #3: VideoPredictionEmbedderWithEncoder with 83653863
+params. Trainable: False
+Initialized embedder #4: ConcatTimestepEmbedderND with 0 params. Trainable:
+False
+Autoencoder ckpt is None, skipping!
+/home/lawson/projects/realityview/.conda/envs/g3_train/lib/python3.12/site-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/home/lawson/projects/realityview/.conda/envs/g3_train/lib/python3.12/site-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=None`.
+  warnings.warn(msg)
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+/home/lawson/projects/realityview/upstream/gcd/gcd-model/sgm/util.py:54: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+/home/lawson/projects/realityview/.conda/envs/g3_train/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1263: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/lawson/projects/realityview/.conda/envs/g3_train/lib/python3.12/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.
+  self.gen = func(*args, **kwds)
+=> focal loss at 20 | loss_top: tensor[14] x∈[0.401, 0.457] μ=0.423 σ=0.018 grad
+[38;2;127;127;127m(non-leaf)[0m MeanBackward1 cuda:0 | loss_mean: tensor[14]
+x∈[0.400, 0.456] μ=0.422 σ=0.018 grad [38;2;127;127;127m(non-leaf)[0m
+MeanBackward1 cuda:0
+/home/lawson/projects/realityview/.conda/envs/g3_train/lib/python3.12/site-packages/torch/utils/checkpoint.py:232: UserWarning: None of the inputs have requires_grad=True. Gradients will be None
+  check_backward_validity(args)
+=> focal loss at 20 | loss_top: tensor[14] x∈[0.457, 0.523] μ=0.484 σ=0.022
+cuda:0 | loss_mean: tensor[14] x∈[0.456, 0.521] μ=0.482 σ=0.022 cuda:0
+=> focal loss at 20 | loss_top: tensor[14] x∈[0.211, 0.238] μ=0.219 σ=0.008
+cuda:0 | loss_mean: tensor[14] x∈[0.210, 0.237] μ=0.219 σ=0.008 cuda:0
+=> focal loss at 20 | loss_top: tensor[14] x∈[0.075, 0.098] μ=0.081 σ=0.008
+cuda:0 | loss_mean: tensor[14] x∈[0.074, 0.098] μ=0.081 σ=0.008 cuda:0
+=> focal loss at 20 | loss_top: tensor[14] x∈[0.339, 0.401] μ=0.361 σ=0.019
+cuda:0 | loss_mean: tensor[14] x∈[0.337, 0.400] μ=0.360 σ=0.019 cuda:0
+=> focal loss at 20 | loss_top: tensor[14] x∈[0.109, 0.154] μ=0.125 σ=0.014
+cuda:0 | loss_mean: tensor[14] x∈[0.109, 0.154] μ=0.124 σ=0.014 cuda:0
+{"step": 20, "scene": "train0", "endpoint": 63, "loss": 0.4256869852542877, "grad_norm": 0.006959247402846813, "val_window_denoising_loss": 0.3060672998428345}
+=> focal loss at 40 | loss_top: tensor[14] x∈[0.045, 0.063] μ=0.050 σ=0.005 grad
+[38;2;127;127;127m(non-leaf)[0m MeanBackward1 cuda:0 | loss_mean: tensor[14]
+x∈[0.045, 0.062] μ=0.050 σ=0.005 grad [38;2;127;127;127m(non-leaf)[0m
+MeanBackward1 cuda:0
+=> focal loss at 40 | loss_top: tensor[14] x∈[0.254, 0.295] μ=0.266 σ=0.012
+cuda:0 | loss_mean: tensor[14] x∈[0.252, 0.293] μ=0.264 σ=0.012 cuda:0
+=> focal loss at 40 | loss_top: tensor[14] x∈[0.487, 0.537] μ=0.509 σ=0.013
+cuda:0 | loss_mean: tensor[14] x∈[0.484, 0.533] μ=0.505 σ=0.012 cuda:0
+=> focal loss at 40 | loss_top: tensor[14] x∈[0.321, 0.384] μ=0.345 σ=0.018
+cuda:0 | loss_mean: tensor[14] x∈[0.318, 0.381] μ=0.343 σ=0.018 cuda:0
+=> focal loss at 40 | loss_top: tensor[14] x∈[0.081, 0.113] μ=0.093 σ=0.010
+cuda:0 | loss_mean: tensor[14] x∈[0.081, 0.112] μ=0.093 σ=0.010 cuda:0
+=> focal loss at 40 | loss_top: tensor[14] x∈[0.355, 0.381] μ=0.365 σ=0.009
+cuda:0 | loss_mean: tensor[14] x∈[0.352, 0.378] μ=0.363 σ=0.009 cuda:0
+{"step": 40, "scene": "train1", "endpoint": 63, "loss": 0.13256505131721497, "grad_norm": 0.0017839063657447696, "val_window_denoising_loss": 0.3497717708349228}
+=> focal loss at 60 | loss_top: tensor[14] x∈[0.149, 0.175] μ=0.161 σ=0.009 grad
+[38;2;127;127;127m(non-leaf)[0m MeanBackward1 cuda:0 | loss_mean: tensor[14]
+x∈[0.147, 0.173] μ=0.159 σ=0.009 grad [38;2;127;127;127m(non-leaf)[0m
+MeanBackward1 cuda:0
+=> focal loss at 60 | loss_top: tensor[14] x∈[0.417, 0.481] μ=0.440 σ=0.022
+cuda:0 | loss_mean: tensor[14] x∈[0.412, 0.476] μ=0.435 σ=0.022 cuda:0
+=> focal loss at 60 | loss_top: tensor[14] x∈[0.350, 0.368] μ=0.354 σ=0.005
+cuda:0 | loss_mean: tensor[14] x∈[0.346, 0.364] μ=0.350 σ=0.005 cuda:0
+=> focal loss at 60 | loss_top: tensor[14] x∈[0.285, 0.328] μ=0.301 σ=0.013
+cuda:0 | loss_mean: tensor[14] x∈[0.282, 0.325] μ=0.298 σ=0.013 cuda:0
+=> focal loss at 60 | loss_top: tensor[14] x∈[0.437, 0.488] μ=0.459 σ=0.017
+cuda:0 | loss_mean: tensor[14] x∈[0.432, 0.482] μ=0.454 σ=0.016 cuda:0
+=> focal loss at 60 | loss_top: tensor[14] x∈[0.072, 0.103] μ=0.081 σ=0.008
+cuda:0 | loss_mean: tensor[14] x∈[0.071, 0.102] μ=0.080 σ=0.008 cuda:0
+{"step": 60, "scene": "train2", "endpoint": 63, "loss": 0.2420187145471573, "grad_norm": 0.003938110079616308, "val_window_denoising_loss": 0.3593005269765854}

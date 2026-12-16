@@ -1,0 +1,86 @@
+{
+  "status": "SYNC_AND_INTERFACE_PASS; CALIBRATION_DOMAIN_GAP_PRESENT",
+  "groups": 320,
+  "seven_camera_frame_ids_match": true,
+  "timestamps_intervals_seconds": {
+    "train0": [
+      0.10000000149011612,
+      0.10000000149011612
+    ],
+    "train1": [
+      0.10000000149011612,
+      0.10000000149011612
+    ],
+    "train2": [
+      0.10000000149011612,
+      0.10000000149011612
+    ],
+    "val0": [
+      0.10000000149011612,
+      0.10000000149011612
+    ],
+    "test0": [
+      0.10000000149011612,
+      0.10000000149011612
+    ]
+  },
+  "carla": {
+    "source_position": [
+      1.5,
+      0,
+      1.7
+    ],
+    "source_hfov_deg": 100,
+    "source_focal_px": 161.10712918603775,
+    "target_position": [
+      -8,
+      0,
+      8
+    ],
+    "target_pitch_deg": -25.4,
+    "target_hfov_deg": 90,
+    "target_focal_px": 192
+  },
+  "gcd_training": {
+    "source_position": [
+      1.6,
+      0,
+      1.55
+    ],
+    "target_position": [
+      -8,
+      0,
+      8
+    ],
+    "target_look_at": [
+      5.6,
+      0,
+      1.55
+    ],
+    "target_pitch_from_config_deg": -25.373334628258245,
+    "intrinsics_policy": "Source and target both use dataset ego intrinsics",
+    "numeric_training_hfov": "NOT_VERIFIED: actual ParallelDomain calibration data absent; no invented value",
+    "camera_control": "none",
+    "move_time": 0
+  },
+  "interface": {
+    "resolution": [
+      384,
+      256
+    ],
+    "fps_id": 10,
+    "rgb_order": "RGB",
+    "condition_range": [
+      -1,
+      1
+    ],
+    "target_training_range": [
+      -1,
+      1
+    ],
+    "inference_target": "batch jpg removed before sample_video",
+    "preprocessing": "Original RGB, no crop, warp or post-hoc GT registration",
+    "offline_window_frames": 14,
+    "new_capture": false
+  }
+}

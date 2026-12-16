@@ -1,0 +1,11 @@
+{
+  "command": [
+    "python",
+    "work/scripts/g3_gcd_baseline.py"
+  ],
+  "kind": "model",
+  "started_unix": 1797390464.123795,
+  "timeout_s": 3600,
+  "project_disk_limit_bytes": 300000000000,
+  "gpu_measurement": "nvidia-smi whole-device used MiB, includes desktop; sampled every 2 s"
+}

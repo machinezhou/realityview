@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "split": "val0 only",
+  "seed_cpu_gpu": 4321,
+  "global_step_for_both": 0,
+  "results": {
+    "zero_shot": {
+      "per_window": [
+        0.42794257402420044,
+        0.44700685143470764,
+        0.3833216428756714,
+        0.1995592564344406,
+        0.4349663257598877
+      ],
+      "mean": 0.3785593301057816
+    },
+    "selected_adapter": {
+      "per_window": [
+        0.4258510172367096,
+        0.44509071111679077,
+        0.3816204369068146,
+        0.19914878904819489,
+        0.43319573998451233
+      ],
+      "mean": 0.3769813388586044
+    }
+  },
+  "elapsed_s": 13.070361140000387,
+  "note": "Post-hoc audit of the already selected step20, not re-selection; test split not used."
+}

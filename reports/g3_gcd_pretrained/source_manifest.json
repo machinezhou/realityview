@@ -1,0 +1,18 @@
+{
+  "upstream_commit": "761569f3d25f9abff448729d85c94ec710f18df2",
+  "files": {
+    "sgm/models/diffusion.py": "7747274d77f0c839c62d2853af79ee2db998d4c1db7ebbb8923f65e62e463303",
+    "sgm/modules/diffusionmodules/loss.py": "8398852d10d461d9f84c0a99f889410a1a4ad323b83fe40a06bb7e58c6b3867f",
+    "sgm/modules/video_attention.py": "3ee8d41ad88b11c12a52f6bdb4d175fa31ab09a14c89dc76ab6b6f95ba4860b1",
+    "sgm/modules/diffusionmodules/video_model.py": "d5b2433989ca672fc99836852e7d0985cfcf5102b04b12a04b29c7ff52313dca",
+    "sgm/modules/autoencoding/temporal_ae.py": "f87ac875dd8e3fbf0d95fa7475cbce17bfefc0295c3e913111a3f12392b41c32",
+    "configs/train_pardom_rgb.yaml": "a57cd1f618a3df5a33a3d2b174b73b480a8a07cc8e518e1c508b4ddbe55f3104"
+  },
+  "budget": {
+    "existing_project_GB_approx": 89.3,
+    "additional_reserved_GB": 5,
+    "limit_GB": 300,
+    "per_model_seconds": 3600
+  },
+  "environment": "g3_train, isolated from P0 and gcd"
+}

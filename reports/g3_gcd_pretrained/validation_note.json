@@ -1,0 +1,7 @@
+{
+  "executed_source": "executed_finetune_v1.py",
+  "sha256": "a7277bf4dac23762801dad801e2f3d0ff48f8f239f8eefda631ba2c26f860b8c",
+  "finding": "Validation GPU noise seed was fixed, but official EDMSampling draws sigma on CPU. CPU sigma RNG was not reset across checkpoints. Step20 was selected from stochastic validation losses, not a fixed-noise controlled validation sweep.",
+  "impact": "Training and adapter evaluation remain reproducible from seed1234; no test selection. Do not infer adaptation trend from validation curve. Image comparison uses identical inputs and reset CPU/GPU seed in each inference window.",
+  "action": "Fixed CPU RNG preservation in future runner; retained completed training and selected step20 without rerunning or retuning."
+}

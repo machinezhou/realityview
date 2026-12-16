@@ -1,0 +1,82 @@
+no module 'xformers'. Processing without...
+no module 'xformers'. Processing without...
+VideoTransformerBlock is using checkpointing
+VideoTransformerBlock is using checkpointing
+VideoTransformerBlock is using checkpointing
+VideoTransformerBlock is using checkpointing
+VideoTransformerBlock is using checkpointing
+VideoTransformerBlock is using checkpointing
+VideoTransformerBlock is using checkpointing
+VideoTransformerBlock is using checkpointing
+VideoTransformerBlock is using checkpointing
+VideoTransformerBlock is using checkpointing
+VideoTransformerBlock is using checkpointing
+VideoTransformerBlock is using checkpointing
+VideoTransformerBlock is using checkpointing
+VideoTransformerBlock is using checkpointing
+VideoTransformerBlock is using checkpointing
+VideoTransformerBlock is using checkpointing
+conditioner_config.params.emb_models[3].params.disable_encoder_autocast: False
+conditioner_config.params.emb_models[3].params.en_and_decode_n_samples_a_time:
+14
+No pretrained weights loaded for model 'ViT-H-14'. Model initialized randomly.
+Initialized embedder #0: FrozenOpenCLIPImagePredictionEmbedder with 683800065
+params. Trainable: False
+Initialized embedder #1: ConcatTimestepEmbedderND with 0 params. Trainable:
+False
+Initialized embedder #2: ConcatTimestepEmbedderND with 0 params. Trainable:
+False
+Autoencoder ckpt is None, skipping!
+Autoencoder ckpt is None, skipping!
+Initialized embedder #3: VideoPredictionEmbedderWithEncoder with 83653863
+params. Trainable: False
+Initialized embedder #4: ConcatTimestepEmbedderND with 0 params. Trainable:
+False
+Autoencoder ckpt is None, skipping!
+/home/lawson/projects/realityview/.conda/envs/g3_train/lib/python3.12/site-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/home/lawson/projects/realityview/.conda/envs/g3_train/lib/python3.12/site-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=None`.
+  warnings.warn(msg)
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+/home/lawson/projects/realityview/upstream/gcd/gcd-model/sgm/util.py:54: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(
+/home/lawson/projects/realityview/.conda/envs/g3_train/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1263: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/lawson/projects/realityview/.conda/envs/g3_train/lib/python3.12/site-packages/torch/utils/checkpoint.py:232: UserWarning: None of the inputs have requires_grad=True. Gradients will be None
+  check_backward_validity(args)
+/home/lawson/projects/realityview/.conda/envs/g3_train/lib/python3.12/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.
+  self.gen = func(*args, **kwds)
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Completed train0
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Completed train1
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Completed train2
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Completed val0
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Applying spherical camera trajectory: azimuth=0, elevation=0, radius=0.
+Completed test0
+{"train0": {"mae": 0.1614089012145996, "psnr": 14.065350532531738, "temporal_delta_mae": 0.043317701667547226}, "train1": {"mae": 0.18974876403808594, "psnr": 12.564870834350586, "temporal_delta_mae": 0.05293244495987892}, "train2": {"mae": 0.20815794169902802, "psnr": 12.040104866027832, "temporal_delta_mae": 0.09357916563749313}, "val0": {"mae": 0.19328880310058594, "psnr": 12.617592811584473, "temporal_delta_mae": 0.05243193730711937, "input_checks": {"zero": {"metrics": {"mae": 0.548805832862854, "psnr": 4.418722152709961, "temporal_delta_mae": 0.03609539568424225}, "output_change_mae": 0.3879995375157441}, "wrong_training_scene": {"metrics": {"mae": 0.17127272486686707, "psnr": 13.271069526672363, "temporal_delta_mae": 0.051266737282276154}, "output_change_mae": 0.16808821496806187}, "correct_input_metrics": {"mae": 0.19375842809677124, "psnr": 12.82018756866455, "temporal_delta_mae": 0.045287322252988815}}}, "test0": {"mae": 0.18339061737060547, "psnr": 12.5593900680542, "temporal_delta_mae": 0.05426629260182381, "input_checks": {"zero": {"metrics": {"mae": 0.6544864177703857, "psnr": 3.1712565422058105, "temporal_delta_mae": 0.03948351368308067}, "output_change_mae": 0.5409196394757989}, "wrong_training_scene": {"metrics": {"mae": 0.23811845481395721, "psnr": 10.606843948364258, "temporal_delta_mae": 0.056457649916410446}, "output_change_mae": 0.14018396923113863}, "correct_input_metrics": {"mae": 0.18201617896556854, "psnr": 12.913200378417969, "temporal_delta_mae": 0.0590110681951046}}}}
