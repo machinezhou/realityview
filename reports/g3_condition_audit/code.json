@@ -1,0 +1,10 @@
+{
+  "work/scripts/g3_six_adapter.py": "ccd906c1daaa7f009be37bf9f2973ae8ade4e615749c3fd4e7135de208b18204",
+  "work/scripts/audit_g3_conditions.py": "3c9015a9ae959f14b055bb19eb80a2998cfc44d0806075b83d4592e52535d750",
+  "work/scripts/g3_gcd_common.py": "1484f9cd37d2b938fce87c23c13271655c29433aeb808c34ac72c6f4e4365525",
+  "work/scripts/train_g3_controlled_v2.py": "97cb10a035c14e906b0ee4fb453e5aceb69f66a8af60d149e9db9b395fb234c0",
+  "work/scripts/eval_g3_controlled_v2.py": "0aa0d6a4e1658cfd15a8d5456a4699c22b1ab625a61ff6d9914722a8aac8bfc7",
+  "upstream/gcd/gcd-model/scripts/eval_utils.py": "158c2a7103e905fcf01fc0f61239e76a16adab6a1225f1fb770afd0bb3157826",
+  "upstream/gcd/gcd-model/sgm/models/diffusion.py": "7747274d77f0c839c62d2853af79ee2db998d4c1db7ebbb8923f65e62e463303",
+  "upstream/gcd/gcd-model/configs/infer_pardom.yaml": "b62b29f18476465d00d7391fd0a98b976bccd74e7083b0243effd4cb945db9fc"
+}
