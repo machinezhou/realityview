@@ -47,7 +47,15 @@ for j,n in enumerate(names):
         d=np.abs(delta).mean((1,2,3))
         idx=np.array([13,27,41,55])
         inner=np.delete(d,idx)
-        shifted=np.array([mae(w[b,7]-w[b,6]-(gt[i+1]-gt[i])) for b,i in zip([5,6,7,4],idx)])
+        # Align by absolute frame, including 55/56 at local 5/6 in the last window.
+        controls=[7,21,35,50]
+        shifted=[]
+        for i,start in zip(idx,controls,strict=True):
+            b=meta['starts'].index(start)
+            local=int(i)-start
+            assert 0<=local<w.shape[1]-1
+            shifted.append(mae(w[b,local+1]-w[b,local]-(gt[i+1]-gt[i])))
+        shifted=np.array(shifted)
         overlap=mae(w[3,-6:]-w[4,:6])
         score=dict(loss=T['per_scene_loss'][step//900][j],mae=mae(rgb-gt),ego=mae(error[ids==q['hero']]),
                    other=mae(error[other]),temporal=float(d.mean()),inside=float(inner.mean()),
