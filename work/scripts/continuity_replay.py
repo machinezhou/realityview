@@ -1,10 +1,14 @@
 """Frozen validation replay. No Follow files, previous predictions or training."""
+import argparse
 from time import monotonic
 from g3_controlled_v2 import *
 
 start = monotonic()
 old_dir = ROOT/'runs/selection'
-out = ROOT/'runs/continuity'
+parser = argparse.ArgumentParser()
+parser.add_argument('--mirror',action='store_true')
+mirror = parser.parse_args().mirror
+out = ROOT/('runs/continuity_mirror' if mirror else 'runs/continuity')
 out.mkdir(exist_ok=False)
 ref = json.loads((old_dir/'result.json').read_text())
 data = ROOT/'data/carla/g3_scale'
@@ -66,6 +70,16 @@ for step in ('7200','2700','0'):
             print('First replay MAE',step,diff,flush=True)
             checks[step] = diff
             assert diff < .001
+        if mirror:
+            # Reuse unchanged even windows. Last window contributes from local
+            # frame 6, so rotate its noise to align the actual cut at 55/56.
+            windows = np.load(old_dir/f'{step}_{n}.npz')['windows'][:5].copy()
+            for j in (1,3,4):
+                i = ref['starts'][j]
+                idx = np.arange(13,-1,-1) if j!=4 else np.roll(np.arange(14),6)
+                windows[j] = render(n,np.arange(i,i+14),idx)
+            np.savez(out/f'{step}_{n}.npz',mirror=windows)
+            continue
         long = [render(n,np.arange(i,i+22)) for i in (0,21,42)]
         short = [first]+[render(n,np.arange(i,i+14)) for i in ref['starts'][1:5]]
         extra = {}

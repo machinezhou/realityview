@@ -7,6 +7,7 @@ import numpy as np
 from PIL import Image
 
 R = Path('runs/continuity')
+B = Path('runs/continuity_mirror')
 O = Path('reports/g3_selection/continuity')
 O.mkdir(exist_ok=True)
 old = Path('runs/selection')
@@ -50,6 +51,11 @@ def score(w,gt,ids,q):
                cut=avg(d[boundary]),removed=avg(d[[13,27,55]]),added=float(d[20]),
                retained=float(d[41]),worst=float(max(d)),motion=mae(np.diff(x,axis=0)),
                gt_motion=mae(np.diff(gt,axis=0)))
+    dx = np.abs(np.diff(x,axis=0)).mean((1,2,3))
+    dg = np.abs(np.diff(gt,axis=0)).mean((1,2,3))
+    out.update(common_motion=avg(dx[common]),common_gt=avg(dg[common]),
+               cut_motion=avg(dx[boundary]),cut_gt=avg(dg[boundary]),
+               motion_gap=mae(dx[common]-dg[common]))
     tracks = {}
     events = set(map(tuple,q['events']))
     groups = {k:[] for k in ('edge','jitter','event','vacated','interior_vehicle','small','large')}
@@ -94,6 +100,9 @@ def strip(n,frames,images):
 
 meta = read(R/'result.json')
 assert meta['status']=='PASS' and meta['reference']==read(old/'result.json')
+mirror = read(B/'result.json')
+assert mirror['status']=='PASS' and mirror['reference']==meta['reference']
+assert mirror['noise_sha256']==meta['noise_sha256']
 names = meta['reference']['names']
 routes = read('reports/g3_scale/freeze.json')['routes']
 previous = read('reports/g3_selection/scenes.json')
@@ -110,7 +119,9 @@ for n in names:
         w = np.load(old/f'{step}_{n}.npz')['windows'].astype('f')/255
         with np.load(R/f'{step}_{n}.npz') as data:
             b = {k:data[k].astype('f')/255 for k in data.files}
-        for arm,y in [('original',w),('absolute',b['short']),('long',b['long'])]:
+        z = np.load(B/f'{step}_{n}.npz')['mirror'].astype('f')/255
+        assert np.array_equal(z[[0,2]],w[[0,2]])
+        for arm,y in [('original',w),('absolute',b['short']),('long',b['long']),('mirror',z)]:
             out = score(y,gt,ids,q)
             rows[n][step+'_'+arm] = out
             if arm=='original':
@@ -120,7 +131,7 @@ for n in names:
             diagnostics[n] = diagnostic(w,b,gt)
             frames = {'001':[22,23,24,25],'024':[5,6,7,8],'026':[20,21,41,42]}.get(n[-3:])
             if frames:
-                strip(n,frames,[gt,sequence(w),sequence(b['short']),sequence(b['long'])])
+                strip(n,frames,[gt,sequence(w),sequence(b['short']),sequence(b['long']),sequence(z)])
 
 def means(records):
     return {k:avg([r[k] for r in records]) for k in records[0]}
@@ -143,10 +154,14 @@ for arm in m:
     results['gate'] = (m[arm]['temporal']<=m['0_original']['temporal']
         and all(m[arm][k]<=1.05*m[base][k] for k in ('common','edge','jitter'))
         and (arm==base or results[base]['wins']>=15 and results[base]['delta']<0))
+    results['protected'] = (results['gate'] and m[arm]['common_motion']>=.95*m[base]['common_motion']
+                            and m[arm]['other']<=1.05*m[base]['other'])
     comparisons[arm] = results
 save('summary.json',dict(groups=groups,comparisons=comparisons,diagnostics=means(list(diagnostics.values()))))
 save('routes.json',dict(rows=rows,diagnostics=diagnostics))
 shutil.copy(R/'result.json',O/'result.json')
 shutil.copy('runs/continuity_monitor/execution.json',O/'execution.json')
+shutil.copy(B/'result.json',O/'mirror_result.json')
+shutil.copy('runs/continuity_mirror_monitor/execution.json',O/'mirror_execution.json')
 save('hashes.json',{str(p):sha(p) for p in [*Path('work/scripts').glob('continuity_*.py'),
-    *sorted(R.glob('*.npz')),*sorted(old.glob('*.npz'))]})
+    *sorted(B.glob('*.npz')),*sorted(R.glob('*.npz')),*sorted(old.glob('*.npz'))]})

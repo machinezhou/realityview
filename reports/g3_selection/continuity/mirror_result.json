@@ -1,0 +1,71 @@
+{
+  "reference": {
+    "models": {
+      "0": {
+        "path": "runs/g3_six_expanded/adapter.pt",
+        "hash": "960c7a67ea67db4c52fe93f94411ef8d5a7cd7df3194476fdf0a553d1eedee6b"
+      },
+      "2700": {
+        "path": "runs/scale_large/adapter.pt",
+        "hash": "87c55cda03f862f7182c621e076d875a2d35d9a2c6cf6475d0531f6fa0825aae"
+      },
+      "3600": {
+        "path": "runs/scale_large/matched.pt",
+        "hash": "aec94f0504d60937fc9b36043f596720a0cfe5aac9edf3e53541b60568bb16c3"
+      },
+      "7200": {
+        "path": "runs/scale_large/last_adapter.pt",
+        "hash": "f753b224ee58c3c70d3d732e7ea558d517058ef2afe8899375fe3ea175a124bd"
+      }
+    },
+    "starts": [
+      0,
+      14,
+      28,
+      42,
+      50,
+      7,
+      21,
+      35
+    ],
+    "names": [
+      "val_scale001",
+      "val_scale002",
+      "val_scale003",
+      "val_scale004",
+      "val_scale005",
+      "val_scale007",
+      "val_scale008",
+      "val_scale009",
+      "val_scale010",
+      "val_scale011",
+      "val_scale013",
+      "val_scale015",
+      "val_scale016",
+      "val_scale018",
+      "val_scale020",
+      "val_scale021",
+      "val_scale022",
+      "val_scale024",
+      "val_scale025",
+      "val_scale026"
+    ],
+    "seed": 1234,
+    "weights": "8c6ed373b643811e9977a39b900e43297670de470b17dd6d9e8dd2306af62ac7",
+    "manifest": {
+      "data/carla/g3_scale": "a45ad28ca2d2f7ca09713d9920199a6016c19877e8b6509ec367ce1542b7ab5f"
+    },
+    "elapsed": 7391.084857636997,
+    "peak_allocated": 9892468224,
+    "status": "PASS"
+  },
+  "first_mae": {
+    "7200": 0.0,
+    "2700": 0.0,
+    "0": 0.0
+  },
+  "noise_sha256": "55a97c1c7af4c306ecf29c0c76133a4b8c48a0eb09f9a76f7960374c72a738ce",
+  "elapsed": 1834.9225363369987,
+  "peak": 8356819456,
+  "status": "PASS"
+}
