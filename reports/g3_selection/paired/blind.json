@@ -1,0 +1,301 @@
+{
+  "cases": [
+    {
+      "scene": "val_scale003",
+      "seed": 3456,
+      "frame": 14,
+      "vehicle": 32056,
+      "area": 2474,
+      "turn": false,
+      "event": true,
+      "order": [
+        "mirror",
+        "raw"
+      ],
+      "mirror": "M",
+      "raw": "M"
+    },
+    {
+      "scene": "val_scale018",
+      "seed": 3456,
+      "frame": 42,
+      "vehicle": 26561,
+      "area": 927,
+      "turn": false,
+      "event": true,
+      "order": [
+        "raw",
+        "mirror"
+      ],
+      "raw": "U",
+      "mirror": "S"
+    },
+    {
+      "scene": "val_scale007",
+      "seed": 2345,
+      "frame": 50,
+      "vehicle": 19046,
+      "area": 452,
+      "turn": false,
+      "event": true,
+      "order": [
+        "mirror",
+        "raw"
+      ],
+      "mirror": "U",
+      "raw": "S"
+    },
+    {
+      "scene": "val_scale001",
+      "seed": 1234,
+      "frame": 48,
+      "vehicle": 29761,
+      "area": 449,
+      "turn": true,
+      "event": false,
+      "order": [
+        "mirror",
+        "raw"
+      ],
+      "mirror": "M",
+      "raw": "M"
+    },
+    {
+      "scene": "val_scale022",
+      "seed": 3456,
+      "frame": 62,
+      "vehicle": 17007,
+      "area": 30,
+      "turn": false,
+      "event": false,
+      "order": [
+        "raw",
+        "mirror"
+      ],
+      "raw": "M",
+      "mirror": "M"
+    },
+    {
+      "scene": "val_scale011",
+      "seed": 3456,
+      "frame": 58,
+      "vehicle": 18081,
+      "area": 1034,
+      "turn": false,
+      "event": true,
+      "order": [
+        "mirror",
+        "raw"
+      ],
+      "mirror": "U",
+      "raw": "U"
+    },
+    {
+      "scene": "val_scale013",
+      "seed": 1234,
+      "frame": 15,
+      "vehicle": 21944,
+      "area": 1000,
+      "turn": true,
+      "event": true,
+      "order": [
+        "mirror",
+        "raw"
+      ],
+      "mirror": "M",
+      "raw": "P"
+    },
+    {
+      "scene": "val_scale002",
+      "seed": 2345,
+      "frame": 62,
+      "vehicle": 17298,
+      "area": 74,
+      "turn": true,
+      "event": false,
+      "order": [
+        "raw",
+        "mirror"
+      ],
+      "raw": "U",
+      "mirror": "U"
+    },
+    {
+      "scene": "val_scale004",
+      "seed": 1234,
+      "frame": 14,
+      "vehicle": 21987,
+      "area": 371,
+      "turn": false,
+      "event": true,
+      "order": [
+        "raw",
+        "mirror"
+      ],
+      "raw": "M",
+      "mirror": "M"
+    },
+    {
+      "scene": "val_scale025",
+      "seed": 1234,
+      "frame": 62,
+      "vehicle": 21914,
+      "area": 43,
+      "turn": true,
+      "event": false,
+      "order": [
+        "raw",
+        "mirror"
+      ],
+      "raw": "M",
+      "mirror": "M"
+    },
+    {
+      "scene": "val_scale021",
+      "seed": 2345,
+      "frame": 15,
+      "vehicle": 23669,
+      "area": 999,
+      "turn": true,
+      "event": true,
+      "order": [
+        "raw",
+        "mirror"
+      ],
+      "raw": "M",
+      "mirror": "M"
+    },
+    {
+      "scene": "val_scale008",
+      "seed": 3456,
+      "frame": 53,
+      "vehicle": 18161,
+      "area": 1190,
+      "turn": true,
+      "event": true,
+      "order": [
+        "mirror",
+        "raw"
+      ],
+      "mirror": "P",
+      "raw": "P"
+    },
+    {
+      "scene": "val_scale026",
+      "seed": 2345,
+      "frame": 14,
+      "vehicle": 26908,
+      "area": 770,
+      "turn": true,
+      "event": true,
+      "order": [
+        "mirror",
+        "raw"
+      ],
+      "mirror": "M",
+      "raw": "M"
+    },
+    {
+      "scene": "val_scale020",
+      "seed": 1234,
+      "frame": 14,
+      "vehicle": 26900,
+      "area": 660,
+      "turn": true,
+      "event": true,
+      "order": [
+        "raw",
+        "mirror"
+      ],
+      "raw": "M",
+      "mirror": "M"
+    },
+    {
+      "scene": "val_scale010",
+      "seed": 2345,
+      "frame": 42,
+      "vehicle": 21884,
+      "area": 674,
+      "turn": true,
+      "event": true,
+      "order": [
+        "raw",
+        "mirror"
+      ],
+      "raw": "M",
+      "mirror": "M"
+    },
+    {
+      "scene": "val_scale016",
+      "seed": 2345,
+      "frame": 14,
+      "vehicle": 28943,
+      "area": 240,
+      "turn": false,
+      "event": true,
+      "order": [
+        "mirror",
+        "raw"
+      ],
+      "mirror": "M",
+      "raw": "M"
+    },
+    {
+      "scene": "val_scale009",
+      "seed": 1234,
+      "frame": 54,
+      "vehicle": 19100,
+      "area": 1355,
+      "turn": false,
+      "event": true,
+      "order": [
+        "mirror",
+        "raw"
+      ],
+      "mirror": "P",
+      "raw": "S"
+    }
+  ],
+  "counts": {
+    "all": {
+      "raw": {
+        "M": 10,
+        "U": 3,
+        "S": 2,
+        "P": 2
+      },
+      "mirror": {
+        "M": 11,
+        "S": 1,
+        "U": 3,
+        "P": 2
+      }
+    },
+    "turn": {
+      "raw": {
+        "M": 6,
+        "P": 2,
+        "U": 1
+      },
+      "mirror": {
+        "M": 7,
+        "U": 1,
+        "P": 1
+      }
+    },
+    "event": {
+      "raw": {
+        "M": 7,
+        "U": 2,
+        "S": 2,
+        "P": 2
+      },
+      "mirror": {
+        "M": 8,
+        "S": 1,
+        "U": 2,
+        "P": 2
+      }
+    }
+  }
+}

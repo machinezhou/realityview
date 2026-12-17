@@ -6,9 +6,14 @@ from g3_controlled_v2 import *
 start = monotonic()
 old_dir = ROOT/'runs/selection'
 parser = argparse.ArgumentParser()
-parser.add_argument('--mirror',action='store_true')
-mirror = parser.parse_args().mirror
+mode = parser.add_mutually_exclusive_group()
+mode.add_argument('--mirror',action='store_true')
+mode.add_argument('--paired',action='store_true')
+args = parser.parse_args()
+mirror = args.mirror
 out = ROOT/('runs/continuity_mirror' if mirror else 'runs/continuity')
+if args.paired:
+    out = ROOT/'runs/final_pairs'
 out.mkdir(exist_ok=False)
 ref = json.loads((old_dir/'result.json').read_text())
 data = ROOT/'data/carla/g3_scale'
@@ -58,6 +63,51 @@ def render(n,frames,noise=None):
         model.conditioner.get_unconditional_conditioning = saved
     assert len(x)==t and torch.isfinite(x).all()
     return (x.permute(0,2,3,1).float().cpu().numpy()*255).round().clip(0,255).astype('uint8')
+
+if args.paired:
+    hashes = json.loads((ROOT/'reports/g3_selection/continuity/hashes.json').read_text())
+    spec = ref['models']['7200']
+    assert restore_adapter(model,ROOT/spec['path'])==spec['hash']
+    seeds = [1234,2345,3456]
+    orders = {}
+    for j,i in enumerate(ref['starts'][:5]):
+        offset = 14*j-i
+        assert offset==(6 if j==4 else 0)
+        for sign,idx in [('F',np.arange(14)),('R',np.arange(13,-1,-1))]:
+            orders[sign+str(j)] = np.roll(idx,offset).tolist()
+            assert orders[sign+str(j)][offset]==idx[0]
+    orders['raw4'] = list(range(14))
+    for seed in seeds:
+        if seed!=1234:
+            torch.manual_seed(seed)
+            torch.randn_like(torch.empty((14,3,256,384),device='cuda'))
+            bank = torch.randn((14,4,32,48),device='cuda')
+        else:
+            assert np.array_equal(bank.cpu().numpy(),np.load(ROOT/'runs/continuity_mirror/noise.npy'))
+        np.save(out/f'{seed}.npy',bank[:14].cpu().numpy())
+        for n in names:
+            cached = {}
+            if seed==1234:
+                a = old_dir/f'7200_{n}.npz'
+                b = ROOT/'runs/continuity_mirror'/a.name
+                for path in (a,b):
+                    assert hashlib.sha256(path.read_bytes()).hexdigest()==hashes[str(path.relative_to(ROOT))]
+                original = np.load(a)['windows']
+                mirrored = np.load(b)['mirror']
+                cached.update({f'F{j}':original[j] for j in range(4)})
+                cached.update(raw4=original[4],R1=mirrored[1],R3=mirrored[3],F4=mirrored[4])
+                if n==names[0]:
+                    assert np.array_equal(render(n,np.arange(14),orders['F0']),original[0])
+            extra = {}
+            for key,idx in orders.items():
+                if key not in cached:
+                    i = ref['starts'][int(key[-1])]
+                    extra[key] = render(n,np.arange(i,i+14),idx)
+            np.savez(out/f'{seed}_{n}.npz',**extra)
+    (out/'result.json').write_text(json.dumps(dict(seeds=seeds,names=names,orders=orders,
+        model=spec,weights=ref['weights'],manifest=ref['manifest'],elapsed=monotonic()-start,
+        peak=torch.cuda.max_memory_allocated(),status='PASS'),indent=2)+'\n')
+    raise SystemExit(0)
 
 checks = {}
 for step in ('7200','2700','0'):

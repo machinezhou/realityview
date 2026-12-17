@@ -2,6 +2,6 @@
   "project_disk_bytes": 300000000000,
   "model_experiment_seconds": 14400,
   "updated": "2026-12-17",
-  "authorization": "G3 continuity: frozen validation-only inference and diagnostics; no collection, training or architecture changes",
+  "authorization": "G3 final continuity validation complete. Review only. No more inference search, collection, training or architecture changes",
   "max_resource_downgrades": 2
 }
