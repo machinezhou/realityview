@@ -1,0 +1,15 @@
+{
+  "command": [
+    "python",
+    "work/scripts/selection_replay.py"
+  ],
+  "kind": "model",
+  "started_unix": 1797466329.0668893,
+  "timeout_s": 14400,
+  "project_disk_limit_bytes": 300000000000,
+  "gpu_measurement": "nvidia-smi whole-device used MiB, includes desktop; sampled every 2 s",
+  "exit_code": 0,
+  "elapsed_s": 7394.9988774489975,
+  "stop_reason": null,
+  "last_project_disk_bytes": 117761347584
+}
