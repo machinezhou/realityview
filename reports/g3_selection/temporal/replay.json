@@ -1,0 +1,43 @@
+{
+  "names": [
+    "val_scale001",
+    "val_scale002",
+    "val_scale003",
+    "val_scale004",
+    "val_scale005",
+    "val_scale007",
+    "val_scale008",
+    "val_scale009",
+    "val_scale010",
+    "val_scale011",
+    "val_scale013",
+    "val_scale015",
+    "val_scale016",
+    "val_scale018",
+    "val_scale020",
+    "val_scale021",
+    "val_scale022",
+    "val_scale024",
+    "val_scale025",
+    "val_scale026"
+  ],
+  "seeds": [
+    1234,
+    2345,
+    3456
+  ],
+  "starts": [
+    0,
+    14,
+    28,
+    42,
+    50
+  ],
+  "adapters": {
+    "A": "80636b30244117d511712aad802fe6e42ddc6ab4a2b2816dcb4fadeaa808653e",
+    "B": "2bd7b835bbfa3d938d8ca01b9a003dd7222a652cc7b0f443bc96b5b9857d8ad7"
+  },
+  "elapsed": 5554.997228606,
+  "peak": 8355590656,
+  "status": "PASS"
+}

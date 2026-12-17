@@ -1,0 +1,16 @@
+{
+  "command": [
+    "python",
+    "work/scripts/continuity_replay.py",
+    "--temporal"
+  ],
+  "kind": "model",
+  "started_unix": 1797494980.5789917,
+  "timeout_s": 14400,
+  "project_disk_limit_bytes": 300000000000,
+  "gpu_measurement": "nvidia-smi whole-device used MiB, includes desktop; sampled every 2 s",
+  "exit_code": 0,
+  "elapsed_s": 5559.155506217998,
+  "stop_reason": null,
+  "last_project_disk_bytes": 126676062208
+}

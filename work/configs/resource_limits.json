@@ -2,6 +2,6 @@
   "project_disk_bytes": 300000000000,
   "model_experiment_seconds": 14400,
   "updated": "2026-12-17",
-  "authorization": "G3 final continuity validation complete. Review only. No more inference search, collection, training or architecture changes",
+  "authorization": "G3 temporal stage 1 A/B complete. Review only. No further training, stages 2-3, data expansion or architecture changes",
   "max_resource_downgrades": 2
 }

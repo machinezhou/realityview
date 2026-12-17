@@ -8,12 +8,15 @@ old_dir = ROOT/'runs/selection'
 parser = argparse.ArgumentParser()
 mode = parser.add_mutually_exclusive_group()
 mode.add_argument('--mirror',action='store_true')
+mode.add_argument('--temporal',action='store_true')
 mode.add_argument('--paired',action='store_true')
 args = parser.parse_args()
 mirror = args.mirror
 out = ROOT/('runs/continuity_mirror' if mirror else 'runs/continuity')
 if args.paired:
     out = ROOT/'runs/final_pairs'
+if args.temporal:
+    out = ROOT/'runs/temporal_replay'
 out.mkdir(exist_ok=False)
 ref = json.loads((old_dir/'result.json').read_text())
 data = ROOT/'data/carla/g3_scale'
@@ -63,6 +66,28 @@ def render(n,frames,noise=None):
         model.conditioner.get_unconditional_conditioning = saved
     assert len(x)==t and torch.isfinite(x).all()
     return (x.permute(0,2,3,1).float().cpu().numpy()*255).round().clip(0,255).astype('uint8')
+
+if args.temporal:
+    train = ROOT/'runs/temporal_ab'
+    ab = json.loads((train/'result.json').read_text())
+    assert ab['status']=='PASS' and ab['weights']==ref['weights']
+    paired = ROOT/'runs/final_pairs'
+    hashes = json.loads((ROOT/'reports/g3_selection/paired/hashes.json').read_text())
+    seeds = [1234,2345,3456]
+    for arm in ('A','B'):
+        assert restore_adapter(model,train/f'{arm}_9000.pt')==ab['arms'][arm]['hash']
+        for seed in seeds:
+            path = paired/f'{seed}.npy'
+            assert hashlib.sha256(path.read_bytes()).hexdigest()==hashes[str(path.relative_to(ROOT))]
+            bank = torch.from_numpy(np.load(path)).cuda()
+            assert tuple(bank.shape)==(14,4,32,48)
+            for n in names:
+                windows = [render(n,np.arange(i,i+14),np.arange(14)) for i in ref['starts'][:5]]
+                np.savez(out/f'{arm}_{seed}_{n}.npz',windows=windows)
+    (out/'result.json').write_text(json.dumps(dict(names=names,seeds=seeds,starts=ref['starts'][:5],
+        adapters={k:v['hash'] for k,v in ab['arms'].items()},elapsed=monotonic()-start,
+        peak=torch.cuda.max_memory_allocated(),status='PASS'),indent=2)+'\n')
+    raise SystemExit(0)
 
 if args.paired:
     hashes = json.loads((ROOT/'reports/g3_selection/continuity/hashes.json').read_text())
