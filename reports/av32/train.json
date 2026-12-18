@@ -1,0 +1,21 @@
+{
+  "weights": {
+    "anyview_dvs_2b.pt": "b2b8a4b3c400eafc14663436c9530d43611da0111db0c745363c94fa3b93bf9d",
+    "tokenizer.pth": "38071ab59bd94681c686fa51d75a1968f64e470262043be31f7a094e442fd981",
+    "default_text_emb.pt": "8f5dae75c24a32267f7e6e0a5ffcc7ffba034f5a9459540ff94bc8a3143e91ea"
+  },
+  "adapters": {
+    "100": "3f6515d19dcffbc9d1b810f79ecca336beac1bad97f08564e6a170a5b3323446",
+    "250": "69bb665ffaf459aae0c8ea046831621f64ccec4d2045e3080904b919434d0c83",
+    "500": "c9607ed053c96be3cba99645e4ba90d71a6a55e004f2551fe0b6d6820d5dac62"
+  },
+  "plan": "36766856e97a330e8dbed18494f07e987bc79c573de180bbc69aae4d79004193",
+  "steps": "918f7436dd1eacaa5aa8c38d6fe2b9abd0e4c639cb7902fffed1596a376697f2",
+  "peak": 8776154624,
+  "torch": "2.7.1+cu128",
+  "scripts": {
+    "av32_train.py": "1174a3770edc1535ecc79ff0d4afb1da1a907237f080c57af503d595b4620628",
+    "anyview_smoke.py": "7d2454fda20ca56713564c93f782dd2c165a432721f209daf76e55a97fbfc4b2",
+    "av32_plan.py": "483decce239e4fe45be9d8586101b332717710d5219216df2aa14e9dbf4defb8"
+  }
+}

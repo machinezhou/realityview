@@ -1,0 +1,23 @@
+{
+  "av32": {
+    "seconds": 1522.486298039992,
+    "device_peak_mib": 10389,
+    "minimum_available_kib": 29276304,
+    "disk_bytes": 267021451264,
+    "exit_code": 0
+  },
+  "av32_select": {
+    "seconds": 2124.493311155995,
+    "device_peak_mib": 8641,
+    "minimum_available_kib": 33469872,
+    "disk_bytes": 267691507712,
+    "exit_code": 0
+  },
+  "av32_confirm": {
+    "seconds": 2464.9608537909808,
+    "device_peak_mib": 8665,
+    "minimum_available_kib": 33438376,
+    "disk_bytes": 268507373568,
+    "exit_code": 0
+  }
+}

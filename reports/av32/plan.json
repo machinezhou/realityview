@@ -1,0 +1,400 @@
+{
+  "train": {
+    "train_five0386": {
+      "grade": 0.00694000518638528,
+      "dz": 0.0003179931081831455,
+      "town": "Town05",
+      "tags": [
+        "bend",
+        "junction",
+        "side",
+        "extra",
+        "multi",
+        "cross"
+      ]
+    },
+    "train_five0850": {
+      "grade": 0.000450213828490136,
+      "dz": 4.4364831410348415e-05,
+      "town": "Town10HD",
+      "tags": [
+        "turn",
+        "side",
+        "extra",
+        "multi",
+        "pass"
+      ]
+    },
+    "train_five0599": {
+      "grade": 0.0013318802988708915,
+      "dz": 0.00014739984180778265,
+      "town": "Town06",
+      "tags": [
+        "straight",
+        "side",
+        "extra",
+        "multi",
+        "pass"
+      ]
+    },
+    "train_five0145": {
+      "grade": 0.0013117594099589232,
+      "dz": 0.00015537254512310028,
+      "town": "Town01",
+      "tags": [
+        "straight",
+        "side",
+        "extra",
+        "multi"
+      ]
+    },
+    "train_five0048": {
+      "grade": 0.006525088914789035,
+      "dz": 0.0005531758069992065,
+      "town": "Town04",
+      "tags": [
+        "turn",
+        "junction",
+        "side",
+        "extra",
+        "multi"
+      ]
+    },
+    "train_five0299": {
+      "grade": 0.5132532742494789,
+      "dz": 0.039368018973618746,
+      "town": "Town07",
+      "tags": [
+        "turn",
+        "junction",
+        "side",
+        "extra",
+        "multi"
+      ]
+    },
+    "train_five1435": {
+      "grade": 0.0038289945837587393,
+      "dz": 0.00031280517578125,
+      "town": "Town15",
+      "tags": [
+        "turn",
+        "junction",
+        "side",
+        "multi"
+      ]
+    },
+    "train_five0408": {
+      "grade": 0.001207871037616837,
+      "dz": 0.00011478422675281763,
+      "town": "Town06",
+      "tags": [
+        "straight",
+        "side",
+        "extra",
+        "multi",
+        "pass"
+      ]
+    },
+    "train_five0041": {
+      "grade": 0.006582017359920241,
+      "dz": 0.0003091543912887573,
+      "town": "Town04",
+      "tags": [
+        "bend",
+        "junction",
+        "side",
+        "extra",
+        "multi",
+        "cross"
+      ]
+    },
+    "train_five0305": {
+      "grade": 0.0050529203373485725,
+      "dz": 0.0004977417411282659,
+      "town": "Town05",
+      "tags": [
+        "turn",
+        "junction",
+        "side",
+        "extra",
+        "multi"
+      ]
+    },
+    "train_five0201": {
+      "grade": 0.013445013609607214,
+      "dz": 0.0008496474474668503,
+      "town": "Town10HD",
+      "tags": [
+        "turn",
+        "side",
+        "extra",
+        "multi",
+        "pass"
+      ]
+    },
+    "train_five0190": {
+      "grade": 0.00035185852009403433,
+      "dz": 4.035956226289272e-05,
+      "town": "Town07",
+      "tags": [
+        "straight"
+      ]
+    },
+    "train_five0619": {
+      "grade": 0.0011013525497442867,
+      "dz": 0.00011383055243641138,
+      "town": "Town01",
+      "tags": [
+        "straight",
+        "side",
+        "extra",
+        "multi"
+      ]
+    },
+    "train_five1423": {
+      "grade": 0.03698444972351514,
+      "dz": 0.0009765625,
+      "town": "Town15",
+      "tags": [
+        "turn",
+        "junction",
+        "side",
+        "extra",
+        "multi"
+      ]
+    },
+    "train_five0260": {
+      "grade": 0.0003151585345126562,
+      "dz": 3.894802648574114e-05,
+      "town": "Town06",
+      "tags": [
+        "bend",
+        "junction"
+      ]
+    },
+    "train_five0490": {
+      "grade": 0.005016428674448827,
+      "dz": 0.0003031539963558316,
+      "town": "Town10HD",
+      "tags": [
+        "turn",
+        "junction",
+        "side",
+        "extra",
+        "multi"
+      ]
+    },
+    "train_five0259": {
+      "grade": 0.001019073654616056,
+      "dz": 8.5105886682868e-05,
+      "town": "Town04",
+      "tags": [
+        "turn",
+        "junction",
+        "side",
+        "extra",
+        "multi",
+        "pass",
+        "cross"
+      ]
+    },
+    "train_five0965": {
+      "grade": 0.005370761834765778,
+      "dz": 0.00042194349225610495,
+      "town": "Town05",
+      "tags": [
+        "turn",
+        "junction",
+        "side",
+        "extra",
+        "multi"
+      ]
+    },
+    "train_five0949": {
+      "grade": 0.0003511377899176889,
+      "dz": 4.0283193811774254e-05,
+      "town": "Town06",
+      "tags": [
+        "straight",
+        "side",
+        "extra",
+        "multi",
+        "pass"
+      ]
+    },
+    "train_five1403": {
+      "grade": 0.0003440045869659342,
+      "dz": 4.2457482777535915e-05,
+      "town": "Town01",
+      "tags": [
+        "straight",
+        "side",
+        "extra"
+      ]
+    },
+    "train_five0845": {
+      "grade": 0.0009232559831197689,
+      "dz": 7.225014269351959e-05,
+      "town": "Town07",
+      "tags": [
+        "straight",
+        "side",
+        "multi"
+      ]
+    },
+    "train_five1420": {
+      "grade": 0.5180010500059778,
+      "dz": 0.0386199951171875,
+      "town": "Town15",
+      "tags": [
+        "turn",
+        "junction",
+        "side",
+        "extra",
+        "multi"
+      ]
+    },
+    "train_five0444": {
+      "grade": 0.005383891789461025,
+      "dz": 0.00040344230365008116,
+      "town": "Town05",
+      "tags": [
+        "straight",
+        "junction",
+        "side",
+        "extra"
+      ]
+    },
+    "train_five0377": {
+      "grade": 0.0003374815372094828,
+      "dz": 4.051206633448601e-05,
+      "town": "Town01",
+      "tags": [
+        "turn",
+        "side",
+        "extra",
+        "multi"
+      ]
+    },
+    "train_five0964": {
+      "grade": 0.09288517400606722,
+      "dz": 0.0014001464005559683,
+      "town": "Town10HD",
+      "tags": [
+        "turn",
+        "junction",
+        "side",
+        "extra",
+        "multi",
+        "cross"
+      ]
+    },
+    "train_five0550": {
+      "grade": 0.00044542063045477863,
+      "dz": 5.0241127610206604e-05,
+      "town": "Town07",
+      "tags": [
+        "turn",
+        "side",
+        "extra"
+      ]
+    },
+    "train_five0134": {
+      "grade": 0.00035762447444449624,
+      "dz": 4.047388210892677e-05,
+      "town": "Town04",
+      "tags": [
+        "straight",
+        "side",
+        "extra",
+        "pass"
+      ]
+    },
+    "train_five0576": {
+      "grade": 0.007850261915198154,
+      "dz": 0.0003787231398746371,
+      "town": "Town05",
+      "tags": [
+        "straight",
+        "side",
+        "extra",
+        "multi"
+      ]
+    },
+    "train_five1429": {
+      "grade": 0.024021366119059823,
+      "dz": 0.000823974609375,
+      "town": "Town15",
+      "tags": [
+        "turn",
+        "junction",
+        "side",
+        "extra",
+        "multi"
+      ]
+    },
+    "train_five0493": {
+      "grade": 0.028975205551764843,
+      "dz": 0.003435745253227651,
+      "town": "Town06",
+      "tags": [
+        "turn",
+        "junction",
+        "side",
+        "extra",
+        "multi"
+      ]
+    },
+    "train_five0214": {
+      "grade": 0.0085538818196925,
+      "dz": 0.00035953521728515625,
+      "town": "Town07",
+      "tags": [
+        "straight",
+        "junction",
+        "side",
+        "extra",
+        "multi"
+      ]
+    },
+    "train_five0298": {
+      "grade": 0.002610997981906276,
+      "dz": 0.00044303887989372015,
+      "town": "Town04",
+      "tags": [
+        "straight",
+        "junction",
+        "side",
+        "extra",
+        "multi"
+      ]
+    }
+  },
+  "eligible": 651,
+  "select": [
+    "val_scale001",
+    "val_scale003",
+    "val_scale005",
+    "val_scale008",
+    "val_scale011",
+    "val_scale021"
+  ],
+  "confirm": [
+    "val_scale002",
+    "val_scale004",
+    "val_scale007",
+    "val_scale009",
+    "val_scale010",
+    "val_scale013",
+    "val_scale015",
+    "val_scale016",
+    "val_scale018",
+    "val_scale020",
+    "val_scale022",
+    "val_scale024",
+    "val_scale025",
+    "val_scale026"
+  ],
+  "train_manifest": "f28e6705bbb18e4bb793b544a1704be292e13b147dcc8dbe5d975cc6c80a1725",
+  "val_manifest": "a45ad28ca2d2f7ca09713d9920199a6016c19877e8b6509ec367ce1542b7ab5f"
+}

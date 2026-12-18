@@ -15,8 +15,6 @@ from torch import nn
 ROOT = Path(__file__).resolve().parents[2]
 SOURCE = ROOT / 'upstream/AnyView-DVS'
 DATA = ROOT / 'data/carla/g3_five'
-OUT = ROOT / 'runs' / sys.argv[1]
-assert OUT.is_dir() and OUT.resolve().parent == ROOT / 'runs'
 os.chdir(SOURCE)
 sys.path.insert(0, str(SOURCE))
 from scripts import train_dvs as train
@@ -86,73 +84,76 @@ class LoRA(nn.Module):
         return self.base(x) + self.up(self.down(x))
 
 
-torch.manual_seed(1234)
-device = torch.device('cuda')
-frozen = json.loads((ROOT/'reports/g3_five/freeze.json').read_text())
-assert sha(DATA/'manifest.json') == frozen['manifest']
-manifest = json.loads((DATA/'manifest.json').read_text())
-names = [next(n for n,r in frozen['routes'].items() if tag in r['tags']) for tag in ('straight','turn')]
-assert len(set(names)) == 2
-hashes = json.loads((ROOT/'runs/av_demo/measurement.json').read_text())['hashes']
-assert all(sha(Path('checkpoints')/n) == h for n,h in hashes.items())
-cfg = AnyViewConfig(checkpoint_path='checkpoints/anyview_dvs_2b.pt', tokenizer_path='checkpoints/tokenizer.pth')
-vae = load_vae(cfg.tokenizer_path, device)
-batches = [train.prepare_batch([sample(manifest,n,frozen['routes'][n])],vae,cfg,576,device) for n in names]
-del vae, manifest
-gc.collect()
-torch.cuda.empty_cache()
-print('Paired latents ready', names, flush=True)
-dit = load_dit(cfg).to(device=device, dtype=torch.bfloat16).requires_grad_(False).train()
-for block in dit.blocks[-2:]:
-    for key in ('q_proj','v_proj'):
-        setattr(block.self_attn,key,LoRA(getattr(block.self_attn,key)))
-pipe = AnyViewPipeline(dit,load_text_emb(cfg),device='cuda',dtype=torch.bfloat16)
-params = {k:p for k,p in dit.named_parameters() if p.requires_grad}
-assert len(params)==8 and all(p.dtype==torch.float32 for p in params.values())
-initial = {k:p.detach().clone() for k,p in params.items()}
-opt = torch.optim.AdamW(params.values(),lr=1e-4,betas=(.9,.99),weight_decay=.1)
+if __name__ == "__main__":
+    OUT = ROOT / 'runs' / sys.argv[1]
+    assert OUT.is_dir() and OUT.resolve().parent == ROOT / 'runs'
+    torch.manual_seed(1234)
+    device = torch.device('cuda')
+    frozen = json.loads((ROOT/'reports/g3_five/freeze.json').read_text())
+    assert sha(DATA/'manifest.json') == frozen['manifest']
+    manifest = json.loads((DATA/'manifest.json').read_text())
+    names = [next(n for n,r in frozen['routes'].items() if tag in r['tags']) for tag in ('straight','turn')]
+    assert len(set(names)) == 2
+    hashes = json.loads((ROOT/'runs/av_demo/measurement.json').read_text())['hashes']
+    assert all(sha(Path('checkpoints')/n) == h for n,h in hashes.items())
+    cfg = AnyViewConfig(checkpoint_path='checkpoints/anyview_dvs_2b.pt', tokenizer_path='checkpoints/tokenizer.pth')
+    vae = load_vae(cfg.tokenizer_path, device)
+    batches = [train.prepare_batch([sample(manifest,n,frozen['routes'][n])],vae,cfg,576,device) for n in names]
+    del vae, manifest
+    gc.collect()
+    torch.cuda.empty_cache()
+    print('Paired latents ready', names, flush=True)
+    dit = load_dit(cfg).to(device=device, dtype=torch.bfloat16).requires_grad_(False).train()
+    for block in dit.blocks[-2:]:
+        for key in ('q_proj','v_proj'):
+            setattr(block.self_attn,key,LoRA(getattr(block.self_attn,key)))
+    pipe = AnyViewPipeline(dit,load_text_emb(cfg),device='cuda',dtype=torch.bfloat16)
+    params = {k:p for k,p in dit.named_parameters() if p.requires_grad}
+    assert len(params)==8 and all(p.dtype==torch.float32 for p in params.values())
+    initial = {k:p.detach().clone() for k,p in params.items()}
+    opt = torch.optim.AdamW(params.values(),lr=1e-4,betas=(.9,.99),weight_decay=.1)
 
 
-@torch.no_grad()
-def probe():
-    with torch.random.fork_rng(),torch.autocast('cuda',dtype=torch.bfloat16):
-        torch.manual_seed(1234)
-        return float(train.training_loss(pipe,batches[0]))
+    @torch.no_grad()
+    def probe():
+        with torch.random.fork_rng(),torch.autocast('cuda',dtype=torch.bfloat16):
+            torch.manual_seed(1234)
+            return float(train.training_loss(pipe,batches[0]))
 
 
-before = probe()
-history = []
-for i in range(4):
-    start = time.monotonic()
-    opt.zero_grad(set_to_none=True)
-    with torch.autocast('cuda',dtype=torch.bfloat16):
-        loss = train.training_loss(pipe,batches[i%2])
-    assert torch.isfinite(loss)
-    loss.backward()
-    assert all(p.grad is not None and torch.isfinite(p.grad).all() for p in params.values())
-    norm = sum(float(p.grad.norm())**2 for p in params.values())**.5
-    assert norm>0
-    opt.step()
-    torch.cuda.synchronize()
-    history.append(dict(loss=loss.item(),grad_norm=norm,seconds=time.monotonic()-start))
-assert all(p.grad is None for p in dit.parameters() if not p.requires_grad)
-after = probe()
-path = OUT/'adapter.pt'
-assert not path.exists()
-torch.save({k:p.detach().cpu() for k,p in params.items()},path)
-saved = torch.load(path,map_location='cpu',weights_only=True)
-with torch.no_grad():
-    for k,p in params.items():
-        assert torch.isfinite(p).all() and not torch.equal(p,initial[k])
-        p.copy_(initial[k])
-    assert np.isclose(probe(),before,rtol=1e-5)
-    for k,p in params.items():
-        p.copy_(saved[k])
-    restored = probe()
-assert np.isfinite(after) and np.isclose(restored,after,rtol=1e-5) and before!=after
-result = dict(status='PASS',scenes=names,weights=hashes,manifest=frozen['manifest'],seed=1234,
-              frames=41,resolution=[576,384],trainable=sum(p.numel() for p in params.values()),
-              history=history,probe=[before,after,restored],adapter_sha256=sha(path),
-              script_sha256=sha(Path(__file__)),peak_bytes=torch.cuda.max_memory_allocated())
-(OUT/'result.json').write_text(json.dumps(result,indent=2)+'\n')
-print('PASS')
+    before = probe()
+    history = []
+    for i in range(4):
+        start = time.monotonic()
+        opt.zero_grad(set_to_none=True)
+        with torch.autocast('cuda',dtype=torch.bfloat16):
+            loss = train.training_loss(pipe,batches[i%2])
+        assert torch.isfinite(loss)
+        loss.backward()
+        assert all(p.grad is not None and torch.isfinite(p.grad).all() for p in params.values())
+        norm = sum(float(p.grad.norm())**2 for p in params.values())**.5
+        assert norm>0
+        opt.step()
+        torch.cuda.synchronize()
+        history.append(dict(loss=loss.item(),grad_norm=norm,seconds=time.monotonic()-start))
+    assert all(p.grad is None for p in dit.parameters() if not p.requires_grad)
+    after = probe()
+    path = OUT/'adapter.pt'
+    assert not path.exists()
+    torch.save({k:p.detach().cpu() for k,p in params.items()},path)
+    saved = torch.load(path,map_location='cpu',weights_only=True)
+    with torch.no_grad():
+        for k,p in params.items():
+            assert torch.isfinite(p).all() and not torch.equal(p,initial[k])
+            p.copy_(initial[k])
+        assert np.isclose(probe(),before,rtol=1e-5)
+        for k,p in params.items():
+            p.copy_(saved[k])
+        restored = probe()
+    assert np.isfinite(after) and np.isclose(restored,after,rtol=1e-5) and before!=after
+    result = dict(status='PASS',scenes=names,weights=hashes,manifest=frozen['manifest'],seed=1234,
+                  frames=41,resolution=[576,384],trainable=sum(p.numel() for p in params.values()),
+                  history=history,probe=[before,after,restored],adapter_sha256=sha(path),
+                  script_sha256=sha(Path(__file__)),peak_bytes=torch.cuda.max_memory_allocated())
+    (OUT/'result.json').write_text(json.dumps(result,indent=2)+'\n')
+    print('PASS')

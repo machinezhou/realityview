@@ -1,3 +1,3 @@
 # 当前状态
 
-[G3](docs/design/generation_first/g3/README.md)保留基线。[AnyView 单前视 LoRA 工程验证](reports/anyview_smoke/review.md)通过，画质和迁移效果未验证。下一步建议用现有 CARLA 数据开展原版与小规模微调对照，固定独立验证场景，不新增采集。等待评审。
+[AnyView 首轮受控微调](docs/design/generation_first/anyview/README.md)及[独立复核](reports/av32/review.md)完成。250 步改善整体场景对齐，动态车辆与时序未达预期。[G3](docs/design/generation_first/g3/README.md)保持不变。下一步建议固定权重诊断相机条件和遮挡影响，等待评审。
