@@ -1,0 +1,7 @@
+{
+  "output":"data/carla/g3_five",
+  "five":true,
+  "seed":27000000,
+  "additional":720,
+  "weights":{"Town06":220,"Town07":64,"Town05":145,"Town04":161,"Town01":76,"Town10HD":54,"Town15":13}
+}

@@ -11,6 +11,8 @@ client=carla.Client('127.0.0.1',2200,worker_threads=2);client.set_timeout(120)
 assert client.get_server_version().startswith('0.9.15')
 rig=[('front',1.5,0,1.7,0,0),('front_right',1.2,.7,1.7,60,0),('rear_right',-1.2,.7,1.7,120,0),('rear',-1.5,0,1.7,180,0),('rear_left',-1.2,-.7,1.7,-120,0),('front_left',1.2,-.7,1.7,-60,0),('follow',-8,0,8,0,-25.4)]
 from scale_capture_helpers import rank,adjacent,measure
+five=capture_cfg.get('five',False)
+if five:import five_capture
 scenes=[]
 meta={'carla_version':client.get_server_version(),'rig':rig,'fov':100,'follow_fov':90,'width':384,'height':256,'world_delta_seconds':.05,'sample_fps':10,'input_names':[x[0] for x in rig[:-1]],'target_name':'follow','scene_specs':scenes,'rgb_postprocess':True,'gamma':2.2,'motion_blur_intensity':0.0,'traffic_lights':'all green and frozen for smoke motion','frames':[],'capture_started':time.time()}
 from collections import defaultdict
@@ -34,13 +36,17 @@ def capture(town,split,name,seed):
  try:
   bps=world.get_blueprint_library();bp=bps.find('vehicle.tesla.model3');bp.set_attribute('role_name','hero');bp.set_attribute('color','30,60,150')
   roadmap=world.get_map();spawns=roadmap.get_spawn_points()
-  spawn_idx=rank(roadmap,spawns,prior[town])
+  spawn_idx=(five_capture.choose if five else rank)(roadmap,spawns,prior[town])
+  if five:
+   (scene_dir/'spawn.json').write_text(json.dumps([town,spawn_idx]))
+   tracks=[]
   prior[town].append(spawn_idx)
   masks=[];poses=[];dark=[];rows=[]
   ego=world.spawn_actor(bp,spawns[spawn_idx%len(spawns)]);actors.append(ego);world.tick(60);ego.set_autopilot(True,8200);tm.auto_lane_change(ego,False);tm.vehicle_percentage_speed_difference(ego,25)
   # Small deterministic traffic set, no labels are passed to learning.
   options=[b for b in bps.filter('vehicle.*') if b.has_attribute('number_of_wheels') and b.get_attribute('number_of_wheels').as_int()==4]
-  adjacent(world,roadmap,ego,actors,tm,options,seed)
+  if five:five_capture.traffic(world,roadmap,ego,actors,tm,options,seed,spawns)
+  else:adjacent(world,roadmap,ego,actors,tm,options,seed)
   for tr in random.sample(spawns,min(17-len(actors),len(spawns))):
    v=world.try_spawn_actor(random.choice(options),tr)
    if v:actors.append(v);world.tick(60);v.set_autopilot(True,8200)
@@ -71,6 +77,7 @@ def capture(town,split,name,seed):
   print('WARMUP_READY',name,flush=True)
   for i in range(64):
    tick();fid,images,stamp=tick();files={};hashes={}
+   if five:tracks.append(five_capture.poses(actors))
    pose=ego.get_transform();loc=pose.location
    poses.append([loc.x,loc.y,pose.rotation.yaw,roadmap.get_waypoint(loc).is_junction])
    masks.append(np.stack([np.frombuffer(images.pop('id_'+cam).raw_data,dtype=np.uint8).reshape(128,192,4)[:,:,:3] for cam,*_ in rig]))
@@ -78,6 +85,7 @@ def capture(town,split,name,seed):
     arr=np.frombuffer(im.raw_data,dtype=np.uint8).reshape(256,384,4)[:,:,:3][:,:,::-1];p=scene_dir/cam/f'{i:04d}.png';Image.fromarray(arr).save(p);files[cam]=str(p.relative_to(OUT));hashes[cam]=hashlib.sha256(p.read_bytes()).hexdigest()
    dark.append(float((arr.max(-1)<25).mean()))
    rows.append({'scene':name,'split':split,'index':i,'world_frame':fid,'timestamp':stamp,'camera_frame_ids':{k:v.frame for k,v in images.items()},'files':files,'sha256':hashes})
+  if five:np.save(scene_dir/'tracks.npy',np.asarray(tracks,dtype=np.float32))
   try:qc=measure(scene_dir,actors,poses,masks,dark,history[town])
   except RuntimeError as error:
    qc={'failures':[str(error)],'poses':poses}
@@ -95,6 +103,9 @@ def capture(town,split,name,seed):
    if v.is_alive:v.destroy()
   settings.synchronous_mode=False;settings.fixed_delta_seconds=None;world.apply_settings(settings);tm.set_synchronous_mode(False)
 
+if five:
+ five_capture.collect(capture_cfg,OUT,prior,history,meta,capture)
+ raise SystemExit(0)
 existing=sorted(OUT.glob('*_scale*'))
 batch_start=attempts=max([int(f.name[-3:])+1 for f in existing] or [0])
 for f in existing:

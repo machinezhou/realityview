@@ -1,4 +1,5 @@
 """Paired, route-weighted stage-one RGB evaluation. Labels never enter inference."""
+import argparse
 import json
 import secrets
 import shutil
@@ -9,21 +10,35 @@ import numpy as np
 from PIL import Image,ImageDraw
 from continuity_metrics import avg, cuts, half, mae, read, score, sequence, sha
 
+parser = argparse.ArgumentParser()
+parser.add_argument('--five',action='store_true')
+five = parser.parse_args().five
 T = Path('runs/temporal_ab')
 R = Path('runs/temporal_replay')
 O = Path('reports/g3_selection/temporal')
+if five:
+    R = Path('runs/five_replay')
+    O = Path('reports/g3_five')
 O.mkdir(exist_ok=True)
 meta = read(R/'result.json')
 training = read(T/'result.json')
 assert meta['status']==training['status']=='PASS'
-assert meta['adapters']=={a:r['hash'] for a,r in training['arms'].items()}
+if five:
+    assert meta['adapters']=={a:read(f'runs/five_{a}/result.json')['adapters']['18000'] for a in ('A','B')}
+else:
+    assert meta['adapters']=={a:r['hash'] for a,r in training['arms'].items()}
 previous = read('reports/g3_selection/paired/routes.json')['scores']
+if five:
+    previous = {n:{s:{'raw':d['A']} for s,d in v.items()}
+                for n,v in read('reports/g3_selection/temporal/routes.json')['scores'].items()}
 routes = read('reports/g3_scale/freeze.json')['routes']
 reference = read('reports/g3_selection/paired/summary.json')['reference']
 assert len(meta['names'])==20 and set(meta['names'])==set(previous)
 assert meta['seeds']==[1234,2345,3456] and meta['starts']==[0,14,28,42,50]
 hashes = read('reports/g3_selection/paired/hashes.json')
 hashes.update(read('reports/g3_selection/continuity/hashes.json'))
+if five:
+    hashes.update(read('reports/g3_selection/temporal/hashes.json'))
 keyfile = R/'key.json'
 arms = ['start','A','B']
 
@@ -34,6 +49,10 @@ def means(records):
     return {k:avg([r[k] for r in records]) for k in records[0]}
 
 def load_start(n,seed):
+    if five:
+        p = f'runs/temporal_replay/A_{seed}_{n}.npz'
+        assert sha(p)==hashes[p]
+        return np.load(p)['windows']
     if seed==1234:
         p = f'runs/selection/7200_{n}.npz'
         assert sha(p)==hashes[p]
@@ -60,6 +79,13 @@ def metrics(w,gt,ids,q,pairs):
     for t in cuts:
         r[f'cut{t}'] = mae(err[t+1]-err[t])
     p,g = half(x),half(gt)
+    if five:
+        residual = p-g
+        colors = np.array([e[mask==q['hero']].mean(0) for e,mask in zip(residual,ids)])
+        r['ego_jitter'] = mae(np.diff(colors,axis=0))
+        r['ego_cut'] = mae(np.diff(colors,axis=0)[cuts])
+        yaw = np.abs(np.gradient(np.unwrap(np.deg2rad(np.array(q['poses'])[:,2]))))*1800/np.pi
+        r['turning_vehicle'] = avg([mae(residual[i][ids[i]==v]) for i,v in q['traffic'] if yaw[i]>=10])
     detail = []
     for i,v in pairs:
         mask = ids[i]==v
@@ -85,7 +111,8 @@ def plate(n,seed,sample,ids,q,gt,windows):
             if row==0 and col==1:
                 ImageDraw.Draw(tile).rectangle((2*x.min()-2,2*y.min()-2,2*x.max()+3,2*y.max()+3),outline='red')
             canvas.paste(tile.crop((l,t,l+176,t+128)),(176*col,128*row))
-    return dict(scene=n,seed=seed,frame=i,vehicle=v,area=area,turn=q['yaw']>=30,
+    yaw = np.abs(np.gradient(np.unwrap(np.deg2rad(np.array(q['poses'])[:,2]))))*1800/np.pi
+    return dict(scene=n,seed=seed,frame=i,vehicle=v,area=area,turning=bool(yaw[i]>=10),turn=q['yaw']>=30,
                 event=[i,v] in q['events'],order=order),canvas
 
 def unblind():
@@ -98,7 +125,7 @@ def unblind():
         records.append(dict(a,**dict(zip(a['order'],labels,strict=True))))
     save(O/'blind.json',dict(cases=records,counts={
         tag:{k:dict(Counter(a[k] for a in records if tag=='all' or a[tag])) for k in arms}
-        for tag in ('all','turn','event')}))
+        for tag in (('all','turn','turning','event') if five else ('all','turn','event'))}))
 
 if (O/'ratings.json').exists():
     unblind()
@@ -116,6 +143,9 @@ for n in meta['names']:
     pairs = moving(q,ids)
     counts[n] = len(pairs)
     options = [(int((ids[i]==v).sum()),i,v) for i,v in pairs if i<63 and i not in cuts]
+    if five and q['yaw']>=30:
+        speed = np.abs(np.gradient(np.unwrap(np.deg2rad(np.array(q['poses'])[:,2]))))*1800/np.pi
+        options = [a for a in options if speed[a[1]]>=10] or options
     blind_seed = meta['seeds'][len(items)%3]
     rows[n] = {}
     for seed in meta['seeds']:
@@ -126,6 +156,9 @@ for n in meta['names']:
         w['static'] = np.broadcast_to(w['start'][0,0],w['start'].shape)
         scores = {k:metrics(x,gt,ids,q,pairs) for k,x in w.items()}
         for k,old in [('start','raw'),('static','static')]:
+            if five and old=='static':
+                assert scores[k]['motion']==0
+                continue
             for metric,val in previous[n][str(seed)][old].items():
                 if metric in scores[k]:
                     assert val==scores[k][metric] or abs(val-scores[k][metric])<1e-6
@@ -166,9 +199,11 @@ for tag in [*meta['seeds'],'pooled']:
                             failed=[u for u,v in checks.items() if not v])
         assert gates['static']['failed'] and m['static']['motion']==0
     report[tag] = dict(groups=groups,gates=gates,
+                       A_minus_start={u:compare('A','start',u,rows,seeds) for u in base},
                        B_minus_A={u:compare('B','A',u,rows,seeds) for u in base})
 save(O/'summary.json',dict(reference=reference,results=report))
-for folder,name in [(T,'train'),(R,'replay')]:
+train_runs = [(Path('runs/five_'+key),key) for key in ('cache','A','B')] if five else [(T,'train')]
+for folder,name in train_runs+[(R,'replay')]:
     shutil.copy(folder/'result.json',O/f'{name}.json')
     shutil.copy(Path(str(folder)+'_monitor')/'execution.json',O/f'{name}_execution.json')
 files = [*sorted(R.glob('*.npz')),*sorted(T.glob('*.json')),*sorted(T.glob('*.pt')),keyfile,
@@ -176,5 +211,12 @@ files = [*sorted(R.glob('*.npz')),*sorted(T.glob('*.json')),*sorted(T.glob('*.pt
          *[Path('work/scripts')/p for p in ('continuity_replay.py','continuity_metrics.py',
             'g3_controlled_v2.py','g3_six_adapter.py','g3_gcd_common.py','g3_gcd_lora.py')],
          Path('upstream/gcd/gcd-model/sgm/modules/diffusionmodules/loss.py')]
+if five:
+    for folder,_ in train_runs:
+        files.extend(sorted(folder.glob('*.json')))
+        files.extend(sorted(folder.glob('*.pt')))
+    files.extend(sorted(Path('work/scripts').glob('five*.py')))
+    files.extend(Path('work/scripts')/p for p in ('collect_scale.py','scale_capture_helpers.py','run_g3_capture.py'))
+    files.extend([Path('work/configs/g3_five.json'),O/'freeze.json'])
 save(O/'hashes.json',{str(p):sha(p) for p in files})
 print('Blind cases',len(items),'dynamic pairs',sum(counts.values()),sha(keyfile))

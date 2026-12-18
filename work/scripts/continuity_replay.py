@@ -8,6 +8,7 @@ old_dir = ROOT/'runs/selection'
 parser = argparse.ArgumentParser()
 mode = parser.add_mutually_exclusive_group()
 mode.add_argument('--mirror',action='store_true')
+mode.add_argument('--five',action='store_true')
 mode.add_argument('--temporal',action='store_true')
 mode.add_argument('--paired',action='store_true')
 args = parser.parse_args()
@@ -15,6 +16,8 @@ mirror = args.mirror
 out = ROOT/('runs/continuity_mirror' if mirror else 'runs/continuity')
 if args.paired:
     out = ROOT/'runs/final_pairs'
+if args.five:
+    out = ROOT/'runs/five_replay'
 if args.temporal:
     out = ROOT/'runs/temporal_replay'
 out.mkdir(exist_ok=False)
@@ -67,15 +70,24 @@ def render(n,frames,noise=None):
     assert len(x)==t and torch.isfinite(x).all()
     return (x.permute(0,2,3,1).float().cpu().numpy()*255).round().clip(0,255).astype('uint8')
 
-if args.temporal:
+if args.temporal or args.five:
     train = ROOT/'runs/temporal_ab'
     ab = json.loads((train/'result.json').read_text())
     assert ab['status']=='PASS' and ab['weights']==ref['weights']
+    start_hash = ab['arms']['A']['hash']
     paired = ROOT/'runs/final_pairs'
     hashes = json.loads((ROOT/'reports/g3_selection/paired/hashes.json').read_text())
     seeds = [1234,2345,3456]
     for arm in ('A','B'):
-        assert restore_adapter(model,train/f'{arm}_9000.pt')==ab['arms'][arm]['hash']
+        path = train/f'{arm}_9000.pt'
+        if args.five:
+            folder = ROOT/f'runs/five_{arm}'
+            record = json.loads((folder/'result.json').read_text())
+            assert record['status']=='PASS' and record['steps']==9000
+            assert record['start']==start_hash
+            ab['arms'][arm]['hash'] = record['adapters']['18000']
+            path = folder/'18000.pt'
+        assert restore_adapter(model,path)==ab['arms'][arm]['hash']
         for seed in seeds:
             path = paired/f'{seed}.npy'
             assert hashlib.sha256(path.read_bytes()).hexdigest()==hashes[str(path.relative_to(ROOT))]

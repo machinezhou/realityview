@@ -1,5 +1,5 @@
 # 当前状态
 
-[G3 第一阶段时序损失 A/B](reports/g3_selection/temporal/review.md)已完成，等待评审。原扩散损失 A 通过三个种子的数值筛查，加入时序损失的 B 仅通过一个。B 的运动幅度偏差较 A 小，窗内帧差与动态车辆区域误差较大。两组仍有漏车和拉伸。
+[G3 五倍数据与等步训练实验](reports/g3_five/review.md)已完成，等待评审。新增 720 段合格数据，两组各训练到 18000 步。两组均未通过三种子验收，保留冻结基线和上一轮 A 的 9000 步候选。原始与四格视频位于项目内 runs/five_media。
 
-保留冻结基线与 A 的 9000 步候选，下一步评审运动真实性及车辆失败例。[第二、三阶段](docs/design/generation_first/g3/README.md)未批准，未启动。
+下一步评审退化及局部收益。[专项设计](docs/design/generation_first/g3/README.md)未授权追加训练、推理探索或时序第二、三阶段。

@@ -1,0 +1,30 @@
+{
+  "url": "https://downloads.carlasim.com/Linux/AdditionalMaps_0.9.15.tar.gz",
+  "sha256": "49db78d14fef1f403f69fe1a13f1f1802f2111a6d98161826b2ae0d6dd96bba8",
+  "etag": "\"5dfe146d8268729ab957c084488795b8-110\"",
+  "bytes": 7375946087,
+  "uncompressed": 18545040524,
+  "added": 10936,
+  "towns": [
+    "CarlaUE4/Content/Carla/Maps/Town11/Town11_Tile_8_1.umap",
+    "CarlaUE4/Content/Carla/Maps/Town11/Town11_Tile_10_7.umap",
+    "CarlaUE4/Content/Carla/Maps/Town11/Town11_Tile_7_7.umap",
+    "CarlaUE4/Content/Carla/Maps/Town11/Town11_Tile_0_6.umap",
+    "CarlaUE4/Content/Carla/Maps/Town11/Town11_Tile_10_3.umap",
+    "CarlaUE4/Content/Carla/Maps/Town11/Town11_Tile_0_7.umap",
+    "CarlaUE4/Content/Carla/Maps/Town11/Town11_Tile_8_8.umap",
+    "CarlaUE4/Content/Carla/Maps/Town11/Town11_Tile_5_1.umap",
+    "CarlaUE4/Content/Carla/Maps/Town11/Town11_Tile_8_4.umap",
+    "CarlaUE4/Content/Carla/Maps/Town11/Town11_Tile_4_1.umap",
+    "CarlaUE4/Content/Carla/Maps/Town11/Town11_Tile_8_0.umap",
+    "CarlaUE4/Content/Carla/Maps/Town11/Town11_Tile_1_0.umap",
+    "CarlaUE4/Content/Carla/Maps/Town11/Town11_Tile_4_7.umap",
+    "CarlaUE4/Content/Carla/Maps/Town11/Town11_Tile_8_11.umap",
+    "CarlaUE4/Content/Carla/Maps/Town11/Town11_Tile_10_10.umap",
+    "CarlaUE4/Content/Carla/Maps/Town11/Town11_Tile_0_5.umap",
+    "CarlaUE4/Content/Carla/Maps/Town11/Town11_Tile_6_6.umap",
+    "CarlaUE4/Content/Carla/Maps/Town11/Town11_Tile_5_10.umap",
+    "CarlaUE4/Content/Carla/Maps/Town11/Town11_Tile_1_3.umap",
+    "CarlaUE4/Content/Carla/Maps/Town11/Town11_Tile_10_1.umap"
+  ]
+}

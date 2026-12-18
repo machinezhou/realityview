@@ -2,7 +2,7 @@
 import subprocess,os,time,signal,socket,json,argparse
 from pathlib import Path
 r=Path(__file__).resolve().parents[2]
-parser=argparse.ArgumentParser();parser.add_argument('--name',default='g3_carla_server_rgb');parser.add_argument('--capture-config');parser.add_argument('--scale',action='store_true');args=parser.parse_args()
+parser=argparse.ArgumentParser();parser.add_argument('--name',default='g3_carla_server_rgb');parser.add_argument('--capture-config');parser.add_argument('--expanded',action='store_true');parser.add_argument('--inventory',action='store_true');parser.add_argument('--scale',action='store_true');args=parser.parse_args()
 out=r/'runs'/args.name;out.mkdir(exist_ok=False)
 server=r/'upstream/carla-0.9.15/CarlaUE4.sh';env=os.environ.copy();env['PYTHONFAULTHANDLER']='1';env['XDG_CONFIG_HOME']=str(r/'.cache/g3_carla/config');env['XDG_CACHE_HOME']=str(r/'.cache/g3_carla/cache');env['XDG_DATA_HOME']=str(r/'.cache/g3_carla/share')
 for key,folder in [('__GL_SHADER_DISK_CACHE_PATH','nvidia'),('CUDA_CACHE_PATH','cuda'),('MESA_SHADER_CACHE_DIR','mesa')]:env[key]=str(r/'.cache/g3_carla'/folder)
@@ -15,6 +15,10 @@ s=socket.socket();assert s.connect_ex(('127.0.0.1',2200))!=0;s.close()
 with (out/'stdout.log').open('w') as log:
  runtime_tmp=r/'work/tmp/g3_carla_runtime';runtime_tmp.mkdir(exist_ok=True)
  wrapped=['bwrap','--ro-bind','/','/','--bind',str(r),str(r),'--dev-bind','/dev','/dev','--proc','/proc','--bind',str(runtime_tmp),'/tmp','--die-with-parent','--']+cmd
+ if args.expanded:
+  assets=r/'upstream/carla-0.9.15-extra/CarlaUE4/Content'
+  assert assets.is_dir()
+  wrapped[wrapped.index('--'):wrapped.index('--')]=['--ro-bind',str(assets),str(server.parent/'CarlaUE4/Content')]
  p=subprocess.Popen(wrapped,cwd=server.parent,env=env,stdout=log,stderr=subprocess.STDOUT,start_new_session=True)
  try:
   import carla
@@ -26,7 +30,7 @@ with (out/'stdout.log').open('w') as log:
     print('SERVER',client.get_server_version(),flush=True);break
    except RuntimeError:time.sleep(2)
   else:raise TimeoutError('CARLA startup readiness timeout')
-  subprocess.run([str(r/'.conda/envs/g3_carla/bin/python'),str(r/'work/scripts'/('collect_scale.py' if args.scale else 'collect_g3.py'))]+(['--config',args.capture_config] if args.capture_config else []),cwd=r,env=env,check=True)
+  subprocess.run([str(r/'.conda/envs/g3_carla/bin/python'),str(r/'work/scripts'/('five_inventory.py' if args.inventory else 'collect_scale.py' if args.scale else 'collect_g3.py'))]+(['--config',args.capture_config] if args.capture_config else []),cwd=r,env=env,check=True)
  finally:
   if p.poll() is None:
    os.killpg(p.pid,signal.SIGTERM)

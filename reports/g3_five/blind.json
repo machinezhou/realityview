@@ -1,0 +1,448 @@
+{
+  "cases": [
+    {
+      "scene": "val_scale005",
+      "seed": 2345,
+      "frame": 3,
+      "vehicle": 22001,
+      "area": 997,
+      "turning": false,
+      "turn": false,
+      "event": true,
+      "order": [
+        "B",
+        "start",
+        "A"
+      ],
+      "B": "S",
+      "start": "S",
+      "A": "K"
+    },
+    {
+      "scene": "val_scale003",
+      "seed": 3456,
+      "frame": 10,
+      "vehicle": 32056,
+      "area": 3455,
+      "turning": false,
+      "turn": false,
+      "event": true,
+      "order": [
+        "B",
+        "A",
+        "start"
+      ],
+      "B": "U",
+      "A": "K",
+      "start": "K"
+    },
+    {
+      "scene": "val_scale010",
+      "seed": 3456,
+      "frame": 60,
+      "vehicle": 21471,
+      "area": 32,
+      "turning": true,
+      "turn": true,
+      "event": false,
+      "order": [
+        "B",
+        "A",
+        "start"
+      ],
+      "B": "M",
+      "A": "M",
+      "start": "M"
+    },
+    {
+      "scene": "val_scale009",
+      "seed": 2345,
+      "frame": 54,
+      "vehicle": 19100,
+      "area": 1355,
+      "turning": false,
+      "turn": false,
+      "event": true,
+      "order": [
+        "A",
+        "B",
+        "start"
+      ],
+      "A": "P",
+      "B": "P",
+      "start": "P"
+    },
+    {
+      "scene": "val_scale001",
+      "seed": 1234,
+      "frame": 38,
+      "vehicle": 21931,
+      "area": 915,
+      "turning": true,
+      "turn": true,
+      "event": true,
+      "order": [
+        "A",
+        "B",
+        "start"
+      ],
+      "A": "K",
+      "B": "U",
+      "start": "K"
+    },
+    {
+      "scene": "val_scale021",
+      "seed": 1234,
+      "frame": 15,
+      "vehicle": 23669,
+      "area": 999,
+      "turning": false,
+      "turn": true,
+      "event": true,
+      "order": [
+        "start",
+        "B",
+        "A"
+      ],
+      "start": "M",
+      "B": "K",
+      "A": "M"
+    },
+    {
+      "scene": "val_scale007",
+      "seed": 3456,
+      "frame": 11,
+      "vehicle": 21965,
+      "area": 951,
+      "turning": false,
+      "turn": false,
+      "event": true,
+      "order": [
+        "A",
+        "start",
+        "B"
+      ],
+      "A": "K",
+      "start": "S",
+      "B": "S"
+    },
+    {
+      "scene": "val_scale013",
+      "seed": 2345,
+      "frame": 40,
+      "vehicle": 50152,
+      "area": 553,
+      "turning": true,
+      "turn": true,
+      "event": true,
+      "order": [
+        "A",
+        "B",
+        "start"
+      ],
+      "A": "M",
+      "B": "U",
+      "start": "P"
+    },
+    {
+      "scene": "val_scale026",
+      "seed": 2345,
+      "frame": 37,
+      "vehicle": 17025,
+      "area": 31,
+      "turning": true,
+      "turn": true,
+      "event": false,
+      "order": [
+        "A",
+        "B",
+        "start"
+      ],
+      "A": "M",
+      "B": "M",
+      "start": "M"
+    },
+    {
+      "scene": "val_scale024",
+      "seed": 3456,
+      "frame": 8,
+      "vehicle": 22034,
+      "area": 944,
+      "turning": false,
+      "turn": true,
+      "event": true,
+      "order": [
+        "B",
+        "A",
+        "start"
+      ],
+      "B": "S",
+      "A": "S",
+      "start": "S"
+    },
+    {
+      "scene": "val_scale004",
+      "seed": 1234,
+      "frame": 11,
+      "vehicle": 21987,
+      "area": 977,
+      "turning": false,
+      "turn": false,
+      "event": true,
+      "order": [
+        "start",
+        "B",
+        "A"
+      ],
+      "start": "K",
+      "B": "K",
+      "A": "S"
+    },
+    {
+      "scene": "val_scale015",
+      "seed": 3456,
+      "frame": 3,
+      "vehicle": 22066,
+      "area": 934,
+      "turning": false,
+      "turn": true,
+      "event": true,
+      "order": [
+        "B",
+        "A",
+        "start"
+      ],
+      "B": "P",
+      "A": "P",
+      "start": "P"
+    },
+    {
+      "scene": "val_scale002",
+      "seed": 2345,
+      "frame": 7,
+      "vehicle": 32316,
+      "area": 967,
+      "turning": false,
+      "turn": true,
+      "event": true,
+      "order": [
+        "B",
+        "start",
+        "A"
+      ],
+      "B": "S",
+      "start": "K",
+      "A": "P"
+    },
+    {
+      "scene": "val_scale011",
+      "seed": 1234,
+      "frame": 58,
+      "vehicle": 18081,
+      "area": 1034,
+      "turning": false,
+      "turn": false,
+      "event": true,
+      "order": [
+        "start",
+        "A",
+        "B"
+      ],
+      "start": "U",
+      "A": "U",
+      "B": "U"
+    },
+    {
+      "scene": "val_scale025",
+      "seed": 1234,
+      "frame": 48,
+      "vehicle": 21914,
+      "area": 30,
+      "turning": true,
+      "turn": true,
+      "event": false,
+      "order": [
+        "A",
+        "start",
+        "B"
+      ],
+      "A": "M",
+      "start": "M",
+      "B": "M"
+    },
+    {
+      "scene": "val_scale018",
+      "seed": 2345,
+      "frame": 4,
+      "vehicle": 26905,
+      "area": 939,
+      "turning": false,
+      "turn": false,
+      "event": true,
+      "order": [
+        "start",
+        "B",
+        "A"
+      ],
+      "start": "K",
+      "B": "S",
+      "A": "K"
+    },
+    {
+      "scene": "val_scale008",
+      "seed": 1234,
+      "frame": 53,
+      "vehicle": 18161,
+      "area": 1190,
+      "turning": true,
+      "turn": true,
+      "event": true,
+      "order": [
+        "start",
+        "A",
+        "B"
+      ],
+      "start": "M",
+      "A": "M",
+      "B": "M"
+    },
+    {
+      "scene": "val_scale022",
+      "seed": 2345,
+      "frame": 1,
+      "vehicle": 22022,
+      "area": 934,
+      "turning": false,
+      "turn": false,
+      "event": true,
+      "order": [
+        "A",
+        "start",
+        "B"
+      ],
+      "A": "M",
+      "start": "U",
+      "B": "K"
+    },
+    {
+      "scene": "val_scale020",
+      "seed": 3456,
+      "frame": 3,
+      "vehicle": 26370,
+      "area": 1833,
+      "turning": false,
+      "turn": true,
+      "event": true,
+      "order": [
+        "A",
+        "start",
+        "B"
+      ],
+      "A": "M",
+      "start": "M",
+      "B": "M"
+    },
+    {
+      "scene": "val_scale016",
+      "seed": 1234,
+      "frame": 11,
+      "vehicle": 28943,
+      "area": 982,
+      "turning": false,
+      "turn": false,
+      "event": true,
+      "order": [
+        "A",
+        "start",
+        "B"
+      ],
+      "A": "K",
+      "start": "K",
+      "B": "K"
+    }
+  ],
+  "counts": {
+    "all": {
+      "start": {
+        "S": 3,
+        "K": 6,
+        "M": 6,
+        "P": 3,
+        "U": 2
+      },
+      "A": {
+        "K": 6,
+        "M": 8,
+        "P": 3,
+        "S": 2,
+        "U": 1
+      },
+      "B": {
+        "S": 5,
+        "U": 4,
+        "M": 5,
+        "P": 2,
+        "K": 4
+      }
+    },
+    "turn": {
+      "start": {
+        "M": 6,
+        "K": 2,
+        "P": 2,
+        "S": 1
+      },
+      "A": {
+        "M": 7,
+        "K": 1,
+        "S": 1,
+        "P": 2
+      },
+      "B": {
+        "M": 5,
+        "U": 2,
+        "K": 1,
+        "S": 2,
+        "P": 1
+      }
+    },
+    "turning": {
+      "start": {
+        "M": 4,
+        "K": 1,
+        "P": 1
+      },
+      "A": {
+        "M": 5,
+        "K": 1
+      },
+      "B": {
+        "M": 4,
+        "U": 2
+      }
+    },
+    "event": {
+      "start": {
+        "S": 3,
+        "K": 6,
+        "P": 3,
+        "M": 3,
+        "U": 2
+      },
+      "A": {
+        "K": 6,
+        "P": 3,
+        "M": 5,
+        "S": 2,
+        "U": 1
+      },
+      "B": {
+        "S": 5,
+        "U": 4,
+        "P": 2,
+        "K": 4,
+        "M": 2
+      }
+    }
+  }
+}

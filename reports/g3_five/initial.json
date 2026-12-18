@@ -1,0 +1,47 @@
+{
+  "version": "0.9.15",
+  "available": [
+    "/Game/Carla/Maps/Town02",
+    "/Game/Carla/Maps/Town03",
+    "/Game/Carla/Maps/Town05_Opt",
+    "/Game/Carla/Maps/Town05",
+    "/Game/Carla/Maps/Town01_Opt",
+    "/Game/Carla/Maps/Town10HD_Opt",
+    "/Game/Carla/Maps/Town02_Opt",
+    "/Game/Carla/Maps/Town10HD",
+    "/Game/Carla/Maps/Town03_Opt",
+    "/Game/Carla/Maps/Town01",
+    "/Game/Carla/Maps/Town04_Opt",
+    "/Game/Carla/Maps/Town04"
+  ],
+  "towns": {
+    "Town01": {
+      "spawns": 255,
+      "available": 196,
+      "lane_samples_50m": 200,
+      "junction_near": 41,
+      "xy_hash": "8ab7f3dc5401556648245daf6a831b4f210359f0f7e6fe6dd958d21586d9f420"
+    },
+    "Town04": {
+      "spawns": 372,
+      "available": 310,
+      "lane_samples_50m": 921,
+      "junction_near": 156,
+      "xy_hash": "5d820e9d92b6dae6ddf9b5c3b7bf8b543edf0fa70e9b17292a3b0c488362f658"
+    },
+    "Town05": {
+      "spawns": 302,
+      "available": 242,
+      "lane_samples_50m": 744,
+      "junction_near": 142,
+      "xy_hash": "5a6d85551a9e20d6081fdd2f0940311bdab8c15b8f0741fdc025018e12b59b1b"
+    },
+    "Town10HD": {
+      "spawns": 155,
+      "available": 120,
+      "lane_samples_50m": 202,
+      "junction_near": 68,
+      "xy_hash": "93a10e4e2df152ab9fd985a33587d2b9a484ad848f8c26d7a58a90fed2cc390f"
+    }
+  }
+}

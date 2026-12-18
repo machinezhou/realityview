@@ -1,7 +1,8 @@
 {
   "project_disk_bytes": 300000000000,
+  "fivefold_conditional_disk_ceiling_bytes": 600000000000,
   "model_experiment_seconds": 14400,
-  "updated": "2026-12-17",
-  "authorization": "G3 temporal stage 1 A/B complete. Review only. No further training, stages 2-3, data expansion or architecture changes",
+  "updated": "2026-12-18",
+  "authorization": "G3 fivefold complete. Review only. Conditional fivefold disk increase was not activated. No further training, replay search or temporal stages 2-3.",
   "max_resource_downgrades": 2
 }

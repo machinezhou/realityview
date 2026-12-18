@@ -1,0 +1,16 @@
+{
+  "command": [
+    "/home/lawson/projects/realityview/.conda/envs/g3_train/bin/python",
+    "work/scripts/five_train.py",
+    "B"
+  ],
+  "kind": "model",
+  "started_unix": 1797548088.6533616,
+  "timeout_s": 14400,
+  "project_disk_limit_bytes": 300000000000,
+  "gpu_measurement": "nvidia-smi whole-device used MiB, includes desktop; sampled every 2 s",
+  "exit_code": 0,
+  "elapsed_s": 4826.0389438469865,
+  "stop_reason": null,
+  "last_project_disk_bytes": 232466300928
+}

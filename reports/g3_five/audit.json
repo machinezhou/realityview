@@ -1,0 +1,199 @@
+{
+  "status": "PASS",
+  "resources": {
+    "initial": {
+      "command": [
+        ".conda/envs/g3_carla/bin/python",
+        "work/scripts/run_g3_capture.py",
+        "--name",
+        "five_initial_server",
+        "--inventory"
+      ],
+      "kind": "setup",
+      "started_unix": 1797504272.2930715,
+      "timeout_s": 1200,
+      "project_disk_limit_bytes": 300000000000,
+      "gpu_measurement": "nvidia-smi whole-device used MiB, includes desktop; sampled every 2 s",
+      "exit_code": 0,
+      "elapsed_s": 12.551919456003816,
+      "stop_reason": null,
+      "last_project_disk_bytes": 126700429312,
+      "max_gpu_mib": 9032,
+      "min_available_mib": 34324
+    },
+    "pack": {
+      "command": [
+        "python",
+        "work/scripts/five_maps.py"
+      ],
+      "kind": "setup",
+      "started_unix": 1797504311.431877,
+      "timeout_s": 21600,
+      "project_disk_limit_bytes": 300000000000,
+      "gpu_measurement": "nvidia-smi whole-device used MiB, includes desktop; sampled every 2 s",
+      "exit_code": 0,
+      "elapsed_s": 2097.963664597002,
+      "stop_reason": null,
+      "last_project_disk_bytes": 138961698816,
+      "max_gpu_mib": 1319,
+      "min_available_mib": 41431
+    },
+    "expanded": {
+      "command": [
+        ".conda/envs/g3_carla/bin/python",
+        "work/scripts/run_g3_capture.py",
+        "--name",
+        "five_expanded_server",
+        "--inventory",
+        "--expanded"
+      ],
+      "kind": "setup",
+      "started_unix": 1797506415.1416078,
+      "timeout_s": 1200,
+      "project_disk_limit_bytes": 300000000000,
+      "gpu_measurement": "nvidia-smi whole-device used MiB, includes desktop; sampled every 2 s",
+      "exit_code": 0,
+      "elapsed_s": 16.767775271000573,
+      "stop_reason": null,
+      "last_project_disk_bytes": 145121083392,
+      "max_gpu_mib": 9981,
+      "min_available_mib": 34111
+    },
+    "capture": {
+      "command": [
+        ".conda/envs/g3_carla/bin/python",
+        "work/scripts/five_batches.py"
+      ],
+      "kind": "setup",
+      "started_unix": 1797506504.6792161,
+      "timeout_s": 57600,
+      "project_disk_limit_bytes": 300000000000,
+      "gpu_measurement": "nvidia-smi whole-device used MiB, includes desktop; sampled every 2 s",
+      "exit_code": 1,
+      "elapsed_s": 30043.972691937,
+      "stop_reason": null,
+      "last_project_disk_bytes": 224999833600,
+      "max_gpu_mib": 9065,
+      "min_available_mib": 33260
+    },
+    "more": {
+      "command": [
+        ".conda/envs/g3_carla/bin/python",
+        "work/scripts/run_g3_capture.py",
+        "--name",
+        "five_more_server",
+        "--inventory",
+        "--expanded",
+        "--capture-config",
+        "work/configs/g3_five.json"
+      ],
+      "kind": "setup",
+      "started_unix": 1797536578.8133206,
+      "timeout_s": 1200,
+      "project_disk_limit_bytes": 300000000000,
+      "gpu_measurement": "nvidia-smi whole-device used MiB, includes desktop; sampled every 2 s",
+      "exit_code": 0,
+      "elapsed_s": 9.066091003987822,
+      "stop_reason": null,
+      "last_project_disk_bytes": 225107128320,
+      "max_gpu_mib": 8253,
+      "min_available_mib": 36273
+    },
+    "supplement": {
+      "command": [
+        ".conda/envs/g3_carla/bin/python",
+        "work/scripts/five_batches.py"
+      ],
+      "kind": "setup",
+      "started_unix": 1797536600.7404847,
+      "timeout_s": 12000,
+      "project_disk_limit_bytes": 300000000000,
+      "gpu_measurement": "nvidia-smi whole-device used MiB, includes desktop; sampled every 2 s",
+      "exit_code": 0,
+      "elapsed_s": 338.9013783949922,
+      "stop_reason": null,
+      "last_project_disk_bytes": 226246414336,
+      "max_gpu_mib": 9823,
+      "min_available_mib": 34218
+    },
+    "cache_monitor": {
+      "command": [
+        "/home/lawson/projects/realityview/.conda/envs/g3_train/bin/python",
+        "work/scripts/five_train.py",
+        "cache"
+      ],
+      "kind": "model",
+      "started_unix": 1797537025.2454534,
+      "timeout_s": 14400,
+      "project_disk_limit_bytes": 300000000000,
+      "gpu_measurement": "nvidia-smi whole-device used MiB, includes desktop; sampled every 2 s",
+      "exit_code": 0,
+      "elapsed_s": 6259.4237380419945,
+      "stop_reason": null,
+      "last_project_disk_bytes": 232126746624,
+      "max_gpu_mib": 9165,
+      "min_available_mib": 32194
+    },
+    "A_monitor": {
+      "command": [
+        "/home/lawson/projects/realityview/.conda/envs/g3_train/bin/python",
+        "work/scripts/five_train.py",
+        "A"
+      ],
+      "kind": "model",
+      "started_unix": 1797543285.6445236,
+      "timeout_s": 14400,
+      "project_disk_limit_bytes": 300000000000,
+      "gpu_measurement": "nvidia-smi whole-device used MiB, includes desktop; sampled every 2 s",
+      "exit_code": 0,
+      "elapsed_s": 4802.003821749007,
+      "stop_reason": null,
+      "last_project_disk_bytes": 232320606208,
+      "max_gpu_mib": 6415,
+      "min_available_mib": 32488
+    },
+    "B_monitor": {
+      "command": [
+        "/home/lawson/projects/realityview/.conda/envs/g3_train/bin/python",
+        "work/scripts/five_train.py",
+        "B"
+      ],
+      "kind": "model",
+      "started_unix": 1797548088.6533616,
+      "timeout_s": 14400,
+      "project_disk_limit_bytes": 300000000000,
+      "gpu_measurement": "nvidia-smi whole-device used MiB, includes desktop; sampled every 2 s",
+      "exit_code": 0,
+      "elapsed_s": 4826.0389438469865,
+      "stop_reason": null,
+      "last_project_disk_bytes": 232466300928,
+      "max_gpu_mib": 6952,
+      "min_available_mib": 32521
+    },
+    "replay_monitor": {
+      "command": [
+        "/home/lawson/projects/realityview/.conda/envs/g3_train/bin/python",
+        "work/scripts/continuity_replay.py",
+        "--five"
+      ],
+      "kind": "model",
+      "started_unix": 1797552915.6970184,
+      "timeout_s": 14400,
+      "project_disk_limit_bytes": 300000000000,
+      "gpu_measurement": "nvidia-smi whole-device used MiB, includes desktop; sampled every 2 s",
+      "exit_code": 0,
+      "elapsed_s": 5566.458553000994,
+      "stop_reason": null,
+      "last_project_disk_bytes": 234925494272,
+      "max_gpu_mib": 13487,
+      "min_available_mib": 31732
+    }
+  },
+  "media_bytes": 1650620464,
+  "excluded": {
+    "duplicate": 627,
+    "occlusion": 101,
+    "static": 11,
+    "Unexpected ego class 3": 2
+  }
+}
