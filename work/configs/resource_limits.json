@@ -3,6 +3,6 @@
   "fivefold_conditional_disk_ceiling_bytes": 600000000000,
   "model_experiment_seconds": 14400,
   "updated": "2026-12-18",
-  "authorization": "Independent AnyView inference completed. Review only. No new runs, training or private uploads.",
+  "authorization": "AnyView CARLA LoRA smoke completed. Review only. No additional training or private uploads.",
   "max_resource_downgrades": 2
 }

@@ -1,0 +1,50 @@
+{
+  "status": "PASS",
+  "scenes": [
+    "train_five0000",
+    "train_five0001"
+  ],
+  "weights": {
+    "anyview_dvs_2b.pt": "b2b8a4b3c400eafc14663436c9530d43611da0111db0c745363c94fa3b93bf9d",
+    "tokenizer.pth": "38071ab59bd94681c686fa51d75a1968f64e470262043be31f7a094e442fd981",
+    "default_text_emb.pt": "8f5dae75c24a32267f7e6e0a5ffcc7ffba034f5a9459540ff94bc8a3143e91ea"
+  },
+  "manifest": "f28e6705bbb18e4bb793b544a1704be292e13b147dcc8dbe5d975cc6c80a1725",
+  "seed": 1234,
+  "frames": 41,
+  "resolution": [
+    576,
+    384
+  ],
+  "trainable": 65536,
+  "history": [
+    {
+      "loss": 0.7118249535560608,
+      "grad_norm": 0.02710687019398522,
+      "seconds": 2.6899409350007772
+    },
+    {
+      "loss": 0.2063593566417694,
+      "grad_norm": 0.0036758229668305115,
+      "seconds": 2.667221789015457
+    },
+    {
+      "loss": 0.23526830971240997,
+      "grad_norm": 0.006646938382128708,
+      "seconds": 2.663545401999727
+    },
+    {
+      "loss": 0.14194536209106445,
+      "grad_norm": 0.0016931798011809592,
+      "seconds": 2.656096360005904
+    }
+  ],
+  "probe": [
+    0.10278743505477905,
+    0.1027844026684761,
+    0.1027844026684761
+  ],
+  "adapter_sha256": "b8843605220cfd1680a62e0da3b4c9f54463d937684a16274b298d312c6f73e6",
+  "script_sha256": "08f8dd3ccb9fd29a8cecef88e03e62ebfc4c3fdd5deef8a936e4a5a7dddaea68",
+  "peak_bytes": 8535479808
+}

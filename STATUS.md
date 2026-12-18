@@ -1,3 +1,3 @@
 # 当前状态
 
-[G3](docs/design/generation_first/g3/README.md)保留现有成果，盲评已完成。独立候选 [AnyView-DVS](https://github.com/TRI-ML/AnyView-DVS/tree/11b7189e81087017265a72777a409896ea9f4098) 已跑通官方样例并完成离线推理。工程验证通过，画质待评审。下一步决定是否继续独立评估，主线不变。
+[G3](docs/design/generation_first/g3/README.md)保留基线。[AnyView 单前视 LoRA 工程验证](reports/anyview_smoke/review.md)通过，画质和迁移效果未验证。下一步建议用现有 CARLA 数据开展原版与小规模微调对照，固定独立验证场景，不新增采集。等待评审。
