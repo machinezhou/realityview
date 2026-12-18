@@ -10,6 +10,7 @@ import time
 
 p = argparse.ArgumentParser()
 p.add_argument('--name', required=True)
+p.add_argument('--private', action='store_true', help='Keep execution records in an ignored local workspace')
 p.add_argument('--kind', choices=['model','setup'], default='model')
 p.add_argument('--seconds', type=int)
 p.add_argument('command', nargs=argparse.REMAINDER)
@@ -21,6 +22,14 @@ if a.seconds is None: a.seconds = limits['model_experiment_seconds']
 if a.kind == 'model' and a.seconds > limits['model_experiment_seconds']:
     raise SystemExit('Model experiment exceeds configured wall-time limit')
 out = root / 'runs' / a.name
+if a.private:
+    base = root / 'private'
+    if base.is_symlink() or not base.is_dir() or Path(a.name).is_absolute():
+        raise SystemExit('Invalid private workspace')
+    out = base / a.name
+    if '..' in Path(a.name).parts or out.resolve() != out or out == base:
+        raise SystemExit('Invalid private run name')
+    os.umask(0o077)
 out.mkdir(parents=True, exist_ok=False)
 start = time.monotonic()
 meta = {'command':cmd,'kind':a.kind, 'started_unix':time.time(), 'timeout_s':a.seconds,'project_disk_limit_bytes':limits['project_disk_bytes'],
@@ -57,5 +66,5 @@ with (out/'stdout.log').open('w') as log, (out/'resources.csv').open('w') as str
     code=proc.wait()
 meta.update(exit_code=code,elapsed_s=time.monotonic()-start,stop_reason=reason,last_project_disk_bytes=disk_bytes)
 (out/'execution.json').write_text(json.dumps(meta,indent=2))
-print(json.dumps(meta,indent=2))
+if not a.private: print(json.dumps(meta,indent=2))
 raise SystemExit(code if code >= 0 else 128-code)

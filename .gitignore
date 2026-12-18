@@ -57,3 +57,5 @@ __pycache__/
 
 !/milestones/g3_scale/test_scale028.mp4
 !/milestones/g3_scale/test_scale030.mp4
+
+/private/

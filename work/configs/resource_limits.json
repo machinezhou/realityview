@@ -3,6 +3,6 @@
   "fivefold_conditional_disk_ceiling_bytes": 600000000000,
   "model_experiment_seconds": 14400,
   "updated": "2026-12-18",
-  "authorization": "G3 diagnostic completed. Review only. No new replay, training, collection, architecture changes or test use.",
+  "authorization": "G3 local replay completed. Blind review pending. No additional runs or private uploads.",
   "max_resource_downgrades": 2
 }
