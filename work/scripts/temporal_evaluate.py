@@ -8,7 +8,8 @@ from pathlib import Path
 
 import numpy as np
 from PIL import Image,ImageDraw
-from continuity_metrics import avg, cuts, half, mae, read, score, sequence, sha
+from continuity_metrics import avg, cuts, read, sequence, sha
+from vehicle_metrics import moving, metrics
 
 parser = argparse.ArgumentParser()
 parser.add_argument('--five',action='store_true')
@@ -61,41 +62,6 @@ def load_start(n,seed):
     assert sha(p)==hashes[p]
     with np.load(p) as x:
         return np.stack([x[k] for k in ('F0','F1','F2','F3','raw4')])
-
-def moving(q,ids):
-    # One pixel at label resolution equals two RGB pixels. Only same-ID,
-    # within-window transitions with both masks in the accepted traffic list.
-    tracks = {}
-    for i,v in q['traffic']:
-        mask = ids[i]==v
-        tracks[i,v] = np.argwhere(mask).mean(0)
-    return [(i,v) for (i,v),center in tracks.items() if (i-1,v) in tracks
-            and i-1 not in cuts and np.linalg.norm(center-tracks[i-1,v])>=1.]
-
-def metrics(w,gt,ids,q,pairs):
-    r = score(w,gt,ids,q)
-    x = sequence(w)
-    err = x-gt
-    for t in cuts:
-        r[f'cut{t}'] = mae(err[t+1]-err[t])
-    p,g = half(x),half(gt)
-    if five:
-        residual = p-g
-        colors = np.array([e[mask==q['hero']].mean(0) for e,mask in zip(residual,ids)])
-        r['ego_jitter'] = mae(np.diff(colors,axis=0))
-        r['ego_cut'] = mae(np.diff(colors,axis=0)[cuts])
-        yaw = np.abs(np.gradient(np.unwrap(np.deg2rad(np.array(q['poses'])[:,2]))))*1800/np.pi
-        r['turning_vehicle'] = avg([mae(residual[i][ids[i]==v]) for i,v in q['traffic'] if yaw[i]>=10])
-    detail = []
-    for i,v in pairs:
-        mask = ids[i]==v
-        both = mask|(ids[i-1]==v)
-        dp = p[i][both]-p[i-1][both]
-        dg = g[i][both]-g[i-1][both]
-        detail.append([mae(p[i][mask]-g[i][mask]),mae(dp-dg),mae(dp),mae(dg),abs(mae(dp)-mae(dg))])
-    for j,k in enumerate(('dynamic','dynamic_delta','dynamic_motion','dynamic_gt','dynamic_gap')):
-        r[k] = avg([a[j] for a in detail])
-    return r
 
 def plate(n,seed,sample,ids,q,gt,windows):
     area,i,v = sample
@@ -154,7 +120,7 @@ for n in meta['names']:
             w[k] = np.load(R/f'{k}_{seed}_{n}.npz')['windows']
         w = {k:x.astype('f')/255 for k,x in w.items()}
         w['static'] = np.broadcast_to(w['start'][0,0],w['start'].shape)
-        scores = {k:metrics(x,gt,ids,q,pairs) for k,x in w.items()}
+        scores = {k:metrics(x,gt,ids,q,pairs,five=five) for k,x in w.items()}
         for k,old in [('start','raw'),('static','static')]:
             if five and old=='static':
                 assert scores[k]['motion']==0

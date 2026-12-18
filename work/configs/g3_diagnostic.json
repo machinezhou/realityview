@@ -1,0 +1,6 @@
+{
+  "views":["front","front_right","rear_right","rear","rear_left","front_left"],
+  "seeds":[1234,2345,3456],
+  "jobs":{"mid":["A13","B13"],"sides":["noLeft","noRight"],"axis":["front","noRear"]},
+  "active":{"A13":[0,1,2,3,4,5],"B13":[0,1,2,3,4,5],"noLeft":[0,1,2,3],"noRight":[0,3,4,5],"front":[0],"noRear":[0,1,2,4,5]}
+}

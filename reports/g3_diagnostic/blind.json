@@ -1,0 +1,724 @@
+{
+  "cases": [
+    {
+      "frame": 10,
+      "vehicle": 32056,
+      "area": 3455,
+      "hidden": false,
+      "left": true,
+      "right": false,
+      "rear": true,
+      "turn": false,
+      "left_only": false,
+      "right_only": false,
+      "rear_only": false,
+      "scene": "val_scale003",
+      "seed": 3456,
+      "order": [
+        "noRight",
+        "full",
+        "noLeft",
+        "front",
+        "noRear"
+      ],
+      "noRight": "K",
+      "full": "P",
+      "noLeft": "P",
+      "front": "K",
+      "noRear": "P"
+    },
+    {
+      "frame": 11,
+      "vehicle": 28943,
+      "area": 982,
+      "hidden": false,
+      "left": true,
+      "right": false,
+      "rear": false,
+      "turn": false,
+      "left_only": true,
+      "right_only": false,
+      "rear_only": false,
+      "scene": "val_scale016",
+      "seed": 1234,
+      "order": [
+        "noRear",
+        "front",
+        "full",
+        "noLeft",
+        "noRight"
+      ],
+      "noRear": "K",
+      "front": "P",
+      "full": "K",
+      "noLeft": "P",
+      "noRight": "K"
+    },
+    {
+      "frame": 41,
+      "vehicle": 26561,
+      "area": 995,
+      "hidden": false,
+      "left": true,
+      "right": false,
+      "rear": false,
+      "turn": false,
+      "left_only": true,
+      "right_only": false,
+      "rear_only": false,
+      "scene": "val_scale018",
+      "seed": 2345,
+      "order": [
+        "noRight",
+        "full",
+        "noRear",
+        "noLeft",
+        "front"
+      ],
+      "noRight": "K",
+      "full": "K",
+      "noRear": "K",
+      "noLeft": "K",
+      "front": "K"
+    },
+    {
+      "frame": 58,
+      "vehicle": 18081,
+      "area": 1034,
+      "hidden": false,
+      "left": true,
+      "right": false,
+      "rear": false,
+      "turn": false,
+      "left_only": true,
+      "right_only": false,
+      "rear_only": false,
+      "scene": "val_scale011",
+      "seed": 1234,
+      "order": [
+        "full",
+        "front",
+        "noRear",
+        "noLeft",
+        "noRight"
+      ],
+      "full": "U",
+      "front": "U",
+      "noRear": "U",
+      "noLeft": "U",
+      "noRight": "U"
+    },
+    {
+      "frame": 40,
+      "vehicle": 21884,
+      "area": 991,
+      "hidden": false,
+      "left": true,
+      "right": false,
+      "rear": false,
+      "turn": true,
+      "left_only": true,
+      "right_only": false,
+      "rear_only": false,
+      "scene": "val_scale010",
+      "seed": 3456,
+      "order": [
+        "noRear",
+        "front",
+        "full",
+        "noRight",
+        "noLeft"
+      ],
+      "noRear": "U",
+      "front": "P",
+      "full": "U",
+      "noRight": "P",
+      "noLeft": "U"
+    },
+    {
+      "frame": 3,
+      "vehicle": 26370,
+      "area": 1833,
+      "hidden": true,
+      "left": true,
+      "right": false,
+      "rear": true,
+      "turn": true,
+      "left_only": false,
+      "right_only": false,
+      "rear_only": false,
+      "scene": "val_scale020",
+      "seed": 3456,
+      "order": [
+        "noLeft",
+        "noRight",
+        "front",
+        "noRear",
+        "full"
+      ],
+      "noLeft": "M",
+      "noRight": "M",
+      "front": "M",
+      "noRear": "M",
+      "full": "M"
+    },
+    {
+      "frame": 1,
+      "vehicle": 22022,
+      "area": 934,
+      "hidden": true,
+      "left": true,
+      "right": false,
+      "rear": false,
+      "turn": false,
+      "left_only": true,
+      "right_only": false,
+      "rear_only": false,
+      "scene": "val_scale022",
+      "seed": 2345,
+      "order": [
+        "front",
+        "full",
+        "noRight",
+        "noLeft",
+        "noRear"
+      ],
+      "front": "K",
+      "full": "U",
+      "noRight": "K",
+      "noLeft": "U",
+      "noRear": "M"
+    },
+    {
+      "frame": 11,
+      "vehicle": 21987,
+      "area": 977,
+      "hidden": false,
+      "left": true,
+      "right": false,
+      "rear": false,
+      "turn": false,
+      "left_only": true,
+      "right_only": false,
+      "rear_only": false,
+      "scene": "val_scale004",
+      "seed": 1234,
+      "order": [
+        "front",
+        "full",
+        "noLeft",
+        "noRear",
+        "noRight"
+      ],
+      "front": "S",
+      "full": "P",
+      "noLeft": "K",
+      "noRear": "P",
+      "noRight": "S"
+    },
+    {
+      "frame": 3,
+      "vehicle": 22001,
+      "area": 997,
+      "hidden": false,
+      "left": true,
+      "right": false,
+      "rear": false,
+      "turn": false,
+      "left_only": true,
+      "right_only": false,
+      "rear_only": false,
+      "scene": "val_scale005",
+      "seed": 2345,
+      "order": [
+        "noRight",
+        "noLeft",
+        "front",
+        "full",
+        "noRear"
+      ],
+      "noRight": "P",
+      "noLeft": "K",
+      "front": "P",
+      "full": "P",
+      "noRear": "K"
+    },
+    {
+      "frame": 3,
+      "vehicle": 22066,
+      "area": 934,
+      "hidden": true,
+      "left": true,
+      "right": false,
+      "rear": true,
+      "turn": true,
+      "left_only": false,
+      "right_only": false,
+      "rear_only": false,
+      "scene": "val_scale015",
+      "seed": 3456,
+      "order": [
+        "noLeft",
+        "full",
+        "front",
+        "noRight",
+        "noRear"
+      ],
+      "noLeft": "P",
+      "full": "P",
+      "front": "M",
+      "noRight": "P",
+      "noRear": "K"
+    },
+    {
+      "frame": 15,
+      "vehicle": 21944,
+      "area": 1000,
+      "hidden": true,
+      "left": true,
+      "right": false,
+      "rear": false,
+      "turn": true,
+      "left_only": true,
+      "right_only": false,
+      "rear_only": false,
+      "scene": "val_scale013",
+      "seed": 2345,
+      "order": [
+        "noRight",
+        "noRear",
+        "noLeft",
+        "full",
+        "front"
+      ],
+      "noRight": "K",
+      "noRear": "K",
+      "noLeft": "K",
+      "full": "K",
+      "front": "M"
+    },
+    {
+      "frame": 1,
+      "vehicle": 22132,
+      "area": 679,
+      "hidden": true,
+      "left": true,
+      "right": false,
+      "rear": true,
+      "turn": true,
+      "left_only": false,
+      "right_only": false,
+      "rear_only": false,
+      "scene": "val_scale025",
+      "seed": 1234,
+      "order": [
+        "front",
+        "noRight",
+        "noLeft",
+        "full",
+        "noRear"
+      ],
+      "front": "M",
+      "noRight": "M",
+      "noLeft": "M",
+      "full": "M",
+      "noRear": "M"
+    },
+    {
+      "frame": 54,
+      "vehicle": 19100,
+      "area": 1355,
+      "hidden": false,
+      "left": true,
+      "right": false,
+      "rear": true,
+      "turn": false,
+      "left_only": false,
+      "right_only": false,
+      "rear_only": false,
+      "scene": "val_scale009",
+      "seed": 2345,
+      "order": [
+        "noRight",
+        "full",
+        "noRear",
+        "noLeft",
+        "front"
+      ],
+      "noRight": "P",
+      "full": "P",
+      "noRear": "P",
+      "noLeft": "P",
+      "front": "P"
+    },
+    {
+      "frame": 12,
+      "vehicle": 26908,
+      "area": 962,
+      "hidden": false,
+      "left": true,
+      "right": false,
+      "rear": false,
+      "turn": true,
+      "left_only": true,
+      "right_only": false,
+      "rear_only": false,
+      "scene": "val_scale026",
+      "seed": 2345,
+      "order": [
+        "full",
+        "noLeft",
+        "noRight",
+        "noRear",
+        "front"
+      ],
+      "full": "K",
+      "noLeft": "K",
+      "noRight": "K",
+      "noRear": "K",
+      "front": "K"
+    },
+    {
+      "frame": 8,
+      "vehicle": 22034,
+      "area": 944,
+      "hidden": false,
+      "left": true,
+      "right": false,
+      "rear": false,
+      "turn": true,
+      "left_only": true,
+      "right_only": false,
+      "rear_only": false,
+      "scene": "val_scale024",
+      "seed": 3456,
+      "order": [
+        "noRight",
+        "noRear",
+        "front",
+        "full",
+        "noLeft"
+      ],
+      "noRight": "S",
+      "noRear": "S",
+      "front": "S",
+      "full": "S",
+      "noLeft": "S"
+    },
+    {
+      "frame": 53,
+      "vehicle": 18161,
+      "area": 1190,
+      "hidden": false,
+      "left": false,
+      "right": true,
+      "rear": false,
+      "turn": true,
+      "left_only": false,
+      "right_only": true,
+      "rear_only": false,
+      "scene": "val_scale008",
+      "seed": 1234,
+      "order": [
+        "noLeft",
+        "noRear",
+        "full",
+        "front",
+        "noRight"
+      ],
+      "noLeft": "M",
+      "noRear": "M",
+      "full": "M",
+      "front": "M",
+      "noRight": "M"
+    },
+    {
+      "frame": 15,
+      "vehicle": 23669,
+      "area": 999,
+      "hidden": true,
+      "left": true,
+      "right": false,
+      "rear": false,
+      "turn": true,
+      "left_only": true,
+      "right_only": false,
+      "rear_only": false,
+      "scene": "val_scale021",
+      "seed": 1234,
+      "order": [
+        "noRight",
+        "noRear",
+        "full",
+        "front",
+        "noLeft"
+      ],
+      "noRight": "K",
+      "noRear": "M",
+      "full": "M",
+      "front": "M",
+      "noLeft": "M"
+    },
+    {
+      "frame": 7,
+      "vehicle": 32316,
+      "area": 967,
+      "hidden": false,
+      "left": true,
+      "right": false,
+      "rear": false,
+      "turn": true,
+      "left_only": true,
+      "right_only": false,
+      "rear_only": false,
+      "scene": "val_scale002",
+      "seed": 2345,
+      "order": [
+        "noRear",
+        "noLeft",
+        "front",
+        "noRight",
+        "full"
+      ],
+      "noRear": "K",
+      "noLeft": "P",
+      "front": "P",
+      "noRight": "K",
+      "full": "K"
+    },
+    {
+      "frame": 38,
+      "vehicle": 21931,
+      "area": 915,
+      "hidden": false,
+      "left": true,
+      "right": false,
+      "rear": false,
+      "turn": true,
+      "left_only": true,
+      "right_only": false,
+      "rear_only": false,
+      "scene": "val_scale001",
+      "seed": 1234,
+      "order": [
+        "noRight",
+        "front",
+        "noLeft",
+        "noRear",
+        "full"
+      ],
+      "noRight": "K",
+      "front": "U",
+      "noLeft": "K",
+      "noRear": "K",
+      "full": "K"
+    },
+    {
+      "frame": 11,
+      "vehicle": 21965,
+      "area": 951,
+      "hidden": false,
+      "left": true,
+      "right": false,
+      "rear": false,
+      "turn": false,
+      "left_only": true,
+      "right_only": false,
+      "rear_only": false,
+      "scene": "val_scale007",
+      "seed": 3456,
+      "order": [
+        "full",
+        "noRear",
+        "noLeft",
+        "noRight",
+        "front"
+      ],
+      "full": "S",
+      "noRear": "S",
+      "noLeft": "S",
+      "noRight": "S",
+      "front": "S"
+    }
+  ],
+  "counts": {
+    "all": {
+      "full": {
+        "P": 5,
+        "K": 6,
+        "U": 3,
+        "M": 4,
+        "S": 2
+      },
+      "front": {
+        "K": 4,
+        "P": 5,
+        "U": 2,
+        "M": 6,
+        "S": 3
+      },
+      "noLeft": {
+        "P": 5,
+        "K": 6,
+        "U": 3,
+        "M": 4,
+        "S": 2
+      },
+      "noRight": {
+        "K": 9,
+        "U": 1,
+        "P": 4,
+        "M": 3,
+        "S": 3
+      },
+      "noRear": {
+        "P": 3,
+        "K": 8,
+        "U": 2,
+        "M": 5,
+        "S": 2
+      }
+    },
+    "turn": {
+      "full": {
+        "U": 1,
+        "M": 4,
+        "P": 1,
+        "K": 4,
+        "S": 1
+      },
+      "front": {
+        "P": 2,
+        "M": 6,
+        "K": 1,
+        "S": 1,
+        "U": 1
+      },
+      "noLeft": {
+        "U": 1,
+        "M": 4,
+        "P": 2,
+        "K": 3,
+        "S": 1
+      },
+      "noRight": {
+        "P": 2,
+        "M": 3,
+        "K": 5,
+        "S": 1
+      },
+      "noRear": {
+        "U": 1,
+        "M": 4,
+        "K": 5,
+        "S": 1
+      }
+    },
+    "hidden": {
+      "full": {
+        "M": 3,
+        "U": 1,
+        "P": 1,
+        "K": 1
+      },
+      "front": {
+        "M": 5,
+        "K": 1
+      },
+      "noLeft": {
+        "M": 3,
+        "U": 1,
+        "P": 1,
+        "K": 1
+      },
+      "noRight": {
+        "M": 2,
+        "K": 3,
+        "P": 1
+      },
+      "noRear": {
+        "M": 4,
+        "K": 2
+      }
+    },
+    "left": {
+      "full": {
+        "P": 5,
+        "K": 6,
+        "U": 3,
+        "M": 3,
+        "S": 2
+      },
+      "front": {
+        "K": 4,
+        "P": 5,
+        "U": 2,
+        "M": 5,
+        "S": 3
+      },
+      "noLeft": {
+        "P": 5,
+        "K": 6,
+        "U": 3,
+        "M": 3,
+        "S": 2
+      },
+      "noRight": {
+        "K": 9,
+        "U": 1,
+        "P": 4,
+        "M": 2,
+        "S": 3
+      },
+      "noRear": {
+        "P": 3,
+        "K": 8,
+        "U": 2,
+        "M": 4,
+        "S": 2
+      }
+    },
+    "right": {
+      "full": {
+        "M": 1
+      },
+      "front": {
+        "M": 1
+      },
+      "noLeft": {
+        "M": 1
+      },
+      "noRight": {
+        "M": 1
+      },
+      "noRear": {
+        "M": 1
+      }
+    },
+    "rear": {
+      "full": {
+        "P": 3,
+        "M": 2
+      },
+      "front": {
+        "K": 1,
+        "M": 3,
+        "P": 1
+      },
+      "noLeft": {
+        "P": 3,
+        "M": 2
+      },
+      "noRight": {
+        "K": 1,
+        "M": 2,
+        "P": 2
+      },
+      "noRear": {
+        "P": 2,
+        "M": 2,
+        "K": 1
+      }
+    }
+  }
+}

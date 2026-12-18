@@ -7,6 +7,7 @@ start = monotonic()
 old_dir = ROOT/'runs/selection'
 parser = argparse.ArgumentParser()
 mode = parser.add_mutually_exclusive_group()
+mode.add_argument('--diagnostic',choices=['mid','sides','axis'])
 mode.add_argument('--mirror',action='store_true')
 mode.add_argument('--five',action='store_true')
 mode.add_argument('--temporal',action='store_true')
@@ -20,6 +21,8 @@ if args.five:
     out = ROOT/'runs/five_replay'
 if args.temporal:
     out = ROOT/'runs/temporal_replay'
+if args.diagnostic:
+    out = ROOT/'runs'/('diag_'+args.diagnostic)
 out.mkdir(exist_ok=False)
 ref = json.loads((old_dir/'result.json').read_text())
 data = ROOT/'data/carla/g3_scale'
@@ -69,6 +72,58 @@ def render(n,frames,noise=None):
         model.conditioner.get_unconditional_conditioning = saved
     assert len(x)==t and torch.isfinite(x).all()
     return (x.permute(0,2,3,1).float().cpu().numpy()*255).round().clip(0,255).astype('uint8')
+
+if args.diagnostic:
+    from continuity_metrics import read,sha
+    spec = read('work/configs/g3_diagnostic.json')
+    hashes = read('reports/g3_selection/paired/hashes.json')
+    base = ROOT/'runs/temporal_ab/A_9000.pt'
+    base_hash = read('reports/g3_selection/temporal/train.json')['arms']['A']['hash']
+    assert restore_adapter(model,base)==base_hash
+    assert VIEWS==spec['views'] and model.six_fusion.crossview is None
+    result = dict(names=names,starts=ref['starts'][:5],seeds=spec['seeds'],weights=ref['weights'],
+                  manifest=ref['manifest'],baseline=base_hash,arms={},noise={})
+    banks = {}
+    for seed in spec['seeds']:
+        path = Path(f'runs/final_pairs/{seed}.npy')
+        result['noise'][seed] = sha(path)
+        assert result['noise'][seed]==hashes[str(path)]
+        banks[seed] = torch.from_numpy(np.load(path)).cuda()
+        assert tuple(banks[seed].shape)==(14,4,32,48)
+    bank = banks[1234]
+    first = np.load(f'runs/temporal_replay/A_1234_{names[0]}.npz')['windows'][0]
+    assert np.array_equal(render(names[0],np.arange(14),np.arange(14)),first)
+    result['full_control'] = 'exact'
+    for arm in spec['jobs'][args.diagnostic]:
+        digest = base_hash
+        if arm in ('A13','B13'):
+            record = read(f'reports/g3_five/{arm[0]}.json')
+            digest = record['adapters']['13500']
+            assert record['start']==base_hash and restore_adapter(model,ROOT/f'runs/five_{arm[0]}/13500.pt')==digest
+        views = spec['active'][arm]
+        model.six_fusion.views = views
+        # An inactive feature perturbation must leave both fused tensors unchanged.
+        with torch.inference_mode(),torch.autocast('cuda',dtype=torch.float16):
+            f = {k:(v[:14] if k=='vector' else v[:,:14]).cuda() for k,v in features[names[0]].items()}
+            expected = model.six_fusion(f)
+            missing = sorted(set(range(6))-set(views))
+            if missing:
+                for k in ('concat','crossattn'):
+                    f[k][missing] = 7.5
+                actual = model.six_fusion(f)
+                assert all(torch.equal(expected[k],actual[k]) for k in expected)
+                model.six_fusion.views = list(range(6))
+                unmasked = model.six_fusion(f)
+                assert all(not torch.equal(expected[k],unmasked[k]) for k in ('concat','crossattn'))
+                model.six_fusion.views = views
+        result['arms'][arm] = dict(hash=digest,views=views,masked_perturbation='PASS' if missing else 'N/A')
+        for seed,bank in banks.items():
+            for n in names:
+                windows = [render(n,np.arange(i,i+14),np.arange(14)) for i in result['starts']]
+                np.savez(out/f'{arm}_{seed}_{n}.npz',windows=windows)
+    result.update(status='PASS',elapsed=monotonic()-start,peak=torch.cuda.max_memory_allocated())
+    (out/'result.json').write_text(json.dumps(result,indent=2)+'\n')
+    raise SystemExit(0)
 
 if args.temporal or args.five:
     train = ROOT/'runs/temporal_ab'

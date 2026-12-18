@@ -1,5 +1,5 @@
 # 当前状态
 
-[G3 五倍数据与等步训练实验](reports/g3_five/review.md)已完成，等待评审。新增 720 段合格数据，两组各训练到 18000 步。两组均未通过三种子验收，保留冻结基线和上一轮 A 的 9000 步候选。原始与四格视频位于项目内 runs/five_media。
+[G3 诊断](reports/g3_diagnostic/review.md)已完成，等待评审。A、B 到 13500 步均出现时序退化。保留 9000 步六路候选。额外视角对前视不可见车辆有收益，左侧证据最明确。右侧仅覆盖一条路线，正后没有独占样本。
 
-下一步评审退化及局部收益。[专项设计](docs/design/generation_first/g3/README.md)未授权追加训练、推理探索或时序第二、三阶段。
+下一步评审退化区间、位置及漏车案例。本地对照视频位于 runs/diag_media。[专项](docs/design/generation_first/g3/README.md)不含新训练、采集或架构变更授权。

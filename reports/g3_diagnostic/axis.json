@@ -1,0 +1,70 @@
+{
+  "names": [
+    "val_scale001",
+    "val_scale002",
+    "val_scale003",
+    "val_scale004",
+    "val_scale005",
+    "val_scale007",
+    "val_scale008",
+    "val_scale009",
+    "val_scale010",
+    "val_scale011",
+    "val_scale013",
+    "val_scale015",
+    "val_scale016",
+    "val_scale018",
+    "val_scale020",
+    "val_scale021",
+    "val_scale022",
+    "val_scale024",
+    "val_scale025",
+    "val_scale026"
+  ],
+  "starts": [
+    0,
+    14,
+    28,
+    42,
+    50
+  ],
+  "seeds": [
+    1234,
+    2345,
+    3456
+  ],
+  "weights": "8c6ed373b643811e9977a39b900e43297670de470b17dd6d9e8dd2306af62ac7",
+  "manifest": {
+    "data/carla/g3_scale": "a45ad28ca2d2f7ca09713d9920199a6016c19877e8b6509ec367ce1542b7ab5f"
+  },
+  "baseline": "80636b30244117d511712aad802fe6e42ddc6ab4a2b2816dcb4fadeaa808653e",
+  "arms": {
+    "front": {
+      "hash": "80636b30244117d511712aad802fe6e42ddc6ab4a2b2816dcb4fadeaa808653e",
+      "views": [
+        0
+      ],
+      "masked_perturbation": "PASS"
+    },
+    "noRear": {
+      "hash": "80636b30244117d511712aad802fe6e42ddc6ab4a2b2816dcb4fadeaa808653e",
+      "views": [
+        0,
+        1,
+        2,
+        4,
+        5
+      ],
+      "masked_perturbation": "PASS"
+    }
+  },
+  "noise": {
+    "1234": "d0cb473869a3aa160f3e8ee81085b05e718f71bb42dae6a781403876dccf4cb9",
+    "2345": "0cc4f80b15699ff91df874974b4920460a56bb301829ac55d73660318523ff0b",
+    "3456": "71433d2ca0bc80bb112ece58ff2906fabae7fbed8febeda4a454fff12aafd295"
+  },
+  "full_control": "exact",
+  "status": "PASS",
+  "elapsed": 5434.894215061009,
+  "peak": 8358386176
+}

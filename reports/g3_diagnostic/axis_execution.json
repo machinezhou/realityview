@@ -1,0 +1,17 @@
+{
+  "command": [
+    "/home/lawson/projects/realityview/.conda/envs/g3_train/bin/python",
+    "work/scripts/continuity_replay.py",
+    "--diagnostic",
+    "axis"
+  ],
+  "kind": "model",
+  "started_unix": 1797572344.701741,
+  "timeout_s": 14400,
+  "project_disk_limit_bytes": 300000000000,
+  "gpu_measurement": "nvidia-smi whole-device used MiB, includes desktop; sampled every 2 s",
+  "exit_code": 0,
+  "elapsed_s": 5439.5117514700105,
+  "stop_reason": null,
+  "last_project_disk_bytes": 244034805760
+}
