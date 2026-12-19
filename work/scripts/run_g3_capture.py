@@ -36,8 +36,22 @@ with (out/'stdout.log').open('w') as log:
   else:raise TimeoutError('CARLA startup readiness timeout')
   subprocess.run([str(r/'.conda/envs/g3_carla/bin/python'),str(r/'work/scripts'/('follow_gt.py' if args.follow_gt else 'five_inventory.py' if args.inventory else 'collect_scale.py' if args.scale else 'collect_g3.py'))]+(['--config',args.capture_config] if args.capture_config else []),cwd=r,env=env,check=True)
  finally:
-  if p.poll() is None:
-   os.killpg(p.pid,signal.SIGTERM)
-   try:p.wait(20)
-   except subprocess.TimeoutExpired:os.killpg(p.pid,signal.SIGKILL);p.wait()
-  (out/'exit.json').write_text(json.dumps({'server_returncode':p.returncode,'owned_process_stopped':True})+'\n')
+  # The launcher can exit before the renderer. Only signal our own new session.
+  def live_server_group():
+   p.poll()
+   for f in Path('/proc').glob('[0-9]*/stat'):
+    try:
+     state,_,group,session=f.read_text(errors='replace').rsplit(')',1)[1].split()[:4]
+    except (FileNotFoundError,ProcessLookupError,PermissionError):
+     continue
+    if state!='Z' and group==session==str(p.pid):return True
+   return False
+  for sig,delay in [(signal.SIGTERM,20),(signal.SIGKILL,5)]:
+   if not live_server_group():break
+   try:os.killpg(p.pid,sig)
+   except ProcessLookupError:break
+   until=time.monotonic()+delay
+   while live_server_group() and time.monotonic()<until:time.sleep(.2)
+  stopped=not live_server_group()
+  (out/'exit.json').write_text(json.dumps({'server_returncode':p.poll(),'owned_process_stopped':stopped})+'\n')
+  if not stopped:raise RuntimeError('CARLA session still active')

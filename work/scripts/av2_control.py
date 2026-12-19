@@ -29,7 +29,7 @@ def transform(row):
     return t
 
 
-def prepare(out):
+def prepare(out, reuse=None):
     import pyarrow.feather as ft
     out.mkdir(exist_ok=False)
     for key in ['images','intrinsics','extrinsics','ego_pose']:
@@ -64,10 +64,13 @@ def prepare(out):
             score[i]=-1
     start=int(score.argmax())
     assert score[start]>0
-    ref=times[start:start+N]
-    stamps=matches[start:start+N]
+    offset,count=(start,N) if reuse is None else (0,101)
+    ref=times[offset:offset+count]
+    stamps=matches[offset:offset+count]
+    assert len(ref)==count and np.max(abs(np.diff(ref)-1e8))<1e7
     assert np.all(np.diff(stamps,axis=0)>0)
-    origin=np.linalg.inv(pose[ref[0]])
+    # Keep the pilot's world origin for exactly comparable projected pixels.
+    origin=np.linalg.inv(pose[times[start]])
     views=[]
     rows=[]
     for j,t in enumerate(ref):
@@ -90,9 +93,16 @@ def prepare(out):
     ego=origin@np.stack([pose[t] for t in ref])
     np.savez(out/'poses.npz',views=views,ego=ego,follow=follow,k=K,ts=ref)
     data=dict(log=LOG.name,source_hashes={x.name:sha(x) for x in [pose_file,*sorted((LOG/'calibration').glob('*.feather'))]},
-              first=start,count=N,hz=10,camera_order=RING,max_skew_ms=abs(stamps-ref[:,None]).max()/1e6,
-              heading_change_deg=np.rad2deg(score[start]),ground=-.36,rig_center_x=center_x,
+              first=offset,count=count,hz=10,camera_order=RING,max_skew_ms=abs(stamps-ref[:,None]).max()/1e6,
+              heading_change_deg=np.rad2deg(abs(yaw[offset+count-1]-yaw[offset])),ground=-.36,rig_center_x=center_x,
               target_mount=follow.tolist(),target_K=K.tolist(),frames=rows)
+    if reuse is not None:
+        old=json.loads((reuse/'inputs.json').read_text())
+        assert start==old['first'] and rows[start:start+N]==old['frames']
+        assert data['source_hashes']==old['source_hashes']
+        for key,now in [('views',views),('ego',ego)]:
+            np.testing.assert_array_equal(np.array(now)[start:start+N],np.load(reuse/'poses.npz')[key])
+        data['reuse_start']=start
     (out/'inputs.json').write_text(json.dumps(data,indent=2))
     print({k:v for k,v in data.items() if k!='frames'},flush=True)
 
@@ -105,7 +115,7 @@ def images(out,t,maps):
     return [cameras.read_rgb(out,t,c,m) for c,m in enumerate(maps)]
 
 
-def estimate(out):
+def estimate(out,reuse=None):
     import torch
     from pi3.models.pi3x import Pi3X
     from safetensors.torch import load_file
@@ -127,7 +137,19 @@ def estimate(out):
     dest=out/'depth'
     dest.mkdir()
     records=[]
-    for t in range(N):
+    if reuse is not None:
+        start_old=json.loads((out/'inputs.json').read_text())['reuse_start']
+        original=json.loads((reuse/'depth.json').read_text())
+        assert original['weights']==info
+    for t in range(len(poses)):
+        if reuse is not None and start_old<=t<start_old+N:
+            i=t-start_old
+            path=reuse/f'depth/{i:03d}.npz'
+            record=original['frames'][i]
+            assert sha(path)==record['sha256']
+            (dest/f'{t:03d}.npz').symlink_to(path.resolve())
+            records.append(dict(record,index=t,reused=i))
+            continue
         rgb=images(out,t,maps)
         z,confidence,k=pi3x.predict(net,rgb,poses[t].copy(),intr)
         assert z.shape==(7,294,504) and np.isfinite(z).all() and np.isfinite(confidence).all()
@@ -183,7 +205,27 @@ def adjust(z,good,k,views,ego,fit,test=None):
     return aligned,stats
 
 
-def render(out,arm):
+def height_prior(z, good, k, poses, ego, ground):
+    """Probe a single global metric scale, assuming a locally flat road."""
+    _, h, w = z.shape
+    y, x = np.mgrid[int(.72*h):h, int(.20*w):int(.80*w)]
+    pixel = np.stack((x,y,np.ones_like(x)),axis=-1)
+    rig = np.linalg.inv(ego) @ poses
+    down = -(rig[:,:3,:3] @ np.linalg.inv(k))[:,2]
+    drop = np.einsum('ci,hwi->chw',down,pixel) * z[:,y,x]
+    medians = []
+    for cam, grid in enumerate(drop):
+        valid = good[cam,y,x] & (grid > 0)
+        if valid.sum() > grid.size / 4:
+            medians.append(float((rig[cam,2,3]-ground) / np.median(grid[valid])))
+    if len(medians) < 4:
+        raise ValueError('Insufficient candidate ground support')
+    scale = float(np.median(medians))
+    assert scale > 0 and np.isfinite(scale)
+    return z * scale, dict(multiplier=scale, per_view=medians)
+
+
+def render(out,arm,reuse=None):
     # Geometry-only CPU process. trimesh is installed only in the isolated candidate.
     sys.path.append(str(ROOT/'.conda/envs/driverender/lib/python3.12/site-packages'))
     from realityview.render import unproject,project,composite
@@ -200,14 +242,32 @@ def render(out,arm):
     car=load_black_car(asset)
     car[0][:,0]+=mount[0,3]+10
     vehicle=layer(car,mount,intr,-.36)
-    np.savez_compressed(target/'camera_pose.npz',cam_c2w_world=cams,intrinsics=np.tile(intr,(N,1)))
+    np.savez_compressed(target/'camera_pose.npz',cam_c2w_world=cams,intrinsics=np.tile(intr,(len(cams),1)))
     masks=[];dyn=[];rows=[]
-    for t in range(N):
+    if reuse is not None:
+        assert arm=='E'
+        offset=json.loads((out/'inputs.json').read_text())['reuse_start']
+        np.testing.assert_array_equal(cams[offset:offset+N],np.load(reuse/'E/camera_pose.npz')['cam_c2w_world'])
+        prior=json.loads((reuse/'E/stats.json').read_text())['rows']
+        packed=np.load(reuse/'E/masks.npz')
+        old_mask,old_dyn=(np.unpackbits(packed[k]).reshape(packed['shape']).astype(bool) for k in ('alpha','dynamic'))
+    for t in range(len(cams)):
+        if reuse is not None and offset<=t<offset+N:
+            i=t-offset
+            src=reuse/f'E/frames_pc/{i:04d}.png'
+            assert sha(src)==prior[i]['sha256']
+            (target/f'frames_pc/{t:04d}.png').symlink_to(src.resolve())
+            rows.append(dict(prior[i],index=t,reused=i))
+            masks.append(old_mask[i])
+            dyn.append(old_dyn[i])
+            continue
         z,good,k=vision(out,t,maps)
         row={'index':t}
         if arm=='A':
             fit,_,row['sweep_sha256']=points(a['ts'][t])
             z,row['fit']=adjust(z,good,k,views[t],ego[t],fit)
+        elif arm=='E':
+            z,row['height']=height_prior(z,good,k,views[t],ego[t],-.36)
         data=dict(depth=z,valid=good,moving=np.zeros_like(good),stats=[],intrinsics=k,camera_to_world=views[t])
         xyz,colors,valid=unproject(data,images(out,t,maps),filter_flying_points=True)
         cloud=xyz[valid],colors[valid],data['moving'][valid]
@@ -249,11 +309,19 @@ def evaluate(out):
 
 if __name__=='__main__':
     p=argparse.ArgumentParser()
-    p.add_argument('stage',choices=['prepare','depth','A','C','evaluate'])
+    p.add_argument('stage',choices=['prepare','depth','A','C','E','evaluate'])
     p.add_argument('out',type=Path)
+    p.add_argument('--extend-height',action='store_true')
     args=p.parse_args()
     assert args.out.resolve().parent==ROOT/'runs'
-    if args.stage in ('A','C'):
+    if args.extend_height:
+        reuse=ROOT/'runs/av2_small'
+        assert args.out.resolve()!=reuse
+        if args.stage=='E':
+            render(args.out,'E',reuse)
+        else:
+            {'prepare':prepare,'depth':estimate}[args.stage](args.out,reuse)
+    elif args.stage in ('A','C','E'):
         render(args.out,args.stage)
     else:
         dict(prepare=prepare,depth=estimate,evaluate=evaluate)[args.stage](args.out)

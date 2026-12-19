@@ -1,0 +1,563 @@
+{
+  "runs": {
+    "follow_monitor": {
+      "status": "PASS",
+      "wall_s": 29.217,
+      "exit_code": 0,
+      "stop_reason": null,
+      "device_max_mib": 7599,
+      "available_system_min_kib": 37178176,
+      "samples": 14,
+      "ledger_sha256": "f71e1a72f575aa54c68e0adaf036097a63c1e361c74ad2653d1ddfc572e555cc"
+    },
+    "follow_media": {
+      "status": "PASS",
+      "wall_s": 19.406,
+      "exit_code": 0,
+      "stop_reason": null,
+      "device_max_mib": 762,
+      "available_system_min_kib": 41634500,
+      "samples": 9,
+      "ledger_sha256": "3a3dd961d84d9b8d03ece41a75d4d8a8b72d541b495cd053b0a7f1fba5929332"
+    },
+    "dr_code": {
+      "status": "FAIL",
+      "wall_s": 564.833,
+      "exit_code": -15,
+      "stop_reason": null,
+      "device_max_mib": 7566,
+      "available_system_min_kib": 35604296,
+      "samples": 273,
+      "ledger_sha256": "84b60a2fddcf824efdeaa49f84f2af570adaac7eca63ad4f70dc8fbc80d4aa2f"
+    },
+    "dr_source": {
+      "status": "PASS",
+      "wall_s": 64.932,
+      "exit_code": 0,
+      "stop_reason": null,
+      "device_max_mib": 702,
+      "available_system_min_kib": 42755044,
+      "samples": 31,
+      "ledger_sha256": "3cb4fc4183d77dad08e1698290b7cbfd73be1e19834a7b0e220ae4b083251266"
+    },
+    "dr_setup": {
+      "status": "FAIL",
+      "wall_s": 197.222,
+      "exit_code": 1,
+      "stop_reason": null,
+      "device_max_mib": 761,
+      "available_system_min_kib": 43362004,
+      "samples": 95,
+      "ledger_sha256": "0806abd46311a252367dbf2f0cc27c795829bf7c12e3ddb6aa8720c51f19cdce"
+    },
+    "dr_setup_local": {
+      "status": "PASS",
+      "wall_s": 663.469,
+      "exit_code": 0,
+      "stop_reason": null,
+      "device_max_mib": 7747,
+      "available_system_min_kib": 34948920,
+      "samples": 322,
+      "ledger_sha256": "cfb37061c3e223976f1ae3a70da997222044ae852eb8ce15c99c987d2cfb46f6"
+    },
+    "dr_weights": {
+      "status": "FAIL",
+      "wall_s": 123.733,
+      "exit_code": -15,
+      "stop_reason": null,
+      "device_max_mib": 707,
+      "available_system_min_kib": 43339788,
+      "samples": 60,
+      "ledger_sha256": "16c5ef8219433f0f6302a3d001d786348d2e7330c7a15f989c70d3973db8508f"
+    },
+    "dr_weights_resume": {
+      "status": "FAIL",
+      "wall_s": 376.616,
+      "exit_code": 1,
+      "stop_reason": null,
+      "device_max_mib": 7447,
+      "available_system_min_kib": 35604296,
+      "samples": 182,
+      "ledger_sha256": "2651a7322d1761d652aca767081a9564c272bddf9d5224bf3718d1e057c8af93"
+    },
+    "dr_assets": {
+      "status": "PASS",
+      "wall_s": 1154.042,
+      "exit_code": 0,
+      "stop_reason": null,
+      "device_max_mib": 983,
+      "available_system_min_kib": 41682744,
+      "samples": 560,
+      "ledger_sha256": "c283673932251d85b5422faf065a8ebaf25671efd00fb45e7adf2b8ca8f2cdef"
+    },
+    "dr_preflight": {
+      "status": "PASS",
+      "wall_s": 5.072,
+      "exit_code": 0,
+      "stop_reason": null,
+      "device_max_mib": 678,
+      "available_system_min_kib": 42131092,
+      "samples": 2,
+      "ledger_sha256": "f14c9126a50e3e0a7618261229485055ed23c910d0d3de2fdf6b97fa0631c1d7"
+    },
+    "dr_example": {
+      "status": "PASS",
+      "wall_s": 57.437,
+      "exit_code": 0,
+      "stop_reason": null,
+      "device_max_mib": 9994,
+      "available_system_min_kib": 34712444,
+      "samples": 28,
+      "ledger_sha256": "25fbbe0a414f7f748838de9f8e7df59a2eaeb2bd668bcee93328d4eeb4295072"
+    },
+    "dr_video": {
+      "status": "PASS",
+      "wall_s": 7.433,
+      "exit_code": 0,
+      "stop_reason": null,
+      "device_max_mib": 652,
+      "available_system_min_kib": 43723356,
+      "samples": 3,
+      "ledger_sha256": "a64dd2e3471c127984686f16ac13b62e952ee3c578bf0a7746ccde8c97013f28"
+    },
+    "pi3x_source": {
+      "status": "PASS",
+      "wall_s": 19.301,
+      "exit_code": 0,
+      "stop_reason": null,
+      "device_max_mib": 648,
+      "available_system_min_kib": 42810936,
+      "samples": 9,
+      "ledger_sha256": "636891413fc50647cae1dfb13deca052d40cdfc6da64cc4d66f6abda151464ce"
+    },
+    "pi3x_assets": {
+      "status": "FAIL",
+      "wall_s": 666.007,
+      "exit_code": 1,
+      "stop_reason": null,
+      "device_max_mib": 653,
+      "available_system_min_kib": 41674400,
+      "samples": 323,
+      "ledger_sha256": "68223b5afb59346e566bddf73de9b2b41443f97a5f4bfacef8f33cfd63dcfbf8"
+    },
+    "pi3x_complete": {
+      "status": "PASS",
+      "wall_s": 23.24,
+      "exit_code": 0,
+      "stop_reason": null,
+      "device_max_mib": 652,
+      "available_system_min_kib": 43474684,
+      "samples": 11,
+      "ledger_sha256": "c3bcf216d99a6ab2f311d6f0bedc9a30e7f00afa6c7b62697079d4fd9cd5ae6f"
+    },
+    "pilot_inputs": {
+      "status": "PASS",
+      "wall_s": 3.009,
+      "exit_code": 0,
+      "stop_reason": null,
+      "device_max_mib": 652,
+      "available_system_min_kib": 43606028,
+      "samples": 1,
+      "ledger_sha256": "c56865bf2f3f28e40b3e7a67e92b1423045056052e29a0777c3d40ebfb1de8c2"
+    },
+    "pilot_pi3x": {
+      "status": "PASS",
+      "wall_s": 25.212,
+      "exit_code": 0,
+      "stop_reason": null,
+      "device_max_mib": 9108,
+      "available_system_min_kib": 38837860,
+      "samples": 12,
+      "ledger_sha256": "7b346e60ca646f2f6b80fc5bc9eaf2468cda504d399139f0c40c765e47eb742c"
+    },
+    "pilot_visual": {
+      "status": "PASS",
+      "wall_s": 9.085,
+      "exit_code": 0,
+      "stop_reason": null,
+      "device_max_mib": 652,
+      "available_system_min_kib": 43374632,
+      "samples": 4,
+      "ledger_sha256": "b050fbf4e902af331c492ed9790beddd6bc8779f473a483c6f6308390ecc3c18"
+    },
+    "pilot_assisted": {
+      "status": "PASS",
+      "wall_s": 23.192,
+      "exit_code": 0,
+      "stop_reason": null,
+      "device_max_mib": 652,
+      "available_system_min_kib": 43339444,
+      "samples": 11,
+      "ledger_sha256": "b64bcd0ca9d745f20c652f3a91b4c761e27cadc548d5bea96758d1976ae9ed0f"
+    },
+    "pilot_holdout": {
+      "status": "PASS",
+      "wall_s": 17.233,
+      "exit_code": 0,
+      "stop_reason": null,
+      "device_max_mib": 652,
+      "available_system_min_kib": 43341808,
+      "samples": 8,
+      "ledger_sha256": "f6d8ea2385496da64cb36c3ae22fbd9f0874eb48ea777557cffbb6efb1ed2204"
+    },
+    "pilot_B": {
+      "status": "PASS",
+      "wall_s": 15.137,
+      "exit_code": 0,
+      "stop_reason": null,
+      "device_max_mib": 9994,
+      "available_system_min_kib": 42028656,
+      "samples": 7,
+      "ledger_sha256": "874498379ba875c70f4898da04faa054f9b7c2e8609a7372de0f887b6f8fffa6"
+    },
+    "pilot_video_B": {
+      "status": "PASS",
+      "wall_s": 3.046,
+      "exit_code": 0,
+      "stop_reason": null,
+      "device_max_mib": 652,
+      "available_system_min_kib": 43572500,
+      "samples": 1,
+      "ledger_sha256": "31980c585b8fe035709a9b7c30150197470d37c95441ad92a929894e4636ca30"
+    },
+    "pilot_D": {
+      "status": "PASS",
+      "wall_s": 15.143,
+      "exit_code": 0,
+      "stop_reason": null,
+      "device_max_mib": 9994,
+      "available_system_min_kib": 42064424,
+      "samples": 7,
+      "ledger_sha256": "c01bf8b880e223fa3bca072d6cb4f346bd2e53b92db174abf0e6ad02432a30b8"
+    },
+    "pilot_video_D": {
+      "status": "PASS",
+      "wall_s": 3.055,
+      "exit_code": 0,
+      "stop_reason": null,
+      "device_max_mib": 652,
+      "available_system_min_kib": 43625872,
+      "samples": 1,
+      "ledger_sha256": "30bcb8f2fb4d86a70d58d25b0e9dcb7bff645b9dcabd18c77a8195773cc6aa2b"
+    },
+    "pilot_review": {
+      "status": "PASS",
+      "wall_s": 5.086,
+      "exit_code": 0,
+      "stop_reason": null,
+      "device_max_mib": 652,
+      "available_system_min_kib": 43555612,
+      "samples": 2,
+      "ledger_sha256": "4ff54a812ef7f9cfcf33f1cbe544d25cbb052f9e5fea07f0c9be43602b9e1199"
+    },
+    "pilot_height": {
+      "status": "PASS",
+      "wall_s": 9.124,
+      "exit_code": 0,
+      "stop_reason": null,
+      "device_max_mib": 648,
+      "available_system_min_kib": 43505024,
+      "samples": 4,
+      "ledger_sha256": "20710d1976c19ca67dafee03ca68717b6a10c943c2eb1e6afd17ea0746bf5578"
+    },
+    "pilot_F": {
+      "status": "PASS",
+      "wall_s": 15.154,
+      "exit_code": 0,
+      "stop_reason": null,
+      "device_max_mib": 9989,
+      "available_system_min_kib": 42249248,
+      "samples": 7,
+      "ledger_sha256": "07326b217b19f10e3fa14674656b38389bbb674364c1493422c62e4e7f9c6ebc"
+    },
+    "pilot_video_F": {
+      "status": "PASS",
+      "wall_s": 3.049,
+      "exit_code": 0,
+      "stop_reason": null,
+      "device_max_mib": 648,
+      "available_system_min_kib": 43704976,
+      "samples": 1,
+      "ledger_sha256": "3a9f106882ff92c4d7e44fb579a9c9e7b51940e3bfb7d180913d9b12a47e9a16"
+    },
+    "pilot_support_F": {
+      "status": "PASS",
+      "wall_s": 3.019,
+      "exit_code": 0,
+      "stop_reason": null,
+      "device_max_mib": 648,
+      "available_system_min_kib": 43717664,
+      "samples": 1,
+      "ledger_sha256": "415946677f51f3277f89a1fd38818a7b40abf9c4484984c53ff2c95288698f06"
+    },
+    "pilot_label_eval": {
+      "status": "PASS",
+      "wall_s": 5.073,
+      "exit_code": 0,
+      "stop_reason": null,
+      "device_max_mib": 648,
+      "available_system_min_kib": 43215656,
+      "samples": 2,
+      "ledger_sha256": "122d29c826ff99437b7200cf6b9f6cbaf4001bbb5c24f3cc10de800444ce97e8"
+    },
+    "pilot_mask": {
+      "status": "PASS",
+      "wall_s": 3.043,
+      "exit_code": 0,
+      "stop_reason": null,
+      "device_max_mib": 647,
+      "available_system_min_kib": 43711896,
+      "samples": 1,
+      "ledger_sha256": "e915c2772b29de548deab814339812b597405d3dc49d7046134a9721637638fb"
+    },
+    "pilot_dependency": {
+      "status": "PASS",
+      "wall_s": 15.162,
+      "exit_code": 0,
+      "stop_reason": null,
+      "device_max_mib": 9988,
+      "available_system_min_kib": 42018252,
+      "samples": 7,
+      "ledger_sha256": "caff0162f6fb8782dfe60da1a31df8121a616c6c1bb8643ee27f919cc505d25d"
+    },
+    "pilot_dependency_eval": {
+      "status": "PASS",
+      "wall_s": 3.024,
+      "exit_code": 0,
+      "stop_reason": null,
+      "device_max_mib": 647,
+      "available_system_min_kib": 43544804,
+      "samples": 1,
+      "ledger_sha256": "c0960d3f5ce6fcdc5d296b31d7d8ed409393466a99bdc1bda9a02a1262b0852b"
+    },
+    "sample_inputs": {
+      "status": "PASS",
+      "wall_s": 3.02,
+      "exit_code": 0,
+      "stop_reason": null,
+      "device_max_mib": 647,
+      "available_system_min_kib": 43655972,
+      "samples": 1,
+      "ledger_sha256": "7e2eb3c44eb510a17c9546ffe2f0e180ae380212b1f68d4475092488086cc7f9"
+    },
+    "sample_depths": {
+      "status": "PASS",
+      "wall_s": 37.303,
+      "exit_code": 0,
+      "stop_reason": null,
+      "device_max_mib": 9108,
+      "available_system_min_kib": 38670792,
+      "samples": 18,
+      "ledger_sha256": "aa5d94395fc349a0f3480f7e8ac04260a5ba32e7a37c56563bc5d21eb3af3616"
+    },
+    "sample_projection": {
+      "status": "PASS",
+      "wall_s": 13.112,
+      "exit_code": 0,
+      "stop_reason": null,
+      "device_max_mib": 652,
+      "available_system_min_kib": 43307920,
+      "samples": 6,
+      "ledger_sha256": "7373416c07c2c094178050d849356924423404017bbcb53b7da7c1c6763cedbe"
+    },
+    "sample_generation": {
+      "status": "PASS",
+      "wall_s": 35.265,
+      "exit_code": 0,
+      "stop_reason": null,
+      "device_max_mib": 9994,
+      "available_system_min_kib": 41752568,
+      "samples": 17,
+      "ledger_sha256": "9a9150c629d1f6c3cb8408e09226b54314e997297dc8605b30df10ecd452e0a6"
+    },
+    "sample_media": {
+      "status": "PASS",
+      "wall_s": 5.108,
+      "exit_code": 0,
+      "stop_reason": null,
+      "device_max_mib": 652,
+      "available_system_min_kib": 43496712,
+      "samples": 2,
+      "ledger_sha256": "81a4055d32684351eb891a4841bba40a64af68269b94c485ec3be80797e44f7d"
+    },
+    "sample_review": {
+      "status": "PASS",
+      "wall_s": 3.023,
+      "exit_code": 0,
+      "stop_reason": null,
+      "device_max_mib": 652,
+      "available_system_min_kib": 43566780,
+      "samples": 1,
+      "ledger_sha256": "0b292540ec12333130540ce68b21519cbb70cbf0c8b51ccf2685030a1816e0f9"
+    },
+    "sample_context": {
+      "status": "PASS",
+      "wall_s": 3.103,
+      "exit_code": 0,
+      "stop_reason": null,
+      "device_max_mib": 652,
+      "available_system_min_kib": 43656680,
+      "samples": 1,
+      "ledger_sha256": "9aed924cf95c84bdb0d4f1a184eadc3ab50c8c45fa61d66c76b6b5b89311c5a9"
+    },
+    "phase1_verify": {
+      "status": "PASS",
+      "wall_s": 31.487,
+      "exit_code": 0,
+      "stop_reason": null,
+      "device_max_mib": 652,
+      "available_system_min_kib": 43558504,
+      "samples": 15,
+      "ledger_sha256": "ed80ca2e1cb6ace6db13fe8338f74448f9c7eb787fef1db09856af00f377bdc5"
+    }
+  },
+  "allocated_bytes": {
+    ".conda/envs/driverender": 6101450752,
+    "data/models/driverender": 14370541568,
+    "data/models/pi3x": 5440360448,
+    "data/models/dr_mesh": 3817472,
+    "upstream/pi3x_control": 376832,
+    "upstream/driverender_161": 90771456,
+    "runs/follow_gt": 956731392,
+    "runs/dr_161": 75735040,
+    "runs/av2_small": 220262400,
+    "runs/av2_continuity": 218505216,
+    ".cache/drhome": 30146560
+  },
+  "weights": [
+    {
+      "repo": "jxugl777/DriveRender",
+      "revision": "2bf753832547b2f66eebcdae7bf3099f6dc4fbe8",
+      "file": "1.3b_2step.safetensors",
+      "size": 2987079232,
+      "sha256": "7fdeb3f7041f98e84a84e15bbe27d1f6c5b0028d2ad2ee5a85b2497c708fad24",
+      "linked": false
+    },
+    {
+      "repo": "Wan-AI/Wan2.1-T2V-1.3B",
+      "revision": "37ec512624d61f7aa208f7ea8140a131f93afc9a",
+      "file": "Wan2.1_VAE.pth",
+      "size": 507609880,
+      "sha256": "38071ab59bd94681c686fa51d75a1968f64e470262043be31f7a094e442fd981",
+      "linked": true
+    },
+    {
+      "repo": "Wan-AI/Wan2.1-T2V-1.3B",
+      "revision": "37ec512624d61f7aa208f7ea8140a131f93afc9a",
+      "file": "google/umt5-xxl/spiece.model",
+      "size": 4548313,
+      "sha256": "e3909a67b780650b35cf529ac782ad2b6b26e6d1f849d3fbb6a872905f452458",
+      "linked": false
+    },
+    {
+      "repo": "Wan-AI/Wan2.1-T2V-1.3B",
+      "revision": "37ec512624d61f7aa208f7ea8140a131f93afc9a",
+      "file": "google/umt5-xxl/tokenizer.json",
+      "size": 16837417,
+      "sha256": "6e197b4d3dbd71da14b4eb255f4fa91c9c1f2068b20a2de2472967ca3d22602b",
+      "linked": false
+    },
+    {
+      "repo": "Wan-AI/Wan2.1-T2V-1.3B",
+      "revision": "37ec512624d61f7aa208f7ea8140a131f93afc9a",
+      "file": "google/umt5-xxl/tokenizer_config.json",
+      "size": 61728,
+      "sha256": "ed9a3a8b0faa71a70a32847e0435fe036e6e112d4df4edb7bb48a921e344dc05",
+      "linked": false
+    },
+    {
+      "repo": "Wan-AI/Wan2.1-T2V-1.3B",
+      "revision": "37ec512624d61f7aa208f7ea8140a131f93afc9a",
+      "file": "google/umt5-xxl/special_tokens_map.json",
+      "size": 6623,
+      "sha256": "7b8a9f5040adb67b5805abdfd42c1f8d0f3d0e711f10726580eb3789cd0ad61d",
+      "linked": false
+    },
+    {
+      "repo": "Wan-AI/Wan2.1-T2V-1.3B",
+      "revision": "37ec512624d61f7aa208f7ea8140a131f93afc9a",
+      "file": "models_t5_umt5-xxl-enc-bf16.pth",
+      "size": 11361920418,
+      "sha256": "7cace0da2b446bbbbc57d031ab6cf163a3d59b366da94e5afe36745b746fd81d",
+      "linked": false
+    },
+    {
+      "repo": "yyfz233/Pi3X",
+      "revision": "bb1deea4d7423de5b30691739cb451a3f57dc1d5",
+      "file": "config.json",
+      "size": 44,
+      "sha256": "0e7d23382f8dc98b6eb15c546a5cb6bfe0021e290d43d72adb0842d57b031967",
+      "linked": false
+    },
+    {
+      "repo": "yyfz233/Pi3X",
+      "revision": "bb1deea4d7423de5b30691739cb451a3f57dc1d5",
+      "file": "model.safetensors",
+      "size": 5440325620,
+      "sha256": "69972d6e1c4492cb4d737a84fe940e357087d81c52f5c9b7c160b49c1f41669a",
+      "linked": false
+    }
+  ],
+  "sha256": {
+    "work/scripts/bounded_run.py": "6eea42ac7801672c0a517113b2a55c0746c98e68bd655120650ea4f38cbec613",
+    "work/scripts/run_g3_capture.py": "608afc75b317590c4059e02276fce8f32210eb9c59bb988b5853b6f8d067ba40",
+    "work/scripts/follow_gt.py": "222aacb0bb069ecdeae07f49c514145bc20acfd4938ec51569d6f15fca938316",
+    "work/scripts/follow_media.py": "9ddaafea7f290a5add9142b6357300b8dd3c7f1f82850338174066280535a172",
+    "work/scripts/av2_control.py": "ba47bc890bdb731daa274b4f4e0843d363b87db1e5d547fc48726ccb8a4fe647",
+    "work/scripts/av2_review.py": "dab940b6930ab7c4ace386127b894fa93c57913ce1f5bd91ccecd388b7619f27",
+    "work/scripts/av2_small.sh": "5cf7a5346f37dba78d089ec43912444d0b3cc03b2e727f5d0c721420b48ad05c",
+    "work/scripts/av2_height.sh": "052ea99c20fee6cee584d13690e8ec4b7e21624dbcc682b65caa541a2aebfc81",
+    "work/scripts/av2_dependency.py": "3b0299a843ca97535cb0e7b72c079467edf1b92ce92fc2ee0860d0f88a414180",
+    "work/scripts/av2_verify.py": "913e115825f8f9d1c1ce17c54dadc97fe99b0739de39f5c8e674570879e2532e",
+    "work/scripts/av2_continuity.sh": "2d8fbab5243b55edf278694410afdcde6e7837136b699088e5eddcd1dd884ac5",
+    "work/scripts/av2_compare_context.py": "5f34238c503108b1ae27309e99330b89f1c685f851d9e056336d3b1ea2e955cb",
+    "work/scripts/dr_env.sh": "106e01d944fbb24716c0d230029188926ec529cee55c8a1ff0e270a85aa800c0",
+    "work/scripts/dr_example.py": "0d90af38fbc4814da1ec6ecc9b9cf485cec84d8f6ffdb1363c510c1830f4fe53",
+    "work/scripts/dr_media.py": "f89fdc7690976bcf75b9d7f348f4e19d331bc7014ff43aaa43279be388d68873",
+    "work/scripts/dr_setup.sh": "5997095ec55aebc2b8fbe83e20f694d34e2c43dcfab1f893fbdb749dc5bae348",
+    "work/scripts/dr_consistency.py": "57c9f2ea9cd529cc90ad4b7211a9be977241094045244e24b938102b03ce7cc5",
+    "work/scripts/dr_weights.py": "288713efbbc730730b09f202bd862c35451e595f0906224241d7fc4af4a20f92",
+    "work/scripts/dr_source.py": "c3a8ef66dbb739aa68de18216800411f2ec9caf6052c2496be951cfb0dddb95f",
+    "work/scripts/pi3x_source.py": "035ad06873bae2b757c0279762e8535503ad230a2ecbd3ddcda7fc9f618233de",
+    "work/scripts/phase1_verify.py": "9ba4ea289b2d3bd6e16ca61f8579f2f96cb9e86d39de56a04ad4ed39661b6a55",
+    "work/scripts/phase1_receipt.py": "470ed4880c3460aed1a94e8d4d522bc0ec1cd1fc8294001c388fc9df7eacd8e4",
+    "work/configs/resource_limits.json": "95bd4ae621a19acd853460a256d9d304e57c98d25415cacb88d7064892fc3753",
+    "reports/phase1/environment.txt": "6ba27af39cada59b6d96045b242a678fd1c0cbd41320da98ce17c315149d5c15",
+    "upstream/pi3x_control/verified-tree.json": "73a906852d999d15b091a1fbdaa456996902d65d94c9d18ac564ddf172f3baf8",
+    "upstream/driverender_161/verified-tree.json": "008fe59eb15acd302b4a4f3d757bf1af1320e750fa8789638957c042fea54931",
+    "data/models/dr_mesh/sedan.glb": "ebee0b15f33ea53442b8f0b803cceacba636f935bdc89b78220f4d18671b408c",
+    "work/tmp/phase1/paper.pdf": "53a4e6f9712ffc97916180f37d25d778c52b37cf7b76c16a4d9c40c8c9a08119",
+    "runs/dr_161/consistency.json": "17d659ee2dd289df0477cc28c40cd229a3baa1afa889a8aa6dd2621bffba6b7c",
+    "runs/dr_161/measurements.json": "2a7835c6164273aef6538ec81aee4fd02392ad1292145e79c76eaeb19b75a269",
+    "runs/dr_161/video.json": "b611fdd4ced6dfdbae6745ec936e5d72defdfd72d4086ec4125716c309d33d42",
+    "runs/av2_small/A/stats.json": "34b44e4bd2250f67f9cab076452b2597a13f266cfd69b854e57287cc3efe8b20",
+    "runs/av2_small/B/consistency.json": "20fca8d97d00886948a12ee07faa761b746330cdb2f20dbf3d1a56681514bce8",
+    "runs/av2_small/B/measurements.json": "08316ed9d800b7575f6e12c0ba3a5ea124ee6e0eb59c3a5d0fd803deb5dfc9ba",
+    "runs/av2_small/B/video.json": "8e3b6200823d49f6b8cd8f65010de8cd30246a8de8ad699fa20163986390efcf",
+    "runs/av2_small/C/stats.json": "9de44114726468227a3cf5596ddf7575ba0302dd9ce5b386934924aa6af2b9b8",
+    "runs/av2_small/D/consistency.json": "1fc78634c83836193e64bf7d09cb6cb93a677327f11bcdd5276953d91e0f01e0",
+    "runs/av2_small/D/measurements.json": "01e6d8f920764c73f195e912532f5a0aa57b535a1359c6ace0121dd831ae8f3d",
+    "runs/av2_small/D/video.json": "8769a2ced61376d91884f2ec4a754a34bfcdf1a35eec3fd2ed32f644383a7993",
+    "runs/av2_small/E/stats.json": "e6b3b1525bf40ca2ef488de7893d9f5c51ca69f400da1d7286e42bcb4aa5acb0",
+    "runs/av2_small/F/consistency.json": "a82b9bcc0487c7e208da3f336c919878763a4fc87a67683cc95d1aa99748bdd7",
+    "runs/av2_small/F/measurements.json": "c308345ed3251d1b08a045860775fccb2597104d5ef7a4cbfc64c728eade4d60",
+    "runs/av2_small/F/video.json": "3858f186aad7869a555124cd6e93112c3fb655123ead462bea08622e97788092",
+    "runs/av2_small/audit.json": "477cc73c232f00358346e6a1e2fbb41c618dfc947c4ad3a75b18a6cb4bef232c",
+    "runs/av2_small/dependency.json": "6495e3e0d6cdc63ab0ac17b55749b0fdd2d7ae39332109d9d87d8d923c98ba4b",
+    "runs/av2_small/depth.json": "8f0ea5a72d86c496933d532bb1151d737ab6346ffa40fb3ea669f0dd8672d4ac",
+    "runs/av2_small/inputs.json": "e7cc5649fdda2f8118363bac2aaf227303b2490bffafc0aadf248e7624474c86",
+    "runs/av2_small/masked/measurements.json": "43e920156dbb6bd35ccd61e1f455b0dc6ac8d73fb2ba4178a100a9146d1a0fe9",
+    "runs/av2_small/missing/inputs.json": "6df1e6da7e99a6063c1ac1462f0adf5c05ed6c769809d5124331ceb6576565e2",
+    "runs/av2_small/review.json": "81bb3f3a7f420d9cb3c768b81823d0e538373263e6192aa5cc66331a63f9e05f",
+    "runs/av2_small/test.json": "34b2a66d1069d164038a433be1f96107d1db21169846fac76cfff08e6ffb6f8c",
+    "runs/av2_continuity/E/stats.json": "e2dcc4e2c423108f232269f9eba83e67f307802fcc790c509af17fc44bb15e3a",
+    "runs/av2_continuity/F/consistency.json": "05970f507a9b58ea3640e9c906c5f6190b1fd8d40c278f9cc2f41ec449816d3d",
+    "runs/av2_continuity/F/measurements.json": "0c0a62b0ce5af2fd9b64a2de2fb6c9f06ba4dacd5160a01225a740785d629ddb",
+    "runs/av2_continuity/F/video.json": "c2cc18eb24f91c72bf3b5bcd2ca35155881ed56e1e718bef932a3963f91cfd5c",
+    "runs/av2_continuity/context.json": "1da9a3a1d5d06663e7780a318c745affa5c55c3c0d178e2d6cc84ef9782589db",
+    "runs/av2_continuity/depth.json": "191e5a8f16e53a1e6803f84fd6b4b58464ea63670ffdeaf0dcc4d81ab6a9cd72",
+    "runs/av2_continuity/inputs.json": "38fde45a7d6ef18290146d614d06da532918f23b960d6879ca9fb1d2117ee890"
+  },
+  "gpu_sampling": "whole device, approximately 2 s",
+  "device": "NVIDIA GeForce RTX 5070 Ti, 595.112.07, 16303 MiB"
+}
