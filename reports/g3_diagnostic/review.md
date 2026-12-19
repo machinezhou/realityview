@@ -76,3 +76,37 @@
 [逐段数据](routes.json) · [逐种子与配对区间](summary.json) · [事件明细](events.json) · [运动方向](motion.json) · [匿名评分](ratings.json) · [解盲表](blind.json) · [视频索引](videos.json) · [哈希](hashes.json) · [中点](mid.json) · [左右](sides.json) · [前后](axis.json)。沿用原 GCD 代码 GPL-3.0、权重 CC-BY-NC-SA-4.0 与 CARLA 资产许可。未训练、采集、改动架构或调用测试集。
 
 三批独立有界推理耗时分别为 [5607 秒](mid_execution.json)、[5599 秒](sides_execution.json)、[5440 秒](axis_execution.json)，项目约 247.31 GB。原始窗口保留在本地。复用 180 份无损视频，新增 360 份无损与 120 份并排对照。所有无损视频解码逐像素核验，并排版检查帧数。对照位于 runs/diag_media，steps 上排 GT、A 中点、A 末点，下排起点、B 中点、B 末点。views 上排 GT、六路、仅前视，下排去左、去右、去正后。每份 64 帧、10 fps，无融合、补帧或平滑。未形成新的画质里程碑，GitHub 仅提交轻量证据。
+
+## 9000 步基线复核与复现
+
+基线为[时序损失实验](../g3_selection/temporal/review.md)中从 7200 步再训练 1800 步的原生损失 A 组。步号沿用该实验口径。B 组使用辅助损失。后来的五倍数据实验 A/B 都从这里的 A 出发。单独加载适配器不能生成视频。
+
+|本地文件|SHA-256|
+|---|---|
+|`data/models/gcd/pardom_direct_rgb_state.pt`|8c6ed373b643811e9977a39b900e43297670de470b17dd6d9e8dd2306af62ac7|
+|`runs/temporal_ab/A_9000.pt`|80636b30244117d511712aad802fe6e42ddc6ab4a2b2816dcb4fadeaa808653e|
+
+优先只读复核 [20 段验证清单与适配器](../g3_selection/temporal/replay.json)。本地 `runs/temporal_replay/A_{seed}_{scene}.npz` 的 `windows` 保存原始窗口。与[逐文件哈希](hashes.json)核验后，按[实际拼接函数](../../work/scripts/continuity_metrics.py)取前四窗全部帧和第五窗最后 8 帧。零起始窗口为 0、14、28、42、50，末次切换是 55→56。无需启动模型。以下只读示例从仓库根目录运行。
+
+```bash
+source work/scripts/g3_env.sh
+python -B - <<'PY'
+import hashlib, json, pathlib, numpy as np
+hashes = json.loads(pathlib.Path('reports/g3_diagnostic/hashes.json').read_text())
+files = [pathlib.Path(k) for k in hashes if k.startswith('runs/temporal_replay/A_')]
+assert len(files) == 60
+for p in files:
+    assert hashlib.sha256(p.read_bytes()).hexdigest() == hashes[str(p)]
+    with np.load(p) as data:
+        w = data['windows']
+        frames = np.concatenate([*w[:4], w[4,-8:]])
+        assert frames.shape == (64,256,384,3)
+print('Verified',len(files))
+PY
+```
+
+历史完整回放入口为 [continuity_replay.py](../../work/scripts/continuity_replay.py) 的 `--temporal` 分支，同时回放 A 和 B。仅在另获许可后通过 [bounded_run.py](../../work/scripts/bounded_run.py) 执行。原脚本以 `exist_ok=False` 创建固定目录，在现有工作区直接运行会退出。重放须用新输出路径，可在项目内另存脚本副本并仅替换该分支的 out，设置 PYTHONPATH 指向仓库的 work/scripts，记录副本哈希。不得删除、重命名或覆盖原结果。有界执行器的运行名也要单独取新值。
+
+- 依赖 `runs/selection/result.json`、`runs/temporal_ab/result.json`、A/B 两份适配器、`data/carla/g3_scale` 清单与六路帧，以及导入时读取的 `data/carla/g3_smoke_v1/manifest.json`。[模型加载](../../work/scripts/g3_gcd_common.py)严格加载基础权重，[适配代码](../../work/scripts/g3_controlled_v2.py)使用 six 分支及 restore_adapter。原文件缺失时先恢复同版本本地资产，Git 不含大权重。
+- 384×256、10 fps、14 帧原生窗口、25 步、CFG 1.0 至 1.5。每窗使用同一份对应种子的初始噪声，文件为 `runs/final_pairs/{1234,2345,3456}.npy`，按[噪声哈希](../g3_selection/paired/hashes.json)核验。训练、验证、测试隔离，Follow 画面不进入生成。
+- 交接时核验了两份基线权重、[早期候选](../g3_selection/result.json)、三份噪声、验证清单、60 份 A 组回放、五倍两组中末点哈希。仅检查文件与实现，未重新执行推理。

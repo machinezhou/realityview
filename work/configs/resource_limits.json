@@ -3,6 +3,6 @@
   "fivefold_conditional_disk_ceiling_bytes": 600000000000,
   "model_experiment_seconds": 14400,
   "updated": "2026-12-19",
-  "authorization": "Frozen camera diagnostics completed. Autonomous in-scope diagnostics through 2026-12-19 09:00 Asia/Shanghai. No scale-up or training.",
+  "authorization": "Handoff only. No active experiment, training, replay, data collection or architecture change. Await new user direction.",
   "max_resource_downgrades": 2
 }
