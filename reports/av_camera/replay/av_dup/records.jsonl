@@ -1,0 +1,5 @@
+{"scene": "val_scale015", "seconds": 157.61099439300597, "sha": "c0ddc2dc7a86dd52842bcf93d7e55d1919cfe290223222c17a60f93660122a08", "passes": 36, "max_projection_delta": 0.0}
+{"scene": "val_scale020", "seconds": 158.01829540301696, "sha": "72b67be2f18cb6188cdea8e05320f2c814a7ff4263ac3e4e80dbbfb34f9c27a7", "passes": 36, "max_projection_delta": 0.0}
+{"scene": "val_scale022", "seconds": 158.12745851100772, "sha": "767ddd5a3b54b33b1558ff0f0cba7ad3c6d690ec0da2333adc7e3e1157894fca", "passes": 36, "max_projection_delta": 0.0}
+{"scene": "val_scale025", "seconds": 158.40862879200722, "sha": "9742750ea196434037a0ab576aa04d0a917f379179a7d625dbc68d59b27b6751", "passes": 36, "max_projection_delta": 0.0}
+{"scene": "val_scale026", "seconds": 158.45617982000113, "sha": "98cad37a72161d5512d3b6266497592bfe74c4b3c3a59895fca5d2dc5aad89ea", "passes": 36, "max_projection_delta": 0.0}

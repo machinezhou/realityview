@@ -1,0 +1,15 @@
+{
+  "command": [
+    "python",
+    "work/scripts/av_pair_probe.py"
+  ],
+  "kind": "model",
+  "started_unix": 1797608712.2721019,
+  "timeout_s": 14000,
+  "project_disk_limit_bytes": 300000000000,
+  "gpu_measurement": "nvidia-smi whole-device used MiB, includes desktop; sampled every 2 s",
+  "exit_code": 1,
+  "elapsed_s": 176.33638677498675,
+  "stop_reason": null,
+  "last_project_disk_bytes": 270269108224
+}

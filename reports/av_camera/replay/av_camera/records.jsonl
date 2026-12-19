@@ -1,0 +1,16 @@
+{"scene": "val_scale004", "task": "front", "seconds": 87.77677119799773, "sha": "68bfd148abcc14acaca05c25b4f9bffd61dcbf3a545465e300b44885e370c7c6"}
+{"scene": "val_scale004", "task": "front_left", "seconds": 87.77795925797545, "sha": "e469360ea27e4315935cae417684eea58c14a2edf19ea6185b3b9d6507362842"}
+{"scene": "val_scale004", "task": "front_right", "seconds": 87.80851608602097, "sha": "9d2dc6d9c5e1442df3f06de3cf26599d122e6ebab96b144109847a477a65904d"}
+{"scene": "val_scale004", "task": "static", "seconds": 87.78259665900259, "sha": "dbd882fb1111e09f4649565949f2a03fc2fff4e0c7ad196d29a7d715b165daa4"}
+{"scene": "val_scale007", "task": "front", "seconds": 87.79214185799356, "sha": "8ffddfe2afc358eddf39b4fbb9d77db398e2eff3513b50da88e511719f873206"}
+{"scene": "val_scale007", "task": "front_left", "seconds": 87.91201082800399, "sha": "a648afd4570395c039a63df2d04b68acb201ec7b58ec9b0d15fe83a5ebecd679"}
+{"scene": "val_scale007", "task": "front_right", "seconds": 87.89763663898339, "sha": "1240ce0f1d92e29195e0e9fcc2994ff3e41d1a8c3a7a1320b20a814769ed9f0a"}
+{"scene": "val_scale007", "task": "static", "seconds": 87.83704094600398, "sha": "8f140af09f3421525c3ae13cfdfc67d1d71f7c1c7556afd2214c9e36602ccbec"}
+{"scene": "val_scale013", "task": "front", "seconds": 87.71280473700608, "sha": "c81a6381652549a2d1fcb4e169eee84763698317d36e9941279cc3cc6531ee69"}
+{"scene": "val_scale013", "task": "front_left", "seconds": 87.9175928789773, "sha": "f198dfd63510e3e2508c53451710f97ad2c72148e735de93283bed401781b38c"}
+{"scene": "val_scale013", "task": "front_right", "seconds": 87.85796656599268, "sha": "ffb714c5c7266734d18c3d364562fb510435b54ce03a06cfc71928cc3dae6324"}
+{"scene": "val_scale013", "task": "static", "seconds": 87.73003512399737, "sha": "936e1d3befd72f8a617263f3f9a9e74e558e6fe99cb96c628c3050bf8331a185"}
+{"scene": "val_scale024", "task": "front", "seconds": 87.82114658600767, "sha": "4ef2ce4a21d66e969a6a11b9dafc2f49400a3199350644a36c57cf4abcf576d1"}
+{"scene": "val_scale024", "task": "front_left", "seconds": 87.91329104499891, "sha": "00525eceb2b2aefcf2b08f570d14930381e4f357c7980514ea733d914af28178"}
+{"scene": "val_scale024", "task": "front_right", "seconds": 87.79572750400985, "sha": "b66b7778e39e78758b62a1acce109068e10fe719649e87df2bb60c03542e1e6f"}
+{"scene": "val_scale024", "task": "static", "seconds": 87.72136323497398, "sha": "1fe3c03d0b2a2033b87918263ceb0c9d4db13bed69e8bdfc19afccc1a5b0c1f2"}

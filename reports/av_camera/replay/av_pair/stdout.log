@@ -1,0 +1,12 @@
+23:44:41 | INFO | Loading checkpoints/tokenizer.pth
+23:44:41 | INFO | Successfully loaded checkpoints/tokenizer.pth
+Traceback (most recent call last):
+  File "<PROJECT>/work/scripts/av_pair_probe.py", line 92, in <module>
+    main()
+  File "<PROJECT>/work/scripts/av_pair_probe.py", line 78, in main
+    k,w = side_cams(m,n,cams)
+          ^^^^^^^^^^^^^^^^^^^
+  File "<PROJECT>/work/scripts/av_pair_probe.py", line 28, in side_cams
+    assert np.allclose(rel[:,:3,3],[-.7,0,-2.7],atol=1e-5)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

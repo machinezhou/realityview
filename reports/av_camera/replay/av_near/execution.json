@@ -1,0 +1,15 @@
+{
+  "command": [
+    "python",
+    "work/scripts/av_near.py"
+  ],
+  "kind": "model",
+  "started_unix": 1797639955.5166278,
+  "timeout_s": 1450,
+  "project_disk_limit_bytes": 300000000000,
+  "gpu_measurement": "nvidia-smi whole-device used MiB, includes desktop; sampled every 2 s",
+  "exit_code": 0,
+  "elapsed_s": 803.7247761629988,
+  "stop_reason": null,
+  "last_project_disk_bytes": 270983954432
+}

@@ -1,0 +1,15 @@
+23:45:15 | INFO | Loading checkpoints/tokenizer.pth
+23:45:15 | INFO | Successfully loaded checkpoints/tokenizer.pth
+Traceback (most recent call last):
+  File "<PROJECT>/work/scripts/av_pair_probe.py", line 92, in <module>
+    main()
+  File "<PROJECT>/work/scripts/av_pair_probe.py", line 83, in main
+    pred = paired(model,frames,cams,side,k,w)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PROJECT>/.conda/envs/anyview/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 116, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "<PROJECT>/work/scripts/av_pair_probe.py", line 61, in paired
+    assert calls==[1,2]*35
+           ^^^^^^^^^^^^^^^
+AssertionError

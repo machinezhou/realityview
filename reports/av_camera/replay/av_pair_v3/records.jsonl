@@ -1,0 +1,10 @@
+{"scene": "val_scale015", "source": "val_scale015", "tag": "correct", "sha": "8d6ecd7e5c3fc61fd394df9443fbf727ebceb4a8bf0154c3d4a3f4ad0ee80170", "seconds": 157.89898428999004}
+{"scene": "val_scale015", "source": "val_scale020", "tag": "wrong", "sha": "f4987cfe0ab25331d793da2b67f3ada077d932d4d3802467cfbe4e9d37c76b49", "seconds": 158.2086132300028}
+{"scene": "val_scale020", "source": "val_scale020", "tag": "correct", "sha": "e6892bd312146bc7ed7536fa19d4988d5d3556d930388d4fbc41379a3eccfaf2", "seconds": 158.099481274985}
+{"scene": "val_scale020", "source": "val_scale022", "tag": "wrong", "sha": "dd2343ecd4787900ed2a5bd7902c6f5843ba6b0464eadda1eaeca56f5a721f8e", "seconds": 157.96291636599926}
+{"scene": "val_scale022", "source": "val_scale022", "tag": "correct", "sha": "ce4e891f93c38e5ac78a6d8d71034e3f66efe55d8de45e5794ca5e39c0e49b3e", "seconds": 158.1815757069853}
+{"scene": "val_scale022", "source": "val_scale025", "tag": "wrong", "sha": "8764961db83a04d1c5c3ea3f8ba9073c521eff11cdad44e4807ef379b222f77d", "seconds": 158.13877867700648}
+{"scene": "val_scale025", "source": "val_scale025", "tag": "correct", "sha": "111933c4cf9ea6858e749db182e38265e4fb7edd6d2d34e12cec6208e2caa06c", "seconds": 158.2783860799973}
+{"scene": "val_scale025", "source": "val_scale026", "tag": "wrong", "sha": "aff34aa63403b26a9acc2b6eaa71ce7dc38ae0b7bae264006d7c7586bb9773e6", "seconds": 158.3148739040189}
+{"scene": "val_scale026", "source": "val_scale026", "tag": "correct", "sha": "cea1155af2d80f7f448070ca2efe9ec80c965424388f3655b100dd788ad9e2a2", "seconds": 158.29646206399775}
+{"scene": "val_scale026", "source": "val_scale015", "tag": "wrong", "sha": "5b464a444eb0e8cbe5a056cec7706bf61172a6a2781b8a014070fd65b7af30e8", "seconds": 158.30893925999408}

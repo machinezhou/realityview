@@ -1,0 +1,15 @@
+{
+  "command": [
+    "python",
+    "work/scripts/av_duplicate.py"
+  ],
+  "kind": "model",
+  "started_unix": 1797639125.54451,
+  "timeout_s": 1800,
+  "project_disk_limit_bytes": 300000000000,
+  "gpu_measurement": "nvidia-smi whole-device used MiB, includes desktop; sampled every 2 s",
+  "exit_code": 0,
+  "elapsed_s": 809.9521635489946,
+  "stop_reason": null,
+  "last_project_disk_bytes": 270834597888
+}
