@@ -1,0 +1,1126 @@
+{
+  "gmos_revision": "24112848a118936c959871b6cc3d47c51287c30b",
+  "files": 108,
+  "source_manifest": "db49faeedb8d499fb038e01743c05ec9e74d804539ba2ff48aac9cc671651d64",
+  "gmos": [
+    {
+      "file": "model.safetensors",
+      "repo": "yyfz233/Pi3",
+      "revision": "ae722e7039287d0c8fde9f11f197f804f44b510c",
+      "bytes": 3834909248,
+      "sha256": "33580e4702ac671558aedeab1148fd08118f7ce45bdbeb99f3e3cf340062875d"
+    },
+    {
+      "file": "sam2.1_hiera_large.pt",
+      "repo": "facebook/sam2.1-hiera-large",
+      "revision": "665f8e2ad61cf5f53d65644ff27c8ee525124610",
+      "bytes": 898083611,
+      "sha256": "2647878d5dfa5098f2f8649825738a9345572bae2d4350a2468587ece47dd318"
+    },
+    {
+      "file": "gmos-s.pth",
+      "drive_id": "1SAyc4maUcpZNgpHjkKN9jxyrHkVp2JBq",
+      "bytes": 57028233,
+      "sha256": "e1bda0a4f70d41ac04614bb6c143749861357bf820fe487484b59c05ee83b18c"
+    }
+  ],
+  "pi3x": [
+    {
+      "repo": "yyfz233/Pi3X",
+      "revision": "bb1deea4d7423de5b30691739cb451a3f57dc1d5",
+      "file": "config.json",
+      "size": 44,
+      "sha256": "0e7d23382f8dc98b6eb15c546a5cb6bfe0021e290d43d72adb0842d57b031967",
+      "linked": false
+    },
+    {
+      "repo": "yyfz233/Pi3X",
+      "revision": "bb1deea4d7423de5b30691739cb451a3f57dc1d5",
+      "file": "model.safetensors",
+      "size": 5440325620,
+      "sha256": "69972d6e1c4492cb4d737a84fe940e357087d81c52f5c9b7c160b49c1f41669a",
+      "linked": false
+    }
+  ],
+  "generator": "1179cbdd0229e3dc89946d66f1fa25508086a627",
+  "model": [
+    {
+      "repo": "jxugl777/DriveRender",
+      "revision": "2bf753832547b2f66eebcdae7bf3099f6dc4fbe8",
+      "file": "1.3b_2step.safetensors",
+      "size": 2987079232,
+      "sha256": "7fdeb3f7041f98e84a84e15bbe27d1f6c5b0028d2ad2ee5a85b2497c708fad24",
+      "linked": false
+    },
+    {
+      "repo": "Wan-AI/Wan2.1-T2V-1.3B",
+      "revision": "37ec512624d61f7aa208f7ea8140a131f93afc9a",
+      "file": "Wan2.1_VAE.pth",
+      "size": 507609880,
+      "sha256": "38071ab59bd94681c686fa51d75a1968f64e470262043be31f7a094e442fd981",
+      "linked": true
+    },
+    {
+      "repo": "Wan-AI/Wan2.1-T2V-1.3B",
+      "revision": "37ec512624d61f7aa208f7ea8140a131f93afc9a",
+      "file": "google/umt5-xxl/spiece.model",
+      "size": 4548313,
+      "sha256": "e3909a67b780650b35cf529ac782ad2b6b26e6d1f849d3fbb6a872905f452458",
+      "linked": false
+    },
+    {
+      "repo": "Wan-AI/Wan2.1-T2V-1.3B",
+      "revision": "37ec512624d61f7aa208f7ea8140a131f93afc9a",
+      "file": "google/umt5-xxl/tokenizer.json",
+      "size": 16837417,
+      "sha256": "6e197b4d3dbd71da14b4eb255f4fa91c9c1f2068b20a2de2472967ca3d22602b",
+      "linked": false
+    },
+    {
+      "repo": "Wan-AI/Wan2.1-T2V-1.3B",
+      "revision": "37ec512624d61f7aa208f7ea8140a131f93afc9a",
+      "file": "google/umt5-xxl/tokenizer_config.json",
+      "size": 61728,
+      "sha256": "ed9a3a8b0faa71a70a32847e0435fe036e6e112d4df4edb7bb48a921e344dc05",
+      "linked": false
+    },
+    {
+      "repo": "Wan-AI/Wan2.1-T2V-1.3B",
+      "revision": "37ec512624d61f7aa208f7ea8140a131f93afc9a",
+      "file": "google/umt5-xxl/special_tokens_map.json",
+      "size": 6623,
+      "sha256": "7b8a9f5040adb67b5805abdfd42c1f8d0f3d0e711f10726580eb3789cd0ad61d",
+      "linked": false
+    },
+    {
+      "repo": "Wan-AI/Wan2.1-T2V-1.3B",
+      "revision": "37ec512624d61f7aa208f7ea8140a131f93afc9a",
+      "file": "models_t5_umt5-xxl-enc-bf16.pth",
+      "size": 11361920418,
+      "sha256": "7cace0da2b446bbbbc57d031ab6cf163a3d59b366da94e5afe36745b746fd81d",
+      "linked": false
+    }
+  ],
+  "device": "NVIDIA GeForce RTX 5070 Ti",
+  "torch": "2.11.0+cu130",
+  "torch_bytes": {
+    "GMOS-S": {
+      "peak_allocated": 4937280000,
+      "peak_reserved": 5760876544
+    },
+    "Pi3X_4": {
+      "peak_allocated": 10482250752,
+      "peak_reserved": 15038676992
+    },
+    "runs/av2_motion_locked/out_H": {
+      "peak_allocated": 7868107776,
+      "peak_reserved": 9487515648
+    },
+    "runs/av2_motion_locked/out_M": {
+      "peak_allocated": 6735864832,
+      "peak_reserved": 8388608000
+    },
+    "runs/av2_motion_locked/out_U": {
+      "peak_allocated": 7868107776,
+      "peak_reserved": 9487515648
+    },
+    "runs/av2_state_pair/normal": {
+      "peak_allocated": 6736463872,
+      "peak_reserved": 8388608000
+    },
+    "runs/av2_state_pair/reset": {
+      "peak_allocated": 6736463872,
+      "peak_reserved": 8388608000
+    },
+    "runs/av2_time4/D": {
+      "peak_allocated": 7868107776,
+      "peak_reserved": 9487515648
+    },
+    "runs/av2_time4/R": {
+      "peak_allocated": 7868107776,
+      "peak_reserved": 9487515648
+    },
+    "runs/av2_time4/T": {
+      "peak_allocated": 7868107776,
+      "peak_reserved": 9487515648
+    }
+  },
+  "input_manifest": "38fde45a7d6ef18290146d614d06da532918f23b960d6879ca9fb1d2117ee890",
+  "baseline": "41a40c1c2f281885d5e2e3b079d899b3235ab13a938bbc38d2dad9210d149b4f",
+  "seed": 0,
+  "prompt_sha256": "381acfe770e759184acfbe08486b4ff44361b6df49bf46a7698a63358bf950d5",
+  "configuration": {
+    "frames": 101,
+    "padded_input_frames": 16,
+    "windows": 6,
+    "denoiser_calls": 12,
+    "scheduler_timesteps": [
+      1000.0,
+      833.3333129882812
+    ],
+    "reference_indices": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  "archived_sha256": {
+    "reports/phase1/motion_env.txt": "fca433a889af90f391f33bde27e5c1f8c229ab7c182f3540067cfd6578862b31",
+    "work/configs/resource_limits.json": "45b910d16f90926a30840015a94367fcf83d8e1a1140b3834d8c803d55be4026",
+    "work/scripts/av2_control.py": "ba47bc890bdb731daa274b4f4e0843d363b87db1e5d547fc48726ccb8a4fe647",
+    "work/scripts/av2_verify.py": "913e115825f8f9d1c1ce17c54dadc97fe99b0739de39f5c8e674570879e2532e",
+    "work/scripts/bounded_run.py": "6eea42ac7801672c0a517113b2a55c0746c98e68bd655120650ea4f38cbec613",
+    "work/scripts/dr_consistency.py": "57c9f2ea9cd529cc90ad4b7211a9be977241094045244e24b938102b03ce7cc5",
+    "work/scripts/dr_example.py": "0d90af38fbc4814da1ec6ecc9b9cf485cec84d8f6ffdb1363c510c1830f4fe53",
+    "work/scripts/dr_media.py": "f89fdc7690976bcf75b9d7f348f4e19d331bc7014ff43aaa43279be388d68873",
+    "work/scripts/dr_transfer.py": "8511c1f0b8c74453771b7a62425b8ceb428098b7a62003856f17abab8d261a89",
+    "work/scripts/dr_weights.py": "eabf096bc54070059ba28796db52f7b8b8635a26359965c7fc3f36fad8e6a17d",
+    "work/scripts/motion_assets.py": "0a25f9ea84f67efa3aa2aab6e355a9aac9560c22400aea9530ea7882f5da8158",
+    "work/scripts/motion_depth.py": "439dce62798f08505874480c4d9be403122e8420de41a070e4a93c955607a950",
+    "work/scripts/motion_env.sh": "00f8e20dde57ceb54f3969865c7d90c95d0f334cd23a52e1527db41ceb10678f",
+    "work/scripts/motion_event.py": "d742fe7da328ccc8dedea921e4f556b83bd689d28d541e4b0db3fcceb0deb103",
+    "work/scripts/motion_gmos.py": "59e38e34e113dfd74c8253a77f3a4e134e0708b78984f5db37dc9d6f715697ab",
+    "work/scripts/motion_masks_review.py": "34a3a7d6aad7113c77b26c64709ef3bc1031ffa829bbdc800655b4e160b5a44a",
+    "work/scripts/motion_multitime.py": "bf4b058582a0ae405894ae77371972795ebb0f926a636bea2540f8f06bfed400",
+    "work/scripts/motion_multitime.sh": "6f1bc42b7f8abbacdf44c602a4eda276df6d0cd8c2ed414a5768c54ec65c736e",
+    "work/scripts/motion_project.py": "5ebd32bc9f85f795f09674cc8a595a1d4eaabae424eed694371e73bf16ab9cde",
+    "work/scripts/motion_receipt.py": "25b674390ae5b4dc7ac7ccc9f700e0139c94e86e36692730c93f0c40826f60cc",
+    "work/scripts/motion_render.sh": "9c3ecc4dbd1bdba56431a9d7b19fe9977eb1ceef9d60f02ee84df12ebcd0dba2",
+    "work/scripts/motion_review.py": "c156439190200ab8e98768fcd4670588ad5bf676de585bbc88e99ad6ba42d0b0",
+    "work/scripts/motion_scale.sh": "a93a9c54660c64fca0cebee5e81d9ecc744f0f5926585ea6e369436630670085",
+    "work/scripts/motion_scale_eval.py": "fe64895bc3137cfa82ed7a42392d4333eb5109972e69c934748ee20d1f1120ef",
+    "work/scripts/motion_setup.sh": "995a6a67ffe2e74073f21792f4763303344ff8ae344b274f5ac959ada57132cd",
+    "work/scripts/motion_state.py": "a84df47af30434c1039ce99ca9b9e021f093f53cc7f393d1fbf5ed0aa719db8a",
+    "work/scripts/motion_state.sh": "053a0f26f37dbebb6be3216bcb67b88564dd9ed1f2402a5ec318c92c5dacdd05",
+    "work/scripts/motion_state_eval.py": "59612593f4b92de3388b641bfdc8cccf88d66de5f534770a24869ede050ceed1",
+    "work/scripts/motion_time_media.py": "4d6bb3ba0eff687a7de3932c5c2cba7f58a5754fe1b657050fb6501c01a25949",
+    "work/scripts/motion_verify_tracks.py": "3428b55c158c83e701440c5f8d555a59da2e5b5522cd04086a96afc02689f4fb",
+    "work/scripts/motion_visibility.py": "646beb1140e932d11edce4495d13b98634f77c91fd2b4d271021fd7ff6c1be98"
+  },
+  "records_sha256": {
+    "runs/av2_masks/mask_manifest.json": "9b5266ff2ed891d272fbc53701c4465cc0e94b91f881895e08cb8ebb27cc2f55",
+    "runs/av2_masks/review.json": "025206506423c1ff1358afc90555e684cfba786903226b3ad09a4763134a9c94",
+    "runs/av2_motion_locked/generated_review.json": "5f353caab4773ca371b0ac1b13d9ba4e5475d3c4084e2911abc2d550a30dbe00",
+    "runs/av2_motion_locked/out_H/measurements.json": "8d3c0d7d055e6343909db1d29005102cd81b77b39cf6b031907a5e1847b65807",
+    "runs/av2_motion_locked/out_H/video.json": "8b2f92660ec13165fab99f9986f258547f419dea139ed21f967a8b06397cd6c2",
+    "runs/av2_motion_locked/out_M/measurements.json": "3ef017a776396ae761497f4bc932f87fbfd34e838d060c690018067da09c3c90",
+    "runs/av2_motion_locked/out_M/video.json": "7a74d0ab943a282c6c30a7746837ef5fbf49fe636e240f61b91d20d66ee40555",
+    "runs/av2_motion_locked/out_U/measurements.json": "6501e7ea54db880a17bcbd4b4c9ee79d3d18149af1581e578c9910ed63179da9",
+    "runs/av2_motion_locked/out_U/video.json": "596a5f5cfa5006cb0c3d2c15f1a89e547fe08f52e18230acdf2e3c983858256d",
+    "runs/av2_motion_locked/projection.json": "9c0c5fc2f58706f272704fee5f1d6ee7620c8b1e777dbbb60daa0039334c361e",
+    "runs/av2_motion_locked/projection_review.json": "e568d39820ab58c7a3e1f18502d4e183412225f47c6c1e5b3ed69fb46112b65a",
+    "runs/av2_motion_locked/tracks.json": "c873801eb453c54abd29cb2c8c8724d3f462004d72c244bca2ce029a9b851e29",
+    "runs/av2_state_pair/differences.json": "00484edbeb23c3e0696d1f41f18f07e5d863f6943c40f7dd0a789ccb587ba1d5",
+    "runs/av2_state_pair/normal/measurements.json": "ca3076e79242222834fb95c0802601ea7b76e4d3231ea124d072339be5488162",
+    "runs/av2_state_pair/normal/state.json": "a690f8b7e2bc0b3a470f3c82c01a6323d20b0b2fb4b9aed06599d8a08181fd44",
+    "runs/av2_state_pair/reset/measurements.json": "f010e15503547a25a4a673943782ef49d418f2f03c5bd884a9c9f764ae8ef496",
+    "runs/av2_state_pair/reset/state.json": "df144fe719216be88f16afa4c9d72ba97908ae3dc00baf64b0b475761834a05f",
+    "runs/av2_time4/C/stats.json": "223aacdabdb339060bec7847a094fd1bcc481221b6e6fd3c789f2ec4c738a189",
+    "runs/av2_time4/D/measurements.json": "2ef33f7d73796767136666156a2bf3f119f14ccd1d11b670c22fde3b420a4c27",
+    "runs/av2_time4/D/video.json": "1afdda27376d587e8d29f78115ed2c8da0ff39045b9b777d4f8dedd14a7d5c98",
+    "runs/av2_time4/E/stats.json": "33598a308e8692f4f6aeeb2d3b7bfc4ffb748db15e43ca8465a77fd8ade4b221",
+    "runs/av2_time4/R/measurements.json": "6307d9e3f9fa4d5cec34bdcc692a5989b2aea35a053af53be29f78e1763b797a",
+    "runs/av2_time4/R/video.json": "7ee42b22c4589668fe00a4efa2977b78062c238f247ffa7d5f1bdd4c75a99e28",
+    "runs/av2_time4/T/measurements.json": "a0510f39436d37a515f0dc8d63e7418c1f9359d2b4ef6385d0330101c4f06c1b",
+    "runs/av2_time4/T/video.json": "e980c2c84b82316a2d9ac1185d02ce45753ac20ed2938e7547b2faaf32dec55a",
+    "runs/av2_time4/depth.json": "99c00bd7f7ea52d7a3c018adea74500a23e52197a78e5e6c5242fbbff484042b",
+    "runs/av2_time4/eval.json": "aa63285e60ce2a64b7ecc60235f1f2a65dc24863de6d0596dcc3ffb4f6e8fcb3",
+    "runs/av2_time4/event.json": "21bc9fea7893db3cbede87dc510269d18b03e2bc09d4dc268a23a0e2293ecaad",
+    "runs/av2_time4/history/projection.json": "474f1c434205e8b38ec9b53c4e9ca48dc18c7edb8e3186de8a5ad0694fbd78c3",
+    "runs/av2_time4/inputs.json": "38fde45a7d6ef18290146d614d06da532918f23b960d6879ca9fb1d2117ee890",
+    "runs/av2_time4/scale_audit.json": "6a8f6fbdb46722c80dd84b61bc0b7e28420e9e2cfcd0410db5485fb9b5413082",
+    "runs/av2_time4/time_comparison.json": "f569a1e16e11309819e0772c6a4b9b23f054873b3cdc99755f7a7c2395cc3a9b",
+    "runs/av2_time4/tracks.json": "91e818e0951150d3c693f6d56d282c1ae129e30228e5958f888196b287912f4b",
+    "runs/av2_time4/visibility.json": "3b1d9ca3f22afcad885430cd9e33603f48cb9f350a386e1d3bd91609d5e1fb0b"
+  },
+  "jobs": {
+    "motion_confirm": {
+      "kind": "model",
+      "command": [
+        "python",
+        "work/scripts/motion_project.py",
+        "runs/av2_masks",
+        "runs/av2_motion_confirm"
+      ],
+      "status": "PASS",
+      "started_unix": 1797702370.9668539,
+      "wall_s": 49.788,
+      "device_mib": 647,
+      "min_system_available_kib": 43275728,
+      "execution_sha256": "23c53ebb1375b3fc601f6d6d86bccd5e415039675e34e8986ca9295b3eae3a29",
+      "samples_sha256": "272a04971a6a9314a04e0c7ee85ce419606b03daed6008c2711d7bc766a1c64c"
+    },
+    "motion_depth4": {
+      "kind": "model",
+      "command": [
+        "python",
+        "-u",
+        "work/scripts/motion_depth.py",
+        "runs/av2_time4",
+        "4"
+      ],
+      "status": "PASS",
+      "started_unix": 1797702563.2655964,
+      "wall_s": 123.065,
+      "device_mib": 12668,
+      "min_system_available_kib": 39270648,
+      "execution_sha256": "2f19a92b81458d1e94f4490dd4b75c0bdddfaad7aeacf353bced68219c4991d6",
+      "samples_sha256": "fa5770da581aca889230fde524a973603e81da210cc95c4d61f9baf07e21f589"
+    },
+    "motion_gen_H": {
+      "kind": "model",
+      "command": [
+        "python",
+        "-u",
+        "work/scripts/dr_example.py",
+        "--prepared",
+        "runs/av2_motion_locked/H",
+        "--out",
+        "runs/av2_motion_locked/out_H"
+      ],
+      "status": "PASS",
+      "started_unix": 1797702457.9559925,
+      "wall_s": 35.355,
+      "device_mib": 9988,
+      "min_system_available_kib": 42402052,
+      "execution_sha256": "d857eb8f8e39523c37faad3634682572a14b6a8491f4ace672ebcd1cc942275d",
+      "samples_sha256": "b1405a0b7dd540831f34b5424ab382d2e48e997c01d302edad30360de18f6010"
+    },
+    "motion_gen_M": {
+      "kind": "model",
+      "command": [
+        "python",
+        "-u",
+        "work/scripts/dr_example.py",
+        "--prepared",
+        "runs/av2_motion_locked/M",
+        "--out",
+        "runs/av2_motion_locked/out_M"
+      ],
+      "status": "PASS",
+      "started_unix": 1797702421.4732747,
+      "wall_s": 31.296,
+      "device_mib": 8940,
+      "min_system_available_kib": 42282316,
+      "execution_sha256": "a4bb2e0bcb3af3d2a0e55c054f5f751893cf890856a7da638b5b50ad9af84291",
+      "samples_sha256": "d84908f15bc0b4d63fa33357ced4fefdd185db3d7e4a431efbb265e2f1947961"
+    },
+    "motion_gen_U": {
+      "kind": "model",
+      "command": [
+        "python",
+        "-u",
+        "work/scripts/dr_example.py",
+        "--prepared",
+        "runs/av2_motion_locked/U",
+        "--out",
+        "runs/av2_motion_locked/out_U"
+      ],
+      "status": "PASS",
+      "started_unix": 1797702498.4878705,
+      "wall_s": 35.352,
+      "device_mib": 9988,
+      "min_system_available_kib": 42357228,
+      "execution_sha256": "09de80dacdd040292e365c839117377798e537d58e8d98ba093226c8e7e7b9b7",
+      "samples_sha256": "bd4f722e50b88ebc74c311d34487d271086f54f5c38559fdf93090336a0132b2"
+    },
+    "motion_generated_review": {
+      "kind": "model",
+      "command": [
+        "python",
+        "work/scripts/motion_review.py",
+        "generated"
+      ],
+      "status": "PASS",
+      "started_unix": 1797702539.0277488,
+      "wall_s": 17.2,
+      "device_mib": 647,
+      "min_system_available_kib": 42995388,
+      "execution_sha256": "320302d989c93440638a1919aa6b56e9bebd2a11c75a96ee47fb04d39681d5d6",
+      "samples_sha256": "75705cda0d8120929512eb01e0723872c0cde1075f49dd9a82339b09ba37d566"
+    },
+    "motion_inference": {
+      "kind": "model",
+      "command": [
+        "python",
+        "-u",
+        "work/scripts/motion_gmos.py",
+        "runs/av2_masks"
+      ],
+      "status": "PASS",
+      "started_unix": 1797701988.984437,
+      "wall_s": 193.941,
+      "device_mib": 6440,
+      "min_system_available_kib": 32825424,
+      "execution_sha256": "d1001779ee1e08da211ca0939b682b208deab3f21af4c89340fe6ea88d426966",
+      "samples_sha256": "5e2bf6f344485034f9c1868c859f31ad217e9829a2e6156f57b4875d8375da7e"
+    },
+    "motion_mask_review": {
+      "kind": "model",
+      "command": [
+        "python",
+        "work/scripts/motion_masks_review.py",
+        "runs/av2_masks"
+      ],
+      "status": "PASS",
+      "started_unix": 1797702186.6013975,
+      "wall_s": 15.234,
+      "device_mib": 8940,
+      "min_system_available_kib": 41947352,
+      "execution_sha256": "15c6d6e38ca753b2769e0857e51a372e25a722c7d98bbc9e205f763ebf7f4c3e",
+      "samples_sha256": "1bb73a9033289d969a90baec7a215b9d7a3c47dfcf1280d091ac77a2538ef8fd"
+    },
+    "motion_media_H": {
+      "kind": "model",
+      "command": [
+        "env",
+        "PATH=$PWD/.conda/envs/g3_train/bin:$PATH",
+        ".conda/envs/g3_train/bin/python",
+        "work/scripts/dr_media.py",
+        "runs/av2_motion_locked/out_H",
+        "--input",
+        "runs/av2_motion_locked/H"
+      ],
+      "status": "PASS",
+      "started_unix": 1797702493.329648,
+      "wall_s": 5.134,
+      "device_mib": 647,
+      "min_system_available_kib": 44107748,
+      "execution_sha256": "ad05e3621514f0cc282999905c84343f83ac5f1017efe9f1a5d9f88effd058d1",
+      "samples_sha256": "cfb74469982470c0850220b8969da5053a08c09e2a9693cf70a25c4c49756658"
+    },
+    "motion_media_M": {
+      "kind": "model",
+      "command": [
+        "env",
+        "PATH=$PWD/.conda/envs/g3_train/bin:$PATH",
+        ".conda/envs/g3_train/bin/python",
+        "work/scripts/dr_media.py",
+        "runs/av2_motion_locked/out_M",
+        "--input",
+        "runs/av2_motion_locked/M"
+      ],
+      "status": "PASS",
+      "started_unix": 1797702452.7890778,
+      "wall_s": 5.143,
+      "device_mib": 647,
+      "min_system_available_kib": 44046856,
+      "execution_sha256": "cab1ce69af28b1fd85617fd5e8bbbeb4b50e4f806d720c1e6ba84321361ae98d",
+      "samples_sha256": "18420769fca93207499c0dab4e621cdb3a70a5db07e5aa5df50c44aa5c42317d"
+    },
+    "motion_media_U": {
+      "kind": "model",
+      "command": [
+        "env",
+        "PATH=$PWD/.conda/envs/g3_train/bin:$PATH",
+        ".conda/envs/g3_train/bin/python",
+        "work/scripts/dr_media.py",
+        "runs/av2_motion_locked/out_U",
+        "--input",
+        "runs/av2_motion_locked/U"
+      ],
+      "status": "PASS",
+      "started_unix": 1797702533.8585305,
+      "wall_s": 5.138,
+      "device_mib": 647,
+      "min_system_available_kib": 44128812,
+      "execution_sha256": "3262b0e7884fca876c86b87e02128c5989deba598ab88c1d89ee39f73c7f3afc",
+      "samples_sha256": "b57c7a5010389578021ab72d76388468b945f3421ff42e90f0b825e9e0227646"
+    },
+    "motion_proj_review": {
+      "kind": "model",
+      "command": [
+        "python",
+        "work/scripts/motion_review.py",
+        "projection"
+      ],
+      "status": "PASS",
+      "started_unix": 1797702341.04715,
+      "wall_s": 7.131,
+      "device_mib": 647,
+      "min_system_available_kib": 43404740,
+      "execution_sha256": "b611a2ca7c060999be80971ff79fb989c3d4ba0169889ff574247d305e42b61e",
+      "samples_sha256": "7b535a0deb70737cfd3b5e4cf6de96a404e43c869705999454d53b54935ef8e0"
+    },
+    "motion_projection": {
+      "kind": "model",
+      "command": [
+        "python",
+        "-u",
+        "work/scripts/motion_project.py",
+        "runs/av2_masks",
+        "runs/av2_motion"
+      ],
+      "status": "FAIL",
+      "started_unix": 1797702201.8618746,
+      "wall_s": 3.077,
+      "device_mib": 8940,
+      "min_system_available_kib": 42344428,
+      "execution_sha256": "4478c979089813610e77926e312ed3b96473e2d9fccd1001841f34f5ac7f8111",
+      "samples_sha256": "f7caf1f0ce72f3a642454355ca77c9da1ef74d498e2bde057cadb95d63001c9d"
+    },
+    "motion_projection_locked": {
+      "kind": "model",
+      "command": [
+        "python",
+        "-u",
+        "work/scripts/motion_project.py",
+        "runs/av2_masks",
+        "runs/av2_motion_locked"
+      ],
+      "status": "INCOMPLETE",
+      "started_unix": 1797702231.5612226,
+      "wall_s": null,
+      "device_mib": 8940,
+      "min_system_available_kib": 41454212,
+      "execution_sha256": "74dc597196b01dd7082b8a5d1188060dc340405160255616d2476300f3cdddd4",
+      "samples_sha256": "354ab3fa265640bd98e672062cf3469e5f5ea94391d9f19739e58da0cf43b2ea"
+    },
+    "motion_setup": {
+      "kind": "setup",
+      "command": [
+        "bash",
+        "work/scripts/motion_setup.sh"
+      ],
+      "status": "PASS",
+      "started_unix": 1797701314.887372,
+      "wall_s": 651.216,
+      "device_mib": 651,
+      "min_system_available_kib": 41510172,
+      "execution_sha256": "25e685f116cb91fc079f16fd0fdc410eeef80cd5e2d92ce61374a9969e3f6d8a",
+      "samples_sha256": "5f6d1c09ba736de0107ac12db1f761759514bbad99c02faf67b3d39acff86b1c"
+    },
+    "motion_source": {
+      "kind": "setup",
+      "command": [
+        "python",
+        "work/scripts/motion_assets.py",
+        "source"
+      ],
+      "status": "PASS",
+      "started_unix": 1797701235.29082,
+      "wall_s": 25.386,
+      "device_mib": 647,
+      "min_system_available_kib": 42677900,
+      "execution_sha256": "728b1d61cbf8eaf508d13d8aa5ed6aac99d581f9c4cfcf8b2367c79f3c8dc7bf",
+      "samples_sha256": "05588d497084143fb8e1e2755567be2f4ffeba06b59893e4eb0dd0b4f84c5e09"
+    },
+    "motion_tracks": {
+      "kind": "model",
+      "command": [
+        "python",
+        "work/scripts/motion_verify_tracks.py",
+        "runs/av2_masks",
+        "runs/av2_motion_locked"
+      ],
+      "status": "PASS",
+      "started_unix": 1797702348.2112596,
+      "wall_s": 7.116,
+      "device_mib": 647,
+      "min_system_available_kib": 43822572,
+      "execution_sha256": "e236b14bc05ce380ce77d2a7893254941863403f81d77ed6c2ebacfb252f3e81",
+      "samples_sha256": "89ac0809003cf6e8a74c9b4b6efc8ca289029b450f7429f22e7faf8855a95fd8"
+    },
+    "motion_weights": {
+      "kind": "setup",
+      "command": [
+        "python",
+        "-u",
+        "work/scripts/motion_assets.py",
+        "weights"
+      ],
+      "status": "PASS",
+      "started_unix": 1797701227.7023683,
+      "wall_s": 463.433,
+      "device_mib": 651,
+      "min_system_available_kib": 41849936,
+      "execution_sha256": "a041c38ef4368175ba39594cc0ffcc9a36d27fc05537217b7150255dc9a79eb8",
+      "samples_sha256": "4f6629d3c28da7f1917f3b39173ed5e5c2d74e50053e37252b7f26048f41ea37"
+    },
+    "state_normal": {
+      "kind": "model",
+      "command": [
+        "python",
+        "-u",
+        "work/scripts/motion_state.py",
+        "runs/av2_state/normal"
+      ],
+      "status": "INCOMPLETE",
+      "started_unix": 1797702186.5943668,
+      "wall_s": null,
+      "device_mib": 8940,
+      "min_system_available_kib": 41947352,
+      "execution_sha256": "0bc3368d5822f1ed1e570ac33a79a5dab604dd0fdd3e18f6dc0799d929c093c4",
+      "samples_sha256": "f9606b22d352602ac741ae16baacc81b8608518f5ead55fda3e4dbf8c326c57b"
+    },
+    "state_pair_audit": {
+      "kind": "model",
+      "command": [
+        "python",
+        "work/scripts/motion_state_eval.py"
+      ],
+      "status": "PASS",
+      "started_unix": 1797702312.0077124,
+      "wall_s": 7.161,
+      "device_mib": 647,
+      "min_system_available_kib": 44036744,
+      "execution_sha256": "791d32a4055caf53f5b78b105fafda75f07c6e8c760acf615eafbec89251b638",
+      "samples_sha256": "cfbaa79a284c2e6b7d31a0a8522aa24ce15da3c6981d63d13dc7c1d789065e1b"
+    },
+    "state_pair_normal": {
+      "kind": "model",
+      "command": [
+        "python",
+        "-u",
+        "work/scripts/motion_state.py",
+        "runs/av2_state_pair/normal"
+      ],
+      "status": "PASS",
+      "started_unix": 1797702249.355238,
+      "wall_s": 31.32,
+      "device_mib": 8940,
+      "min_system_available_kib": 41371700,
+      "execution_sha256": "b274678545b23d3b3589fa3c7ca31ce3d18a63405dee45ad6cd1bf00bb344377",
+      "samples_sha256": "54da76e5f52fca942d7cbd42d59fa1c7c559f904ad30ba51a8e57dc6e3bf3c29"
+    },
+    "state_pair_reset": {
+      "kind": "model",
+      "command": [
+        "python",
+        "-u",
+        "work/scripts/motion_state.py",
+        "runs/av2_state_pair/reset",
+        "--reset"
+      ],
+      "status": "PASS",
+      "started_unix": 1797702280.694553,
+      "wall_s": 31.288,
+      "device_mib": 8940,
+      "min_system_available_kib": 42354620,
+      "execution_sha256": "e2bc4db659e968d7748b68574cf7a821eb82a81e5264941f61670e8d6b13ffac",
+      "samples_sha256": "ad43f1c39e0a481f3f19c7ad746008736f901db990ecd897f51797413f133839"
+    },
+    "time_comparison": {
+      "kind": "model",
+      "command": [
+        "python",
+        "work/scripts/motion_time_media.py",
+        "runs/av2_time4"
+      ],
+      "status": "PASS",
+      "started_unix": 1797702889.0314615,
+      "wall_s": 13.19,
+      "device_mib": 647,
+      "min_system_available_kib": 43242208,
+      "execution_sha256": "33de088c69b41a9b529c1fac45a5b9e18654d5240a34bfb783167dfa81737c5f",
+      "samples_sha256": "655f9f64ce4c8b429af0c678921a470c35a6f031e5664d69329e124c4ae6bd91"
+    },
+    "time_eval": {
+      "kind": "model",
+      "command": [
+        ".conda/envs/g3_train/bin/python",
+        "work/scripts/motion_multitime.py",
+        "evaluate",
+        "runs/av2_time4"
+      ],
+      "status": "PASS",
+      "started_unix": 1797702875.8270369,
+      "wall_s": 13.173,
+      "device_mib": 647,
+      "min_system_available_kib": 43847312,
+      "execution_sha256": "a34be46ac0c2bb56c02414e5a1464f3c741420aee52711e4cc049de7c07b12b2",
+      "samples_sha256": "7c1b65defe38a128c93f9c01dca431dac4c7821cf2688165f9b1d78128f15117"
+    },
+    "time_event": {
+      "kind": "model",
+      "command": [
+        "python",
+        "work/scripts/motion_event.py"
+      ],
+      "status": "PASS",
+      "started_unix": 1797703178.6249056,
+      "wall_s": 7.194,
+      "device_mib": 647,
+      "min_system_available_kib": 43468740,
+      "execution_sha256": "333556c7118492ad575a817e9a78ad4acda40f0014f2962583a0033987af1638",
+      "samples_sha256": "0dc20d770754689a77b43632b6926c1820d9d983c892a8981bf65af9580bfd2b"
+    },
+    "time_gen_D": {
+      "kind": "model",
+      "command": [
+        "python",
+        "-u",
+        "work/scripts/dr_example.py",
+        "--prepared",
+        "runs/av2_time4/C",
+        "--out",
+        "runs/av2_time4/D"
+      ],
+      "status": "PASS",
+      "started_unix": 1797702990.7964995,
+      "wall_s": 35.331,
+      "device_mib": 9988,
+      "min_system_available_kib": 42453948,
+      "execution_sha256": "7fb3f7532795c0de6e5bbf962dcbb85e4bbc4efc29f03f9940a646daaade9b0b",
+      "samples_sha256": "5d48159f66c402ee70d5b6e1f529eed24a2fa93b74f0e5d7bf17412d0cfbd4a6"
+    },
+    "time_gen_R": {
+      "kind": "model",
+      "command": [
+        "python",
+        "-u",
+        "work/scripts/dr_example.py",
+        "--prepared",
+        "runs/av2_time4/history/H",
+        "--out",
+        "runs/av2_time4/R"
+      ],
+      "status": "PASS",
+      "started_unix": 1797702835.2783418,
+      "wall_s": 35.356,
+      "device_mib": 9988,
+      "min_system_available_kib": 42304556,
+      "execution_sha256": "d8c3d4c011aa5c1afe572bdc7319ad7fd12426f51a2e3ea387c65c48facadcf0",
+      "samples_sha256": "a8e31e2c495a7055aa0e89c0fd657dcdb3a715f766eab783d3d643923a077564"
+    },
+    "time_gen_T": {
+      "kind": "model",
+      "command": [
+        "python",
+        "-u",
+        "work/scripts/dr_example.py",
+        "--prepared",
+        "runs/av2_time4/E",
+        "--out",
+        "runs/av2_time4/T"
+      ],
+      "status": "PASS",
+      "started_unix": 1797702794.7079196,
+      "wall_s": 35.365,
+      "device_mib": 9988,
+      "min_system_available_kib": 42337928,
+      "execution_sha256": "ff841fff1b80eba5cb81238282b0ba2fec31ab298f11fb52e66ac4aa50df8500",
+      "samples_sha256": "c50c8c5aa46cf849ebf524ef37af7defcfadc5bf7374265e8cd4802d38d1d3e1"
+    },
+    "time_history": {
+      "kind": "model",
+      "command": [
+        ".conda/envs/g3_train/bin/python",
+        "work/scripts/motion_multitime.py",
+        "history",
+        "runs/av2_time4"
+      ],
+      "status": "PASS",
+      "started_unix": 1797702744.9001672,
+      "wall_s": 49.784,
+      "device_mib": 647,
+      "min_system_available_kib": 43358076,
+      "execution_sha256": "b1165e362683cd4d7e3d06ee4bcf324c426106a81ff31c1b78b69902e1bd019b",
+      "samples_sha256": "7eba7a6644fcee1c5c48250e9b1e0ac1b1a4ed0c717939b5ccf1a0afa6c0247b"
+    },
+    "time_media_D": {
+      "kind": "model",
+      "command": [
+        "python",
+        "work/scripts/dr_media.py",
+        "runs/av2_time4/D",
+        "--input",
+        "runs/av2_time4/C"
+      ],
+      "status": "PASS",
+      "started_unix": 1797703026.152508,
+      "wall_s": 5.155,
+      "device_mib": 647,
+      "min_system_available_kib": 44199652,
+      "execution_sha256": "4cc56433a1d9ed632b1a22d1aa3da6d732585e352ad28caa54ce411e4815d8cc",
+      "samples_sha256": "41a414fbb203ceb7ff880b71db333c09af9f5a60dba5329afa2cf415da4e03a5"
+    },
+    "time_media_R": {
+      "kind": "model",
+      "command": [
+        "env",
+        "PATH=$PWD/.conda/envs/g3_train/bin:$PATH",
+        ".conda/envs/g3_train/bin/python",
+        "work/scripts/dr_media.py",
+        "runs/av2_time4/R",
+        "--input",
+        "runs/av2_time4/history/H"
+      ],
+      "status": "PASS",
+      "started_unix": 1797702870.6528978,
+      "wall_s": 5.15,
+      "device_mib": 647,
+      "min_system_available_kib": 44136836,
+      "execution_sha256": "1e9e0141fa89f6d8444d83cb12a59d6b1e22453c42468288069e56c4ff0bccb0",
+      "samples_sha256": "c71e8e1eb71d18d09dad10d5d7cf12a7174bccac7ea55a1b60ea52f5b1f18d98"
+    },
+    "time_media_T": {
+      "kind": "model",
+      "command": [
+        "env",
+        "PATH=$PWD/.conda/envs/g3_train/bin:$PATH",
+        ".conda/envs/g3_train/bin/python",
+        "work/scripts/dr_media.py",
+        "runs/av2_time4/T",
+        "--input",
+        "runs/av2_time4/E"
+      ],
+      "status": "PASS",
+      "started_unix": 1797702830.0943067,
+      "wall_s": 5.16,
+      "device_mib": 647,
+      "min_system_available_kib": 44138828,
+      "execution_sha256": "483f6fcf27e1075352a1043d6582c82625c5f371b74dd721156df94fe1320375",
+      "samples_sha256": "13f17899a94ebd19f5e8e2c0b58a7be76f4e89acc03ecf6ae608d6a328a024c1"
+    },
+    "time_projection": {
+      "kind": "model",
+      "command": [
+        ".conda/envs/g3_train/bin/python",
+        "work/scripts/motion_multitime.py",
+        "project",
+        "runs/av2_time4"
+      ],
+      "status": "FAIL",
+      "started_unix": 1797702699.2550957,
+      "wall_s": 19.249,
+      "device_mib": 647,
+      "min_system_available_kib": 43847008,
+      "execution_sha256": "0422fc3b1d1da426d91b4ec4bc386ba3edc1ff6f0bbd7dbfaa242858acb5719f",
+      "samples_sha256": "65ca711793a8c284343c357fa837027212bfd14b42c162d481a1895ab90c0809"
+    },
+    "time_raw": {
+      "kind": "model",
+      "command": [
+        ".conda/envs/g3_train/bin/python",
+        "work/scripts/av2_control.py",
+        "C",
+        "runs/av2_time4"
+      ],
+      "status": "PASS",
+      "started_unix": 1797702971.428127,
+      "wall_s": 19.349,
+      "device_mib": 647,
+      "min_system_available_kib": 43934868,
+      "execution_sha256": "4057d482a779dc3788fb1ab1906f6c9ec7562b632bd2551785c7d0f8887b616b",
+      "samples_sha256": "fd1adbdd5d871c48265434468eb5097c0ffce34d49ce3076282c5e26061ae088"
+    },
+    "time_scale_audit": {
+      "kind": "model",
+      "command": [
+        "python",
+        "work/scripts/motion_scale_eval.py"
+      ],
+      "status": "PASS",
+      "started_unix": 1797703036.203763,
+      "wall_s": 11.154,
+      "device_mib": 647,
+      "min_system_available_kib": 43211232,
+      "execution_sha256": "378911bed5b0be70aa8f39ca188ed30ddcb4ab04ed6ddaeb77a2fde37015e2dc",
+      "samples_sha256": "3976ee359d444d52eb09d98dd1d386ab8167cd2eed7330f19e399cca6d7364e4"
+    },
+    "time_visibility": {
+      "kind": "model",
+      "command": [
+        "python",
+        "work/scripts/motion_visibility.py"
+      ],
+      "status": "PASS",
+      "started_unix": 1797703107.909836,
+      "wall_s": 3.097,
+      "device_mib": 647,
+      "min_system_available_kib": 44277968,
+      "execution_sha256": "66ff5356d5f531183fbdce1fd2fdac7097779829debfd137f6a16699e4a1d88b",
+      "samples_sha256": "fd71f0e82098b0ac7e8ae622211bde91e53182cc2ebf47663b95c0c1bfbf582e"
+    }
+  },
+  "playback": {
+    "runs/av2_masks/observations.mp4": {
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 816,
+      "pix_fmt": "yuv420p",
+      "sha256": "4e3a2fb230e025024ecfec4a2a79822248224a0a9f9cb29f365e3193595e567d",
+      "frames": 101,
+      "hz": 10,
+      "bytes": 20281839
+    },
+    "runs/av2_motion_locked/generated.mp4": {
+      "codec_name": "h264",
+      "width": 1664,
+      "height": 1048,
+      "pix_fmt": "yuv420p",
+      "sha256": "e6c8159037dc45de43d2fbd71db3bc4a30163b3180fde9e6bf023c778c7fd445",
+      "frames": 101,
+      "hz": 10,
+      "bytes": 37090652
+    },
+    "runs/av2_motion_locked/out_H/av2_motion_locked_H/generated.mp4": {
+      "codec_name": "h264",
+      "width": 832,
+      "height": 480,
+      "pix_fmt": "yuv420p",
+      "sha256": "fe69f93d3692e821f326411983d59658fd215902669d91a478fd98c9aea2d745",
+      "frames": 101,
+      "hz": 10,
+      "bytes": 20709137
+    },
+    "runs/av2_motion_locked/out_H/comparison.mp4": {
+      "codec_name": "h264",
+      "width": 1664,
+      "height": 480,
+      "pix_fmt": "yuv420p",
+      "sha256": "726933b2400618e7f21a77cacb034299ee3ab773782abb48e0ab5a0776a73a78",
+      "frames": 101,
+      "hz": 10,
+      "bytes": 18495856
+    },
+    "runs/av2_motion_locked/out_H/projection.mp4": {
+      "codec_name": "h264",
+      "width": 832,
+      "height": 480,
+      "pix_fmt": "yuv420p",
+      "sha256": "dc5e04e79c4f180267382d5d2b1ec8c989928599e51aa8a74f664b869f04b4d5",
+      "frames": 101,
+      "hz": 10,
+      "bytes": 8770118
+    },
+    "runs/av2_motion_locked/out_M/av2_motion_locked_M/generated.mp4": {
+      "codec_name": "h264",
+      "width": 832,
+      "height": 480,
+      "pix_fmt": "yuv420p",
+      "sha256": "b914a0bd147c7eff3ba5dab3be33412d7148a82913baa7c2e4c98e1d5282d362",
+      "frames": 101,
+      "hz": 10,
+      "bytes": 20811280
+    },
+    "runs/av2_motion_locked/out_M/comparison.mp4": {
+      "codec_name": "h264",
+      "width": 1664,
+      "height": 480,
+      "pix_fmt": "yuv420p",
+      "sha256": "7196d90c5c258a1f117f54efe76e07c70a9ba9cc48d85e9478030ffcdaaccad8",
+      "frames": 101,
+      "hz": 10,
+      "bytes": 17560298
+    },
+    "runs/av2_motion_locked/out_M/projection.mp4": {
+      "codec_name": "h264",
+      "width": 832,
+      "height": 480,
+      "pix_fmt": "yuv420p",
+      "sha256": "b8ab8d2b35d99ddc643cc8a1f53eecd4ff53ad37068b004ee525dda45d800e48",
+      "frames": 101,
+      "hz": 10,
+      "bytes": 7744199
+    },
+    "runs/av2_motion_locked/out_U/av2_motion_locked_U/generated.mp4": {
+      "codec_name": "h264",
+      "width": 832,
+      "height": 480,
+      "pix_fmt": "yuv420p",
+      "sha256": "f7e1bd5d12e6b88e4c43d1a43f7869ee7f9701f0a4f1ec48817a43202c8172c0",
+      "frames": 101,
+      "hz": 10,
+      "bytes": 20707840
+    },
+    "runs/av2_motion_locked/out_U/comparison.mp4": {
+      "codec_name": "h264",
+      "width": 1664,
+      "height": 480,
+      "pix_fmt": "yuv420p",
+      "sha256": "f701955e4265237f9f1b160cabfe76192d7b7fbbe8ddf9b6d7eb422081627bf5",
+      "frames": 101,
+      "hz": 10,
+      "bytes": 18500828
+    },
+    "runs/av2_motion_locked/out_U/projection.mp4": {
+      "codec_name": "h264",
+      "width": 832,
+      "height": 480,
+      "pix_fmt": "yuv420p",
+      "sha256": "3e2d9cdc8e3073a843d8581305350193ff5f02bd622a0fbe77b4ea780ce4d913",
+      "frames": 101,
+      "hz": 10,
+      "bytes": 8767661
+    },
+    "runs/av2_motion_locked/projection.mp4": {
+      "codec_name": "h264",
+      "width": 1664,
+      "height": 1048,
+      "pix_fmt": "yuv420p",
+      "sha256": "10d0c30bbb110debe39af3eed4917b8ae1e55089e402340d025436b5afd1cd8e",
+      "frames": 101,
+      "hz": 10,
+      "bytes": 31152796
+    },
+    "runs/av2_state_pair/comparison.mp4": {
+      "codec_name": "h264",
+      "width": 1664,
+      "height": 480,
+      "pix_fmt": "yuv420p",
+      "sha256": "b8fd68b8205cfae5c845382d39c4ca9782035df5942cb9e4bd6d1512c6936034",
+      "frames": 101,
+      "hz": 10,
+      "bytes": 20104180
+    },
+    "runs/av2_state_pair/normal/av2_continuity_E/generated.mp4": {
+      "codec_name": "h264",
+      "width": 832,
+      "height": 480,
+      "pix_fmt": "yuv420p",
+      "sha256": "41a40c1c2f281885d5e2e3b079d899b3235ab13a938bbc38d2dad9210d149b4f",
+      "frames": 101,
+      "hz": 10,
+      "bytes": 20855766
+    },
+    "runs/av2_state_pair/reset/av2_continuity_E/generated.mp4": {
+      "codec_name": "h264",
+      "width": 832,
+      "height": 480,
+      "pix_fmt": "yuv420p",
+      "sha256": "ccb5dbb1c2cca1fc8f99dc6e4341e21759b35d59e4601d71ce0aa9c7d3cf1f5f",
+      "frames": 101,
+      "hz": 10,
+      "bytes": 20566477
+    },
+    "runs/av2_time4/D/av2_time4_C/generated.mp4": {
+      "codec_name": "h264",
+      "width": 832,
+      "height": 480,
+      "pix_fmt": "yuv420p",
+      "sha256": "dc15d41ebc995036df990b2927fa9b4fb1c923d1fc46a1b7e31fda56ed5e83c6",
+      "frames": 101,
+      "hz": 10,
+      "bytes": 20816595
+    },
+    "runs/av2_time4/D/comparison.mp4": {
+      "codec_name": "h264",
+      "width": 1664,
+      "height": 480,
+      "pix_fmt": "yuv420p",
+      "sha256": "0759cbe53a225325afcd5e635acd5effbd17c3d12ad6f543fdfafa5f80f985bb",
+      "frames": 101,
+      "hz": 10,
+      "bytes": 17969574
+    },
+    "runs/av2_time4/D/projection.mp4": {
+      "codec_name": "h264",
+      "width": 832,
+      "height": 480,
+      "pix_fmt": "yuv420p",
+      "sha256": "99f9d7064f6a36dd96662e9528521543ea14905a6bd53a2e611a514bd9544998",
+      "frames": 101,
+      "hz": 10,
+      "bytes": 8156501
+    },
+    "runs/av2_time4/R/comparison.mp4": {
+      "codec_name": "h264",
+      "width": 1664,
+      "height": 480,
+      "pix_fmt": "yuv420p",
+      "sha256": "f19057a54c2db475c232e00c18d254001e23f5a68a0ffc6c3cf8719452198ca3",
+      "frames": 101,
+      "hz": 10,
+      "bytes": 18423415
+    },
+    "runs/av2_time4/R/history_H/generated.mp4": {
+      "codec_name": "h264",
+      "width": 832,
+      "height": 480,
+      "pix_fmt": "yuv420p",
+      "sha256": "e171e7f2b43dd9fd98b99bae371ebde0ccdcc1d6f2a85a987d431f372c07e16b",
+      "frames": 101,
+      "hz": 10,
+      "bytes": 20585312
+    },
+    "runs/av2_time4/R/projection.mp4": {
+      "codec_name": "h264",
+      "width": 832,
+      "height": 480,
+      "pix_fmt": "yuv420p",
+      "sha256": "50ff98f68701ea8b24f2b08ab87529d4550b10eb19e01702b2a567dd602d5ae4",
+      "frames": 101,
+      "hz": 10,
+      "bytes": 8799894
+    },
+    "runs/av2_time4/T/av2_time4_E/generated.mp4": {
+      "codec_name": "h264",
+      "width": 832,
+      "height": 480,
+      "pix_fmt": "yuv420p",
+      "sha256": "0305f060ec61e35eb75e684b6b54a35dff8809098eee31fad84f1b47d929267f",
+      "frames": 101,
+      "hz": 10,
+      "bytes": 20826068
+    },
+    "runs/av2_time4/T/comparison.mp4": {
+      "codec_name": "h264",
+      "width": 1664,
+      "height": 480,
+      "pix_fmt": "yuv420p",
+      "sha256": "11e6fed23ab9f139f0636ce4bcea6fd60f8ac1f3c0f57fb4a40772f8eadffecd",
+      "frames": 101,
+      "hz": 10,
+      "bytes": 17631132
+    },
+    "runs/av2_time4/T/projection.mp4": {
+      "codec_name": "h264",
+      "width": 832,
+      "height": 480,
+      "pix_fmt": "yuv420p",
+      "sha256": "5f267641e7ff0218abdbdb2f863f9603b48e40901f9b4a2dcb8f970a816da67a",
+      "frames": 101,
+      "hz": 10,
+      "bytes": 7808268
+    },
+    "runs/av2_time4/event.mp4": {
+      "codec_name": "h264",
+      "width": 1664,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "sha256": "ce8051eb18afb08ab9dc53a72d5b356cd4351e51bfe24ac8c96db03df86ca378",
+      "frames": 101,
+      "hz": 10,
+      "bytes": 33854117
+    },
+    "runs/av2_time4/scale_audit.mp4": {
+      "codec_name": "h264",
+      "width": 1664,
+      "height": 1048,
+      "pix_fmt": "yuv420p",
+      "sha256": "b9d4767fdd7d93fa1d973851b419ca4b7cd09d89128f70cf3d13ecc5c9ec0565",
+      "frames": 101,
+      "hz": 10,
+      "bytes": 36841930
+    },
+    "runs/av2_time4/time_comparison.mp4": {
+      "codec_name": "h264",
+      "width": 1664,
+      "height": 1048,
+      "pix_fmt": "yuv420p",
+      "sha256": "2a1192e6de3f01e99312d8c6f885b70c4e714212588e406b8756c89cae9a8ae1",
+      "frames": 101,
+      "hz": 10,
+      "bytes": 41020275
+    }
+  },
+  "disk_bytes": {
+    "before": 299902713856,
+    "measured": 311848767488,
+    "staging_forecast_increase": 24000000000,
+    ".conda/envs/gmos": 5954609152,
+    ".cache/motion": 208896,
+    "data/models/gmos": 4790054912,
+    "upstream/gmos": 1163264,
+    "runs/av2_masks": 27500544,
+    "runs/av2_motion_locked": 308129792,
+    "runs/av2_state_pair": 61603840,
+    "runs/av2_time4": 644116480,
+    "runs/av2_motion_confirm": 97460224
+  }
+}
