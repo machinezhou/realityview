@@ -1,0 +1,101 @@
+{
+  "records": [
+    {
+      "scene": "val_scale015",
+      "seconds": 157.61099439300597,
+      "sha": "c0ddc2dc7a86dd52842bcf93d7e55d1919cfe290223222c17a60f93660122a08",
+      "passes": 36,
+      "max_projection_delta": 0.0,
+      "off": {
+        "scene": 38.925498962402344,
+        "temporal": 17.575531005859375
+      },
+      "duplicate": {
+        "scene": 33.24050521850586,
+        "temporal": 16.89609146118164
+      },
+      "correct": {
+        "scene": 67.67521667480469,
+        "temporal": 31.392398834228516
+      }
+    },
+    {
+      "scene": "val_scale020",
+      "seconds": 158.01829540301696,
+      "sha": "72b67be2f18cb6188cdea8e05320f2c814a7ff4263ac3e4e80dbbfb34f9c27a7",
+      "passes": 36,
+      "max_projection_delta": 0.0,
+      "off": {
+        "scene": 51.34690475463867,
+        "temporal": 13.580130577087402
+      },
+      "duplicate": {
+        "scene": 43.11814880371094,
+        "temporal": 13.571480751037598
+      },
+      "correct": {
+        "scene": 45.707035064697266,
+        "temporal": 18.57870101928711
+      }
+    },
+    {
+      "scene": "val_scale022",
+      "seconds": 158.12745851100772,
+      "sha": "767ddd5a3b54b33b1558ff0f0cba7ad3c6d690ec0da2333adc7e3e1157894fca",
+      "passes": 36,
+      "max_projection_delta": 0.0,
+      "off": {
+        "scene": 50.52109909057617,
+        "temporal": 21.591623306274414
+      },
+      "duplicate": {
+        "scene": 43.09325408935547,
+        "temporal": 21.107831954956055
+      },
+      "correct": {
+        "scene": 68.3205337524414,
+        "temporal": 28.021766662597656
+      }
+    },
+    {
+      "scene": "val_scale025",
+      "seconds": 158.40862879200722,
+      "sha": "9742750ea196434037a0ab576aa04d0a917f379179a7d625dbc68d59b27b6751",
+      "passes": 36,
+      "max_projection_delta": 0.0,
+      "off": {
+        "scene": 40.93911361694336,
+        "temporal": 18.291095733642578
+      },
+      "duplicate": {
+        "scene": 33.23305130004883,
+        "temporal": 16.59324073791504
+      },
+      "correct": {
+        "scene": 55.81288146972656,
+        "temporal": 27.769672393798828
+      }
+    },
+    {
+      "scene": "val_scale026",
+      "seconds": 158.45617982000113,
+      "sha": "98cad37a72161d5512d3b6266497592bfe74c4b3c3a59895fca5d2dc5aad89ea",
+      "passes": 36,
+      "max_projection_delta": 0.0,
+      "off": {
+        "scene": 47.64907455444336,
+        "temporal": 16.026033401489258
+      },
+      "duplicate": {
+        "scene": 40.08657455444336,
+        "temporal": 14.337228775024414
+      },
+      "correct": {
+        "scene": 53.5450553894043,
+        "temporal": 22.067840576171875
+      }
+    }
+  ],
+  "script": "6cf079a7804ab45887e929a752b12400e63cc25ea078a19496f8139753aa1900",
+  "review": "6f13fc77536060079fd4a5e8acebb99a5abccc41d1388eb98491531dc7b6c348"
+}

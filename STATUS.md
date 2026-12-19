@@ -1,3 +1,3 @@
 # 当前状态
 
-[AnyView 相机与双路验证](reports/av_camera/review.md)完成。左右方向检查通过，双路输入未可靠恢复 5 个近车事件，部分场景自车消失。保持 [GCD 9000 六路基线](docs/design/generation_first/g3/README.md)。不扩展六路、不追加训练。建议下一步做同源复制对照，排查双路联合注意力对构图的影响，待评审。
+[冻结双路诊断](reports/av_camera/review.md)完成。同源复制保留构图，左前、左后接入均出现自车丢失，未达到六路条件。保持 [GCD 9000 基线](docs/design/generation_first/g3/README.md)。下一步建议固定前视主流，先验证侧视贡献能否从零开始受控接入，训练与结构调整待评审。

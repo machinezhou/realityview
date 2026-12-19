@@ -1,0 +1,91 @@
+{
+  "records": [
+    {
+      "scene": "val_scale015",
+      "seconds": 157.01552721599,
+      "sha": "4bea985fc448aa99ef030f43597a623d9a653ee4716837c90ce9fc093d75b1d1",
+      "off": {
+        "scene": 38.925498962402344,
+        "temporal": 17.575531005859375
+      },
+      "near": {
+        "scene": 68.51296997070312,
+        "temporal": 27.815011978149414
+      },
+      "correct": {
+        "scene": 67.67521667480469,
+        "temporal": 31.392398834228516
+      }
+    },
+    {
+      "scene": "val_scale020",
+      "seconds": 157.18892546297866,
+      "sha": "40ddd3dd1f136ee7387d4466e88c2d68346bfc5f392764e8a81d65864baacde3",
+      "off": {
+        "scene": 51.34690475463867,
+        "temporal": 13.580130577087402
+      },
+      "near": {
+        "scene": 51.0695915222168,
+        "temporal": 18.203502655029297
+      },
+      "correct": {
+        "scene": 45.707035064697266,
+        "temporal": 18.57870101928711
+      }
+    },
+    {
+      "scene": "val_scale022",
+      "seconds": 157.25589764802135,
+      "sha": "e1806abc60bbc20db94066622fde68faab48f175a72ebc8cbc5ed86f0939c9eb",
+      "off": {
+        "scene": 50.52109909057617,
+        "temporal": 21.591623306274414
+      },
+      "near": {
+        "scene": 68.7886962890625,
+        "temporal": 28.19919204711914
+      },
+      "correct": {
+        "scene": 68.3205337524414,
+        "temporal": 28.021766662597656
+      }
+    },
+    {
+      "scene": "val_scale025",
+      "seconds": 157.15407599898754,
+      "sha": "814d6e113e26661dd102a05bcd3441a401c70cbbeb529ce244796f1c30fe0de9",
+      "off": {
+        "scene": 40.93911361694336,
+        "temporal": 18.291095733642578
+      },
+      "near": {
+        "scene": 51.125022888183594,
+        "temporal": 22.78044891357422
+      },
+      "correct": {
+        "scene": 55.81288146972656,
+        "temporal": 27.769672393798828
+      }
+    },
+    {
+      "scene": "val_scale026",
+      "seconds": 157.15026762301568,
+      "sha": "5369041472dcf324a73e651f451b7174d9a7ff3dcdfa900cf8dfcfc14907faa8",
+      "off": {
+        "scene": 47.64907455444336,
+        "temporal": 16.026033401489258
+      },
+      "near": {
+        "scene": 59.41057586669922,
+        "temporal": 20.726268768310547
+      },
+      "correct": {
+        "scene": 53.5450553894043,
+        "temporal": 22.067840576171875
+      }
+    }
+  ],
+  "script": "ba764df88d4d3760e184fc44f938a511b4894903d582c72638230b157c5f45ae",
+  "review": "6f13fc77536060079fd4a5e8acebb99a5abccc41d1388eb98491531dc7b6c348"
+}
