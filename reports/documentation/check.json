@@ -1,7 +1,7 @@
 {
   "status": "PASS",
-  "markdown_files": 84,
-  "local_links_checked": 405,
+  "markdown_files": 91,
+  "local_links_checked": 420,
   "broken_links": [],
   "active_conflicts": [],
   "active_files": [
@@ -9,8 +9,8 @@
     "AGENTS.md",
     "STATUS.md",
     "docs/design/README.md",
-    "docs/design/generation_first/README.md",
-    "docs/design/generation_first/g3/README.md",
-    "docs/design/generation_first/anyview/README.md"
+    "docs/design/geometry/README.md",
+    "docs/design/validation/README.md",
+    "docs/design/follow/README.md"
   ]
 }

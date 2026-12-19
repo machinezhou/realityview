@@ -3,6 +3,6 @@
   "fivefold_conditional_disk_ceiling_bytes": 600000000000,
   "model_experiment_seconds": 14400,
   "updated": "2026-12-19",
-  "authorization": "Handoff only. No active experiment, training, replay, data collection or architecture change. Await new user direction.",
+  "authorization": "User direction 2026-12-19 through 2026-12-20 09:00 Asia/Shanghai. Phase 1 with autonomous bounded small-scale follow-up after analysis. No training or bulk collection. No conditional disk extension.",
   "max_resource_downgrades": 2
 }

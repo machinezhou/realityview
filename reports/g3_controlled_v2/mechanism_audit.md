@@ -1,6 +1,6 @@
 # 相机条件与跨视图机制审查
 
-本文件为审查证据，不是执行指令；当前方案见[G3专项](../../docs/design/generation_first/g3/README.md)。固定源码URL、commit和文件hash见[来源清单](sources/manifest.json)。未下载新模型或安装新环境。
+本文件为审查证据，不是执行指令；当时方案见[G3专项](../../docs/archive/2026-12-19/generation_first/g3/README.md)。固定源码URL、commit和文件hash见[来源清单](sources/manifest.json)。未下载新模型或安装新环境。
 
 - [MagicDrive官方实现](https://github.com/cure-lab/MagicDrive)：blocks.py在原Transformer后增加独立跨视图注意力，用零初始化connector连接；适合保留已有生成能力。但其原任务含多相机输出和几何条件，不能直接搬入单Follow输出GCD。这里采用标准注意力及零残差原则，省略其几何条件与生成骨干。
 - [MVDream官方实现](https://github.com/bytedance/MVDream)：openaimodel.py使用相机输入的两层MLP嵌入；attention.py将多视图token联合注意力。该实现的num_frames表示视图，而GCD表示时间；直接替换会混淆轴含义，故不采用整套模块。

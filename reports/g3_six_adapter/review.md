@@ -1,6 +1,6 @@
 # G3六路预训练适配与受控扩量
 
-本报告为实验结果证据，不是当前执行指令；当前状态见[根STATUS](../../STATUS.md)，有效方案见[G3专项](../../docs/design/generation_first/g3/README.md)。
+本报告为实验结果证据，不是当前执行指令；当前状态见[根STATUS](../../STATUS.md)，当时方案见[G3专项](../../docs/archive/2026-12-19/generation_first/g3/README.md)。
 
 ## 方法与边界
 

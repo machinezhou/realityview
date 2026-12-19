@@ -1,6 +1,8 @@
+> 归档 · 非执行文档。保留调整前的设计和验证依据。
+
 # AnyView 相机条件与观测覆盖诊断
 
-[生成路线](../README.md) · [状态](../../../../STATUS.md) · [资源](../../../../work/configs/resource_limits.json) · [上轮证据](../../../../reports/av32/review.md)
+[生成路线](../README.md) · [状态](../../../../../STATUS.md) · [资源](../../../../../work/configs/resource_limits.json) · [上轮证据](../../../../../reports/av32/review.md)
 
 保留 GCD 9000 六路基线及 AnyView 原版、250 步结果。对照固定 AnyView 原版权重，使用已有 CARLA 验证集，禁用测试集和新增训练。所有目标画面只在输出后参与评价。沿用前 41 帧、10 fps、576×384、种子 0、35 步、guidance 0、驾驶尺度 1/16。使用目标首帧归一化，旧验证集没有高度、俯仰和横滚轨迹，按等高水平近似。
 
@@ -20,4 +22,4 @@
 
 邻视对照在相同五段使用同步左前视，对比左后视、同源和单前视。机位变化同时改变内容与射线，仅评估构图和时序，不以左前不可见车辆作召回要求。
 
-[诊断报告](../../../../reports/av_camera/review.md) · [视频和原始输出索引](../../../../reports/av_camera/README.md)。本协议用于解释现有对照，执行状态及授权见根 STATUS 和资源配置。
+[诊断报告](../../../../../reports/av_camera/review.md) · [视频和原始输出索引](../../../../../reports/av_camera/README.md)。本协议用于解释现有对照，执行状态及授权见根 STATUS 和资源配置。

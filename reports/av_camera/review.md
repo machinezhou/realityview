@@ -6,7 +6,7 @@
 
 ## 同机位、邻视与静止
 
-[协议](../../docs/design/generation_first/anyview/README.md) · [数据清单](../av32/plan.json) · [相机统计与输出哈希](scores.json) · [双路统计与输出哈希](pair.json)
+[协议](../../docs/archive/2026-12-19/generation_first/anyview/README.md) · [数据清单](../av32/plan.json) · [相机统计与输出哈希](scores.json) · [双路统计与输出哈希](pair.json)
 
 固定 [AnyView 源码](https://github.com/TRI-ML/AnyView-DVS/tree/11b7189e81087017265a72777a409896ea9f4098)和[已校验权重](../anyview_smoke/result.json)，沿用原许可与非商业研究范围。验证 Town02，单种子，无测试集。每段 0 至 4 秒，比较时面积缩至 384×256，0–255 RGB MAE 按段等权。时序误差取生成与真值有符号帧差之差的绝对均值。对照 004、007、013、024 的 0、2、4 秒和冻结首帧。相机自检覆盖所有帧。
 
