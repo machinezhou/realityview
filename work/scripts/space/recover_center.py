@@ -1,6 +1,7 @@
 """Resolve subpixel front layers and stale/mixed source colours before freezing additions."""
 import math
 import sys
+from yaw import relative,rotate
 from numba import njit, prange
 from common import N,SIZE,np,cv,file_at,digest,verify,freeze
 from paired_common import FC
@@ -17,7 +18,7 @@ CLEAN = STUDY/'recovery_clean8'
 
 
 @njit(cache=True)
-def centre(u,v,s,p,m,vec,d,k,org,risk,lens):
+def centre(u,v,s,p,m,vec,d,k,org,risk,lens,transform=None):
     # Test real source directions. The nearest point in an output pixel can
     # lie on a different branch at the edge. Independently seek triangles
     # which actually cover its centre. Retain unfiltered raw RGB provenance.
@@ -39,8 +40,11 @@ def centre(u,v,s,p,m,vec,d,k,org,risk,lens):
         r = d[iy,ix]
         if not .25<r<=120 or risk[iy,ix]&1:
             continue
-        tx = m[0,3]+r*vec[iy,ix,0]-org[0]
-        ty = m[1,3]+r*vec[iy,ix,1]-org[1]
+        vx,vy = vec[iy,ix,0],vec[iy,ix,1]
+        if transform is not None:
+            vx,vy = rotate(transform,vx,vy)
+        tx = m[0,3]+r*vx-org[0]
+        ty = m[1,3]+r*vy-org[1]
         tz = m[2,3]+r*vec[iy,ix,2]-org[2]
         z = tx*k[0,2]+ty*k[1,2]+tz*k[2,2]
         if z<.25 or abs(z-s)>3*tol:
@@ -77,7 +81,7 @@ def centre(u,v,s,p,m,vec,d,k,org,risk,lens):
 
 
 @njit(cache=True,parallel=True)
-def certify(t,f,depth,prior,grid,org,cams,d,vec,k,risk,raw,guard,field,priority,refined):
+def certify(t,f,depth,prior,grid,org,cams,d,vec,k,risk,raw,guard,field,priority,refined,transforms):
     out = np.zeros((len(f),12),np.float32)
     for i in prange(len(f)):
         g,s = grid[f[i]],depth[i]
@@ -94,7 +98,7 @@ def certify(t,f,depth,prior,grid,org,cams,d,vec,k,risk,raw,guard,field,priority,
             score,key,shape,z,r2 = 10.,-1,0,0.,0.
             for j in range(4):
                 idx,dep,q,face,rad = centre(u,v,s,p,cams[lag,j],vec[j],d[t-lag,j],
-                                            k,org,risk[t-lag,j],j)
+                                            k,org,risk[t-lag,j],j,transforms[lag])
                 if idx>=0 and q-.07*face<score:
                     score,key,shape,z,r2 = q-.07*face,idx,face,dep,rad
             if key<0:
@@ -214,12 +218,13 @@ def run(refined):
         safe = (local>=depth-.045-.005*depth)
         take = ((why>0)|alt)&safe&~reserved
         steps = np.arange(min(t,HORIZON)+1)
-        cams = (np.linalg.inv(poses[t])@poses[t-steps])[:,None]@rig['mounts']
+        transforms = relative(poses,t,steps)
+        cams = transforms[:,None]@rig['mounts']
         cams[0] = rig['mounts']
         pref = [v for v in (3,8,14,21,30,40,50) if v<=t]
         priority = np.asarray(pref+[v for v in steps[1:] if v not in pref],'i')
         result = certify(t,f[take],depth[take],why[take],grid,view[:3,3],
-                         cams,dist,vec,k,risk,raw,guard,field,priority,refined)
+                         cams,dist,vec,k,risk,raw,guard,field,priority,refined,transforms)
         good = result[:,2]>0
         out = result[good]
         at = np.flatnonzero(take)[good]

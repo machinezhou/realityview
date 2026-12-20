@@ -1,5 +1,6 @@
 """Reselect historical texels and directional sky samples without actor labels."""
 import math
+from yaw import relative,rotate
 from numba import njit, prange
 from common import np,cv,BASE,N,camera,isolate,verify,digest,file_at,freeze,frame
 from environment import STUDY,setup_view,grid_for,check_sources,rig_table
@@ -49,7 +50,7 @@ def risks(rig,vec,factor,fields,motion=MOTION):
 
 
 @njit(cache=True,parallel=True)
-def choose(t,indices,sources,ages,z,kinds,grid,origin,mounts,vectors,k,dist,risks,times,fc):
+def choose(t,indices,sources,ages,z,kinds,grid,origin,mounts,vectors,k,dist,risks,times,fc,transforms):
     n = dist.shape[-1]
     picked = sources.copy()
     lag = ages.copy()
@@ -98,6 +99,7 @@ def choose(t,indices,sources,ages,z,kinds,grid,origin,mounts,vectors,k,dist,risk
                         continue
                     # Verify the calibrated measured point, not just nearby colour.
                     vx,vy,vh = vectors[j,iy,ix]
+                    vx,vy = rotate(transforms[step],vx,vy)
                     px = m[0,3]+r*vx-origin[0]
                     py = m[1,3]+r*vy-origin[1]
                     ph = m[2,3]+r*vh-origin[2]
@@ -131,14 +133,12 @@ def run(*, motion=MOTION, final=FINAL, safe=SAFE):
     safe.mkdir()
     for t in range(N):
         times = np.asarray([0]+[dt for dt in LAGS if dt<=t],'i')
-        mats = (np.linalg.inv(poses[t])@poses[t-times])[:,None]@rig['mounts']
-        # This straight recording has no relative yaw. Other drives must rotate
-        # physical rays as well as translating the source optical centre.
-        np.testing.assert_allclose(poses[t-times,:3,:3]-poses[t,:3,:3],0,atol=1.e-6)
+        transforms = relative(poses,t,times)
+        mats = transforms[:,None]@rig['mounts']
         with np.load(file_at(final,t)) as a:
             f,ids,age,z,kind = [a[k] for k in ('flat','owner','age','z','kind')]
         source,dt,flags = choose(t,f,ids,age,z,kind,grid,target[:3,3],mats,vec,
-                                 target[:3,:3]@rig['mid_k'].T,fields,risk,times,FC)
+                                 target[:3,:3]@rig['mid_k'].T,fields,risk,times,FC,transforms)
         ok = source>=0
         assert (dt[ok]<=t).all() and not np.any((flags==0)&~ok)
         np.savez(file_at(safe,t),flat=f[ok],owner=source[ok],age=dt[ok],kind=kind[ok],z=z[ok],flags=flags,kept=ok)

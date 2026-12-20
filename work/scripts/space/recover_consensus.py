@@ -1,4 +1,5 @@
 """Retry sparse low faces without using the first exposure as the only colour reference."""
+from yaw import relative,source_xy
 from numba import njit,prange
 from common import N,np,cv,file_at,verify,freeze,digest
 from environment import STUDY,grid_for
@@ -15,7 +16,7 @@ RESULT = STUDY/'recovery_result8'
 
 
 @njit(cache=True,parallel=True)
-def check(t,f,z,ref,org,grid,cams,vec,dist,k,raw,guards,limit,priority):
+def check(t,f,z,ref,org,grid,cams,vec,dist,k,raw,guards,limit,priority,transforms):
     out = np.zeros((len(f),9),np.float32)
     for i in prange(len(f)):
         ray,s = grid[f[i]],z[i]
@@ -48,13 +49,12 @@ def check(t,f,z,ref,org,grid,cams,vec,dist,k,raw,guards,limit,priority):
         candidates = np.empty((len(cams),5),np.float64)
         n = 0
         for lag in range(len(cams)):
-            a = x-cams[lag,0,0,3]+cams[0,0,0,3]
-            b = y-cams[lag,0,1,3]+cams[0,0,1,3]
+            a,b = source_xy(transforms[lag],x,y)
             if change(guards[t-lag],a,b):
                 continue
             best = 4.
             for j in range(4):
-                idx,depth,cost,kind = footprint(u,v,s,x,y,h,cams[lag],vec,dist[t-lag],k,org,j)
+                idx,depth,cost,kind = footprint(u,v,s,x,y,h,cams[lag],vec,dist[t-lag],k,org,j,transforms[lag])
                 if idx>=0 and cost<best:
                     candidates[n,0] = idx
                     candidates[n,1] = depth
@@ -115,11 +115,12 @@ def run():
         ref,z,query = proposals(t,field,grid,view[:3,3],f,r,mesh)
         take = ~np.isin(f,used['flat'])&(abs(view[2,3]+z*grid[f,2])<.23)
         steps = np.arange(min(t,HORIZON)+1)
-        cams = (np.linalg.inv(poses[t])@poses[t-steps])[:,None]@rig['mounts']
+        transforms = relative(poses,t,steps)
+        cams = transforms[:,None]@rig['mounts']
         cams[0] = rig['mounts']
         pref = [v for v in (3,8,14,21,30,40,50) if v<=t]
         priority = np.asarray(pref+[v for v in steps[1:] if v not in pref],'i')
-        answer = check(t,f[take],z[take],ref,view[:3,3],grid,cams,vec,dist,k,raw,guard,limit,priority)
+        answer = check(t,f[take],z[take],ref,view[:3,3],grid,cams,vec,dist,k,raw,guard,limit,priority,transforms)
         yes = answer[:,3]>0
         at = np.flatnonzero(take)[yes]
         values = answer[yes]

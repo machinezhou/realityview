@@ -1,5 +1,6 @@
 """Collect measured texels over the complete causal 8 m window, without target access."""
 
+from yaw import relative,level_path
 from numba import njit, prange
 
 from common import BASE, N, SIZE, np, camera, frame, freeze, verify, isolate, file_at, digest
@@ -26,8 +27,7 @@ def isolated():
 def load_rig():
     rig = camera()
     poses = check_sources()
-    # Only use the translation fast path on a trajectory with fixed attitude.
-    np.testing.assert_allclose(poses[:,:3,:3]-poses[0,:3,:3],0,rtol=0,atol=1.e-6)
+    level_path(poses)
     view = setup_view(rig,8)
     basis = view[:3,:3].astype('d')@rig['mid_k'].T
     vec,factor = rig_table(rig)
@@ -62,7 +62,7 @@ def unfilled(t):
 
 
 @njit(cache=True,parallel=True)
-def project(t,dist,vectors,off,lookup,n):
+def project(t,dist,vectors,off,lookup,n,bases):
     # Independently keep the front layer at each instant. Compare physical
     # sample centres, not nominal fisheye rays or rounded-back search coordinates.
     steps = off.shape[0]
@@ -71,6 +71,7 @@ def project(t,dist,vectors,off,lookup,n):
     cost = np.full((steps,n),1.,np.float32)
     for lag in prange(steps):
         src = dist[t-lag]
+        b0 = bases[lag]
         for j in range(4):
             ox,oy,oz = off[lag,j]
             for y in range(SIZE):
@@ -78,7 +79,10 @@ def project(t,dist,vectors,off,lookup,n):
                     r = src[j,y,x]
                     if not .25<r<=FAR:
                         continue
-                    a,b,c = vectors[j,y,x]
+                    vx,vy,vz = vectors[j,y,x]
+                    c = vx*b0[0,2]+vy*b0[1,2]+vz*b0[2,2]
+                    b = vx*b0[0,1]+vy*b0[1,1]+vz*b0[2,1]
+                    a = vx*b0[0,0]+vy*b0[1,0]+vz*b0[2,0]
                     z = c*r+oz
                     if z<.25:
                         continue
@@ -200,7 +204,6 @@ def run():
     SAMPLES.mkdir()
     dist,raw,guards = inputs()
     mounts = rig['mounts']
-    basis = vec.astype('d')@k
     counts = np.zeros(4,'int64')
     scheduled = np.isin(np.arange(HORIZON+1),(0,*LAGS))
     for t in range(N):
@@ -208,9 +211,10 @@ def run():
         lookup = np.full((H,W),-1,'i')
         lookup.flat[f] = np.arange(len(f))
         steps = np.arange(min(t,HORIZON)+1)
-        translation = (poses[t-steps,:3,3].astype('d')-poses[t,:3,3])@poses[t,:3,:3]
-        off = (mounts[None,:,:3,3].astype('d')+translation[:,None,:]-view[:3,3])@k
-        z,owner,error = project(t,dist,basis,off,lookup,len(f))
+        transforms = relative(poses.astype('d'),t,steps)
+        bases = transforms[:,:3,:3].transpose(0,2,1)@k
+        off = ((transforms[:,None]@mounts)[:,:,:3,3]-view[:3,3])@k
+        z,owner,error = project(t,dist,vec,off,lookup,len(f),bases)
         rows = layers(t,z,owner,error,dist,vec,mounts,guards,raw,scheduled)
         hit = rows[:,2]>0
         assert np.all(rows[hit,1]<=min(t,HORIZON))

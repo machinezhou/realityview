@@ -1,5 +1,6 @@
 """Check short low blind intervals using repeated ground returns and obstacle columns."""
 import math
+from yaw import relative,rotate
 from numba import njit,prange
 from common import np,BASE,N,camera,isolate,verify,digest,file_at,freeze
 from environment import STUDY,CAND,setup_view,grid_for,check_sources,rig_table
@@ -16,7 +17,7 @@ COLS = STUDY/'env_columns8'
 
 
 @njit(cache=True)
-def observe(t,dist,vec,mounts,low,last,prev,obstacle):
+def observe(t,dist,vec,mounts,low,last,prev,obstacle,world):
     for j in range(4):
         for y in range(0,dist.shape[1],2):
             for x in range(0,dist.shape[2],2):
@@ -26,8 +27,9 @@ def observe(t,dist,vec,mounts,low,last,prev,obstacle):
                 h = vec[j,y,x,2]*s+mounts[j,2,3]
                 if not -.16<h<2.4:
                     continue
-                i = round((vec[j,y,x,0]*s+mounts[j,0,3]-low[0])*10)
-                k = round((vec[j,y,x,1]*s+mounts[j,1,3]-low[1])*10)
+                a,b = rotate(world,vec[j,y,x,0],vec[j,y,x,1])
+                i = round((a*s+mounts[j,0,3]-low[0])*10)
+                k = round((b*s+mounts[j,1,3]-low[1])*10)
                 if not (0<=i<last.shape[0] and 0<=k<last.shape[1]):
                     continue
                 if h>.20:
@@ -83,7 +85,8 @@ def gaps(t,f,z,grid,origin,poses,fields,change_mask,low,prev,obstacle,focal,worl
             if count>=2:
                 continue
             blind += 1
-            if not (.08<h<1.25 and blind<=6 and supported(t,x+world[0],y+world[1],low,prev,obstacle)):
+            a,b = rotate(world,x,y)
+            if not (.08<h<1.25 and blind<=6 and supported(t,a+world[0,3],b+world[1,3],low,prev,obstacle)):
                 ok = False
                 break
         if ok:
@@ -95,7 +98,8 @@ def run(*, motion=MOTION, final=FINAL, safe=SAFE, cols=COLS):
     isolate()
     rig = camera()
     poses = check_sources()
-    np.testing.assert_allclose(poses[:,:3,:3]-np.eye(3),0,atol=1.e-6)
+    from yaw import level_path
+    level_path(poses)
     for p in (FUSED,HIST,CAND,motion,safe,final):
         verify(p)
     target = setup_view(rig,8)
@@ -108,7 +112,7 @@ def run(*, motion=MOTION, final=FINAL, safe=SAFE, cols=COLS):
     last,prev,obstacle = [np.full(shape,-200,'int16') for _ in range(3)]
     cols.mkdir()
     for t in range(N):
-        observe(t,fields[t],vec,poses[t]@rig['mounts'],low,last,prev,obstacle)
+        observe(t,fields[t],vec,poses[t]@rig['mounts'],low,last,prev,obstacle,poses[t])
         with np.load(file_at(CAND,t)) as a,np.load(file_at(FUSED,t)) as b, np.load(file_at(HIST,t)) as h:
             f,z,ids = a['f8'],a['z8'],a['id8']
             mode = b['decision'][:,0]
@@ -126,12 +130,13 @@ def run(*, motion=MOTION, final=FINAL, safe=SAFE, cols=COLS):
         lags = [0]+[l for l in LAGS if l<=t]
         cams = (np.linalg.inv(poses[t])@poses[t-np.asarray(lags)])[:,None]@rig['mounts']
         answer = gaps(t,f[select],z[select],grid,target[:3,3],cams,fields[t-np.asarray(lags)],
-                      dynamic,low,prev,obstacle,FC,poses[t,:3,3])
+                      dynamic,low,prev,obstacle,FC,poses[t])
         idx = np.flatnonzero(select)[answer>0]
         times = np.asarray([0]+[l for l in TEX_TIMES if l<=t],'i')
-        cams = (np.linalg.inv(poses[t])@poses[t-times])[:,None]@rig['mounts']
+        transforms = relative(poses,t,times)
+        cams = transforms[:,None]@rig['mounts']
         color,dt,flags = choose(t,f[idx],ids[idx],age[idx],z[idx],mode[idx],grid,target[:3,3],
-                                cams,vec,target[:3,:3]@rig['mid_k'].T,fields,risk,times,FC)
+                                cams,vec,target[:3,:3]@rig['mid_k'].T,fields,risk,times,FC,transforms)
         take = color>=0
         j = idx[take]
         with np.load(file_at(safe,t)) as a:

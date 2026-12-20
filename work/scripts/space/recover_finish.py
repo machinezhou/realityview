@@ -1,4 +1,5 @@
 """Finish causal 8 m recovery. Hypotheses can prompt a query, never supply colour."""
+from yaw import relative
 from common import N, np, cv, frame, freeze, verify, digest, file_at
 from environment import STUDY, CAND, grid_for
 from env_history import HIST
@@ -55,11 +56,12 @@ def combine(t,dist,raw,guard,rig,poses,view,grid,k,vec):
     take = (proposed|(first>0))&~np.isin(f,used['flat'])
     take &= (depth>0)&(abs(view[2,3]+depth*grid[f,2])<.23)
     steps = np.arange(min(t,HORIZON)+1)
-    cams = (np.linalg.inv(poses[t])@poses[t-steps])[:,None]@rig['mounts']
+    transforms = relative(poses,t,steps)
+    cams = transforms[:,None]@rig['mounts']
     cams[0] = rig['mounts']
     pref = [v for v in (3,8,14,21,30,40,50) if v<=t]
     priority = np.asarray(pref+[v for v in steps[1:] if v not in pref],'i')
-    proof = retest(t,f[take],depth[take],ref,grid,view[:3,3],cams,dist,vec,k,raw,guard,limit,priority)
+    proof = retest(t,f[take],depth[take],ref,grid,view[:3,3],cams,dist,vec,k,raw,guard,limit,priority,transforms)
     # For a new search location require at least three views and bounded
     # distance to the selected original corner, on top of containment.
     valid = (proof[:,3]>0)&(~proposed[take]|((proof[:,4]>=3)&(proof[:,6]<3.5)))

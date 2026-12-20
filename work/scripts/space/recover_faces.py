@@ -1,5 +1,6 @@
 """Re-test planar misses using actual triangles of source samples, at every past instant."""
 import math
+from yaw import relative,rotate,source_xy
 from numba import njit, prange
 from common import N, SIZE, np, cv, freeze, verify, digest, file_at
 from environment import CAND, STUDY, grid_for
@@ -16,7 +17,7 @@ FACES = STUDY/'recovery_planes8'
 
 
 @njit(cache=True)
-def footprint(pu,pv,s,x,y,h,cam,vec,ds,k,org,j):
+def footprint(pu,pv,s,x,y,h,cam,vec,ds,k,org,j,transform):
     # Look in the source image around the requested physical point. Accept
     # only a direct hit, or a literal intersection with a measured triangle.
     m = cam[j]
@@ -46,8 +47,9 @@ def footprint(pu,pv,s,x,y,h,cam,vec,ds,k,org,j):
                 if d<.25 or d>65:
                     usable = False
                     break
-                xx = m[0,3]+d*vec[j,vv,uu,0]-org[0]
-                yy = m[1,3]+d*vec[j,vv,uu,1]-org[1]
+                ax,ay = rotate(transform,vec[j,vv,uu,0],vec[j,vv,uu,1])
+                xx = m[0,3]+d*ax-org[0]
+                yy = m[1,3]+d*ay-org[1]
                 zz = m[2,3]+d*vec[j,vv,uu,2]
                 if abs(zz-h)>.024:
                     usable = False
@@ -95,7 +97,7 @@ def footprint(pu,pv,s,x,y,h,cam,vec,ds,k,org,j):
 
 
 @njit(cache=True,parallel=True)
-def retest(t,f,z,ref,grid,org,cams,dist,vec,k,raw,guards,limit,priority):
+def retest(t,f,z,ref,grid,org,cams,dist,vec,k,raw,guards,limit,priority,transforms):
     result = np.zeros((len(f),8),np.float32)
     for i in prange(len(f)):
         s = z[i]
@@ -134,13 +136,12 @@ def retest(t,f,z,ref,grid,org,cams,dist,vec,k,raw,guards,limit,priority):
         votes = 0
         for lag in range(len(cams)):
             # The point has the same world position at capture and query.
-            dx = cams[lag,0,0,3]-cams[0,0,0,3]
-            dy = cams[lag,0,1,3]-cams[0,0,1,3]
-            if change(guards[t-lag],x-dx,y-dy):
+            a,b = source_xy(transforms[lag],x,y)
+            if change(guards[t-lag],a,b):
                 continue
             choice,depth,rank,style = -1,0.,1.e4,0
             for j in range(4):
-                sid,zz,cost,opt = footprint(u,v,s,x,y,h,cams[lag],vec,dist[t-lag],k,org,j)
+                sid,zz,cost,opt = footprint(u,v,s,x,y,h,cams[lag],vec,dist[t-lag],k,org,j,transforms[lag])
                 if sid>=0 and cost<rank:
                     choice,depth,rank,style = sid,zz,cost,opt
             if choice<0 or rank>5.:
@@ -203,11 +204,12 @@ def run():
         height = view[2,3]+grid[f,2]*z
         take = left&(z>0)&(abs(height)<.23)
         steps = np.arange(min(t,HORIZON)+1)
-        cams = (np.linalg.inv(poses[t])@poses[t-steps])[:,None]@rig['mounts']
+        transforms = relative(poses,t,steps)
+        cams = transforms[:,None]@rig['mounts']
         cams[0] = rig['mounts']
         pref = [v for v in (3,8,14,21,30,40,50) if v<=t]
         priority = np.asarray(pref+[v for v in steps[1:] if v not in pref],'i')
-        values = retest(t,f[take],z[take],ref,grid,view[:3,3],cams,dist,vec,k,raw,guard,limit,priority)
+        values = retest(t,f[take],z[take],ref,grid,view[:3,3],cams,dist,vec,k,raw,guard,limit,priority,transforms)
         keep = values[:,3]>0
         out = values[keep]
         n += np.bincount(out[:,3].astype('i'),minlength=5)

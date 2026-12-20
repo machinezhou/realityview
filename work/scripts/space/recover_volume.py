@@ -1,4 +1,5 @@
-"""Conservative height and footprint bounds for the changed columns of this straight drive."""
+"""Conservative height and footprint bounds for the changed columns on a level trajectory."""
+from yaw import bounds_in_current
 import math
 from numba import njit
 from common import N, np, cv, file_at
@@ -43,17 +44,17 @@ def level(t,d,vec,mounts,poses,history):
             current.append((low,high,top,vel))
             bounds = [(low,high,top)]
             for lag in range(1,min(10,t)+1):
-                shift = poses[t-lag,:2,3]-poses[t,:2,3]+lag*vel
                 for left,right,height,speed in history[-lag]:
                     if np.linalg.norm(speed-vel)>.10:
                         continue
-                    if (left+shift<=high+.6).all() and (right+shift>=low-.6).all():
-                        bounds.append((left+shift,right+shift,height))
+                    a0,a1 = bounds_in_current(poses,t,lag,left,right,vel)
+                    if (a0<=high+.6).all() and (a1>=low-.6).all():
+                        bounds.append((a0,a1,height))
             lo = np.min([a[0] for a in bounds],0)
             hi = np.max([a[1] for a in bounds],0)
             peak = max(a[2] for a in bounds)
             span = hi-lo
-            strong = (len(bounds)>=4 and m[2]>.5 and abs(vel[1])<.05 and
+            strong = (len(bounds)>=4 and m[2]>.5 and abs(vel@poses[t,:2,1])<.05 and
                       3.9<=span[0]<=7.5 and 1.45<=span[1]<=3.8 and 1.2<=peak<3.8)
             # Partial side views and ambiguous motion retain the old margin.
             if not strong:
