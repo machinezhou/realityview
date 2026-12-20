@@ -39,6 +39,8 @@
 
 [原代码](https://github.com/XUjiayi777/DriveRender/blob/1179cbdd0229e3dc89946d66f1fa25508086a627/LICENSE)为 Apache-2.0。[第三方说明](https://github.com/XUjiayi777/DriveRender/blob/1179cbdd0229e3dc89946d66f1fa25508086a627/THIRD_PARTY_NOTICES.md)将模型与数据条款分开。DriveRender 权重快照未见独立许可文本或明确授权标签，仅作本机研究，不发布权重或承诺商用。[Wan2.1](https://huggingface.co/Wan-AI/Wan2.1-T2V-1.3B)标注 Apache-2.0。[Pi3 代码](https://github.com/yyfz/Pi3/blob/a65e87ee9fb84ee4fd7a15ff8d8a26d16119da99/LICENSE)与 [Pi3X 权重 CC BY-NC 4.0](https://huggingface.co/yyfz233/Pi3X)分别核对。[GMOS](https://github.com/Jyxarthur/gmos)代码 Apache-2.0，外部组件权重需逐件核验。[AV2](https://www.argoverse.org/av2.html)沿用研究数据条件。[Executive Sedan](https://vinish.dev/free-3d-models/realistic-cars)由 vinish.dev 提供，CC BY 4.0，官方示例采用黑色简化着色与深度合成。
 
+**2026-12-20 商用复核。** [上游许可说明](https://github.com/XUjiayi777/DriveRender#-license)明确分开源码和权重。核对 [1.3B 两步模型所属版本](https://huggingface.co/jxugl777/DriveRender/tree/2bf753832547b2f66eebcdae7bf3099f6dc4fbe8)的文件列表和模型卡元数据，未见明确商用许可。Pi3X 权重标明非商业用途，[许可定义](https://creativecommons.org/licenses/by-nc/4.0/)涉及主要目的是否为取得商业利益或金钱报酬，不能仅凭内部运行或不收费判定。GMOS-S 推理还调用 Pi3，仓内[该组件许可](https://github.com/Jyxarthur/gmos/blob/main/core/Pi3/LICENSE)含非商业用途字样，需澄清与后续条款的关系，并核实 GMOS-S 权重。面向商业产品的研发、微调、推理和车端分发应分别确认权利或更换组件。微调本身不能补齐授权。
+
 ## 本机复核
 
 工程 PASS，画质验收 FAIL，产品四路 NOT_RUN。单一公开预计算场景 161，832×480、10 fps、159 帧、15.9 秒。按固定配置先执行官方干跑，再缓存相同提示词的 BF16 UMT5 输出并释放编码器，进入官方 `realityview.inference`。不改源码、参数或噪声策略。采用 SDPA、原版 Wan VAE、种子 0，停用编译、两类 CUDA Graph 和融合 RoPE。独立环境 Torch 2.11.0+cu130，和上游测试的 2.10 / cu128 不同。冷启动实测 57.44 秒，含导入、干跑、文本编码、权重加载、生成及编码。生成调用段约 49.83 秒。另制对照和解码校验 7.43 秒。两秒整卡采样最大 9994 MiB，未采到短暂文本峰值。Torch 文本阶段峰值分配 11627249664 字节，生成阶段 7868107776 字节。不能把整卡采样最大值当作绝对峰值。

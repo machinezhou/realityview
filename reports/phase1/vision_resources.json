@@ -1,0 +1,292 @@
+{
+  "baseline": "a2f4520",
+  "prior_manifest": "4c9f835209a36c4e3a3aedfd67f8b9c089ebb93e89a2f3ee19a79c13e7853610",
+  "source": "1179cbdd0229e3dc89946d66f1fa25508086a627",
+  "weights": [
+    {
+      "repo": "jxugl777/DriveRender",
+      "revision": "2bf753832547b2f66eebcdae7bf3099f6dc4fbe8",
+      "file": "1.3b_2step.safetensors",
+      "size": 2987079232,
+      "sha256": "7fdeb3f7041f98e84a84e15bbe27d1f6c5b0028d2ad2ee5a85b2497c708fad24",
+      "linked": false
+    },
+    {
+      "repo": "Wan-AI/Wan2.1-T2V-1.3B",
+      "revision": "37ec512624d61f7aa208f7ea8140a131f93afc9a",
+      "file": "Wan2.1_VAE.pth",
+      "size": 507609880,
+      "sha256": "38071ab59bd94681c686fa51d75a1968f64e470262043be31f7a094e442fd981",
+      "linked": true
+    },
+    {
+      "repo": "Wan-AI/Wan2.1-T2V-1.3B",
+      "revision": "37ec512624d61f7aa208f7ea8140a131f93afc9a",
+      "file": "google/umt5-xxl/spiece.model",
+      "size": 4548313,
+      "sha256": "e3909a67b780650b35cf529ac782ad2b6b26e6d1f849d3fbb6a872905f452458",
+      "linked": false
+    },
+    {
+      "repo": "Wan-AI/Wan2.1-T2V-1.3B",
+      "revision": "37ec512624d61f7aa208f7ea8140a131f93afc9a",
+      "file": "google/umt5-xxl/tokenizer.json",
+      "size": 16837417,
+      "sha256": "6e197b4d3dbd71da14b4eb255f4fa91c9c1f2068b20a2de2472967ca3d22602b",
+      "linked": false
+    },
+    {
+      "repo": "Wan-AI/Wan2.1-T2V-1.3B",
+      "revision": "37ec512624d61f7aa208f7ea8140a131f93afc9a",
+      "file": "google/umt5-xxl/tokenizer_config.json",
+      "size": 61728,
+      "sha256": "ed9a3a8b0faa71a70a32847e0435fe036e6e112d4df4edb7bb48a921e344dc05",
+      "linked": false
+    },
+    {
+      "repo": "Wan-AI/Wan2.1-T2V-1.3B",
+      "revision": "37ec512624d61f7aa208f7ea8140a131f93afc9a",
+      "file": "google/umt5-xxl/special_tokens_map.json",
+      "size": 6623,
+      "sha256": "7b8a9f5040adb67b5805abdfd42c1f8d0f3d0e711f10726580eb3789cd0ad61d",
+      "linked": false
+    },
+    {
+      "repo": "Wan-AI/Wan2.1-T2V-1.3B",
+      "revision": "37ec512624d61f7aa208f7ea8140a131f93afc9a",
+      "file": "models_t5_umt5-xxl-enc-bf16.pth",
+      "size": 11361920418,
+      "sha256": "7cace0da2b446bbbbc57d031ab6cf163a3d59b366da94e5afe36745b746fd81d",
+      "linked": false
+    }
+  ],
+  "seed": 0,
+  "prompt": "381acfe770e759184acfbe08486b4ff44361b6df49bf46a7698a63358bf950d5",
+  "config": "45b910d16f90926a30840015a94367fcf83d8e1a1140b3834d8c803d55be4026",
+  "jobs": {
+    "pack": {
+      "wall_s": 3.117,
+      "gpu_mib": 734,
+      "exit_code": 0,
+      "command": [
+        "python",
+        "work/scripts/vision_pack.py"
+      ],
+      "manifest": "cbce39bba89e0bbc299de98dd06b886c542a21763014fbde6224ed25a090aa31",
+      "samples": "c295fe4f87c44808f3c0fcf82c68c822b7ac638aaea783f5ac390c824a48228a"
+    },
+    "track": {
+      "wall_s": 3.101,
+      "gpu_mib": 739,
+      "exit_code": 1,
+      "command": [
+        "bash",
+        "work/scripts/vision_isolate.sh",
+        "cpu",
+        "python",
+        "work/scripts/vision_odometry.py"
+      ],
+      "manifest": "19890b80e67dbbfdca67b6f15b8bda01df4de4243ece2a051ff02e63a98826d0",
+      "samples": "6ed4158dd2ef6f579593226c2256fa8507960c7a12f6dc3d4c71444d76e111ab"
+    },
+    "track2": {
+      "wall_s": 3.125,
+      "gpu_mib": 741,
+      "exit_code": 0,
+      "command": [
+        "bash",
+        "work/scripts/vision_isolate.sh",
+        "cpu",
+        "python",
+        "work/scripts/vision_odometry.py"
+      ],
+      "manifest": "1d22c7ee89e9448170b3b264f55bf2d1fb1b8873c5a918ebce5400e37ce547e4",
+      "samples": "8049ae20c6da8de4b62f609963d6a7845a720417983fa436e810a69dffd6e3ad"
+    },
+    "mask_check": {
+      "wall_s": 3.097,
+      "gpu_mib": 15584,
+      "exit_code": 0,
+      "command": [
+        "bash",
+        "work/scripts/vision_isolate.sh",
+        "cpu",
+        "python",
+        "work/scripts/vision_motion.py"
+      ],
+      "manifest": "2f4f68c3bd5870538e699b74d21f9001f5210b12aed455e9def4377620a5a9d6",
+      "samples": "bbb9521040e680f4c0a20db2f629a44cb0dba7da286e9625aaf0dd7d0e620086"
+    },
+    "pi3x": {
+      "wall_s": 90.871,
+      "gpu_mib": 15628,
+      "exit_code": 0,
+      "command": [
+        "bash",
+        "work/scripts/vision_isolate.sh",
+        "gpu",
+        "python",
+        "-u",
+        "work/scripts/paired_depth.py",
+        "2",
+        "3"
+      ],
+      "manifest": "535f497d6622f4181e7e26dc0205b8da7476a5973c815166e4c0b82737cb6c68",
+      "samples": "0c510d760cd74d4be9b77c0cedc0b15866c03ba14856b2c715456ddaa0c4de73"
+    },
+    "projection": {
+      "wall_s": 7.176,
+      "gpu_mib": 732,
+      "exit_code": 0,
+      "command": [
+        "bash",
+        "work/scripts/vision_isolate.sh",
+        "cpu",
+        "python",
+        "work/scripts/paired_project.py",
+        "visual2",
+        "mid"
+      ],
+      "manifest": "8baff1fd417f4298e1d2f786c18639e3ed6d6645b404035b15fd8d153507daea",
+      "samples": "e2a43d66e3d03a4a870c85c3aca460e416f5a7cedea032141b2621f43cae9cd8"
+    },
+    "volume": {
+      "wall_s": 19.345,
+      "gpu_mib": 729,
+      "exit_code": 0,
+      "command": [
+        "bash",
+        "work/scripts/vision_isolate.sh",
+        "cpu",
+        "python",
+        "work/scripts/paired_volume.py",
+        "tangent"
+      ],
+      "manifest": "a731c0cc6106f79233fbdaa05db90540dab03cf6d003231e5ae23ff34240f921",
+      "samples": "4286cf0e086352be3329b0bd9d3329726657741f09bfecdb40c47ee098a7dd90"
+    },
+    "temporal": {
+      "wall_s": 15.283,
+      "gpu_mib": 728,
+      "exit_code": 0,
+      "command": [
+        "bash",
+        "work/scripts/vision_isolate.sh",
+        "cpu",
+        "python",
+        "work/scripts/paired_temporal.py",
+        "estimated"
+      ],
+      "manifest": "b9b4ea6598222a0afa64d137ebd11c724112311f605c094588c054a3d3e62f64",
+      "samples": "ffea610bc4e6fe22620c894a1f03e360dce8148586aa6ee2555fe2491476d0b5"
+    },
+    "generation": {
+      "wall_s": 43.423,
+      "gpu_mib": 10066,
+      "exit_code": 0,
+      "command": [
+        "bash",
+        "work/scripts/vision_isolate.sh",
+        "gpu",
+        "python",
+        "-u",
+        "work/scripts/dr_example.py",
+        "--prepared",
+        "runs/visual/mid_estimated_guard",
+        "--out",
+        "runs/visual/gen_mid_estimated_guard",
+        "--seed",
+        "0"
+      ],
+      "manifest": "43a1f885e104c73097b45052ea95caa195610cf652472008dec3ee6914797e0e",
+      "samples": "c7155ae6241fa0a5e243a4816a52388a882c0cdddc785eb2fdd863b9ce8bd6d8"
+    },
+    "media": {
+      "wall_s": 4.309,
+      "gpu_mib": 724,
+      "exit_code": 0,
+      "command": [
+        "bash",
+        "work/scripts/vision_isolate.sh",
+        "cpu",
+        "python",
+        "work/scripts/dr_media.py",
+        "runs/visual/gen_mid_estimated_guard",
+        "--input",
+        "runs/visual/mid_estimated_guard"
+      ],
+      "manifest": "b7fb47e3de1c97a179e870dd675fbabee5ae38be484f2977bc1998c1a412f3ca",
+      "samples": "0b0979f4aacdc9b84ea7cb4a2e24c3327afbee9902e905a7be0c8a6667eaf5d5"
+    },
+    "comparison": {
+      "wall_s": 3.073,
+      "gpu_mib": 724,
+      "exit_code": 1,
+      "command": [
+        "python",
+        "work/scripts/vision_compare.py"
+      ],
+      "manifest": "19add4a12fef4f7d2bc4e602d18b9fc9d2b35f7142be3adb3595e0e39c95ee06",
+      "samples": "e305b5d07e9939ff9d18362243d7682d92de0332fab6a289e186a64cc5734955"
+    },
+    "compare2": {
+      "wall_s": 5.125,
+      "gpu_mib": 725,
+      "exit_code": 0,
+      "command": [
+        "python",
+        "work/scripts/vision_compare.py"
+      ],
+      "manifest": "04c13d8b4a3b68c44928df7c95a5b35a5504acef5a49670f523c57bed8efea00",
+      "samples": "1c13ec08a0008f10a9b7c3a379580ac607536194064075871d346f99f575ad52"
+    }
+  },
+  "job_bytes": 1938518016,
+  "replay": {
+    "sha256": [
+      "2a673b1a2b245277588aaf2eb015359b121413fd68ff36a3caafb5f91062aab6",
+      "cef62984af3e1944f4cd783de5f9fa69d94a2c87fb08cec48f1a5b54e1bfa489"
+    ],
+    "frames": 101,
+    "fps": 10,
+    "ground_truth_length": 55.000000000264585,
+    "visual_length": 55.69568996127328,
+    "endpoint_m": 0.7996214714570684,
+    "rmse_m": 0.44549618379266626,
+    "final_deg": 0.7839052514678917,
+    "max_deg": 0.79406628196029,
+    "script": "72d792cf5c327ab116a62767626963f4688aea3995e8a25d5d49784eb79ec511",
+    "comparison": "a8c086234e206b2e98c6f25491b9ac560bf15b51b4391d7c649204940ba192ab"
+  },
+  "support_by_lens": [
+    1593,
+    1455,
+    1000,
+    275
+  ],
+  "minimum_matches": 37,
+  "median_matches": 43.0,
+  "files": {
+    "runs/camera/streams.json": "2ad85185beecab20435ac55027b0af92d67386266bb43470e9c384e73fcaa91f",
+    "runs/camera/rig.npz": "396f04e8be88669bde438c244413df05fcd4bbdd44b17aca1d1e5ece3d130cff",
+    "runs/paired_masks_tangent/mask_manifest.json": "fec0b949a64de389915a3e9bb7e691753ccd18175de55e7a605eee696263539d",
+    "runs/visual/odometry.json": "a37f359aa73c4a82d039040b08118f6d3ad93ba434f3aab5fd618661fcfda5e1",
+    "runs/visual/inputs.json": "8ef8079ca2ae7a3b45617e3e2fc206e46db81458dd69d6016b1d2ac8c6ff2a9d",
+    "runs/visual/pi2x3/info.json": "646ba58af47dda49e2f451ab15a3f9de5708f078b5fe1fce3ffaf2ec417abcc4",
+    "runs/visual/volume_estimated/summary.json": "1da2f8e469bd96e44091991e90315cabaf985a762b68add83f9dbb28e04856cf",
+    "runs/visual/mid_estimated_guard/log.json": "f2e41a0fafdbf38deb045a6af1c2672ecd008b8fb57d050f82f262ebad98f3cc",
+    "runs/visual/gen_mid_estimated_guard/measurements.json": "d816503fdaf6f6d042ecb169706d2513fd776a5cb9463451ad3e62880ee37064",
+    "runs/visual/gen_mid_estimated_guard/video.json": "fd8c1810e6645dc1b5a81a867a1a92f2f4384bab258a4d82e0ef8629d0980ab4",
+    "comparison.json": "d35613800e09cf2d1dbf033fe258c3695bbb5f3c9f3dee1d0384995f1f7ba7f4"
+  },
+  "code": {
+    "vision_compare.py": "72d792cf5c327ab116a62767626963f4688aea3995e8a25d5d49784eb79ec511",
+    "vision_isolate.sh": "ff4deae4f02dfef6c1c6c183dbb4d514d73caa66625e0943587b664bc1400026",
+    "vision_job.sh": "477e5a4d9c1b8a660b974bc6e28eb1a77e816a2fc8ebd163bad1473cea42b1ec",
+    "vision_motion.py": "898a3a04c0a7d5dee51d8dd27955be30a337022b8e2b01bbd901027f81b502a3",
+    "vision_odometry.py": "5233b1c89f54222d805537528f6ac3ef81a6c2b688464b869b72144a3161d9e3",
+    "vision_pack.py": "9f2bc16e1e19241e0a575078238bc950d46fbc2c54eb3142772cd76fccdc638f",
+    "vision_receipt.py": "3ad95d7288202c5d62c526ba1b396e2cab2d807cc0d4f249433415fec5057851",
+    "vision_render.sh": "7a28de1c47b731cb703e25b9020a6a6a1d0cfe55771c29b3d7b1f61758e6640a"
+  }
+}
