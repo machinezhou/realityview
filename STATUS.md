@@ -1,12 +1,14 @@
 # 当前状态
 
-[第一阶段技术评审与视频](reports/phase1/review.md) · [运动、历史与尺度实测](reports/phase1/motion.md) · [总体设计](README.md) · [专项设计树](docs/design/README.md)
+[第一阶段评审与视频](reports/phase1/review.md) · [配对遮挡与环境核查](reports/phase1/paired.md) · [总体设计](README.md) · [专项设计树](docs/design/README.md)
 
-产品输入为前后左右四路真实鱼眼 RGB 与标定。保持显式几何和生成修复路线。GCD Direct 9000 步冻结，六路及 AnyView 多路扩展与微调暂停。实车审查与全部派生证据仅在本机受保护区保存。
+前后左右四路真实鱼眼 RGB 与标定是产品输入。保留显式几何与生成修复。GCD Direct 9000 步冻结，六路及 AnyView 多路扩展与微调暂停。实车审查、参数与派生证据只在本机受保护区。实际投影定义、曝光同步和车辆基准仍需独立确认。
 
-- [机位对照](reports/phase1/follow.md) PASS。默认对照高 6 m、后移 10 m、下俯 21°、水平 110°。
-- [DriveRender 官方 161](reports/phase1/driverender.md)生成工程 PASS，画质验收 FAIL。两步模型保留为候选。
-- [AV2 路口](reports/phase1/av2_small.md)及同片段复核工程 PASS。四时刻原尺度比叠加逐帧高度校正更适合这段研究位姿。保留生成历史，静态补洞仍须验证遮挡。七路针孔、数据集位姿。四鱼眼产品闭环 NOT_RUN。
-- 画质、空间与时间联合验收 FAIL。优先看本机 `runs/av2_time4/event.mp4` 的 4.9–5.6 秒与 6.8–7.8 秒。前一处货车可能出现的区域被填成路面，后一处静止轿车在近场拉长。可见像素数量不足以判断遮挡正确。
+- [机位对照](reports/phase1/follow.md) PASS。默认高 6 m、后移 10 m、下俯 21°、水平 110°。高低机位保留作对照。
+- [DriveRender 官方 161](reports/phase1/driverender.md)生成工程 PASS。两步模型可作修复候选，未达到产品演示要求。
+- [AV2 路口](reports/phase1/av2_small.md)及[同段复核](reports/phase1/motion.md)工程 PASS。七路针孔、研究位姿，保留四时刻原尺度对照。近处静止红车仍拉长。[货车复核](reports/phase1/paired.md#av2-货车事件更正)表明长方体含空处，不能据此确认漏车。
+- 四光心合成鱼眼、模拟器位姿、估深、运动和生成工程 PASS。画面、空间与时间联合验收 FAIL。原生配对真值确认背景穿透，四个种子下前景颜色扩张均有外溢，标线和杆体仍被重画。真实四路纯视觉闭环 NOT_RUN。
 
-[磁盘配置](work/configs/resource_limits.json)已按授权更新，原阻碍解除。第一阶段与同片段复核已结束，未启动训练、大规模采集或多场景验证。按[对照协议](docs/design/validation/README.md)，下一步优先用配对真值核对前景遮挡和近车边界，再决定是否扩大范围。
+先看本机 `runs/paired_study/diagnosis.mp4` 的 4.0–4.8 秒和 6.3–6.5 秒，再看同目录 `environment.mp4` 的 1.6–1.8、5.6–5.8 和 9.6–9.8 秒。前者定位前景错写，后者定位环境细节与时间误差。
+
+[资源配置](work/configs/resource_limits.json)已按授权调整，原磁盘阻碍解除。第一阶段及小样核查完成，未启动训练、大规模采集和多场景扩展。下一步按[对照协议](docs/design/validation/README.md)先分开核验不同运动物体的遮挡与静态环境纹理。暂不默认开启几何历史或前景给色。

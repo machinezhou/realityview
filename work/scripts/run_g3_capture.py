@@ -2,12 +2,21 @@
 import subprocess,os,time,signal,socket,json,argparse
 from pathlib import Path
 r=Path(__file__).resolve().parents[2]
-parser=argparse.ArgumentParser();parser.add_argument('--follow-gt',action='store_true');parser.add_argument('--name',default='g3_carla_server_rgb');parser.add_argument('--capture-config');parser.add_argument('--expanded',action='store_true');parser.add_argument('--inventory',action='store_true');parser.add_argument('--scale',action='store_true');args=parser.parse_args()
-if args.follow_gt:
+parser=argparse.ArgumentParser();parser.add_argument('--paired',action='store_true');parser.add_argument('--follow-gt',action='store_true');parser.add_argument('--name',default='g3_carla_server_rgb');parser.add_argument('--capture-config');parser.add_argument('--expanded',action='store_true');parser.add_argument('--inventory',action='store_true');parser.add_argument('--scale',action='store_true');args=parser.parse_args()
+if args.follow_gt or args.paired:
+ assert not (args.follow_gt and args.paired)
  assert not (args.inventory or args.scale or args.expanded or args.capture_config)
  for port in (2200,2201,2202,8200):
   with socket.socket() as check:check.bind(('127.0.0.1',port))
-out=r/'runs'/args.name;out.mkdir(exist_ok=False)
+out=r/'runs'/args.name
+if args.paired:
+ assert out.resolve().parent==r/'runs'
+ limits=json.loads((r/'work/configs/resource_limits.json').read_text())
+ used=int(subprocess.check_output(['du','-sB1',str(r)]).split()[0])
+ if used+26000000000>=limits['project_disk_bytes']:raise SystemExit('Insufficient space for paired controls')
+ free=int(subprocess.check_output(['nvidia-smi','--query-gpu=memory.free','--format=csv,noheader,nounits']))
+ if free<12000:raise SystemExit('Insufficient GPU headroom for CARLA')
+out.mkdir(exist_ok=False)
 server=r/'upstream/carla-0.9.15/CarlaUE4.sh';env=os.environ.copy();env['RV_CAPTURE_PATH']=str(out);env['PYTHONFAULTHANDLER']='1';env['XDG_CONFIG_HOME']=str(r/'.cache/g3_carla/config');env['XDG_CACHE_HOME']=str(r/'.cache/g3_carla/cache');env['XDG_DATA_HOME']=str(r/'.cache/g3_carla/share')
 for key,folder in [('__GL_SHADER_DISK_CACHE_PATH','nvidia'),('CUDA_CACHE_PATH','cuda'),('MESA_SHADER_CACHE_DIR','mesa')]:env[key]=str(r/'.cache/g3_carla'/folder)
 for key in ['XDG_CONFIG_HOME','XDG_CACHE_HOME','XDG_DATA_HOME','__GL_SHADER_DISK_CACHE_PATH','CUDA_CACHE_PATH','MESA_SHADER_CACHE_DIR']:Path(env[key]).mkdir(parents=True,exist_ok=True)
@@ -34,7 +43,7 @@ with (out/'stdout.log').open('w') as log:
     print('SERVER',client.get_server_version(),flush=True);break
    except RuntimeError:time.sleep(2)
   else:raise TimeoutError('CARLA startup readiness timeout')
-  subprocess.run([str(r/'.conda/envs/g3_carla/bin/python'),str(r/'work/scripts'/('follow_gt.py' if args.follow_gt else 'five_inventory.py' if args.inventory else 'collect_scale.py' if args.scale else 'collect_g3.py'))]+(['--config',args.capture_config] if args.capture_config else []),cwd=r,env=env,check=True)
+  subprocess.run([str(r/'.conda/envs/g3_carla/bin/python'),str(r/'work/scripts'/('paired_capture.py' if args.paired else 'follow_gt.py' if args.follow_gt else 'five_inventory.py' if args.inventory else 'collect_scale.py' if args.scale else 'collect_g3.py'))]+(['--config',args.capture_config] if args.capture_config else []),cwd=r,env=env,check=True)
  finally:
   # The launcher can exit before the renderer. Only signal our own new session.
   def live_server_group():

@@ -22,13 +22,14 @@ from driverender.loading import _weights
 parser = argparse.ArgumentParser()
 parser.add_argument('--out', required=True, type=Path)
 parser.add_argument('--prepared', type=Path)
+parser.add_argument('--seed',type=int,default=0)
 a = parser.parse_args()
 assert a.out.resolve().is_relative_to(root/'runs')
 a.out.mkdir(exist_ok=False)
 cache_dir = root/'.cache/drhome/inference'
 meta = dict(source=tree['commit'], torch=torch.__version__, cuda=torch.version.cuda,
             device=torch.cuda.get_device_name(), bf16=torch.cuda.is_bf16_supported(),
-            weights=files, timelog=[],seed=0, script_sha256=hashlib.sha256(Path(__file__).read_bytes()).hexdigest())
+            weights=files, timelog=[],seed=a.seed, script_sha256=hashlib.sha256(Path(__file__).read_bytes()).hexdigest())
 def stamp(stage):
     torch.cuda.synchronize()
     meta['timelog'].append(dict(stage=stage,elapsed_s=time.monotonic()-start,
@@ -71,7 +72,7 @@ def measured(pipe, sample, *args, **kw):
     stamp('rollout_finished')
     return result
 rollout.generate = measured
-args = ['--model','1.3b','--steps','2','--seed','0','--attention-backend','sdpa',
+args = ['--model','1.3b','--steps','2','--seed',str(a.seed),'--attention-backend','sdpa',
         '--no-compile-dit','--no-dit-cuda-graph','--no-vae-cuda-graph','--no-fused-rope',
         '--checkpoint',str(ckpt/'1.3b_2step.safetensors'),'--wan-dir',str(wan),
         '--inference-cache-dir',str(cache_dir),'--output',str(a.out)]
