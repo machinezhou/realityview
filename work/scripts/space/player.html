@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; media-src 'self' file:; img-src 'self' file:">
+<title>RealityView · 几何评审</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#e2edf3;background:#0a1119;font:15px/1.58 system-ui,"Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1720px;margin:auto;padding:16px 3vw 52px}header,nav,.row,figcaption{display:flex;align-items:center;flex-wrap:wrap;gap:8px 12px}header,figcaption{justify-content:space-between}
+header{border-bottom:1px solid #2d3d4a;padding-bottom:10px}strong{letter-spacing:.08em}strong,b,a{color:#71e3ce}a{text-underline-offset:4px}h1{font-size:clamp(21px,2.2vw,34px);margin:16px 0 8px}p{margin:9px 0;color:#bed0dd}
+select,button{font:inherit;border-radius:6px;border:1px solid #33495d;color:#edf5fc;background:#162534;padding:5px 10px;cursor:pointer}button:hover,select:hover{border-color:#71e3ce}
+button[aria-pressed=true],#play{background:#80dfcd;color:#082020;border-color:#80dfcd}#stage{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin:14px 0}figure{margin:0;background:#111f2c}
+figcaption{padding:6px 10px}figcaption select{border:none;background:transparent;padding:0;max-width:83%}option{background:#0a1119}figcaption a{font-size:13px}
+.port{overflow:hidden;aspect-ratio:16/9;background:#000;cursor:crosshair;touch-action:manipulation}video{width:100%;height:100%;object-fit:contain;display:block;pointer-events:none}
+#controls{background:#101c28;padding:10px;border:1px solid #2a4053;border-radius:8px}input[type=range]{accent-color:#7fe7d3;flex:1;min-width:130px}#time{font-family:monospace;color:#ffe2ac}small{color:#9bb5c6}#events{margin:12px 0}
+#files{display:grid;grid-template-columns:repeat(auto-fill,minmax(225px,1fr));gap:10px}details{border-top:1px solid #283947;margin-top:18px}summary{cursor:pointer;padding:10px 0}#hint{border-left:3px solid #78d7c4;padding-left:12px}#warn{color:#ffd78a}
+@media(max-width:780px){#stage{grid-template-columns:1fr}select,button{font-size:13px}}
+</style></head>
+<body><main>
+<header><strong>RealityView　/　02</strong><small id="badge"></small><a href="@@REPORT@@">阅读实验记录</a></header>
+<h1 id="title"></h1><nav id="nav"></nav><p id="hint"></p>
+<div id="controls"><div class="row">
+<button id="play">播放</button><button id="back">前一帧</button><button id="next">后一帧</button>
+<input id="seek" aria-label="逐帧定位" type="range" min="0" step="1" value="0"><span id="time"></span>
+<select id="speed" aria-label="播放速度"><option value="1">原速</option><option value=".5">半速</option><option value=".25">¼ 倍</option></select>
+<select id="zoom" aria-label="同步放大"><option value="1">全幅</option><option value="2">2 倍</option><option value="4">4 倍</option></select>
+<button id="pair">只看上排</button></div></div>
+<div id="stage"></div><div id="events" class="row"></div>
+<small>点击画面可同步放大或移动中心。空格播放或暂停，左右键逐帧。可单独切换各格视频。不同画幅按比例居中，局部对照优先选同机位。</small>
+<p id="warn"></p><p id="legend"></p><details><summary>所有视频文件</summary><div id="files"></div></details>
+</main><script>
+const data=@@CONFIG@@;
+const $=id=>document.getElementById(id), stage=$('stage');
+const add=(parent,tag,txt)=>{const el=document.createElement(tag);parent.appendChild(el);if(txt)el.textContent=txt;return el};
+const action=(parent,txt,fn)=>{const b=add(parent,'button',txt);b.onclick=fn;return b};
+$('title').textContent=data.title;$('badge').textContent=data.badge;
+$('legend').textContent=data.legend;
+let page,times,frame=0,players=[],two=false,playing=false,center=[.5,.5],run=0;
+for(const [id,[title,url]] of Object.entries(data.clips))add($('files'),'a',title).href=url;
+data.pages.forEach((item,j)=>action($('nav'),item.label,()=>change(j)));
+function tick(i){
+ frame=Math.max(0,Math.min(times.length-1,i));$('seek').value=frame;
+ $('time').textContent='#'+String(page.frames? page.frames[frame]:frame).padStart(3,'0')+'  '+(times[frame]+(page.start||0)).toFixed(3)+' s';
+ $('warn').textContent=page.warn&&page.warn[frame]?page.warning:'';
+}
+function frameAt(s){let lo=0,hi=times.length;while(lo<hi){const m=(lo+hi)>>1;if(times[m]<=s+.0001)lo=m+1;else hi=m}return Math.max(0,lo-1)}
+function stop(){run++;playing=false;players.forEach(v=>v.pause());$('play').textContent='播放'}
+function position(v){if(v.readyState>=1)v.currentTime=times[frame]+.00004}
+function seek(i){stop();tick(i);players.forEach(position)}
+function follow(){
+ if(!playing)return;
+ const v=players[0];tick(frameAt(v.currentTime));
+ if(v.ended){stop();return}
+ for(const w of players.slice(1))if(Math.abs(v.currentTime-w.currentTime)>.052)w.currentTime=v.currentTime;
+ requestAnimationFrame(follow)
+}
+async function play(){
+ if(playing){seek(frameAt(players[0].currentTime));return}
+ if(frame===times.length-1)seek(0);
+ playing=true;$('play').textContent='暂停';const id=++run;
+ try{await Promise.all(players.map(v=>v.play()));if(id===run)follow()}catch(e){if(id===run){stop();$('warn').textContent='播放失败，可用各格右侧链接打开原片。'}}
+}
+function zoom(){for(const v of players){v.style.transformOrigin=center.map(x=>100*x+'%').join(' ');v.style.transform='scale('+$('zoom').value+')'}}
+function mount(){
+ stop();stage.replaceChildren();players=[];
+ for(const id of page.views.slice(0,two?2:4)){
+  const fig=add(stage,'figure'),cap=add(fig,'figcaption'),s=add(cap,'select'),a=add(cap,'a','原片 ↗'),port=add(fig,'div'),v=add(port,'video');
+  port.className='port';v.muted=true;v.playsInline=true;v.preload='auto';a.target='_blank';a.rel='noreferrer';players.push(v);
+  for(const k of page.options||Object.keys(data.clips))add(s,'option',data.clips[k][0]).value=k;
+  s.value=id;s.onchange=()=>{stop();v.src=a.href=data.clips[s.value][1];v.playbackRate=Number($('speed').value);players.forEach(position)};
+  v.onloadedmetadata=()=>{position(v);v.playbackRate=Number($('speed').value)};
+  port.onclick=e=>{const r=port.getBoundingClientRect();center=[(e.clientX-r.left)/r.width,(e.clientY-r.top)/r.height];if($('zoom').value==='1')$('zoom').value='2';zoom()};
+  s.onchange();
+ }
+ tick(frame);zoom()
+}
+function change(i){
+ const prev=page;page=data.pages[i];times=page.times||data.times;
+ if(!prev||prev.group!==page.group)frame=0;
+ $('hint').textContent=page.hint;$('seek').max=times.length-1;
+ Array.from($('nav').children).forEach((b,j)=>b.setAttribute('aria-pressed',i===j));
+ $('events').replaceChildren();for(const [k,label] of page.events||data.events)action($('events'),label,()=>seek(k));
+ mount()
+}
+$('play').onclick=play;$('back').onclick=()=>seek(frame-1);$('next').onclick=()=>seek(frame+1);
+$('seek').oninput=e=>seek(+e.target.value);$('zoom').onchange=zoom;
+$('speed').onchange=e=>players.forEach(v=>v.playbackRate=Number(e.target.value));
+$('pair').onclick=()=>{two=!two;$('pair').textContent=two?'显示四格':'只看上排';mount()};
+document.addEventListener('keydown',e=>{if(e.target.tagName==='SELECT'||e.target.tagName==='INPUT')return;if(['ArrowLeft','ArrowRight',' '].includes(e.key)){e.preventDefault();if(e.key===' ')play();else seek(frame+(e.key==='ArrowLeft'?-1:1))}});
+change(0)
+</script></body></html>
