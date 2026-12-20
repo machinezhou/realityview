@@ -25,10 +25,19 @@ if [[ $mode = eval || $mode = pack ]]; then
     unset RV_PAIRED_OUT
     command=("$py" -B "$script" "$@")
 else
+    code="$root/work/scripts"
+    camera="$root/runs/vision01/runs/camera"
+    if [[ -d "$base/kit" ]]; then
+        [[ $mode = reference && -f "$base/camera/streams.json" ]]
+        (cd "$base/kit" && sha256sum --check --quiet SHA256SUMS)
+        git show a881fc3609fe1f86fd03be24b0b54e8d6208065d:work/scripts/paired_depth.py | cmp - "$base/kit/scripts/paired_depth.py"
+        code="$root/$base/kit/scripts"
+        camera="$root/$base/camera"
+    fi
     args=(--ro-bind / / --proc /proc --dev-bind /dev /dev --die-with-parent --tmpfs "$root"
           --bind "$HOME" /tmp --bind "$HOME" "$HOME" --ro-bind "$root/.conda" "$root/.conda"
-          --ro-bind "$root/work/scripts" "$root/work/scripts"
-          --ro-bind "$root/runs/vision01/runs/camera" "$root/runs/camera")
+          --ro-bind "$code" "$root/work/scripts"
+          --ro-bind "$camera" "$root/runs/camera")
     paths=()
     case $mode in
       reference) paths+=(study distance);;

@@ -118,9 +118,12 @@ def restore(img,indices,weights):
 def run():
     isolate()
     rig = camera()
-    verify(BASE/'study/native')
-    manifest = verify(BASE/'study/native5')
-    assert manifest['projection']==digest(BASE/'study/native/frozen.json')
+    if 10 in VIEWS:
+        verify(BASE/'study/native')
+        manifest = verify(BASE/'study/native5')
+        assert manifest['projection']==digest(BASE/'study/native/frozen.json')
+    else:
+        assert VIEWS==(8,)
     DEST.mkdir()
     nominal,physical,cosine = samples(rig)
     origins = rig['mounts'][:,:3,3]
