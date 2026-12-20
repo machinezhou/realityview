@@ -2,7 +2,7 @@
 
 [第一阶段评审与视频](reports/phase1/review.md) · [配对遮挡与环境核查](reports/phase1/paired.md) · [总体设计](README.md) · [专项设计树](docs/design/README.md)
 
-前后左右四路真实鱼眼 RGB 与标定是产品输入。保留显式几何与生成修复。GCD Direct 9000 步冻结，六路及 AnyView 多路扩展与微调暂停。实车审查、参数与派生证据只在本机受保护区。实际投影定义、曝光同步和车辆基准仍需独立确认。
+首版离线 Demo 仅使用前后左右四路真实鱼眼 RGB 视频与标定，车体运动由视觉估计，不依赖底盘信号。保留显式几何与生成修复。GCD Direct 9000 步冻结，六路及 AnyView 多路扩展与微调暂停。实车审查、参数与派生证据只在本机受保护区。实际投影定义、曝光同步和车辆基准仍需独立确认。
 
 - [机位对照](reports/phase1/follow.md) PASS。默认高 6 m、后移 10 m、下俯 21°、水平 110°。高低机位保留作对照。
 - [DriveRender 官方 161](reports/phase1/driverender.md)生成工程 PASS。两步模型可作修复候选，未达到产品演示要求。
