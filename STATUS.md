@@ -11,4 +11,4 @@
 
 先看本机 `runs/vision01/comparison.mp4`，左侧使用模拟器位姿，右侧只用四路视频与标定。对照 `runs/paired_study/diagnosis.mp4` 的 4.0–4.8 秒和 6.3–6.5 秒定位前景错写，再看同目录 `environment.mp4` 的 1.6–1.8、5.6–5.8 和 9.6–9.8 秒核查环境细节。
 
-[资源配置](work/configs/resource_limits.json)已按授权调整，原磁盘阻碍解除。未启动训练和大规模采集。下一步优先核对真实鱼眼的射线映射、遮挡掩膜与静止时的位姿漂移，再按[对照协议](docs/design/validation/README.md)分开核验前景与环境。转弯、坡路及多目标独立运动仍待验证。
+[六套方案复核](reports/phase1/stages.md)完成。当前从[保留观测](docs/design/geometry/README.md)开始逐阶段验收。下一项是追查原生鱼眼中已见的纹理、细杆与近车经过掩膜、切面和特征提取后仍能否回取。随后单独验收无生成的时空对应，最后按[对照协议](docs/design/validation/README.md)验证补全。既有成片作为诊断材料。未启动新训练或大规模采集。[资源配置](work/configs/resource_limits.json)保持不变。
