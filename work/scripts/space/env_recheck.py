@@ -73,7 +73,7 @@ def attempt(f,z,mode,status,obs,agree,age,hits,rays,origin,mounts,dist,motion,tr
     return why
 
 
-def run():
+def run(*, motion=MOTION, final=FINAL):
     isolate()
     rig = camera()
     trajectory = check_sources()
@@ -81,12 +81,12 @@ def run():
     for folder in (CAND,HIST):
         assert ref['dependencies'][folder.name]==digest(folder/'frozen.json')
         verify(folder)
-    verify(MOTION)
+    verify(motion)
     origin = setup_view(rig,8)[:3,3]
     rays = grid_for(rig).reshape(-1,3)
-    changes = np.stack([np.load(file_at(MOTION,t))['dynamic'] for t in range(N)])
-    FINAL.mkdir(exist_ok=True)
-    assert not any(FINAL.iterdir())
+    changes = np.stack([np.load(file_at(motion,t))['dynamic'] for t in range(N)])
+    final.mkdir(exist_ok=True)
+    assert not any(final.iterdir())
     for t in range(N):
         lags = [0]+[lag for lag in LAGS if t>=lag]
         transforms = np.linalg.inv(trajectory[t::-1])@trajectory[t]
@@ -114,9 +114,9 @@ def run():
         use = why>0
         assert (owner[use]>=0).all() and (age[use]<=t).all()
         assert np.all((z[use]>0)|(mode[use]==6)) and not previous(t,8)[0].flat[f[use]].any()
-        np.savez(file_at(FINAL,t),flat=f[use],owner=owner[use],age=age[use],z=z[use],kind=mode[use],
+        np.savez(file_at(final,t),flat=f[use],owner=owner[use],age=age[use],z=z[use],kind=mode[use],
                  proof=proof[use],hits=hits[use],why=why)
-    freeze(FINAL,back=8,future=0,checks=LAGS,dependencies={p.name:digest(p/'frozen.json') for p in (MOTION,FUSED)})
+    freeze(final,back=8,future=0,checks=LAGS,dependencies={p.name:digest(p/'frozen.json') for p in (motion,FUSED)})
     print('Frozen 8 m stationary recheck',N)
 
 

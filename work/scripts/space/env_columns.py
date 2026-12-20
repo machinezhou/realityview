@@ -91,22 +91,22 @@ def gaps(t,f,z,grid,origin,poses,fields,change_mask,low,prev,obstacle,focal,worl
     return result
 
 
-def run():
+def run(*, motion=MOTION, final=FINAL, safe=SAFE, cols=COLS):
     isolate()
     rig = camera()
     poses = check_sources()
     np.testing.assert_allclose(poses[:,:3,:3]-np.eye(3),0,atol=1.e-6)
-    for p in (FUSED,HIST,CAND,MOTION,SAFE,FINAL):
+    for p in (FUSED,HIST,CAND,motion,safe,final):
         verify(p)
     target = setup_view(rig,8)
     grid = grid_for(rig).reshape(-1,3)
     fields = np.stack([np.load(BASE/f'distance/{t:03d}.npy',mmap_mode='r') for t in range(N)])
     vec,factor = rig_table(rig)
-    risk = risks(rig,vec,factor,fields)
+    risk = risks(rig,vec,factor,fields,motion)
     low = poses[:,:2,3].min(0)-70
     shape = tuple(np.ceil((poses[:,:2,3].max(0)+70-low)*10).astype(int))
     last,prev,obstacle = [np.full(shape,-200,'int16') for _ in range(3)]
-    COLS.mkdir()
+    cols.mkdir()
     for t in range(N):
         observe(t,fields[t],vec,poses[t]@rig['mounts'],low,last,prev,obstacle)
         with np.load(file_at(CAND,t)) as a,np.load(file_at(FUSED,t)) as b, np.load(file_at(HIST,t)) as h:
@@ -118,7 +118,7 @@ def run():
             k = mode[h['i']]==5
             ii = h['i'][k]
             ids[ii],z[ii],age[ii] = h['ids'][k],h['z'][k],h['age'][k]
-        with np.load(file_at(FINAL,t)) as p,np.load(file_at(MOTION,t)) as m:
+        with np.load(file_at(final,t)) as p,np.load(file_at(motion,t)) as m:
             why = p['why']
             dynamic = m['dynamic']
         height = target[2,3]+grid[f,2]*z
@@ -134,11 +134,11 @@ def run():
                                 cams,vec,target[:3,:3]@rig['mid_k'].T,fields,risk,times,FC)
         take = color>=0
         j = idx[take]
-        with np.load(file_at(SAFE,t)) as a:
+        with np.load(file_at(safe,t)) as a:
             assert not np.intersect1d(f[j],a['flat']).size
-        np.savez(file_at(COLS,t),flat=f[j],owner=color[take],age=dt[take],z=z[j],kind=mode[j],
+        np.savez(file_at(cols,t),flat=f[j],owner=color[take],age=dt[take],z=z[j],kind=mode[j],
                  steps=answer[answer>0][take]-1,support=hits[j])
-    freeze(COLS,prior=digest(SAFE/'frozen.json'),back=8,future=0,lag=50)
+    freeze(cols,prior=digest(safe/'frozen.json'),motion=digest(motion/'frozen.json'),back=8,future=0,lag=50)
     print('8 m low visibility exceptions verified',N)
 
 

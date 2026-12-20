@@ -28,12 +28,12 @@ def change_pixels(vec,rig,d,change):
     return mask
 
 
-def risks(rig,vec,factor,fields):
+def risks(rig,vec,factor,fields,motion=MOTION):
     out = np.empty(fields.shape,'uint8')
     k3 = np.ones((3,3),'uint8')
     k9 = np.ones((9,9),'uint8')
     for t in range(N):
-        with np.load(file_at(MOTION,t)) as a:
+        with np.load(file_at(motion,t)) as a:
             moving = change_pixels(vec,rig['mounts'],fields[t],a['dynamic'])
         for j in range(4):
             d = fields[t,j]
@@ -117,32 +117,32 @@ def choose(t,indices,sources,ages,z,kinds,grid,origin,mounts,vectors,k,dist,risk
     return picked,lag,flags
 
 
-def run():
+def run(*, motion=MOTION, final=FINAL, safe=SAFE):
     isolate()
     rig = camera()
     poses = check_sources()
-    verify(FINAL)
-    verify(MOTION)
+    verify(final)
+    verify(motion)
     vec,factor = rig_table(rig)
     grid = grid_for(rig).reshape(-1,3)
     target = setup_view(rig,8)
     fields = np.stack([np.load(BASE/f'distance/{t:03d}.npy',mmap_mode='r') for t in range(N)])
-    risk = risks(rig,vec,factor,fields)
-    SAFE.mkdir()
+    risk = risks(rig,vec,factor,fields,motion)
+    safe.mkdir()
     for t in range(N):
         times = np.asarray([0]+[dt for dt in LAGS if dt<=t],'i')
         mats = (np.linalg.inv(poses[t])@poses[t-times])[:,None]@rig['mounts']
         # This straight recording has no relative yaw. Other drives must rotate
         # physical rays as well as translating the source optical centre.
         np.testing.assert_allclose(poses[t-times,:3,:3]-poses[t,:3,:3],0,atol=1.e-6)
-        with np.load(file_at(FINAL,t)) as a:
+        with np.load(file_at(final,t)) as a:
             f,ids,age,z,kind = [a[k] for k in ('flat','owner','age','z','kind')]
         source,dt,flags = choose(t,f,ids,age,z,kind,grid,target[:3,3],mats,vec,
                                  target[:3,:3]@rig['mid_k'].T,fields,risk,times,FC)
         ok = source>=0
         assert (dt[ok]<=t).all() and not np.any((flags==0)&~ok)
-        np.savez(file_at(SAFE,t),flat=f[ok],owner=source[ok],age=dt[ok],kind=kind[ok],z=z[ok],flags=flags,kept=ok)
-    freeze(SAFE,back=8,future=0,prior=digest(FINAL/'frozen.json'),motion=digest(MOTION/'frozen.json'))
+        np.savez(file_at(safe,t),flat=f[ok],owner=source[ok],age=dt[ok],kind=kind[ok],z=z[ok],flags=flags,kept=ok)
+    freeze(safe,back=8,future=0,prior=digest(final/'frozen.json'),motion=digest(motion/'frozen.json'))
     print('Texel selection frozen',N)
 
 

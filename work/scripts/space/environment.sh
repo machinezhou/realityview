@@ -16,3 +16,4 @@ run_environment_step env_recheck_views reference env_recheck.py
 run_environment_step env_texture reference env_texture.py
 run_environment_step env_columns reference env_columns.py
 run_environment_step env_delivery eval env_review.py
+bash work/scripts/space/body.sh
