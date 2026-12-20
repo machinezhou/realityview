@@ -1,0 +1,471 @@
+{
+  "base_commit": "8553e61",
+  "experiment": "2026-12-21, two CARLA development clips, research only",
+  "camera": {
+    "width": 832,
+    "height": 480,
+    "back_m": 8,
+    "height_m": 6,
+    "down_deg": 21,
+    "hfov_deg": 110,
+    "frames_each": 101,
+    "fps": 10
+  },
+  "seed": 0,
+  "lookahead": 0,
+  "source_rgb": true,
+  "generated": false,
+  "training": false,
+  "materials": {
+    "index.html": "4fc0cc3b8c3ebe34370e800bb43361973779c0ccd27cc50c17e001496e9860c6",
+    "usage.json": "044dc3dab6c727bf6efd963abf103489a4ecabeee52d31359a29f36d80cbdc35",
+    "videos.json": "e4d6e164b0e33c3651aa348cdc23f5b92c30054d03416e809264025f0a06fb10",
+    "final_8m.mp4": "aec6a8884f0131fd721e8c0ad02182a6115b5da76abffdc1b48f3ebe6377317a",
+    "comparison_8m.mp4": "5e4bfc246422c3cd2b4c218407024ca0bb66423823462d34affd23afa77ab460",
+    "research_8m.mp4": "d6b40d1b69d90a7932adf9e995d3faf62313b6be2b19ecffb09f8d0fde47fdb1"
+  },
+  "hardware": "RTX 5070 Ti",
+  "elapsed_s": 2331.36,
+  "measured_peak_mib": 13781,
+  "extra_bytes": 36001214464,
+  "project_bytes": 485223886848,
+  "temporary_bytes": 43028480,
+  "files": {
+    "resource_config": "45b910d16f90926a30840015a94367fcf83d8e1a1140b3834d8c803d55be4026"
+  },
+  "point": {
+    "t": 80,
+    "source_frame": 48,
+    "lens": 3,
+    "x": 353,
+    "y": 402,
+    "output": "e4fc413d7d3f96dbf7240001b718b41e081b670af5e3a416d292198f39ed122f",
+    "swaps": {
+      "simulator": {
+        "range_m": 49.187225341796875,
+        "uv": [
+          730.8504028320312,
+          215.33889770507812
+        ],
+        "z_m": 31.317747116088867
+      },
+      "visual": {
+        "range_m": 10.66195297241211,
+        "uv": [
+          1486.9879150390625,
+          811.2814331054688
+        ],
+        "z_m": 2.600853443145752
+      },
+      "visual_range_only": {
+        "range_m": 10.66195297241211,
+        "uv": [
+          1530.22509765625,
+          842.043701171875
+        ],
+        "z_m": 2.4921231269836426
+      },
+      "simulator_range_only": {
+        "range_m": 49.187225341796875,
+        "uv": [
+          733.7843017578125,
+          215.18943786621094
+        ],
+        "z_m": 31.24809455871582
+      }
+    }
+  },
+  "routes": {
+    "straight": {
+      "stream": "2ad85185beecab20435ac55027b0af92d67386266bb43470e9c384e73fcaa91f",
+      "files": {
+        "runs/night01_straight/motion/record.json": "60f245e470f82c49931a622618bf792ccb9b4228b271e388e36ed9a23f620fbf",
+        "runs/night01_straight/joint/frozen.json": "678da9e1e10b5ebcac97421982b8430c538ef67c94fd6b8f4c45f0d345be8e0c",
+        "runs/night01_straight/wide/frozen.json": "bf232e499094ad7617f9002d5cdae3065ec8b4cbae64ade440ff6a66ea4330ff",
+        "runs/night01_straight/refine/frozen.json": "7e68bd0a7f003f69b84d56f409cd1211882cedad84ae4d4be89fc38f30e83697",
+        "runs/night01_straight/score/intersection.json": "774cfa08751131b53d5a63568b1db04a52c764a8ef45606c82b235386a0be9c2",
+        "runs/night01_straight/score/depth.json": "557c6cf315d2f648d32c3c78dc925a0d9ba241948bbdabc0b5b74da7002aef90",
+        "runs/night01_straight/legacy/complete.json": "aed930d28e4edcdece21bbca5602d033260e5f9a230698e5aa8928d877b787c2",
+        "runs/night01_straight/scene/frozen.json": "e2d9bb4f0fbc620ce592cc7967b119818505c35ba4865fbb1582c9869d2d2bb5",
+        "runs/night01_straight/checked/frozen.json": "e7f6a701e0109b1657671551ec55863b22dcbf863486eda34e9caba3eab92a1b",
+        "runs/night01_straight/lateral_reference/frozen.json": "142e68a7343dda9ddc793de35bc0e03e94579678e7f7e7a52d7e693618e5c48e",
+        "runs/night01_straight/result/result.json": "27e9a1029913ddfa2ad170720f74dd3b035acb3a8434899f089fc1ba8ba827cc",
+        "runs/night01_straight/delivery/result.json": "e764e243fc6640a3385aa747f36e1f464934c2c3adaed2696a9c41ca814baffa",
+        "runs/night01_straight/review/result.json": "87d5e16c9d403fa0741a445ea6702898bfccb5e091b7d55c8e045ce2c5af16b8",
+        "runs/night_single_straight/motion/record.json": "60f245e470f82c49931a622618bf792ccb9b4228b271e388e36ed9a23f620fbf",
+        "runs/night_single_straight/joint/frozen.json": "678da9e1e10b5ebcac97421982b8430c538ef67c94fd6b8f4c45f0d345be8e0c",
+        "runs/night_single_straight/wide/frozen.json": "bf232e499094ad7617f9002d5cdae3065ec8b4cbae64ade440ff6a66ea4330ff",
+        "runs/night_single_straight/legacy/complete.json": "b46a5ef205a4b8a56734c5ccafdc7ca4e600294793597265dcc638f9a7d59c5c",
+        "runs/night_pair_straight/motion/record.json": "60f245e470f82c49931a622618bf792ccb9b4228b271e388e36ed9a23f620fbf",
+        "runs/night_pair_straight/joint/frozen.json": "678da9e1e10b5ebcac97421982b8430c538ef67c94fd6b8f4c45f0d345be8e0c",
+        "runs/night_pair_straight/wide/frozen.json": "bf232e499094ad7617f9002d5cdae3065ec8b4cbae64ade440ff6a66ea4330ff",
+        "runs/night_pair_straight/legacy/complete.json": "2fd19184af96160e54b4207ee982456472633f1f754454a038a001e5d6a6ffa2",
+        "runs/night_pair_straight/scene/frozen.json": "de41adb11080eece8f97e547e5fd8e79e20bc49a1a6719f979534a95da99d35e",
+        "runs/night_pair_straight/clean/frozen.json": "936789f5ce085ade13b09f59da74ad11924964b487ce9b9bdeca3460d11dfe70",
+        "runs/night_pair_straight/lateral/frozen.json": "f7a83f9ed02d76a6486ff8148d697df98ef863a8e1051fb89f2f5423a5db9887"
+      },
+      "totals": {
+        "visual": {
+          "all": 40335360,
+          "unknown": 8594666,
+          "environment/n": 37842315,
+          "environment/correct": 17327562,
+          "traffic/n": 451701,
+          "traffic/road": 9869,
+          "traffic/history_road": 1889,
+          "traffic/behind": 91990,
+          "traffic/correct": 107301,
+          "flicker": 4075338,
+          "common": 28998498,
+          "directional": 837473,
+          "directional_near": 18952
+        },
+        "ideal": {
+          "all": 40335360,
+          "unknown": 6334682,
+          "environment/n": 37842315,
+          "environment/correct": 27875984,
+          "traffic/n": 451701,
+          "traffic/road": 3910,
+          "traffic/history_road": 2602,
+          "traffic/behind": 59539,
+          "traffic/correct": 189798,
+          "flicker": 1471556,
+          "common": 28998498,
+          "directional": 1129749,
+          "directional_near": 5746
+        }
+      },
+      "tasks": {
+        "night01_straight/logs/checked": {
+          "seconds": 7.25,
+          "exit": 0
+        },
+        "night01_straight/logs/continue": {
+          "seconds": 101.34,
+          "exit": 0
+        },
+        "night01_straight/logs/control": {
+          "seconds": 13.37,
+          "exit": 0
+        },
+        "night01_straight/logs/delivery": {
+          "seconds": 15.31,
+          "exit": 0
+        },
+        "night01_straight/logs/evaluation": {
+          "seconds": 15.54,
+          "exit": 0
+        },
+        "night01_straight/logs/evaluation_path": {
+          "seconds": 3.38,
+          "exit": 1
+        },
+        "night01_straight/logs/extent_reference": {
+          "seconds": 5.19,
+          "exit": 0
+        },
+        "night01_straight/logs/front_reference": {
+          "seconds": 5.14,
+          "exit": 0
+        },
+        "night01_straight/logs/joint": {
+          "seconds": 107.01,
+          "exit": 0
+        },
+        "night01_straight/logs/lateral_reference": {
+          "seconds": 5.18,
+          "exit": 0
+        },
+        "night01_straight/logs/legacy": {
+          "seconds": null,
+          "exit": null
+        },
+        "night01_straight/logs/measure": {
+          "seconds": 3.3,
+          "exit": 0
+        },
+        "night01_straight/logs/motion": {
+          "seconds": 7.1,
+          "exit": 0
+        },
+        "night01_straight/logs/oracle": {
+          "seconds": 45.69,
+          "exit": 0
+        },
+        "night01_straight/logs/recheck": {
+          "seconds": 15.43,
+          "exit": 0
+        },
+        "night01_straight/logs/refine": {
+          "seconds": 49.44,
+          "exit": 0
+        },
+        "night01_straight/logs/refine_early": {
+          "seconds": 3.07,
+          "exit": 1
+        },
+        "night01_straight/logs/release": {
+          "seconds": 33.56,
+          "exit": 0
+        },
+        "night01_straight/logs/result": {
+          "seconds": 33.53,
+          "exit": 0
+        },
+        "night01_straight/logs/review": {
+          "seconds": 49.68,
+          "exit": 0
+        },
+        "night01_straight/logs/scene": {
+          "seconds": 57.83,
+          "exit": 0
+        },
+        "night01_straight/logs/score": {
+          "seconds": 3.18,
+          "exit": 0
+        },
+        "night01_straight/logs/screen": {
+          "seconds": 33.58,
+          "exit": 0
+        },
+        "night01_straight/logs/wide": {
+          "seconds": 106.99,
+          "exit": 0
+        },
+        "night_pair_straight/logs/clean": {
+          "seconds": 9.26,
+          "exit": 0
+        },
+        "night_pair_straight/logs/extent": {
+          "seconds": 5.19,
+          "exit": 0
+        },
+        "night_pair_straight/logs/final": {
+          "seconds": 13.31,
+          "exit": 0
+        },
+        "night_pair_straight/logs/front": {
+          "seconds": 5.15,
+          "exit": 0
+        },
+        "night_pair_straight/logs/lateral": {
+          "seconds": 5.19,
+          "exit": 0
+        },
+        "night_pair_straight/logs/legacy": {
+          "seconds": 311.03,
+          "exit": 0
+        },
+        "night_pair_straight/logs/scene": {
+          "seconds": 53.82,
+          "exit": 0
+        },
+        "night_single_straight/logs/legacy": {
+          "seconds": 333.44,
+          "exit": 0
+        }
+      }
+    },
+    "turn": {
+      "stream": "952ddc9b595548be3d150a2535c738285da5140dd819e137c9df0d1668f25af8",
+      "files": {
+        "runs/night01_turn/motion/record.json": "1f1f3606ffb1cedd89ac2022c1d052557d9c8a77f0ff651c5f2dcd0d950bb289",
+        "runs/night01_turn/depth/frozen.json": "783ed027686f22be28d7d1cd797b73bcb8a66e6648a0516ed5105f3e804fb11d",
+        "runs/night01_turn/joint/frozen.json": "350f5b258716cfba3f56c10b19abac9f5dbfd5165700c0a9d891c695eace0d2c",
+        "runs/night01_turn/wide/frozen.json": "b34b2a3396d43214813f1c9d9c2d2bb49a0aa650b2d315c9d58b9858322c8fd8",
+        "runs/night01_turn/refine/frozen.json": "0fec822e1b93fccce7bb33d198c86ce560fc05a77fdb15a6e123cf643522591e",
+        "runs/night01_turn/score/intersection.json": "8b87185a226609547046506d6a49826f7ad05a7530c71619db1e175a0525475b",
+        "runs/night01_turn/score/depth.json": "1517e40cff795f9082423fb00ad3df9469642fae76b2ad3f2f32fcb0f46096a3",
+        "runs/night01_turn/legacy/complete.json": "7a74c1c68cf10c86d9537c0d0339b0fc2dd6031667c99c8c93a975f15888fd40",
+        "runs/night01_turn/scene/frozen.json": "ef95d337e276e3e62134d0c751edf133bd9261fe8e91929d2da4fffcc0a54276",
+        "runs/night01_turn/checked/frozen.json": "20eeb38bab3bbfbf07ec6f14178f51289f5e4293913aa4db81b383f97c48ae45",
+        "runs/night01_turn/lateral_reference/frozen.json": "035620d2b5dbf4b6dc47e0de344ccf38face4202f1bf8e695b45dac50fb8afd2",
+        "runs/night01_turn/result/result.json": "e4fc413d7d3f96dbf7240001b718b41e081b670af5e3a416d292198f39ed122f",
+        "runs/night01_turn/delivery/result.json": "efd83dbffb340a5c45db505a1aabc5f859beb7bdc88bbaac866920c216106a22",
+        "runs/night01_turn/review/result.json": "141d9b5ae837c61929e777cf2ddfc271a29abb87f1ccc3d7774891c907596af7",
+        "runs/night_single_turn/motion/record.json": "1f1f3606ffb1cedd89ac2022c1d052557d9c8a77f0ff651c5f2dcd0d950bb289",
+        "runs/night_single_turn/depth/frozen.json": "783ed027686f22be28d7d1cd797b73bcb8a66e6648a0516ed5105f3e804fb11d",
+        "runs/night_single_turn/joint/frozen.json": "350f5b258716cfba3f56c10b19abac9f5dbfd5165700c0a9d891c695eace0d2c",
+        "runs/night_single_turn/wide/frozen.json": "b34b2a3396d43214813f1c9d9c2d2bb49a0aa650b2d315c9d58b9858322c8fd8",
+        "runs/night_single_turn/legacy/complete.json": "a91209ffcb4b062d149aa70cf18db875938560d43d8410a881c27750d73c4e4f",
+        "runs/night_pair_turn/motion/record.json": "1f1f3606ffb1cedd89ac2022c1d052557d9c8a77f0ff651c5f2dcd0d950bb289",
+        "runs/night_pair_turn/depth/frozen.json": "783ed027686f22be28d7d1cd797b73bcb8a66e6648a0516ed5105f3e804fb11d",
+        "runs/night_pair_turn/joint/frozen.json": "350f5b258716cfba3f56c10b19abac9f5dbfd5165700c0a9d891c695eace0d2c",
+        "runs/night_pair_turn/wide/frozen.json": "b34b2a3396d43214813f1c9d9c2d2bb49a0aa650b2d315c9d58b9858322c8fd8",
+        "runs/night_pair_turn/legacy/complete.json": "fa63dd5b518e24bd1c89952c6395316f54f782cf83ec5cbdb5b60761e645f91d",
+        "runs/night_pair_turn/scene/frozen.json": "91ceeb44eacbdf1c654295fd3d1bdf0f3392db9da566dfa08046befd4b7af913",
+        "runs/night_pair_turn/clean/frozen.json": "55a6491c51954d7e32c84a7f85f2427da2f7f008bfff5b863190ffea176e17af",
+        "runs/night_pair_turn/lateral/frozen.json": "46ebea3663c451e83542078482f1d324bbb11bec3e0b9c115d601887b2ea2163"
+      },
+      "totals": {
+        "visual": {
+          "all": 40335360,
+          "unknown": 11892997,
+          "environment/n": 30972065,
+          "environment/correct": 16958332,
+          "traffic/n": 204965,
+          "traffic/road": 5776,
+          "traffic/history_road": 744,
+          "traffic/behind": 29287,
+          "traffic/correct": 53212,
+          "flicker": 2424146,
+          "common": 25247540,
+          "directional": 5238081,
+          "directional_near": 170739
+        },
+        "ideal": {
+          "all": 40335360,
+          "unknown": 9128763,
+          "environment/n": 30972065,
+          "environment/correct": 22835232,
+          "traffic/n": 204965,
+          "traffic/road": 2173,
+          "traffic/history_road": 1095,
+          "traffic/behind": 6348,
+          "traffic/correct": 123472,
+          "flicker": 868274,
+          "common": 25247540,
+          "directional": 6495989,
+          "directional_near": 61014
+        }
+      },
+      "tasks": {
+        "night01_turn/logs/checked": {
+          "seconds": 7.25,
+          "exit": 0
+        },
+        "night01_turn/logs/control": {
+          "seconds": 13.37,
+          "exit": 0
+        },
+        "night01_turn/logs/delivery": {
+          "seconds": 17.34,
+          "exit": 0
+        },
+        "night01_turn/logs/depth": {
+          "seconds": 55.54,
+          "exit": 0
+        },
+        "night01_turn/logs/evaluation": {
+          "seconds": 15.54,
+          "exit": 0
+        },
+        "night01_turn/logs/evaluation_path": {
+          "seconds": 3.38,
+          "exit": 1
+        },
+        "night01_turn/logs/extent_reference": {
+          "seconds": 5.19,
+          "exit": 0
+        },
+        "night01_turn/logs/front_reference": {
+          "seconds": 5.15,
+          "exit": 0
+        },
+        "night01_turn/logs/joint": {
+          "seconds": 106.95,
+          "exit": 0
+        },
+        "night01_turn/logs/lateral_reference": {
+          "seconds": 5.18,
+          "exit": 0
+        },
+        "night01_turn/logs/legacy": {
+          "seconds": 321.01,
+          "exit": 0
+        },
+        "night01_turn/logs/measure": {
+          "seconds": 5.32,
+          "exit": 0
+        },
+        "night01_turn/logs/motion": {
+          "seconds": 7.1,
+          "exit": 0
+        },
+        "night01_turn/logs/oracle": {
+          "seconds": 43.67,
+          "exit": 0
+        },
+        "night01_turn/logs/recheck": {
+          "seconds": 15.42,
+          "exit": 0
+        },
+        "night01_turn/logs/refine": {
+          "seconds": 49.57,
+          "exit": 0
+        },
+        "night01_turn/logs/release": {
+          "seconds": 29.52,
+          "exit": 0
+        },
+        "night01_turn/logs/result": {
+          "seconds": 29.49,
+          "exit": 0
+        },
+        "night01_turn/logs/review": {
+          "seconds": 45.59,
+          "exit": 0
+        },
+        "night01_turn/logs/scene": {
+          "seconds": 59.82,
+          "exit": 0
+        },
+        "night01_turn/logs/score": {
+          "seconds": 5.17,
+          "exit": 0
+        },
+        "night01_turn/logs/screen": {
+          "seconds": 29.53,
+          "exit": 0
+        },
+        "night01_turn/logs/wide": {
+          "seconds": 108.98,
+          "exit": 0
+        },
+        "night_pair_turn/logs/clean": {
+          "seconds": 9.26,
+          "exit": 0
+        },
+        "night_pair_turn/logs/extent": {
+          "seconds": 5.19,
+          "exit": 0
+        },
+        "night_pair_turn/logs/final": {
+          "seconds": 17.35,
+          "exit": 0
+        },
+        "night_pair_turn/logs/front": {
+          "seconds": 5.14,
+          "exit": 0
+        },
+        "night_pair_turn/logs/lateral": {
+          "seconds": 5.19,
+          "exit": 0
+        },
+        "night_pair_turn/logs/legacy": {
+          "seconds": 271.35,
+          "exit": 0
+        },
+        "night_pair_turn/logs/scene": {
+          "seconds": 55.8,
+          "exit": 0
+        },
+        "night_single_turn/logs/legacy": {
+          "seconds": 407.34,
+          "exit": 0
+        }
+      }
+    }
+  },
+  "model": {
+    "torch": "2.11.0+cu130",
+    "pi3x": "8693e93bb6ceee6844d3a296fd71fc39ca8514564e02bee960bc8d9b813f6bf0",
+    "peak": 8330628096,
+    "reserved": 13350469632,
+    "weights": {
+      "config.json": "0e7d23382f8dc98b6eb15c546a5cb6bfe0021e290d43d72adb0842d57b031967",
+      "model.safetensors": "69972d6e1c4492cb4d737a84fe940e357087d81c52f5c9b7c160b49c1f41669a"
+    }
+  }
+}

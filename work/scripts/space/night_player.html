@@ -1,0 +1,55 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RealityView · 8 米机位复核</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#09101a;color:#e7edf4;font:15px/1.6 system-ui,sans-serif}main{max-width:1550px;margin:auto;padding:18px 26px}header,nav,.line{display:flex;align-items:center;flex-wrap:wrap;gap:8px}header{justify-content:space-between;margin-bottom:10px}h1{font-size:21px;margin:0;font-weight:620}small,.muted{color:#a5b4c9}small{font-size:14px}a{color:#88dccc}button,select{font:inherit;cursor:pointer;background:#152437;color:#dfebf4;border:1px solid #293e54;padding:6px 13px;border-radius:6px}button:hover,select:hover{border-color:#59b7a8}button.on{background:#173c40;color:#97ffea;border-color:#377976}select{max-width:100%}.box{background:black;border-radius:8px;margin:12px 0;overflow:hidden;position:relative}video{width:100%;height:auto;max-height:65vh;display:block;object-fit:contain;transform-origin:50% 50%}.line{margin:10px 0}input{flex:1;min-width:150px;accent-color:#6edfc7}output{min-width:130px;font-variant-numeric:tabular-nums;color:#8de6d6}hr{border:0;border-top:1px solid #25374b;margin:14px 0}article{max-width:960px;color:#b7c7d8;font-size:14px} .sub{font-size:13px}.sp{flex:1}@media(max-width:650px){main{padding:12px}button{padding:5px 9px}video{max-height:58vh}}
+</style>
+<main>
+<header><h1>RealityView <span class="muted"> / </span> 8 米 Follow</h1><small>阶段二　·　四路鱼眼　·　无生成　·　10 Hz</small></header>
+<nav><button data-r="turn">右转与会车</button><button data-r="straight">直行与货车</button><span class="sp"></span><select id="mode" aria-label="实验"></select></nav>
+<div class="box" id="box"><video id="v" muted playsinline preload="auto" tabindex="0"></video></div>
+<div class="line"><button id="play">播放</button><button id="back">−1 帧</button><button id="next">+1 帧</button><input id="seek" type="range" min="0" max="100" step="1" value="0" aria-label="时间"><output id="time"></output><button id="slow">1×</button><button id="zoom">放大 2×</button><button id="full">全屏</button></div>
+<div class="line" id="jump"></div><hr>
+<article><b id="note"></b>　<a id="open" href="#">打开单独视频 ↗</a>
+<p>两段分别来自 Town01 和 Town02，均为 101 帧。切换实验保留当前时刻。点击画面放大局部，移动指针可更换中心。空格播放或暂停，方向键逐帧。原片和四路合成鱼眼均来自 CARLA，原生 Follow 是 832 × 480。</p>
+<p class="sub">空缺和自车保留黑色。直行与右转分别从空历史开始。远景方向只取原始颜色，不代表已经验证距离。动态轮廓、树冠、细杆及遮挡边界仍有缺失和跳变。模拟器源距离对照独立列出，高位真值仅用于评估。</p></article>
+</main>
+<script>
+const $=id=>document.getElementById(id), v=$('v'), mode=$('mode')
+const cases=[
+ ['result/visual','纯视觉 · 上一版流程与最终结果','左侧为单时刻估深接上一版流程，右侧为双时刻估深、扩展视场及遮挡复核。'],
+ ['result/follow','纯视觉 · 最终单片','仅使用四路 RGB、标定及时间，最长使用 5 秒历史。'],
+ ['result/reference','纯视觉 · 与原片核对','右侧为同机位原片，只在评估阶段读取。'],
+ ['review/depth','纯视觉 · 输入与距离','左上依次为前、后、左、右。右上为单时刻估深，下排为最终距离和模拟器源距离。'],
+ ['result/direct','纯视觉 · 同一深度下的遮挡变化','锁定双时刻估深和机位，仅改变空间占据与历史处理。'],
+ ['review/history','过程 · 复核历史残影','观察前车移动后留下的纹理，右侧增加运动和空域检查。'],
+ ['result/audit','纯视觉 · 纹理来源及未观测区','右下绿为同期，蓝为历史，黄为远景方向，红及暗红为撤销，橙为保护区域。'],
+ ['review/diagnosis','过程 · 四组几何对照','左上为单时刻，右上为传统匹配融合，下排为双时刻方案及遮挡复核中间版。'],
+ ['result/ideal','研究 · 上一版与本次修正','同样使用模拟器源距离和自车位姿，直接比较上一版和本次。'],
+ ['result/ideal_ref','研究 · 修正与原片核对','左侧为已知源距离和位姿对照，右侧为评估原片。'],
+ ['result/research','研究 · 修正后单片','此处采用模拟器源距离和位姿。'],
+ ['release/follow','过程 · 同时收窄前后和车侧','车侧误删减少，但遮挡检查遗漏了前方部分位置。'],
+ ['screen/follow','失败例 · 车侧保护过宽','4.6 至 4.9 秒，银车左侧被成片误删。与最终单片切换时保留时间。'],
+ ['review/compare','过程 · 车旁遮挡复核前','右侧仍有历史道路误填到前车位置，保留用来观察最后一次撤回纹理的代价。'],
+ ['evaluation/compare','失败例 · 首轮保护过度','第一版体积遮挡误删自车周围道路与外车侧面。']]
+cases.forEach(([k,title])=>mode.add(new Option(title,k)))
+let route='turn', scale=1, frame=0, ticket=0
+function draw(){frame=Math.min(100,Math.floor(v.currentTime*10+.001));$('seek').value=frame;$('time').value=(frame/10).toFixed(1)+' s　'+frame+' / 100'}
+function go(n){v.pause();v.currentTime=Math.min(100,Math.max(0,n))*.1+.0001;draw()}
+function load(reset=false){let id=++ticket, t=reset?0:frame, speed=v.playbackRate, running=!v.paused
+ v.pause();let src='../night01_'+route+'/'+mode.value+'.mp4';$('open').href=src;$('note').textContent=cases[mode.selectedIndex][2]
+ v.onloadedmetadata=()=>{if(id===ticket){go(t);v.playbackRate=speed;if(running)v.play()}}
+ v.src=src;document.querySelectorAll('[data-r]').forEach(b=>b.classList.toggle('on',b.dataset.r===route))
+ const where=route==='turn'?[[0,'起步'],[34,'入弯'],[47,'银车交会'],[48,'前车残影'],[80,'桥边草坡']]:[[0,'起步'],[22,'路面'],[40,'货车'],[41,'货厢边界'],[64,'迎面轿车']]
+ $('jump').replaceChildren(...where.map(([i,s])=>{let b=document.createElement('button');b.textContent=(i/10).toFixed(1)+' s · '+s;b.onclick=()=>go(i);return b}))
+}
+function toggle(){if(v.paused)v.play();else v.pause()}
+function zoom(){scale=scale===1?2:scale===2?4:1;v.style.transform='scale('+scale+')';$('zoom').textContent=scale===4?'复原':'放大 '+scale*2+'×'}
+$('box').onpointermove=e=>{let r=$('box').getBoundingClientRect();v.style.transformOrigin=((e.clientX-r.x)/r.width*100)+'% '+((e.clientY-r.y)/r.height*100)+'%'}
+$('box').onclick=zoom;$('zoom').onclick=zoom;$('play').onclick=toggle;$('back').onclick=()=>go(frame-1);$('next').onclick=()=>go(frame+1);$('seek').oninput=e=>go(+e.target.value)
+$('slow').onclick=()=>{v.playbackRate=v.playbackRate===1 ? .5 : 1;$('slow').textContent=v.playbackRate+'×'}
+$('full').onclick=()=>{v.controls=true;v.requestFullscreen()};document.onfullscreenchange=()=>{v.controls=!!document.fullscreenElement}
+v.ontimeupdate=draw;v.onpause=()=>{$('play').textContent='播放';draw()};v.onplay=()=>{$('play').textContent='暂停'}
+mode.onchange=()=>load();document.querySelectorAll('[data-r]').forEach(b=>b.onclick=()=>{route=b.dataset.r;load(true)})
+document.onkeydown=e=>{if(e.target.tagName==='SELECT')return;if(['ArrowLeft','ArrowRight',' '].includes(e.key)){e.preventDefault();if(e.key===' ')toggle();else go(frame+(e.key==='ArrowLeft'?-1:1))}}
+load(true)
+</script></html>

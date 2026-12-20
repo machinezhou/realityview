@@ -1,15 +1,15 @@
 # 当前状态
 
-[总体设计](README.md) · [专项设计树](docs/design/README.md) · [第二阶段六轮](reports/phase2/space.md) · [8 米全帧恢复](reports/phase2/recovery.md) · [Town01 未使用路段验证](reports/phase2/transfer.md)
+[总体设计](README.md) · [专项设计树](docs/design/README.md) · [第二阶段六轮](reports/phase2/space.md) · [上版全帧恢复](reports/phase2/recovery.md) · [原始转弯复核](reports/phase2/transfer.md) · [估深与空间复核](reports/phase2/night.md)
 
 ## 阶段结论
 
-第一阶段观测保存和回查已完成。第二阶段无生成对照、8 米全环境恢复及独立路线验证已执行。工程、来源隔离回放及 21 项测试 PASS，整景空间正确性、纹理完整性与时间连续性 FAIL。第三阶段 NOT_RUN，未授权。GCD Direct 9000 步冻结，六路与 AnyView 多路扩展和微调暂停。DriveRender 保留为后续候选。
+第一阶段观测保留和回查已完成。第二阶段两个课题已接回[8 米 Follow](docs/design/follow/README.md)，完成 Town02 直行和 Town01 右转的纯视觉重建及模拟器距离与位姿对照。工程、来源、时间轴和 30 项测试 PASS。整景空间正确性、纹理完整性和时间连续性 FAIL。第三阶段 NOT_RUN，未授权。GCD Direct 9000 步冻结，六路与 AnyView 多路扩展和微调暂停。DriveRender 保留为后续候选。
 
-[机位](docs/design/follow/README.md)固定后移 8 米、高 6 米、下俯 21°、水平视场 110°。本机优先看 `runs/transfer01_turn/review/compare.mp4`，直行原版看 `runs/transfer01_straight/review/compare.mp4`。各目录中 `checked.mp4` 为重建单片，`inputs.mp4` 为四路鱼眼。实车资料仅在受保护区。
+本机先看 `runs/night01/final_8m.mp4`。同输入纯视觉前后对照见 `runs/night01/comparison_8m.mp4`，模拟器几何下与上版的对照见 `runs/night01/research_8m.mp4`。逐帧入口为 `runs/night01/index.html`。各合片均分两段独立章节。实车资料保留在受保护区。
 
-## 阻碍和下一步
+## 结果和后续重点
 
-在模拟器源距离和位姿下，Town01 新路段原版直行整幅未知率 20.60%，加入水平转弯坐标换算后另一段为 26.16%，均含自车。参数在看新片之前固定。两段均有车辆穿透、道路外环境缺失与时序跳变。转弯片最后一层将 547 个历史道路像素次填到了红色前车上。两段的场景与车辆不同，差值不能单独归因于转弯。只验证了水平路段，未证明跨场景通用。
+产品条件仅用四路 RGB、标定和时序。相同射线平均相对距离误差从直行 12.15%、右转 7.30% 降至 5.82%、5.05%。相对以单时刻估深重跑的上版，整幅未知率从 47.19%、64.88% 降到 21.31%、29.49%，含自车。有限距离环境中来源类别与深度均符合要求的比例仅 45.79%、54.75%。
 
-停在第二阶段评审点。后续优先检查车辆上部及反遮挡、多层表面误选和历史纹理误用。本次路线已用于评估，后续若据此修改规则需另设独立测试。产品仅用四路 RGB、标定及视频时序。执行边界见[长期规则](AGENTS.md)和[资源配置](work/configs/resource_limits.json)。
+模拟器几何下，原版已定位的 547 个前车历史路面误填已全部撤回，仍有其他穿透与误删。桥边草坡指定点在研究组已找回，纯视觉将 49.19 米估成 10.66 米，历史投影出画。后续优先查远处低纹理表面的尺度、局部平面压平路缘、车体轮廓误删和跨帧跳变。两条路线均已用于开发，泛化需另行独立验证。本轮止于第二阶段，等待视频评审。执行边界见[长期规则](AGENTS.md)和[资源配置](work/configs/resource_limits.json)。
