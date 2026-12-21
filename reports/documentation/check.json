@@ -1,7 +1,7 @@
 {
   "status": "PASS",
-  "markdown_files": 104,
-  "local_links_checked": 659,
+  "markdown_files": 109,
+  "local_links_checked": 746,
   "broken_links": [],
   "active_conflicts": [],
   "active_files": [
@@ -11,6 +11,7 @@
     "docs/design/README.md",
     "docs/design/geometry/README.md",
     "docs/design/validation/README.md",
-    "docs/design/follow/README.md"
+    "docs/design/follow/README.md",
+    "docs/design/depth/README.md"
   ]
 }

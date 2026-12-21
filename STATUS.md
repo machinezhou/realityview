@@ -1,19 +1,19 @@
 # 当前状态
 
-[总体设计](README.md) · [专项设计树](docs/design/README.md) · [第二阶段六轮](reports/phase2/space.md) · [上版全帧恢复](reports/phase2/recovery.md) · [原始转弯复核](reports/phase2/transfer.md) · [估深与空间复核](reports/phase2/night.md)
+[总体设计](README.md) · [专项设计树](docs/design/README.md) · [第四阶段深度估计专项](docs/design/depth/README.md) · [长期规则](AGENTS.md) · [资源配置](work/configs/resource_limits.json)
 
-## 阶段结论
+## 当前阶段
 
-第一阶段观测保留和回查已完成。第二阶段两个课题已接回[8 米 Follow](docs/design/follow/README.md)，完成 Town02 直行和 Town01 右转的纯视觉重建及模拟器距离与位姿对照。工程、来源、时间轴和 30 项测试 PASS。整景空间正确性、纹理完整性和时间连续性 FAIL。第三阶段 NOT_RUN，未授权。GCD Direct 9000 步冻结，六路与 AnyView 多路扩展和微调暂停。DriveRender 保留为后续候选。
+**第四阶段 · CARLA 深度估计专项。** 设计已就绪，实验 NOT_RUN，等待明确启动授权。前三阶段均已完成一轮，此后按专项优化。当前优先查明远处、物体边界与周车的深度误差如何影响固定 [8 米 Follow](docs/design/follow/README.md) 的无生成投影。各因素的影响排序及可达到的精度仍未知。
 
-本机先看 `runs/night01/final_8m.mp4` 和逐帧入口 `runs/night01/index.html`。同输入纯视觉前后对照见 `runs/night01/comparison_8m.mp4`。固定视觉位姿、只替换源距离的对照见 `runs/depthswap/follow_8m.mp4`。[深度对照](reports/phase2/night.md#固定视觉位姿只替换源距离)与 `runs/night01/research_8m.mp4` 用途不同，后者两侧都用模拟器距离和位姿，比较投影算法。合片均为两段独立章节。视频、权重与完整数据留在本机，实车资料只保留在受保护区。
+## 冻结基线与限制
 
-## 结果和后续重点
+- **第一阶段 · 观测保留。** 已完成原始观测与来源回查。
+- **第二阶段 · 时空对应。** 保持 [纯视觉无生成版](reports/phase2/night.md) 冻结。优先复核 `runs/night01/index.html` 和固定视觉位姿、只替换源距离的 `runs/depthswap/follow_8m.mp4`。Town02 直行、Town01 右转均为开发片，独立泛化验收尚未完成。
+- **第三阶段 · 生成补全。** [原生整帧生成](reports/phase3/native.md)、[保真度分析](reports/phase3/fidelity.md)、[源深度对照](reports/phase3/depth_b.md)与[运动掩膜对照](reports/phase3/motion_c.md)已完成。3.1 至 3.3 及 3.4 B、C1、C2 工程 PASS，已知细节、车辆外观和局部时序仍 FAIL。四组同步审片入口为 `runs/phase3_C/index.html`，原始结果和各组对照保留。
 
-产品条件仅用四路 RGB、标定和时序。相同射线平均相对距离误差从直行 12.15%、右转 7.30% 降至 5.82%、5.05%。相对以单时刻估深重跑的上版，整幅未知率从 47.19%、64.88% 降到 21.31%、29.49%，含自车。有限距离环境中来源类别与深度均符合要求的比例仅 45.79%、54.75%。
-
-仅换为模拟器源距离后，整幅未知率为 19.18%、27.08%，环境一致率升至 70.30%、72.09%。整体留黑变化小，空间误差仍会影响遮挡和时序。草坡指定点的 49.19 米在 Pi3X 原始输出换算后已只有 10.73 米，后续以 10.66 米通过。车辆穿透、误删、远景和跨帧跳变仍未解决。两条路线均已用于开发，泛化需另行独立验证。
+产品验收尚未通过。第三阶段 D、E 组、生成优化、微调、实车扩展及六路和 AnyView 扩展均暂缓。保留 GCD Direct 9000 步。实车资料和派生物仅限本地受保护目录。
 
 ## 下一步
 
-保持当前 8 米纯视觉无生成版本。第三阶段等待明确授权，过往实验与执行时段不延续授权。授权后优先核对[原生 DriveRender 条件](docs/design/geometry/README.md#生成端输入与输出)，比较无生成与原生整帧输出。暂不做生成后原图回贴或区域拼接。单独核查已观测细节被改写、车辆身份变化和切窗跳变。执行边界见[长期规则](AGENTS.md)和[资源配置](work/configs/resource_limits.json)。
+获授权后从 [4.1 误差分布](docs/design/depth/README.md#41-误差分布)开始。先核对本地工作树、未提交成果、进程、资源和冻结清单，复用两段 CARLA 现有产物。先报告误差集中位置、证据缺口和优先核查的案例。专项中的数值为建议目标，正式判据待基线核准后确定。
