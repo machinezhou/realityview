@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RealityView · 源深度对照</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#09121c;color:#ebf2f9;font:15px/1.45 system-ui,sans-serif;color-scheme:dark}
+main{max-width:1600px;margin:auto;padding:14px 22px}header,nav,.row,footer{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+header,.row,footer{justify-content:space-between}h1{margin:0;font-size:20px;font-weight:650}button,select,a{font:inherit;border:1px solid #34465a;color:inherit;border-radius:6px;padding:6px 12px;cursor:pointer;background:#132231;text-decoration:none}
+button:hover,a:hover{border-color:#60dacc}button[aria-pressed=true]{color:#0c2526;background:#73dfc9;font-weight:600}
+video{background:#050b11;width:100%;height:clamp(270px,calc(100dvh - 316px),680px);display:block;margin:12px auto;border-radius:6px}
+small,footer,.muted{color:#adc1d4;font-size:14px}output{font-variant-numeric:tabular-nums;font-weight:600}
+#chart{display:block;width:100%;height:108px;cursor:crosshair;background:#0e1b2a;border-radius:6px;margin:9px 0}
+footer{border-top:1px solid #23364a;padding-top:9px}#events button{font-size:14px;padding:5px 10px}
+.blue{color:#9abcdc}.mint{color:#72e6cf} @media(max-width:850px){main{padding:10px}button,select,a{font-size:13px;padding:5px 9px}video{height:37vh}}
+</style>
+<main>
+<header><h1>RealityView　<span class="mint">源深度对照</span>　<small>3.4 B　/　8 米 Follow</small></h1>
+<nav><button data-route="straight">Town02 直行</button><button data-route="turn">Town01 右转</button><select aria-label="画面" id="mode">
+<option value="comparison">A 生成 · B 生成 · 真值</option>
+<option value="paired">两组投影与生成</option>
+<option value="fidelity">B 投影 · 生成 · 真值与误差</option>
+<option value="native">B 原生视频</option>
+</select><a id="raw">打开视频 ↗</a></nav></header>
+<video id="video" playsinline controls muted></video>
+<div class="row"><nav><button id="prev">← 上一帧</button><button id="next">下一帧 →</button><output id="pos"></output></nav>
+<nav id="events"></nav></div>
+<div class="row" style="margin-top:12px"><nav>
+<select id="group" aria-label="误差统计区域">
+<option value="full">主评估区</option><option value="common">两组均有来源</option>
+<option value="same_match">两组类别和深度均相符</option><option value="same_road">两组均相符的路面</option>
+<option value="regained">仅 B 相符</option><option value="blank">两组均空洞</option>
+<option value="traffic_all">全部外车</option><option value="traffic">两组均有来源的外车</option>
+<option value="traffic_blank">两组均空洞的外车</option>
+</select>
+<select id="metric" aria-label="对照方式"><option value="23">成片 A 与 B</option>
+<option value="01">投影 A 与 B</option><option value="13">B 生成前后</option><option value="02">A 生成前后</option></select>
+<span class="muted">RGB 平均绝对误差，越低越好</span></nav>
+<nav><output id="pc" class="blue"></output><output id="gen" class="mint"></output><output id="delta"></output></nav></div>
+<canvas id="chart" aria-label="点击时间曲线定位帧"></canvas>
+<footer><span>点曲线定位帧，虚线为原生生成窗口起点。0 至 10 秒，逐帧统计。</span><a href="metrics.csv">逐帧数据 ↓</a></footer>
+<p class="muted" id="note"></p>
+</main>
+<script>
+const data=__DATA__, $=id=>document.getElementById(id),v=$('video'),chart=$('chart');
+const events={straight:[[41,'货车与路牌'],[64,'红车交会'],[94,'第二块路牌']],turn:[[29,'信号灯'],[46,'银车交会'],[78,'桥外水面']]};
+let route='straight',frame=0,loading=true;
+const fmt=x=>x==null?'—':x.toFixed(2);
+function draw(){
+ const key=$('group').value;
+ if(key==='traffic_blank')$('metric').value='23';
+ $('metric').disabled=key==='traffic_blank';
+ const [i1,i2]=Array.from($('metric').value,Number);
+ const points=data[route].map(row=>[row[key][i1],row[key][i2]]), [a,b]=points[frame];
+ const names=['A 投影','B 投影','A 生成','B 生成'];
+ $('pos').textContent='F'+String(frame).padStart(3,'0')+'　'+(frame/10).toFixed(1)+' 秒';
+ $('pc').textContent=names[i1]+' '+fmt(a); $('gen').textContent=names[i2]+' '+fmt(b);
+ $('delta').textContent=a==null?'此帧无样本':(b>a?'误差增加 ':'误差减少 ')+fmt(Math.abs(b-a));
+ $('note').textContent='A 用视觉深度，B 用 CARLA 源深度。两组使用同一视觉位姿与运动标记。曲线按所选区域和对照方式计算，切换画面保留时刻。主区排除自车，目标光轴深度在 (0.25, 120] 米。';
+ const w=chart.clientWidth,h=chart.clientHeight,d=window.devicePixelRatio||1;
+ chart.width=w*d;chart.height=h*d;const ctx=chart.getContext('2d');ctx.scale(d,d);
+ const ymax=Math.ceil(Math.max(...points.flat().filter(x=>x!=null))/10)*10||10;
+ const X=i=>32+(w-55)*i/100,Y=n=>h-20-(h-32)*n/ymax;
+ ctx.font='12px system-ui';ctx.fillStyle='#93aabd';
+ function line(x,y,u,z,color){ctx.strokeStyle=color;ctx.beginPath();ctx.moveTo(x,y);ctx.lineTo(u,z);ctx.stroke()}
+ for(const tick of [0,ymax/2,ymax]){ctx.fillText(tick,5,Y(tick)+4);line(32,Y(tick),w-23,Y(tick),'#25374b')}
+ for(let i=0;i<=100;i+=10)ctx.fillText((i/10)+'s',X(i)-6,h-4);
+ ctx.setLineDash([3,4]);for(const n of [17,37,57,77,97])line(X(n),7,X(n),h-20,'#5b6b7c');ctx.setLineDash([]);
+ ctx.lineWidth=2;
+ for(const [k,color] of ['#9abcdc','#72e6cf'].entries()){
+  for(let i=1;i<=100;i++)if(points[i-1][k]!=null && points[i][k]!=null)line(X(i-1),Y(points[i-1][k]),X(i),Y(points[i][k]),color);
+ }
+ line(X(frame),5,X(frame),h-20,'#ffcd7e');
+}
+function seek(n){v.pause();frame=Math.max(0,Math.min(100,n));if(!loading)v.currentTime=(frame+.1)/10;draw()}
+function openRoute(name,n=0){
+ route=name;loading=true;seek(n);
+ for(const b of document.querySelectorAll('[data-route]')) b.setAttribute('aria-pressed',String(b.dataset.route===name));
+ $('events').replaceChildren(...events[name].map(([n,t])=>{const b=document.createElement('button');b.textContent=(n/10).toFixed(1)+' s  '+t;b.onclick=()=>seek(n);return b}));
+ const mode=$('mode').value;
+ const url=mode==='native'?name+'/native/model/'+name+'_input/generated.mp4':name+'/review/'+mode+'.mp4';$('raw').href=url;v.src=url;
+}
+v.onloadedmetadata=()=>{loading=false;seek(frame)};
+v.ontimeupdate=v.onseeked=()=>{if(!loading&&!v.seeking){frame=Math.min(100,Math.floor(10*v.currentTime+.0001));draw()}};
+if(v.requestVideoFrameCallback){function tick(_,m){if(!loading&&!v.paused&&!v.seeking){frame=Math.min(100,Math.round(m.mediaTime*10));draw()}v.requestVideoFrameCallback(tick)}v.requestVideoFrameCallback(tick)}
+for(const b of document.querySelectorAll('[data-route]'))b.onclick=()=>openRoute(b.dataset.route);
+$('prev').onclick=()=>seek(frame-1);$('next').onclick=()=>seek(frame+1);$('group').onchange=$('metric').onchange=window.onresize=draw;
+$('mode').onchange=()=>openRoute(route,frame);
+chart.onclick=e=>seek(Math.round(100*(e.offsetX-32)/(chart.clientWidth-55)));
+document.onkeydown=e=>{if(e.target.tagName!=='SELECT'&&['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();seek(frame+(e.key==='ArrowLeft'?-1:1))}};
+openRoute(route);
+</script>
+</html>

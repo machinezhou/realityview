@@ -1,0 +1,21 @@
+{
+  "stage": "3.3",
+  "case": "phase3_8m",
+  "unit": "pixel-exposure or linked pair, pooled separately by route",
+  "rgb_tolerances": [10, 20, 30],
+  "change_over": 10,
+  "z_limit_m": [0.25, 120],
+  "z_tolerance": [0.2, 0.02],
+  "canny": [50, 100],
+  "edge_radius_px": 2,
+  "support_erosion_px": 3,
+  "starts": [17, 37, 57, 77, 97],
+  "straight": {
+    "actors": {"truck": [16021, 1], "red": [21743, 2]},
+    "events": {"truck_sign": [36, 47], "red_pass": [60, 67], "second_sign": [91, 97]}
+  },
+  "turn": {
+    "actors": {"lead": [52320, 1], "silver": [52395, 3]},
+    "events": {"junction": [27, 39], "silver_pass": [43, 54], "bridge": [75, 82]}
+  }
+}

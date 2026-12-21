@@ -1,0 +1,526 @@
+{
+  "base_commit": "c44534f76075a2b19424d992b9cabb1d9820b0a9",
+  "run": "phase3_8m",
+  "camera": {
+    "width": 832,
+    "height": 480,
+    "back_m": 8,
+    "height_m": 6,
+    "down_deg": 21,
+    "hfov_deg": 110,
+    "frames_each": 101,
+    "fps": 10
+  },
+  "phase2": "283eb978a1b84f1f344e6ac5737a816fb754ce22288928cfa03238310736b06b",
+  "resource_config": "45b910d16f90926a30840015a94367fcf83d8e1a1140b3834d8c803d55be4026",
+  "phase2_model": {
+    "torch": "2.11.0+cu130",
+    "pi3x": "8693e93bb6ceee6844d3a296fd71fc39ca8514564e02bee960bc8d9b813f6bf0",
+    "peak": 8330628096,
+    "reserved": 13350469632,
+    "weights": {
+      "config.json": "0e7d23382f8dc98b6eb15c546a5cb6bfe0021e290d43d72adb0842d57b031967",
+      "model.safetensors": "69972d6e1c4492cb4d737a84fe940e357087d81c52f5c9b7c160b49c1f41669a"
+    }
+  },
+  "offline": true,
+  "post_composite": false,
+  "window_start": [
+    0,
+    17,
+    37,
+    57,
+    77,
+    97
+  ],
+  "routes": {
+    "straight": {
+      "source": "night_pair_straight",
+      "stream": "2ad85185beecab20435ac55027b0af92d67386266bb43470e9c384e73fcaa91f",
+      "visual_pose": "a6289a497381e6b2bd446f2d2fa383331049f318308b538aeb4bb9e34145c37e",
+      "source_manifests": {
+        "scene/frozen.json": "de41adb11080eece8f97e547e5fd8e79e20bc49a1a6719f979534a95da99d35e",
+        "clean/frozen.json": "936789f5ce085ade13b09f59da74ad11924964b487ce9b9bdeca3460d11dfe70",
+        "lateral/frozen.json": "f7a83f9ed02d76a6486ff8148d697df98ef863a8e1051fb89f2f5423a5db9887",
+        "study/native5/frozen.json": "749e1b4a6d459d6fa1a4f8a436d1965f7bdfa140b3a90a8d12be102432461f4a",
+        "study/env_cal/lut.npz": "bdde642362779e06477c2389155e91c20040c37e6580ee77213126ea6e6a4bdc",
+        "motion/record.json": "60f245e470f82c49931a622618bf792ccb9b4228b271e388e36ed9a23f620fbf"
+      },
+      "extrinsics": [
+        [
+          0.0,
+          -0.3583679497241974,
+          0.9335803985595703,
+          -7.970781326293945
+        ],
+        [
+          -1.0,
+          0.0,
+          0.0,
+          1.0449437759518787e-08
+        ],
+        [
+          0.0,
+          -0.9335803985595703,
+          -0.3583679497241974,
+          5.992030143737793
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "intrinsics": [
+        291.2863464355469,
+        291.2863464355469,
+        416.0,
+        240.0
+      ],
+      "cameras": "b2767cc4d3ee16bbd1ad95a6352aa879cb682b7d1f26ca6665ab1da8218ab4e7",
+      "masks": "f65c8eb21db01e2c267e0220fb994872ef8034b8d955eca4ca0b58dc045f4eb7",
+      "gmos_manifest": "977b177c41e1519911749bc66cc483d363e4c4d840aac66f5e45dec76a71f717",
+      "gmos_inputs": "6eff7e3dfb104459331c28ef3a3faabd61020b8e9d7e09d677d0e197e10384b7",
+      "motion_frames": 58,
+      "initial_motion_pixels": 293589,
+      "initial_masks": "5fdc8c8943ee3943c613fdfc5e95a2f9e1632c934d1b0c132914d87f1d771cbe",
+      "check": {
+        "status": "PASS",
+        "route": "straight",
+        "frames": 101,
+        "replay": "6c788215e18c49ded225ef17bafc392fda957015b1a2996e2370d2de4a806822",
+        "conditions": "156ce2f50f3f5c9ef179fd67760b21fb45344de812f379747302b710e79af752",
+        "selection": "15d75b86b560e9188a0aaf9aaae2121b770d827a051627a9445b772fb09269f0",
+        "input_list": "6ff15cc0b0c2cd179183ebf129313cf5835bc493e1e9720440a3818d5a89b2d5",
+        "prompt": "A photorealistic shot of a black sedan driving along a road. The camera moves smoothly while the car and surroundings remain visually consistent.",
+        "script": "6000175f23efb0dbc0bcd95ca3e3e1924f34ac5970b675c542bec77ff4e352e8",
+        "alpha_mean": 0.7869198142771008,
+        "dynamic_mean": 0.00459475259424981,
+        "no_source_video": true,
+        "supported": 31740694,
+        "moving": 185331,
+        "black_supported": 3284838
+      },
+      "measurements": "41e2ee80caa94971799d215d238afb8d33cdff1636a4e90768abb7f915cbbed8",
+      "native_rollout": {
+        "frames": 101,
+        "padded_input_frames": 16,
+        "windows": 6,
+        "denoiser_calls": 12,
+        "scheduler_timesteps": [
+          1000.0,
+          833.3333129882812
+        ],
+        "reference_indices": [
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
+        ]
+      },
+      "timing": [
+        {
+          "stage": "dry_run",
+          "elapsed_s": 1.6263262420034152,
+          "torch_peak_allocated": 0,
+          "torch_peak_reserved": 0
+        },
+        {
+          "stage": "prompt_staged",
+          "elapsed_s": 1.6698507550026989,
+          "torch_peak_allocated": 0,
+          "torch_peak_reserved": 0
+        },
+        {
+          "stage": "pipeline_ready",
+          "elapsed_s": 2.7360030130002997,
+          "torch_peak_allocated": 3251998208,
+          "torch_peak_reserved": 3544186880
+        },
+        {
+          "stage": "rollout_finished",
+          "elapsed_s": 35.79645757900289,
+          "torch_peak_allocated": 7868107776,
+          "torch_peak_reserved": 9487515648
+        },
+        {
+          "stage": "exit",
+          "elapsed_s": 36.060094142005255,
+          "torch_peak_allocated": 3274288640,
+          "torch_peak_reserved": 9487515648
+        }
+      ],
+      "media_manifest": "40fc7fb7ca36221dc884664525403078e7150521c3654156f6eae7dc7eee26fc",
+      "reference_trace": "d5079f21d5c9ceefd38434aaac3075f47b5b410cd3d460081ff00f9ce8fa14ce",
+      "reference_start": 0,
+      "outputs": {
+        "native/model/straight_input/generated.mp4": "242771d724e42183647c17be7ee39e6fc58d101608df4b63462762acf430a8d3",
+        "review/comparison.mp4": "d6642afb73a7695e3fef6de2619f0b6e82749e1a40630827c67ad636db580f01",
+        "review/reference.mp4": "acc91b15c2dd56e11e84b0142f699f145db65d3423ee1f02554817eb303ccae2",
+        "review/conditions.mp4": "bbcaee3f28d4662874022335967bd4ecba46dca35c4fa33219f070310e508395"
+      }
+    },
+    "turn": {
+      "source": "night_pair_turn",
+      "stream": "952ddc9b595548be3d150a2535c738285da5140dd819e137c9df0d1668f25af8",
+      "visual_pose": "6835733e54537231a912a3eb4fb201c4d623f24b3ab42d80b3d6a6bb3f832caf",
+      "source_manifests": {
+        "scene/frozen.json": "91ceeb44eacbdf1c654295fd3d1bdf0f3392db9da566dfa08046befd4b7af913",
+        "clean/frozen.json": "55a6491c51954d7e32c84a7f85f2427da2f7f008bfff5b863190ffea176e17af",
+        "lateral/frozen.json": "46ebea3663c451e83542078482f1d324bbb11bec3e0b9c115d601887b2ea2163",
+        "study/native5/frozen.json": "acb9f445b3b17348e7007dcf390dee80cb35c71b9a1d605b9d0c34dbf7e987b5",
+        "study/env_cal/lut.npz": "bdde642362779e06477c2389155e91c20040c37e6580ee77213126ea6e6a4bdc",
+        "motion/record.json": "1f1f3606ffb1cedd89ac2022c1d052557d9c8a77f0ff651c5f2dcd0d950bb289"
+      },
+      "extrinsics": [
+        [
+          0.0,
+          -0.3583679497241974,
+          0.9335803985595703,
+          -7.970781326293945
+        ],
+        [
+          -1.0,
+          0.0,
+          0.0,
+          1.0449437759518787e-08
+        ],
+        [
+          0.0,
+          -0.9335803985595703,
+          -0.3583679497241974,
+          5.992030620574951
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "intrinsics": [
+        291.2863464355469,
+        291.2863464355469,
+        416.0,
+        240.0
+      ],
+      "cameras": "8863d7edaa86a8d7ac7284066ce5ab36efa43596874cbffd4838b957e63c504d",
+      "masks": "f040ad723ec9bb468beb965da950e4c2a55ca02f2ae27573ec501336ac450e56",
+      "gmos_manifest": "689aee2aa4e76fee0070028aaf68b18c19c2ec4b6c538a07ccbaf5e2efa18437",
+      "gmos_inputs": "ca180c22403052b66b99cf4a5276ff0684f380088defdba0b96749b10940ab17",
+      "motion_frames": 101,
+      "initial_motion_pixels": 180400,
+      "initial_masks": "f274c41b8f443a3c07f1dd8c7e07fa16ed0a1d3aa6cd07da3a763979735f7218",
+      "check": {
+        "status": "PASS",
+        "route": "turn",
+        "frames": 101,
+        "replay": "ed92a59de799feac01f63334920eb80420f210ec225dc7911fcf1b225f3ba5cc",
+        "conditions": "7a43015c9f116d7ad7fa391b0340a66589a8ea1b06bebb3da23d7e222b3c834d",
+        "selection": "5e7758a5a740696dba6993e497cc13f42330cb0639aadfabb5442629c649ff90",
+        "input_list": "c1d5620e553f51f6911745118a804283142d54c10f096dba08c9ea98d602b735",
+        "prompt": "A photorealistic shot of a black sedan driving along a road. The camera moves smoothly while the car and surroundings remain visually consistent.",
+        "script": "6000175f23efb0dbc0bcd95ca3e3e1924f34ac5970b675c542bec77ff4e352e8",
+        "alpha_mean": 0.7051471215330668,
+        "dynamic_mean": 0.0022868024482736735,
+        "no_source_video": true,
+        "supported": 28442363,
+        "moving": 92239,
+        "black_supported": 42940
+      },
+      "measurements": "965a745aecdfbadd672d937679209c847b5c6db74c13587b633ed8526a6bfb4f",
+      "native_rollout": {
+        "frames": 101,
+        "padded_input_frames": 16,
+        "windows": 6,
+        "denoiser_calls": 12,
+        "scheduler_timesteps": [
+          1000.0,
+          833.3333129882812
+        ],
+        "reference_indices": [
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
+        ]
+      },
+      "timing": [
+        {
+          "stage": "dry_run",
+          "elapsed_s": 1.3796480890014209,
+          "torch_peak_allocated": 0,
+          "torch_peak_reserved": 0
+        },
+        {
+          "stage": "prompt_staged",
+          "elapsed_s": 1.420075205998728,
+          "torch_peak_allocated": 0,
+          "torch_peak_reserved": 0
+        },
+        {
+          "stage": "pipeline_ready",
+          "elapsed_s": 1.8374047670004074,
+          "torch_peak_allocated": 3251998208,
+          "torch_peak_reserved": 3544186880
+        },
+        {
+          "stage": "rollout_finished",
+          "elapsed_s": 34.90480562000448,
+          "torch_peak_allocated": 7868107776,
+          "torch_peak_reserved": 9487515648
+        },
+        {
+          "stage": "exit",
+          "elapsed_s": 35.14886338599899,
+          "torch_peak_allocated": 3274288640,
+          "torch_peak_reserved": 9487515648
+        }
+      ],
+      "media_manifest": "89babbc978a01a1ad0fa8702d1cc6a5ae7cf0d2f9144ae5244670acb56445e04",
+      "reference_trace": "dcaaff71e0b73180be144b09cdaa1a7170341bd00d57cb34cd055286e2e115dd",
+      "reference_start": 100,
+      "outputs": {
+        "native/model/turn_input/generated.mp4": "86a28f8c21e37f0c6a31cc845c7d97019341f17e8039853f28361a9e87d4d910",
+        "review/comparison.mp4": "3535ccd00824b7e81289754885a403952f1164a031f00a782664ee9a8fa23fb4",
+        "review/reference.mp4": "ea924f6de3bfd6177df970c3d145c0251b127ca152731363ccbaab21a20d52e4",
+        "review/conditions.mp4": "ae12e900b83e7bbbe6b74d8febcba556ad660d7b71b1b1af4252b1154b2476b1"
+      }
+    }
+  },
+  "execution": {
+    "check_straight": {
+      "started_unix": 1797818635.0717707,
+      "elapsed_s": 3.1410288920014864,
+      "exit_code": 0,
+      "device_sample_peak_mib": 1043,
+      "execution": "3f136810f1c140c914be53611a2babcb59e0aa2d02182d2217699e3b9d83789f",
+      "samples": "cb142fb9959bd30bf08f0d0ee612c65c0477ad55b0a2f193ce9b1f87960825ae"
+    },
+    "check_turn": {
+      "started_unix": 1797818638.2434225,
+      "elapsed_s": 3.1129211750012473,
+      "exit_code": 0,
+      "device_sample_peak_mib": 998,
+      "execution": "08d2e90c0f29ff87ca8b857dc7ccea4513f7f68944326bbfbb61609ad0de04eb",
+      "samples": "a2aa75fb4b60d6d2a7749f9333b0b3bdfabcf7573a6eaccf119f8c959aae7745"
+    },
+    "generate_straight": {
+      "started_unix": 1797818653.8567712,
+      "elapsed_s": 37.41509851199953,
+      "exit_code": 0,
+      "device_sample_peak_mib": 10339,
+      "execution": "913161d0a7c7df303a45ada3ec90db31a6b037e43a9e81c3f05c6b28b268275c",
+      "samples": "46a7908340a45f00e1d3d1fd7aff1059c797d4befde9a26e486d09e689dd9949"
+    },
+    "generate_turn": {
+      "started_unix": 1797818691.3337767,
+      "elapsed_s": 37.39549955599796,
+      "exit_code": 0,
+      "device_sample_peak_mib": 10339,
+      "execution": "63f273b0a5bdccd0c61726807b0755c684daac3a8208331a7158b5c009d8aa29",
+      "samples": "beaff3138804f7bae2d0969546e983e3d40211d255cf955161a1e04c67ee9fca"
+    },
+    "motion_straight": {
+      "started_unix": 1797818551.8555658,
+      "elapsed_s": 5.154312972998014,
+      "exit_code": 0,
+      "device_sample_peak_mib": 6857,
+      "execution": "b7614f2ca7dc9c550999a2d7f264b1992770d449ee5bab4759bdf6b16ea350bc",
+      "samples": "a14d9fcde4fb6aac7b54d12cce2ba56653b475409f9c301f3ce2f2abf2acaf26"
+    },
+    "motion_turn": {
+      "started_unix": 1797818607.205398,
+      "elapsed_s": 5.172244895002223,
+      "exit_code": 0,
+      "device_sample_peak_mib": 1015,
+      "execution": "2388fdbc4c8498aa412962317a29e367eb8722d68967e88399e81599b5e467f4",
+      "samples": "37f71c9ec1c991e8173177ce3aa9cb7bc0087d2fdbae8f00ef64cddbc77a72fe"
+    },
+    "predict_turn": {
+      "started_unix": 1797818382.3687127,
+      "elapsed_s": 208.13362354299898,
+      "exit_code": 0,
+      "device_sample_peak_mib": 6865,
+      "execution": "24fb00239f36d6ddc53738c48726296054399d719c85394673fe491ca2b27c5a",
+      "samples": "3d0e4bc98e70dddbc303645c5cfe7945443189eb9052aa5a1f6698f4e61f70b4"
+    },
+    "prepare_straight": {
+      "started_unix": 1797818310.2807524,
+      "elapsed_s": 11.245859107002616,
+      "exit_code": 0,
+      "device_sample_peak_mib": 1014,
+      "execution": "e1c44b57df7fae6a7e6dd430b734c1f033a42753bcc79c71e1f7a636e8fa27b2",
+      "samples": "d0e4dbc08aafac3747790929aa0bfe4a810a5bf06726cc27606d3feb83dc97ff"
+    },
+    "prepare_turn": {
+      "started_unix": 1797818321.5643232,
+      "elapsed_s": 9.186396611003147,
+      "exit_code": 0,
+      "device_sample_peak_mib": 1008,
+      "execution": "70a61dd7c4b52401acc782c4256e1bea24da5bd42fac1a498f058016e59c37d1",
+      "samples": "4d697eb625a7c196500af317e2a5388de09343be692513c06d7a990636445f0e"
+    },
+    "review_straight": {
+      "started_unix": 1797818732.8288076,
+      "elapsed_s": 9.168554885996855,
+      "exit_code": 0,
+      "device_sample_peak_mib": 1028,
+      "execution": "fa4c2e79f54969a74be08bf38f959e43150da5600e71e0e981f4db40e154a149",
+      "samples": "45206a542fbb6c70dbfd74b523c408235a578fd782cc841ee299ac974359f9bf"
+    },
+    "review_turn": {
+      "started_unix": 1797818760.782386,
+      "elapsed_s": 7.185650587001874,
+      "exit_code": 0,
+      "device_sample_peak_mib": 1052,
+      "execution": "2d0b18cf18c0fcc4019ec6056f7f7de1f0aa7214131ef3c591371194fa1459de",
+      "samples": "bed037a1fbd497459f350c7f1e39ba5e4dabe15c26fe19f6037a9eceecec07c4"
+    },
+    "tangents_turn": {
+      "started_unix": 1797818379.1728454,
+      "elapsed_s": 3.157909921996179,
+      "exit_code": 0,
+      "device_sample_peak_mib": 1006,
+      "execution": "f5e348eb3714f509e1c1dea044efc3a59486637187cd36d8f6d9efc1b14fed31",
+      "samples": "b4d9cc1f758c13b4025ca6b80541c0770f60d78b13f23840d3b663d6d50130de"
+    }
+  },
+  "final_scripts": {
+    "work/scripts/phase3/check.py": "6000175f23efb0dbc0bcd95ca3e3e1924f34ac5970b675c542bec77ff4e352e8",
+    "work/scripts/phase3/index.html": "49feb777c7ff56d8c92f899a212311b967f92dd1ac6d848f144e2544d185aacd",
+    "work/scripts/phase3/motion.py": "0204278772c6db13c25fb8bfdb6a87432a2360be7e87ad618c20aebc5833dca7",
+    "work/scripts/phase3/predict.py": "649fd7363f091bf960c424115f1b36463bd84d46ddeda48de594156393359bab",
+    "work/scripts/phase3/prepare.py": "ab0385c99e967e8f5853a3568b01240756f6a7b92da7c2e1bb1d4ab59a7e9992",
+    "work/scripts/phase3/receipt.py": "05ddd2251504f55482e434e2ba1c80c99d7521eb45c46223c78da877eaae1347",
+    "work/scripts/phase3/review.py": "cc526c677fbc8aa9510331070169cf9afa01c5baef75da21d0babc75c55e58f2",
+    "work/scripts/phase3/run.sh": "62a1d24dae76a26d63b7f6ff6e4f6ceadb883dd9baa3f95a3012425a05f8fd8c",
+    "work/scripts/phase3/tangents.py": "a5a3b03b3960931d771281fff581f0fbdbc23d246c8ebcc5d6406b10e1060ba9",
+    "work/scripts/dr_example.py": "c0309b5b25f769e8d2b8fc570b77dba69325d58e1386a5fed3c3b68163a4fda2",
+    "work/scripts/motion_gmos.py": "59e38e34e113dfd74c8253a77f3a4e134e0708b78984f5db37dc9d6f715697ab",
+    "work/scripts/bounded_run.py": "fae651743001ecdfaeddf355afb9b3134364e626da7ea025cddd2caea956b984"
+  },
+  "driverender": {
+    "source": "1179cbdd0229e3dc89946d66f1fa25508086a627",
+    "weights": [
+      {
+        "repo": "jxugl777/DriveRender",
+        "revision": "2bf753832547b2f66eebcdae7bf3099f6dc4fbe8",
+        "file": "1.3b_2step.safetensors",
+        "size": 2987079232,
+        "sha256": "7fdeb3f7041f98e84a84e15bbe27d1f6c5b0028d2ad2ee5a85b2497c708fad24",
+        "linked": false
+      },
+      {
+        "repo": "Wan-AI/Wan2.1-T2V-1.3B",
+        "revision": "37ec512624d61f7aa208f7ea8140a131f93afc9a",
+        "file": "Wan2.1_VAE.pth",
+        "size": 507609880,
+        "sha256": "38071ab59bd94681c686fa51d75a1968f64e470262043be31f7a094e442fd981",
+        "linked": true
+      },
+      {
+        "repo": "Wan-AI/Wan2.1-T2V-1.3B",
+        "revision": "37ec512624d61f7aa208f7ea8140a131f93afc9a",
+        "file": "google/umt5-xxl/spiece.model",
+        "size": 4548313,
+        "sha256": "e3909a67b780650b35cf529ac782ad2b6b26e6d1f849d3fbb6a872905f452458",
+        "linked": false
+      },
+      {
+        "repo": "Wan-AI/Wan2.1-T2V-1.3B",
+        "revision": "37ec512624d61f7aa208f7ea8140a131f93afc9a",
+        "file": "google/umt5-xxl/tokenizer.json",
+        "size": 16837417,
+        "sha256": "6e197b4d3dbd71da14b4eb255f4fa91c9c1f2068b20a2de2472967ca3d22602b",
+        "linked": false
+      },
+      {
+        "repo": "Wan-AI/Wan2.1-T2V-1.3B",
+        "revision": "37ec512624d61f7aa208f7ea8140a131f93afc9a",
+        "file": "google/umt5-xxl/tokenizer_config.json",
+        "size": 61728,
+        "sha256": "ed9a3a8b0faa71a70a32847e0435fe036e6e112d4df4edb7bb48a921e344dc05",
+        "linked": false
+      },
+      {
+        "repo": "Wan-AI/Wan2.1-T2V-1.3B",
+        "revision": "37ec512624d61f7aa208f7ea8140a131f93afc9a",
+        "file": "google/umt5-xxl/special_tokens_map.json",
+        "size": 6623,
+        "sha256": "7b8a9f5040adb67b5805abdfd42c1f8d0f3d0e711f10726580eb3789cd0ad61d",
+        "linked": false
+      },
+      {
+        "repo": "Wan-AI/Wan2.1-T2V-1.3B",
+        "revision": "37ec512624d61f7aa208f7ea8140a131f93afc9a",
+        "file": "models_t5_umt5-xxl-enc-bf16.pth",
+        "size": 11361920418,
+        "sha256": "7cace0da2b446bbbbc57d031ab6cf163a3d59b366da94e5afe36745b746fd81d",
+        "linked": false
+      }
+    ],
+    "device": "NVIDIA GeForce RTX 5070 Ti",
+    "cuda": "13.0",
+    "torch": "2.11.0+cu130",
+    "bf16": true,
+    "dit_parameters": 1493491264,
+    "seed": 0,
+    "prompt_sha256": "381acfe770e759184acfbe08486b4ff44361b6df49bf46a7698a63358bf950d5",
+    "existing_prompt_cache": true,
+    "options": [
+      "--model",
+      "1.3b",
+      "--steps",
+      "2",
+      "--seed",
+      "0",
+      "--attention-backend",
+      "sdpa",
+      "--no-compile-dit",
+      "--no-dit-cuda-graph",
+      "--no-vae-cuda-graph",
+      "--no-fused-rope"
+    ]
+  },
+  "gmos": {
+    "source": "24112848a118936c959871b6cc3d47c51287c30b",
+    "weights": [
+      {
+        "file": "model.safetensors",
+        "repo": "yyfz233/Pi3",
+        "revision": "ae722e7039287d0c8fde9f11f197f804f44b510c",
+        "bytes": 3834909248,
+        "sha256": "33580e4702ac671558aedeab1148fd08118f7ce45bdbeb99f3e3cf340062875d"
+      },
+      {
+        "file": "sam2.1_hiera_large.pt",
+        "repo": "facebook/sam2.1-hiera-large",
+        "revision": "665f8e2ad61cf5f53d65644ff27c8ee525124610",
+        "bytes": 898083611,
+        "sha256": "2647878d5dfa5098f2f8649825738a9345572bae2d4350a2468587ece47dd318"
+      },
+      {
+        "file": "gmos-s.pth",
+        "drive_id": "1SAyc4maUcpZNgpHjkKN9jxyrHkVp2JBq",
+        "bytes": 57028233,
+        "sha256": "e1bda0a4f70d41ac04614bb6c143749861357bf820fe487484b59c05ee83b18c"
+      }
+    ],
+    "torch": "2.11.0+cu130",
+    "seed": 0,
+    "window": 5,
+    "stride": 1,
+    "batch": 2,
+    "peak_allocated": 4865261568,
+    "peak_reserved": 5760876544,
+    "script": "59e38e34e113dfd74c8253a77f3a4e134e0708b78984f5db37dc9d6f715697ab"
+  },
+  "run_disk_bytes": 1306365952,
+  "temporary_bytes": 12546048
+}
