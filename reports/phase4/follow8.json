@@ -1,0 +1,56 @@
+{
+  "status": "PASS",
+  "scope": "source_and_follow",
+  "references": {
+    "A_verify": {
+      "n": 68814380,
+      "correct": 34285894,
+      "strict": 21621326,
+      "holes": 15047358
+    },
+    "prefer": {
+      "n": 68814380,
+      "correct": 35243916,
+      "strict": 22238866,
+      "holes": 15187779
+    },
+    "mixlocal": {
+      "n": 68814380,
+      "correct": 35439825,
+      "strict": 22401581,
+      "holes": 14949360
+    }
+  },
+  "routes": [
+    {
+      "route": "straight",
+      "source": "bac06c0860618fa552be4e4da5443d66d0e8b015ca7b1bc3a55e7f23fa844428",
+      "interval_frames": 101,
+      "upper_frames": 101,
+      "depth_execution": "a7c34535c6f7a64da6e41a8afe8f3aabefd76f222f3e91d6ab1cbee109c7d81c",
+      "depth_resources": "d04a8841beffafda88072f6789ca7f2d3f0b6f54b1498d775cb5042f7341a30f",
+      "depth_seconds": 15.55,
+      "render_execution": "63c167fcf24641621c19768018ab80ee5810d32c370a5b6e85bad7f2e1a3e01d",
+      "render_resources": "7cf47f987d267d95c127a0eee32c9e5c72d4e2bd9a01b8f6a11cc1b60959221c",
+      "render_seconds": 434.63,
+      "follow_frames": 101,
+      "result": "39c099c413d2e5be4c85a5c5e1f90cfcd6fb88b9842a969754b99c7cfd27d753",
+      "video": "d233e676c66611bb4440a3363f1d46feaf61ab69bb34a514f8ee30ce0cfef878"
+    },
+    {
+      "route": "turn",
+      "source": "e8ec3ef379694bb6d428d0742406c3804b809d8e0b639269ec56d9b36a57db6e",
+      "interval_frames": 101,
+      "upper_frames": 101,
+      "depth_execution": "2363738704108f24c3117977dc1d0419d43720f64243c671bb92c0bf0992bc70",
+      "depth_resources": "faceadb710c4cd4f23492f440c9055d1867c959b5bd3682c32e48626d9229069",
+      "depth_seconds": 13.52,
+      "render_execution": "019a2e08ea5ed547b91c944e74ef9b079d5b5e076b1a23907468e7fc7a9989af",
+      "render_resources": "9c097d84b4b7dc246c05139f54cf68ca55b5ad6be2dae12a3faeab638b104213",
+      "render_seconds": 374.62,
+      "follow_frames": 101,
+      "result": "4ba609a41749c978237375361d88bc81f4f489de9d7cc096597d1857b75a88d2",
+      "video": "4bba640dfcd1570e3d1f17bf12c38d70254561032d818f904521c6f8f8b7ab61"
+    }
+  ]
+}

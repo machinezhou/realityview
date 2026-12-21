@@ -1,0 +1,762 @@
+{
+  "experiment": "phase4_5a",
+  "config": "45b910d16f90926a30840015a94367fcf83d8e1a1140b3834d8c803d55be4026",
+  "previous": "ec4da0c35aa593c444ff6695a6a1cd7f0d5cd81a2b8ae14c5099343102827d8f",
+  "source": {
+    "after.py": "d181aee7d48579bbfe8671abfb9cbebbfa8019acfee7d0a9739fa8b54797f0f0",
+    "angles.py": "69b46fba3a4e57487ae7f3f5b6f9a436ce18d3909fe4985fff2fc16fa39d4104",
+    "batch.py": "248eb523731773f81d3c24b0972e4c4364db9704579578f8c4c73cbafc253d77",
+    "endpoints.py": "357b1d1246538d903878dc0730f6845f7a9299bf74a4960ea580be40a81b38fb",
+    "evaluate.sh": "71a1b97bd8071b32eed040eafc67ae297c371a68d9e46e0eecd43fd9743b483b",
+    "export.py": "3bc6e14e8903285e69e98a94e03a6b97f100755cdb57e9042db091c9d0adf84c",
+    "follow.py": "4801a1ae58420665f47002f926b165e71e270c82825fe3aff6dfc9effe69ebd7",
+    "measure.py": "c1398b93572e6a1b27fa0f9741f4b5a34aef758292eb80a9f88e9f8f72574dc1",
+    "protocol.json": "f54098ee72587cb1203c87640c480d9cb3bf3e435ec8756e21cfdf8a50a470ce",
+    "ranges.py": "ce0b0eff6c09724d69a8b81ceacd51934d7bc73c9e4ebdd7a61be6bce1e8f169",
+    "recover.py": "6e114462ec3ab2495351f7115ffcfca60e0bc29cca6f9e692292f0756cf34582",
+    "rescore.py": "8ad6f4bd13f7dabef210d1778db3e446ebfd82216e920e737fb6ce021d22fa84",
+    "review.html": "78558b29f6cdaf6a20f82eb76ad1838f863e7a6b04fd5ed231edb4e7cd73ba4d",
+    "review.py": "2f3d69d1572633e94c935ca17fed983af5bfca0ec8b941486a6e70403b5f7eab",
+    "run.py": "fc53c00242045576b4895c43a190212c88346960142104ec9606b9629e5a748e",
+    "run.sh": "c0811ff810d6bb8a98db66dccbaf8fceb9addcc46f45eb09779388ed48cd94b0",
+    "supplement.py": "4bed26e8b537e4b5dbc9d3d402516cd829f0c56291acda8ac54011b4849bb494"
+  },
+  "execution": {
+    "linear_straight": {
+      "elapsed_s": 696.51,
+      "resources.csv": "0fc8eb29207f541e969a087fd399b4b06002ba4b595116be717977e3590489ef",
+      "execution.json": "6bbfcf0a5fc6d9299727c584ad1f246eea55e6fa90a775a6671de94c7ad31d9a",
+      "stdout.log": "dd22f607a0522626f159df10477f0061e51dcc7164e8524b16fbb1f57f5134d7"
+    },
+    "smooth_straight": {
+      "elapsed_s": 695.99,
+      "resources.csv": "2997c821f52e2ce97e9897418b1aee1f5c87e94684e16d06535c13417d8ca6fc",
+      "execution.json": "38c7f138747b6aa6f8ff7399478890d6f4c890ab10bb4406f7ce7c56be33da5f",
+      "stdout.log": "031a068268d89af237751c5e700c610c723eeb1336ad80611c3b18ad9a6befc3"
+    },
+    "project_angle_straight": {
+      "elapsed_s": 519.91,
+      "resources.csv": "4abe8ca6963ddabb8dfa9c5051d48124953b8a1be56b24b2d7bc4f0f57f82735",
+      "execution.json": "fd0c61e637c65e41a5da9a459b1f21ff3ba0a1b4d0ee35a712ceebcc82f2b93c",
+      "stdout.log": "7bff332f65980f7f8b8ce42f62216449b864a06d137acbb482344a99a4a35de2"
+    },
+    "project_witness_straight": {
+      "elapsed_s": 519.91,
+      "resources.csv": "58c97e655e73fefef160dae47746be1eb70642a4f4fa96466f2c05ddd6cac276",
+      "execution.json": "bef6b8b116345c67cf8891e9f606b1a964b154e2752501f6cf14490f1a610321",
+      "stdout.log": "bc22fb01cb4b2a063f87b70d2f659999d96566f464dbb4c83b49a9ae6c9fdf35"
+    },
+    "fill_straight": {
+      "elapsed_s": 655.58,
+      "resources.csv": "e96ca57f4f750b2dc7ae01348a0671395901b0b97c71705f4d7deb5de940ee9a",
+      "execution.json": "9514abbd0fe585ccd664575ea6c81440b2b7ae4f4f49c07f25eb2def3a91b286",
+      "stdout.log": "04a5979b03b6349350296fd42bad3930e729692a0d3cd5568dc117e10cf8e7c4"
+    },
+    "prefer_straight": {
+      "elapsed_s": 652.37,
+      "resources.csv": "866e2bd78b94cb6854ab1980c3d358a510b26960ada7d73f797df462a7a360f3",
+      "execution.json": "7bc693836a9e261df670b816f539aa3964a255c8ca3176dc1c88e6cce7073ff8",
+      "stdout.log": "b9a45d9e963dbbc6df788baf0f4722100d6dd97d22c362cbd1ceed6a0970411e"
+    },
+    "ranges_straight": {
+      "elapsed_s": 33.44,
+      "resources.csv": "d99aadc2e33e2ebefccb302a43d99cebfcca81cba99eb90124a6ebe57d97fc4e",
+      "execution.json": "7a79484fe6d708c60e719488bb11d3c1d866c446bfff03c82d2ffc89e4c9e1f1",
+      "stdout.log": "88cbc1b5d9172f407896bd118c22742c28f5815c8d7da794f6c6307dd26c3828"
+    },
+    "follow2_straight": {
+      "elapsed_s": 41.84,
+      "resources.csv": "ca76d0185abbdeac419091c7d83f88c135c7a944034eb9e2d7e7814fd0708211",
+      "execution.json": "90fcb3430cda96645336ed4f5db8616e9f71b065246d58ebe1ef2a86d1f2ea68",
+      "stdout.log": "c29255973c2e77ab28cb16933d55ab0268df94b222004f5b1cf8c56615c05311"
+    },
+    "moreranges_straight": {
+      "elapsed_s": 15.65,
+      "resources.csv": "1e3bfb95c617fa7234762e863c2b0a70b62c6455866346bfd6e263c506fac7fb",
+      "execution.json": "2737c08436dbc48a4ea4365433b5eb53105a3329ae7c35c77ce1444c329e7172",
+      "stdout.log": "39f0f5d821309f1582547b77f734f15fa165b2f108092b61832a08d5c649fb87"
+    },
+    "morefollow_straight": {
+      "elapsed_s": 31.81,
+      "resources.csv": "7c85b6b96ee81f9d52e754ead4ed0c2efa1b6e0695c422c931bc643f09663329",
+      "execution.json": "7900aa0a06c355ff98a1fdf916454236233094adbfb16a65808c903ff683b63c",
+      "stdout.log": "df17cc715d15ea3e8d77acecd2b2b1605919640aa4fc5f4e82dfb934e62a01ad"
+    },
+    "linear_turn": {
+      "elapsed_s": 680.32,
+      "resources.csv": "d328392d397f5306facd8462ea134a5685acb59396071b4bc05a41e0a15c8e8a",
+      "execution.json": "3a18c5902c29b6efc033a248ef694eb7778b3f28a1285726104add673d1ae098",
+      "stdout.log": "0179a2da7fb2db652f91a5838c4a39f60ae1cde0d3d80cc6867e1104c578cf4e"
+    },
+    "smooth_turn": {
+      "elapsed_s": 678.12,
+      "resources.csv": "8e7088d028978f40c5ea68ddfe1428978672f8b7aca2c24505bcf0355852e114",
+      "execution.json": "d0d608adea51de7cf483295740ec3eb11eea68fa55b822d276e67f1be96d4565",
+      "stdout.log": "5911114ee58b02f69a3b2cc1259b99d5a9bf5c9eb1f8e762a093b678a0738ac2"
+    },
+    "project_angle_turn": {
+      "elapsed_s": 499.64,
+      "resources.csv": "63796f21836fdf04a96eb0089b0472571cf2aedb60a33f87eca1a571e0245d3e",
+      "execution.json": "17243585b1ddb6ec1c6937c40e4ee24e2a2e9c5dff0d08d50a1053568b9e644c",
+      "stdout.log": "6a0dbf413599b843fd6fc55238d9d90666d472e74a740d802ae211ba757288c7"
+    },
+    "project_witness_turn": {
+      "elapsed_s": 491.8,
+      "resources.csv": "126f5bdc2775b1ccac9e59b5d9b892345c8970a8e2fb3103c7bed86d82d39875",
+      "execution.json": "c68b45f03751294c8cbcf7f9c94bfa77ab614099305a0b4e6274230f24a8a9ea",
+      "stdout.log": "dfcdda089fc4e5f76eaae160d5ebaef7d3d0fa7544d1f0aea59e8e003c872571"
+    },
+    "fill_turn": {
+      "elapsed_s": 653.71,
+      "resources.csv": "494ca994e09f02e58601b4014517d5eeb5e0fd175cc854e2e7ed23d349c66b5a",
+      "execution.json": "3d72e4495a8f52231934edb31d0e66b192b74764eb7a431d5fcca64876456c73",
+      "stdout.log": "7348b1deecfb2015cdc80d92dbe6516206e13b6ecc4194181b3833e900628bee"
+    },
+    "prefer_turn": {
+      "elapsed_s": 478.32,
+      "resources.csv": "50e6b310779c8442b42f9e0f21a2190a66a7399774cf3b6650cf7ccefa16f66c",
+      "execution.json": "30a25c147e27fad92efc9f2dcab7e3544a0654e57acb399f93f523b0dc298beb",
+      "stdout.log": "106bb7c9a703545aed579502e7c29ab21a18f35ec0ab2fdd5e8a023cdfa367c4"
+    },
+    "ranges_turn": {
+      "elapsed_s": 27.39,
+      "resources.csv": "91f7ed5c46da48b16006d65391472c978d95d0f596fb639ee0913bd327376577",
+      "execution.json": "95becfedaba62bb3d0824d2607f2bef5d90598f1f4c768833030a48628151ae1",
+      "stdout.log": "bf21f307115224c37c51163c739cd2c5af5e4a118f0d4623bde43c8124947cc8"
+    },
+    "follow2_turn": {
+      "elapsed_s": 39.82,
+      "resources.csv": "56c71a3d3b65bf9880fc4dc65e4c3e495449d1706bcc9ad9310db0dbe9955360",
+      "execution.json": "55ff42a2e2bcfeee02d691eab87d1d66242ae6a78bcd187bc67d154f0296bc08",
+      "stdout.log": "b63fc69ec25d9daf54056457905ffc47484653a67871c5b9013640d5aa30aaf2"
+    },
+    "moreranges_turn": {
+      "elapsed_s": 13.62,
+      "resources.csv": "ab90080f473e97dcc1fb859f71948930ec3be01cf30f68948a54d4e9e3372ed5",
+      "execution.json": "a6cb8861ddec61c01c7aaed3991ee91e1357aec0fee84336e3fd850cf61d847e",
+      "stdout.log": "4fd226ccc1ad8523067bbede18f91ad31f3f697e8f70325a5a1897c7fc9e7edc"
+    },
+    "morefollow_turn": {
+      "elapsed_s": 33.8,
+      "resources.csv": "2bbc1617f1f2c317b62adcbcabcff2973aa1b69d758025aa1a8cc07fe523c8c6",
+      "execution.json": "5d3a4ee60f692d6e8a529b8a247f817645e00ef69eeb36794d4500feaf7fc76f",
+      "stdout.log": "32235e670848773d63335e6824f58181bde2c3759503eebc7b0224c46b36e033"
+    }
+  },
+  "predictions": {
+    "linear_straight": {
+      "freeze": "5f0e5c6e56d337254710673ad82c80df1e842beb89ffac906ddca8a678e59245",
+      "inputs": {
+        "a": [
+          "749e1b4a6d459d6fa1a4f8a436d1965f7bdfa140b3a90a8d12be102432461f4a",
+          "c0786705f0781530397b1e8f5a3096931ae91af418946c182b939093358c8246",
+          "a6289a497381e6b2bd446f2d2fa383331049f318308b538aeb4bb9e34145c37e"
+        ],
+        "b": [
+          "c7c8f9059a9c2b34c69015024ee664951d915705b2fb467e568d5e41b82de164",
+          "fdd77b662386a650bdd94d67906be18ff73a637ab583b8374fdb3610dc8584c6",
+          "a6289a497381e6b2bd446f2d2fa383331049f318308b538aeb4bb9e34145c37e"
+        ],
+        "main": "678da9e1e10b5ebcac97421982b8430c538ef67c94fd6b8f4c45f0d345be8e0c",
+        "long": "7f620fb5156da52061be4c4b5f4b6f955737c25306ed6c73a6e20e7f3d236dcf",
+        "camera": "2ad85185beecab20435ac55027b0af92d67386266bb43470e9c384e73fcaa91f"
+      },
+      "weights": [
+        {
+          "repo": "yyfz233/Pi3X",
+          "revision": "bb1deea4d7423de5b30691739cb451a3f57dc1d5",
+          "file": "config.json",
+          "size": 44,
+          "sha256": "0e7d23382f8dc98b6eb15c546a5cb6bfe0021e290d43d72adb0842d57b031967",
+          "linked": false
+        },
+        {
+          "repo": "yyfz233/Pi3X",
+          "revision": "bb1deea4d7423de5b30691739cb451a3f57dc1d5",
+          "file": "model.safetensors",
+          "size": 5440325620,
+          "sha256": "69972d6e1c4492cb4d737a84fe940e357087d81c52f5c9b7c160b49c1f41669a",
+          "linked": false
+        }
+      ],
+      "pi3x": "8693e93bb6ceee6844d3a296fd71fc39ca8514564e02bee960bc8d9b813f6bf0",
+      "counts": {
+        "different": 36823140,
+        "changed": 29216464,
+        "added": 275016,
+        "long": 3992435,
+        "mixed": 24949410,
+        "conflict": 1447563
+      }
+    },
+    "smooth_straight": {
+      "freeze": "acf5cfff16cd226fd11e3f917520e956a016dc835b98d531d11698e9c8fe92ac",
+      "inputs": {
+        "a": [
+          "749e1b4a6d459d6fa1a4f8a436d1965f7bdfa140b3a90a8d12be102432461f4a",
+          "c0786705f0781530397b1e8f5a3096931ae91af418946c182b939093358c8246",
+          "a6289a497381e6b2bd446f2d2fa383331049f318308b538aeb4bb9e34145c37e"
+        ],
+        "b": [
+          "c7c8f9059a9c2b34c69015024ee664951d915705b2fb467e568d5e41b82de164",
+          "fdd77b662386a650bdd94d67906be18ff73a637ab583b8374fdb3610dc8584c6",
+          "a6289a497381e6b2bd446f2d2fa383331049f318308b538aeb4bb9e34145c37e"
+        ],
+        "main": "678da9e1e10b5ebcac97421982b8430c538ef67c94fd6b8f4c45f0d345be8e0c",
+        "long": "7f620fb5156da52061be4c4b5f4b6f955737c25306ed6c73a6e20e7f3d236dcf",
+        "camera": "2ad85185beecab20435ac55027b0af92d67386266bb43470e9c384e73fcaa91f"
+      },
+      "weights": [
+        {
+          "repo": "yyfz233/Pi3X",
+          "revision": "bb1deea4d7423de5b30691739cb451a3f57dc1d5",
+          "file": "config.json",
+          "size": 44,
+          "sha256": "0e7d23382f8dc98b6eb15c546a5cb6bfe0021e290d43d72adb0842d57b031967",
+          "linked": false
+        },
+        {
+          "repo": "yyfz233/Pi3X",
+          "revision": "bb1deea4d7423de5b30691739cb451a3f57dc1d5",
+          "file": "model.safetensors",
+          "size": 5440325620,
+          "sha256": "69972d6e1c4492cb4d737a84fe940e357087d81c52f5c9b7c160b49c1f41669a",
+          "linked": false
+        }
+      ],
+      "pi3x": "8693e93bb6ceee6844d3a296fd71fc39ca8514564e02bee960bc8d9b813f6bf0",
+      "counts": {
+        "different": 36823140,
+        "changed": 29138554,
+        "added": 275016,
+        "long": 3992949,
+        "mixed": 24948896,
+        "conflict": 1447563
+      }
+    },
+    "angle_straight": {
+      "freeze": "356fec68245b3bd2c36447f8f24653098c780b80417000fa916e77ed5bbef288",
+      "inputs": {
+        "a": [
+          "749e1b4a6d459d6fa1a4f8a436d1965f7bdfa140b3a90a8d12be102432461f4a",
+          "c0786705f0781530397b1e8f5a3096931ae91af418946c182b939093358c8246",
+          "a6289a497381e6b2bd446f2d2fa383331049f318308b538aeb4bb9e34145c37e"
+        ],
+        "b": [
+          "c7c8f9059a9c2b34c69015024ee664951d915705b2fb467e568d5e41b82de164",
+          "fdd77b662386a650bdd94d67906be18ff73a637ab583b8374fdb3610dc8584c6",
+          "a6289a497381e6b2bd446f2d2fa383331049f318308b538aeb4bb9e34145c37e"
+        ],
+        "main": "678da9e1e10b5ebcac97421982b8430c538ef67c94fd6b8f4c45f0d345be8e0c",
+        "long": "7f620fb5156da52061be4c4b5f4b6f955737c25306ed6c73a6e20e7f3d236dcf",
+        "camera": "2ad85185beecab20435ac55027b0af92d67386266bb43470e9c384e73fcaa91f"
+      },
+      "weights": [
+        {
+          "repo": "yyfz233/Pi3X",
+          "revision": "bb1deea4d7423de5b30691739cb451a3f57dc1d5",
+          "file": "config.json",
+          "size": 44,
+          "sha256": "0e7d23382f8dc98b6eb15c546a5cb6bfe0021e290d43d72adb0842d57b031967",
+          "linked": false
+        },
+        {
+          "repo": "yyfz233/Pi3X",
+          "revision": "bb1deea4d7423de5b30691739cb451a3f57dc1d5",
+          "file": "model.safetensors",
+          "size": 5440325620,
+          "sha256": "69972d6e1c4492cb4d737a84fe940e357087d81c52f5c9b7c160b49c1f41669a",
+          "linked": false
+        }
+      ],
+      "pi3x": "8693e93bb6ceee6844d3a296fd71fc39ca8514564e02bee960bc8d9b813f6bf0",
+      "counts": {
+        "different": 36823140,
+        "changed": 23079651,
+        "added": 275016,
+        "long": 418052,
+        "mixed": 22386584,
+        "conflict": 1447563,
+        "long_supported": 23154815,
+        "photo_short": 0,
+        "photo_long": 0,
+        "photo_unclear": 0
+      }
+    },
+    "witness_straight": {
+      "freeze": "091651b6f6454239435a3f6bb59376c2b1f147e22210285b94b88da0e37062c5",
+      "inputs": {
+        "a": [
+          "749e1b4a6d459d6fa1a4f8a436d1965f7bdfa140b3a90a8d12be102432461f4a",
+          "c0786705f0781530397b1e8f5a3096931ae91af418946c182b939093358c8246",
+          "a6289a497381e6b2bd446f2d2fa383331049f318308b538aeb4bb9e34145c37e"
+        ],
+        "b": [
+          "c7c8f9059a9c2b34c69015024ee664951d915705b2fb467e568d5e41b82de164",
+          "fdd77b662386a650bdd94d67906be18ff73a637ab583b8374fdb3610dc8584c6",
+          "a6289a497381e6b2bd446f2d2fa383331049f318308b538aeb4bb9e34145c37e"
+        ],
+        "main": "678da9e1e10b5ebcac97421982b8430c538ef67c94fd6b8f4c45f0d345be8e0c",
+        "long": "7f620fb5156da52061be4c4b5f4b6f955737c25306ed6c73a6e20e7f3d236dcf",
+        "camera": "2ad85185beecab20435ac55027b0af92d67386266bb43470e9c384e73fcaa91f"
+      },
+      "weights": [
+        {
+          "repo": "yyfz233/Pi3X",
+          "revision": "bb1deea4d7423de5b30691739cb451a3f57dc1d5",
+          "file": "config.json",
+          "size": 44,
+          "sha256": "0e7d23382f8dc98b6eb15c546a5cb6bfe0021e290d43d72adb0842d57b031967",
+          "linked": false
+        },
+        {
+          "repo": "yyfz233/Pi3X",
+          "revision": "bb1deea4d7423de5b30691739cb451a3f57dc1d5",
+          "file": "model.safetensors",
+          "size": 5440325620,
+          "sha256": "69972d6e1c4492cb4d737a84fe940e357087d81c52f5c9b7c160b49c1f41669a",
+          "linked": false
+        }
+      ],
+      "pi3x": "8693e93bb6ceee6844d3a296fd71fc39ca8514564e02bee960bc8d9b813f6bf0",
+      "counts": {
+        "different": 36823140,
+        "changed": 22304234,
+        "added": 275016,
+        "long": 1443904,
+        "mixed": 20585315,
+        "conflict": 1447563,
+        "long_supported": 23154815,
+        "photo_short": 844438,
+        "photo_long": 1093108,
+        "photo_unclear": 14263967
+      }
+    },
+    "fill_straight": {
+      "freeze": "10fbf219d68e410f0d7812b9c5037ae0f8155b2cbbf9eb3d790c18051962a3ea",
+      "inputs": {
+        "a": [
+          "749e1b4a6d459d6fa1a4f8a436d1965f7bdfa140b3a90a8d12be102432461f4a",
+          "c0786705f0781530397b1e8f5a3096931ae91af418946c182b939093358c8246",
+          "a6289a497381e6b2bd446f2d2fa383331049f318308b538aeb4bb9e34145c37e"
+        ],
+        "b": [
+          "c7c8f9059a9c2b34c69015024ee664951d915705b2fb467e568d5e41b82de164",
+          "fdd77b662386a650bdd94d67906be18ff73a637ab583b8374fdb3610dc8584c6",
+          "a6289a497381e6b2bd446f2d2fa383331049f318308b538aeb4bb9e34145c37e"
+        ],
+        "main": "678da9e1e10b5ebcac97421982b8430c538ef67c94fd6b8f4c45f0d345be8e0c",
+        "long": "7f620fb5156da52061be4c4b5f4b6f955737c25306ed6c73a6e20e7f3d236dcf",
+        "camera": "2ad85185beecab20435ac55027b0af92d67386266bb43470e9c384e73fcaa91f"
+      },
+      "weights": [
+        {
+          "repo": "yyfz233/Pi3X",
+          "revision": "bb1deea4d7423de5b30691739cb451a3f57dc1d5",
+          "file": "config.json",
+          "size": 44,
+          "sha256": "0e7d23382f8dc98b6eb15c546a5cb6bfe0021e290d43d72adb0842d57b031967",
+          "linked": false
+        },
+        {
+          "repo": "yyfz233/Pi3X",
+          "revision": "bb1deea4d7423de5b30691739cb451a3f57dc1d5",
+          "file": "model.safetensors",
+          "size": 5440325620,
+          "sha256": "69972d6e1c4492cb4d737a84fe940e357087d81c52f5c9b7c160b49c1f41669a",
+          "linked": false
+        }
+      ],
+      "pi3x": "8693e93bb6ceee6844d3a296fd71fc39ca8514564e02bee960bc8d9b813f6bf0",
+      "counts": {
+        "different": 36823140,
+        "changed": 275016,
+        "added": 275016,
+        "long": 0,
+        "mixed": 0,
+        "conflict": 1447563
+      }
+    },
+    "prefer_straight": {
+      "freeze": "534a5035410832bc864280f335e246ffba14aa89f50f4aa53ae3775126c739f6",
+      "inputs": {
+        "a": [
+          "749e1b4a6d459d6fa1a4f8a436d1965f7bdfa140b3a90a8d12be102432461f4a",
+          "c0786705f0781530397b1e8f5a3096931ae91af418946c182b939093358c8246",
+          "a6289a497381e6b2bd446f2d2fa383331049f318308b538aeb4bb9e34145c37e"
+        ],
+        "b": [
+          "c7c8f9059a9c2b34c69015024ee664951d915705b2fb467e568d5e41b82de164",
+          "fdd77b662386a650bdd94d67906be18ff73a637ab583b8374fdb3610dc8584c6",
+          "a6289a497381e6b2bd446f2d2fa383331049f318308b538aeb4bb9e34145c37e"
+        ],
+        "main": "678da9e1e10b5ebcac97421982b8430c538ef67c94fd6b8f4c45f0d345be8e0c",
+        "long": "7f620fb5156da52061be4c4b5f4b6f955737c25306ed6c73a6e20e7f3d236dcf",
+        "camera": "2ad85185beecab20435ac55027b0af92d67386266bb43470e9c384e73fcaa91f"
+      },
+      "weights": [
+        {
+          "repo": "yyfz233/Pi3X",
+          "revision": "bb1deea4d7423de5b30691739cb451a3f57dc1d5",
+          "file": "config.json",
+          "size": 44,
+          "sha256": "0e7d23382f8dc98b6eb15c546a5cb6bfe0021e290d43d72adb0842d57b031967",
+          "linked": false
+        },
+        {
+          "repo": "yyfz233/Pi3X",
+          "revision": "bb1deea4d7423de5b30691739cb451a3f57dc1d5",
+          "file": "model.safetensors",
+          "size": 5440325620,
+          "sha256": "69972d6e1c4492cb4d737a84fe940e357087d81c52f5c9b7c160b49c1f41669a",
+          "linked": false
+        }
+      ],
+      "pi3x": "8693e93bb6ceee6844d3a296fd71fc39ca8514564e02bee960bc8d9b813f6bf0",
+      "counts": {
+        "different": 36823140,
+        "changed": 37098156,
+        "added": 275016,
+        "long": 36823140,
+        "mixed": 0,
+        "conflict": 1447563
+      }
+    },
+    "linear_turn": {
+      "freeze": "2c7c781890169ea0204dded572c20b8d24b2341bc49fa4a9c085d20943dec0cc",
+      "inputs": {
+        "a": [
+          "acb9f445b3b17348e7007dcf390dee80cb35c71b9a1d605b9d0c34dbf7e987b5",
+          "ee889d0de11a6919a1f390a70581d287d251f4f102419f31c0ed49207a9bcad5",
+          "6835733e54537231a912a3eb4fb201c4d623f24b3ab42d80b3d6a6bb3f832caf"
+        ],
+        "b": [
+          "f5c9c6f016e867d21cee487e5410601f8359f82672737f50f30e664724a0ba3e",
+          "2d28f4fef6a2baf9d925a95c466653092ea80154232913b45f65c6267f39005d",
+          "6835733e54537231a912a3eb4fb201c4d623f24b3ab42d80b3d6a6bb3f832caf"
+        ],
+        "main": "350f5b258716cfba3f56c10b19abac9f5dbfd5165700c0a9d891c695eace0d2c",
+        "long": "af6fed40e484c567e32e854f49c7485bcfc70ad3d73585837032153494f4dda5",
+        "camera": "952ddc9b595548be3d150a2535c738285da5140dd819e137c9df0d1668f25af8"
+      },
+      "weights": [
+        {
+          "repo": "yyfz233/Pi3X",
+          "revision": "bb1deea4d7423de5b30691739cb451a3f57dc1d5",
+          "file": "config.json",
+          "size": 44,
+          "sha256": "0e7d23382f8dc98b6eb15c546a5cb6bfe0021e290d43d72adb0842d57b031967",
+          "linked": false
+        },
+        {
+          "repo": "yyfz233/Pi3X",
+          "revision": "bb1deea4d7423de5b30691739cb451a3f57dc1d5",
+          "file": "model.safetensors",
+          "size": 5440325620,
+          "sha256": "69972d6e1c4492cb4d737a84fe940e357087d81c52f5c9b7c160b49c1f41669a",
+          "linked": false
+        }
+      ],
+      "pi3x": "8693e93bb6ceee6844d3a296fd71fc39ca8514564e02bee960bc8d9b813f6bf0",
+      "counts": {
+        "different": 17941701,
+        "changed": 15261392,
+        "added": 870349,
+        "long": 5574255,
+        "mixed": 8816832,
+        "conflict": 2206751
+      }
+    },
+    "smooth_turn": {
+      "freeze": "ba116fd9ba1dbbf35294ed9aca8f7fcbd61b0d85c3032a168c09bbf255456260",
+      "inputs": {
+        "a": [
+          "acb9f445b3b17348e7007dcf390dee80cb35c71b9a1d605b9d0c34dbf7e987b5",
+          "ee889d0de11a6919a1f390a70581d287d251f4f102419f31c0ed49207a9bcad5",
+          "6835733e54537231a912a3eb4fb201c4d623f24b3ab42d80b3d6a6bb3f832caf"
+        ],
+        "b": [
+          "f5c9c6f016e867d21cee487e5410601f8359f82672737f50f30e664724a0ba3e",
+          "2d28f4fef6a2baf9d925a95c466653092ea80154232913b45f65c6267f39005d",
+          "6835733e54537231a912a3eb4fb201c4d623f24b3ab42d80b3d6a6bb3f832caf"
+        ],
+        "main": "350f5b258716cfba3f56c10b19abac9f5dbfd5165700c0a9d891c695eace0d2c",
+        "long": "af6fed40e484c567e32e854f49c7485bcfc70ad3d73585837032153494f4dda5",
+        "camera": "952ddc9b595548be3d150a2535c738285da5140dd819e137c9df0d1668f25af8"
+      },
+      "weights": [
+        {
+          "repo": "yyfz233/Pi3X",
+          "revision": "bb1deea4d7423de5b30691739cb451a3f57dc1d5",
+          "file": "config.json",
+          "size": 44,
+          "sha256": "0e7d23382f8dc98b6eb15c546a5cb6bfe0021e290d43d72adb0842d57b031967",
+          "linked": false
+        },
+        {
+          "repo": "yyfz233/Pi3X",
+          "revision": "bb1deea4d7423de5b30691739cb451a3f57dc1d5",
+          "file": "model.safetensors",
+          "size": 5440325620,
+          "sha256": "69972d6e1c4492cb4d737a84fe940e357087d81c52f5c9b7c160b49c1f41669a",
+          "linked": false
+        }
+      ],
+      "pi3x": "8693e93bb6ceee6844d3a296fd71fc39ca8514564e02bee960bc8d9b813f6bf0",
+      "counts": {
+        "different": 17941701,
+        "changed": 15253333,
+        "added": 870349,
+        "long": 5574593,
+        "mixed": 8816494,
+        "conflict": 2206751
+      }
+    },
+    "angle_turn": {
+      "freeze": "0897de56153caf27f5f4e884dbc9cfa677c3c3ce1cb2d799dae6507f773b6730",
+      "inputs": {
+        "a": [
+          "acb9f445b3b17348e7007dcf390dee80cb35c71b9a1d605b9d0c34dbf7e987b5",
+          "ee889d0de11a6919a1f390a70581d287d251f4f102419f31c0ed49207a9bcad5",
+          "6835733e54537231a912a3eb4fb201c4d623f24b3ab42d80b3d6a6bb3f832caf"
+        ],
+        "b": [
+          "f5c9c6f016e867d21cee487e5410601f8359f82672737f50f30e664724a0ba3e",
+          "2d28f4fef6a2baf9d925a95c466653092ea80154232913b45f65c6267f39005d",
+          "6835733e54537231a912a3eb4fb201c4d623f24b3ab42d80b3d6a6bb3f832caf"
+        ],
+        "main": "350f5b258716cfba3f56c10b19abac9f5dbfd5165700c0a9d891c695eace0d2c",
+        "long": "af6fed40e484c567e32e854f49c7485bcfc70ad3d73585837032153494f4dda5",
+        "camera": "952ddc9b595548be3d150a2535c738285da5140dd819e137c9df0d1668f25af8"
+      },
+      "weights": [
+        {
+          "repo": "yyfz233/Pi3X",
+          "revision": "bb1deea4d7423de5b30691739cb451a3f57dc1d5",
+          "file": "config.json",
+          "size": 44,
+          "sha256": "0e7d23382f8dc98b6eb15c546a5cb6bfe0021e290d43d72adb0842d57b031967",
+          "linked": false
+        },
+        {
+          "repo": "yyfz233/Pi3X",
+          "revision": "bb1deea4d7423de5b30691739cb451a3f57dc1d5",
+          "file": "model.safetensors",
+          "size": 5440325620,
+          "sha256": "69972d6e1c4492cb4d737a84fe940e357087d81c52f5c9b7c160b49c1f41669a",
+          "linked": false
+        }
+      ],
+      "pi3x": "8693e93bb6ceee6844d3a296fd71fc39ca8514564e02bee960bc8d9b813f6bf0",
+      "counts": {
+        "different": 17941701,
+        "changed": 11991228,
+        "added": 870349,
+        "long": 915149,
+        "mixed": 10205730,
+        "conflict": 2206751,
+        "long_supported": 11597620,
+        "photo_short": 0,
+        "photo_long": 0,
+        "photo_unclear": 0
+      }
+    },
+    "witness_turn": {
+      "freeze": "a929610aa67b36f2a7642a272e9e8aa87ed0cc277fda1db858ec6094f969e6fb",
+      "inputs": {
+        "a": [
+          "acb9f445b3b17348e7007dcf390dee80cb35c71b9a1d605b9d0c34dbf7e987b5",
+          "ee889d0de11a6919a1f390a70581d287d251f4f102419f31c0ed49207a9bcad5",
+          "6835733e54537231a912a3eb4fb201c4d623f24b3ab42d80b3d6a6bb3f832caf"
+        ],
+        "b": [
+          "f5c9c6f016e867d21cee487e5410601f8359f82672737f50f30e664724a0ba3e",
+          "2d28f4fef6a2baf9d925a95c466653092ea80154232913b45f65c6267f39005d",
+          "6835733e54537231a912a3eb4fb201c4d623f24b3ab42d80b3d6a6bb3f832caf"
+        ],
+        "main": "350f5b258716cfba3f56c10b19abac9f5dbfd5165700c0a9d891c695eace0d2c",
+        "long": "af6fed40e484c567e32e854f49c7485bcfc70ad3d73585837032153494f4dda5",
+        "camera": "952ddc9b595548be3d150a2535c738285da5140dd819e137c9df0d1668f25af8"
+      },
+      "weights": [
+        {
+          "repo": "yyfz233/Pi3X",
+          "revision": "bb1deea4d7423de5b30691739cb451a3f57dc1d5",
+          "file": "config.json",
+          "size": 44,
+          "sha256": "0e7d23382f8dc98b6eb15c546a5cb6bfe0021e290d43d72adb0842d57b031967",
+          "linked": false
+        },
+        {
+          "repo": "yyfz233/Pi3X",
+          "revision": "bb1deea4d7423de5b30691739cb451a3f57dc1d5",
+          "file": "model.safetensors",
+          "size": 5440325620,
+          "sha256": "69972d6e1c4492cb4d737a84fe940e357087d81c52f5c9b7c160b49c1f41669a",
+          "linked": false
+        }
+      ],
+      "pi3x": "8693e93bb6ceee6844d3a296fd71fc39ca8514564e02bee960bc8d9b813f6bf0",
+      "counts": {
+        "different": 17941701,
+        "changed": 11658243,
+        "added": 870349,
+        "long": 1803364,
+        "mixed": 8984530,
+        "conflict": 2206751,
+        "long_supported": 11597620,
+        "photo_short": 385648,
+        "photo_long": 990033,
+        "photo_unclear": 7480136
+      }
+    },
+    "fill_turn": {
+      "freeze": "36b55a4a251212563a75604d7b3e07c7fe0473d788541989a071c2fc1b1f62b4",
+      "inputs": {
+        "a": [
+          "acb9f445b3b17348e7007dcf390dee80cb35c71b9a1d605b9d0c34dbf7e987b5",
+          "ee889d0de11a6919a1f390a70581d287d251f4f102419f31c0ed49207a9bcad5",
+          "6835733e54537231a912a3eb4fb201c4d623f24b3ab42d80b3d6a6bb3f832caf"
+        ],
+        "b": [
+          "f5c9c6f016e867d21cee487e5410601f8359f82672737f50f30e664724a0ba3e",
+          "2d28f4fef6a2baf9d925a95c466653092ea80154232913b45f65c6267f39005d",
+          "6835733e54537231a912a3eb4fb201c4d623f24b3ab42d80b3d6a6bb3f832caf"
+        ],
+        "main": "350f5b258716cfba3f56c10b19abac9f5dbfd5165700c0a9d891c695eace0d2c",
+        "long": "af6fed40e484c567e32e854f49c7485bcfc70ad3d73585837032153494f4dda5",
+        "camera": "952ddc9b595548be3d150a2535c738285da5140dd819e137c9df0d1668f25af8"
+      },
+      "weights": [
+        {
+          "repo": "yyfz233/Pi3X",
+          "revision": "bb1deea4d7423de5b30691739cb451a3f57dc1d5",
+          "file": "config.json",
+          "size": 44,
+          "sha256": "0e7d23382f8dc98b6eb15c546a5cb6bfe0021e290d43d72adb0842d57b031967",
+          "linked": false
+        },
+        {
+          "repo": "yyfz233/Pi3X",
+          "revision": "bb1deea4d7423de5b30691739cb451a3f57dc1d5",
+          "file": "model.safetensors",
+          "size": 5440325620,
+          "sha256": "69972d6e1c4492cb4d737a84fe940e357087d81c52f5c9b7c160b49c1f41669a",
+          "linked": false
+        }
+      ],
+      "pi3x": "8693e93bb6ceee6844d3a296fd71fc39ca8514564e02bee960bc8d9b813f6bf0",
+      "counts": {
+        "different": 17941701,
+        "changed": 870349,
+        "added": 870349,
+        "long": 0,
+        "mixed": 0,
+        "conflict": 2206751
+      }
+    },
+    "prefer_turn": {
+      "freeze": "2b4b2be4355192995a03ce4ff5a3b0fbc6c87340bc6d284777d886ff44057957",
+      "inputs": {
+        "a": [
+          "acb9f445b3b17348e7007dcf390dee80cb35c71b9a1d605b9d0c34dbf7e987b5",
+          "ee889d0de11a6919a1f390a70581d287d251f4f102419f31c0ed49207a9bcad5",
+          "6835733e54537231a912a3eb4fb201c4d623f24b3ab42d80b3d6a6bb3f832caf"
+        ],
+        "b": [
+          "f5c9c6f016e867d21cee487e5410601f8359f82672737f50f30e664724a0ba3e",
+          "2d28f4fef6a2baf9d925a95c466653092ea80154232913b45f65c6267f39005d",
+          "6835733e54537231a912a3eb4fb201c4d623f24b3ab42d80b3d6a6bb3f832caf"
+        ],
+        "main": "350f5b258716cfba3f56c10b19abac9f5dbfd5165700c0a9d891c695eace0d2c",
+        "long": "af6fed40e484c567e32e854f49c7485bcfc70ad3d73585837032153494f4dda5",
+        "camera": "952ddc9b595548be3d150a2535c738285da5140dd819e137c9df0d1668f25af8"
+      },
+      "weights": [
+        {
+          "repo": "yyfz233/Pi3X",
+          "revision": "bb1deea4d7423de5b30691739cb451a3f57dc1d5",
+          "file": "config.json",
+          "size": 44,
+          "sha256": "0e7d23382f8dc98b6eb15c546a5cb6bfe0021e290d43d72adb0842d57b031967",
+          "linked": false
+        },
+        {
+          "repo": "yyfz233/Pi3X",
+          "revision": "bb1deea4d7423de5b30691739cb451a3f57dc1d5",
+          "file": "model.safetensors",
+          "size": 5440325620,
+          "sha256": "69972d6e1c4492cb4d737a84fe940e357087d81c52f5c9b7c160b49c1f41669a",
+          "linked": false
+        }
+      ],
+      "pi3x": "8693e93bb6ceee6844d3a296fd71fc39ca8514564e02bee960bc8d9b813f6bf0",
+      "counts": {
+        "different": 17941701,
+        "changed": 18812050,
+        "added": 870349,
+        "long": 17941701,
+        "mixed": 0,
+        "conflict": 2206751
+      }
+    }
+  },
+  "evaluation": {
+    "ranges_straight": "6e309c3c7c198840b2a862847df2b46b27a370b32ffed057c7b60e73881b5fc1",
+    "follow2_straight": "3f22f6db84b47e3b142fd8fda676502a58d4b2a06c7ff47d721b5b38d35f1bb8",
+    "moreranges_straight": "5fa822c5cb4dc410fc1eccd9e67f451789c7eda6e0d2bfa93f14fb27670c51c0",
+    "morefollow_straight": "05910ea01dcc4d3635198264e800ae76d4f87df819203933f303aa291a08e065",
+    "ranges_turn": "ccd0489949eed1d9d03509aff1c0ed4e2344717e283a51be2bfd287006fc5628",
+    "follow2_turn": "e757c1480687b5ec24d679dfda8aedad317885ec18769b9cfacfe0b09f885b61",
+    "moreranges_turn": "efd3bbb19b7aed9cc4c8bf6d23242ebde977b4cbadce4d050953da22dd0c8d1f",
+    "morefollow_turn": "3f7e90c356b03eb19569dc4a2f38c366fee72fc920539dadd1f3aaff071d1be8"
+  },
+  "interrupted": {
+    "angle_straight": {
+      "last_sample_s": 678.45,
+      "resources.csv": "c6b054ef53188a8a677278ba9f53878a23b9363a4c72c54fdb58573534b6fda6",
+      "execution.json": "6ab8158cc5cb08ad57cde4707435b97a7002ba477c762d4c3a715bf4d66dbb18",
+      "stdout.log": "d2f5fe2ceb835be5141b3703705af453d8f86814dad767bb8da620f19aec276f"
+    },
+    "witness_straight": {
+      "last_sample_s": 676.74,
+      "resources.csv": "c5e722136261684b69d8dbb79e4b053e7b48a072c32a57dc7d068c2a7857a78a",
+      "execution.json": "ef04d66357599915b9a03a3326fc6e5e2ec9ec54420d94509d5255688947e060",
+      "stdout.log": "35953b47395217593e1c9adfaec1304e05dee2b4cd754afa534fa7133683bf74"
+    },
+    "follow_straight": {
+      "last_sample_s": 7.32,
+      "resources.csv": "21c68452ea04ac4e1eb07e9f7b88310de7128c5a37d6f2261c33e5f36a61cb18",
+      "execution.json": "8808e0d0f5e0fbf5a5a8d356b36f4ac6911cd60515287204af6d9bd3e97c25d1",
+      "stdout.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "angle_turn": {
+      "last_sample_s": 678.24,
+      "resources.csv": "7b48c0ae9b2b38bfc9a175003ee340b8690bce9f5f0d4220a7eab0c7476afede",
+      "execution.json": "3fda85d2832f9dde2da7ff595477f7ef334e53586b312103554560e1c6c1cf1d",
+      "stdout.log": "e8bfc0ce674e67a54cc2473afe33d70b7d123f18ec2b3d868138029342c451f3"
+    },
+    "witness_turn": {
+      "last_sample_s": 676.56,
+      "resources.csv": "b835ae8cea89c54862cf968c88140a0e371414c9ae072c5059670a264391d1bd",
+      "execution.json": "a541f31eadf89ec4d5b0af0bdfd112c5483defb13181aaeeaa9cdafa6bc87fe0",
+      "stdout.log": "d42c43895d72dd216f73a5f70c6e89774140ec9336a57b4e39ba7074acb45a5e"
+    },
+    "follow_turn": {
+      "last_sample_s": 27.57,
+      "resources.csv": "75c6e9d4026f3c35d52c82e465c9c1a127ccb1b32709898aa23e525c44d9514c",
+      "execution.json": "9ba46044bdc6c2d5818a6f8b397c261a773527c43c10246ae0b8c462a4e55b13",
+      "stdout.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "files": {
+    "overview.csv": "3c30b5724e17a67fd3b0c540ae7a7b4efd45b9416fe1a9e5e288f240cda46cd6",
+    "targets.csv": "d5dc4ecc4dedf2f72d8e91e035f091044186d05eda7872c8b408c89a839b4224",
+    "source.csv": "e8b92ace90be650dea010b73a490d9166fb10c01f434f54b847d45d251ad6ecd",
+    "temporal.csv": "1fde23bda37affcf01edb437236f687c75ed09ca8dc88b1cfc43d463204b16f2",
+    "frames.csv": "6f2777dee860cc4f5e9170e74b12b24aedd17b3c68206b3f5519dbe35f4b5e01"
+  },
+  "inputs_checked": 5864,
+  "gpu_mib_whole_peak": 1212,
+  "available_kib_min": 8769080
+}
