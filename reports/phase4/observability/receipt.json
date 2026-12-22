@@ -1,0 +1,355 @@
+{
+  "status": "PASS",
+  "base": "88059e0d21b3e700ebdb6c34ed1decf0d5a189e2",
+  "configuration": "45b910d16f90926a30840015a94367fcf83d8e1a1140b3834d8c803d55be4026",
+  "previous": {
+    "reports/phase4/evidence/baseline.json": "b7e17031a37e41c1de1fec0037632509211afaeff5380052663c18c156580cf4",
+    "reports/phase4/trace/receipt.json": "61b69e275e45e213db5c468159b75f68781bb193abaaf555d817fda34ff6857c"
+  },
+  "code": {
+    "audit.py": "cb18cb92ea986c595100536ffaea3a4c177174aece48f5a77ff7a0c6fa73371f",
+    "pairs.py": "d2e347d26733d8c1e3812c50ac8d00a3f0e919256503e81a06daff35b27fc341",
+    "protocol.json": "436f6761f19305a9b0148055fc8243f426b2e0e771da292adc4d94b90c3668c0",
+    "reach.py": "06215e75f9b5341c2f729aab75a1459df404b081ca595c2ce3e101e635fc9cca",
+    "run.sh": "1c88210d765c1f4bfce53db3ebcc23dee96b957702cd439ee1f87a0705f61978",
+    "seal.py": "886a35d6084c8d06819c48c5673a8567fccb5f2d06bdf2e97a0596ceb85e8b82",
+    "shared.py": "3fa61ef47974700f18955afdb714e07c0d37f8ba950291cab9ec6513c2e3931c",
+    "support.py": "c950d3221d8bbe8de33c1fea6627a59d87b3eeba97b9edcf06674ccecc523968",
+    "support.sh": "3626e55a960d73fc6cfc4f57f44c9ef76f34eb9ef661a85d11e9a60fd121beba"
+  },
+  "execution": {
+    "runs/phase4_3/logs/reach_straight": {
+      "exit_code": 1,
+      "elapsed_s": 3.159711721003987,
+      "started_unix": 1797844580.0103583,
+      "last_project_disk_bytes": 515498950656,
+      "peak_whole_gpu_mib": 1137,
+      "hashes": {
+        "execution.json": "7a53a2d502e8824ce14e600d62382b1668fbdef3d354dfc5e429ee862fe364de",
+        "stdout.log": "e1b30378e293e938ad279de5db328b8fe45712243e1679e048e0c9409a9857e4",
+        "resources.csv": "d9ccb404509de3255a0104cd46d7ff5bddb8399f56fbbacbef05eb85f744b60d"
+      }
+    },
+    "runs/phase4_3/logs/reach_turn": {
+      "exit_code": 1,
+      "elapsed_s": 3.158723459011526,
+      "started_unix": 1797844580.0113466,
+      "last_project_disk_bytes": 515498950656,
+      "peak_whole_gpu_mib": 1137,
+      "hashes": {
+        "execution.json": "f5ce9cb3fd1d4178ad0f0da36a782b97634440c621f23036000eec0252e97a0f",
+        "stdout.log": "ed066f7e55f8f78f92409a98fb72d1a5d9ef960185829bdcf472eec2f772cbee",
+        "resources.csv": "cf861cca4366597245ba740c58ab8ad653276e8547e20b2a4578bcd680439c1d"
+      }
+    },
+    "runs/phase4_3a/logs/audit_straight": {
+      "exit_code": 1,
+      "elapsed_s": 7.221177418003208,
+      "started_unix": 1797844964.3777418,
+      "last_project_disk_bytes": 515883954176,
+      "peak_whole_gpu_mib": 1135,
+      "hashes": {
+        "execution.json": "f7d16a865ab94cfb8f2f3683c17be3f792d817feebb9b597fa1b9c8e7b4de210",
+        "stdout.log": "de4b756e8d4c8d500b2f95c386b93e1baa08a637cc63dd1ebc921e995982e496",
+        "resources.csv": "b4e7c9ffcea44407ef8b47de6d90b847bba0f45ad0a4d886a51efa1f3888d1e2"
+      }
+    },
+    "runs/phase4_3a/logs/audit_turn": {
+      "exit_code": 1,
+      "elapsed_s": 9.234018275994458,
+      "started_unix": 1797844964.3777215,
+      "last_project_disk_bytes": 515883954176,
+      "peak_whole_gpu_mib": 1135,
+      "hashes": {
+        "execution.json": "5a25ffaa7add7ba8fe761002d2823ca0fc54d873f1a185c4044546f4083750f2",
+        "stdout.log": "cdef74706c388202a7b243bc8b701d1dd095cdb1e227118b1471374913af5e21",
+        "resources.csv": "b153b4d9a00ec5d4b50fa289a796e5127a3400f9aee5c55021ee7f747730f19b"
+      }
+    },
+    "runs/phase4_3a/logs/pairs_straight": {
+      "exit_code": 0,
+      "elapsed_s": 19.335734919004608,
+      "started_unix": 1797844803.2715986,
+      "last_project_disk_bytes": 515637846016,
+      "peak_whole_gpu_mib": 1135,
+      "hashes": {
+        "execution.json": "13052bdacea17df4b9cceb23dda09a2b8ada98079dc926d08328021ee5cecbda",
+        "stdout.log": "d1140899579e9df2be66f89d2174ba6d4f26097becd27b54c3ac335d3dd0163d",
+        "resources.csv": "8646c60d2d0e1150937a706dc74e006698315a3e2805a2086bef6fa0156198d0"
+      }
+    },
+    "runs/phase4_3a/logs/pairs_turn": {
+      "exit_code": 0,
+      "elapsed_s": 21.35325040499447,
+      "started_unix": 1797844803.2658498,
+      "last_project_disk_bytes": 515637846016,
+      "peak_whole_gpu_mib": 1135,
+      "hashes": {
+        "execution.json": "6ad36d8cdd44fffee89661b88a86b8d2690bbdef7ff6ddb8356d4641ce2e5f8b",
+        "stdout.log": "4ffc3ea969ea353749b3af1400c8ad0367f8a371d002d319238025eade8dc1e9",
+        "resources.csv": "4b26b0f2a0e179104b133b52002210c89e5ac9d32f699d47b94fa6ec6dcd8857"
+      }
+    },
+    "runs/phase4_3a/logs/reach_straight": {
+      "exit_code": 0,
+      "elapsed_s": 31.41670952300774,
+      "started_unix": 1797844591.88055,
+      "last_project_disk_bytes": 515499048960,
+      "peak_whole_gpu_mib": 1139,
+      "hashes": {
+        "execution.json": "da20a4167178b3b4fdc47712b504cf2a55669aabe580911e3e86b2d0cc8e99a6",
+        "stdout.log": "de2391064f0a0123c65834f3a4246552ecb08240059946a67326dc0a74a9c6ea",
+        "resources.csv": "028874e05e63f4253fed379a792d0776c2b5276cba651cc6b04708130cc1a47f"
+      }
+    },
+    "runs/phase4_3a/logs/reach_turn": {
+      "exit_code": 0,
+      "elapsed_s": 31.418275969990646,
+      "started_unix": 1797844591.8806305,
+      "last_project_disk_bytes": 515499048960,
+      "peak_whole_gpu_mib": 1139,
+      "hashes": {
+        "execution.json": "9aa78002ac5f91d063e738e9e85031fc54e2f32345bbe67fe1aa47f40a4c66d3",
+        "stdout.log": "b839dbdd5cbc1b2a71c698abf352e5d7553c189ccbd0631d4dfd536fbb46cd7d",
+        "resources.csv": "9ed088c646c3061a37db613e2e4a8c6f3660ad4c091ed8c4206f0fa029391df3"
+      }
+    },
+    "runs/phase4_3b/logs/audit_straight": {
+      "exit_code": 0,
+      "elapsed_s": 9.254150299995672,
+      "started_unix": 1797845104.0787895,
+      "last_project_disk_bytes": 515884056576,
+      "peak_whole_gpu_mib": 1112,
+      "hashes": {
+        "execution.json": "cd7883dc8b4bb0caf6202e62580b75ce70c9a06f36a19c0e8a2051bf977cbff9",
+        "stdout.log": "259f59cf7edaa1da527d91b73322e25e423c892488761b3d7469184ffee63a2f",
+        "resources.csv": "1923a64a2829f6fb779b92a9f8de80cb0efeef3df643bc41d7b6aaee81023cfc"
+      }
+    },
+    "runs/phase4_3b/logs/audit_turn": {
+      "exit_code": 0,
+      "elapsed_s": 9.247391115000937,
+      "started_unix": 1797845104.0838606,
+      "last_project_disk_bytes": 515884060672,
+      "peak_whole_gpu_mib": 1112,
+      "hashes": {
+        "execution.json": "3fedf0cd9c0b8fea9aec0929c8c48ac511418e115c143c372455ea7ba31978d7",
+        "stdout.log": "70a4ca2b46688f1b9554c853e65aa9235b6dd557d25301426f84425b71e9cbb2",
+        "resources.csv": "f0c2967ccb24b86a0217eda40c580f73308b5ec824b4cc74d3b212adfa161a20"
+      }
+    },
+    "runs/phase4_3b/logs/support_straight": {
+      "exit_code": 1,
+      "elapsed_s": 3.1989612199977273,
+      "started_unix": 1797845296.7200441,
+      "last_project_disk_bytes": 515884511232,
+      "peak_whole_gpu_mib": 1095,
+      "hashes": {
+        "execution.json": "d54f1e4b8fd2ab815e9b408ce15a19864ae5e8f8a07906c784531127445f4bee",
+        "stdout.log": "88ce932d5345e5c46eebcfaf1b979bb5499f804533bd27cd06abb806d58529db",
+        "resources.csv": "ff2c99796db1e2a6f7423c3a7500becf43e5cba9293e97f02c845df1a7da88c4"
+      }
+    },
+    "runs/phase4_3b/logs/support_turn": {
+      "exit_code": 1,
+      "elapsed_s": 5.211892363993684,
+      "started_unix": 1797845296.721047,
+      "last_project_disk_bytes": 515884511232,
+      "peak_whole_gpu_mib": 1100,
+      "hashes": {
+        "execution.json": "6c7a20b40f4786f755d73d0d2f961bc4943d4e016cdbcd1af7d50954c7b3cc81",
+        "stdout.log": "88ce932d5345e5c46eebcfaf1b979bb5499f804533bd27cd06abb806d58529db",
+        "resources.csv": "9d758313133482b2a95bea51cb654f0c3fe13857543d8995dc7e046067b8cebd"
+      }
+    },
+    "runs/phase4_3c/logs/support_straight": {
+      "exit_code": 0,
+      "elapsed_s": 15.288110177003546,
+      "started_unix": 1797845314.3738873,
+      "last_project_disk_bytes": 515884617728,
+      "peak_whole_gpu_mib": 1101,
+      "hashes": {
+        "execution.json": "bd1195b79397f31f5fb2ce9aad051296711cfa95429e7f40da6a636da333d697",
+        "stdout.log": "8e1a92d696aaf1e270a45d21abe56ae3e394f7198562aee0d91158206bb5e653",
+        "resources.csv": "6bca816620261714b384a102cb1d79a0844cc570b7779ff4fddaa02c8c5da8a1"
+      }
+    },
+    "runs/phase4_3c/logs/support_turn": {
+      "exit_code": 1,
+      "elapsed_s": 17.302646073003416,
+      "started_unix": 1797845314.374374,
+      "last_project_disk_bytes": 515884617728,
+      "peak_whole_gpu_mib": 1101,
+      "hashes": {
+        "execution.json": "ce1814705caf521eb7728b37e82f39dc89f292776df492f7381eb12a46af9859",
+        "stdout.log": "625a5f449f69f47bc2225e4f9fcebe4545ac996d6f127c527e23dca0067c7015",
+        "resources.csv": "584a062a09d3ba9867e57334cde2d2dca7b3edc7db40080dd98bc4f803b819be"
+      }
+    },
+    "runs/phase4_3d/logs/support_straight": {
+      "exit_code": 0,
+      "elapsed_s": 13.271484999000677,
+      "started_unix": 1797845349.3609626,
+      "last_project_disk_bytes": 515885129728,
+      "peak_whole_gpu_mib": 1098,
+      "hashes": {
+        "execution.json": "7cb90819175fe954da9bd1955e4646b721feef82b712b690323c89c88157b514",
+        "stdout.log": "4d38eb34e4733341e2a03be3d27b4e23b24196e241ecd7e0a0e9e3e3bf152f6e",
+        "resources.csv": "0864a438f0612b2063cc970c93efe0e10ad06265291f09a1116f8d742866bd01"
+      }
+    },
+    "runs/phase4_3d/logs/support_turn": {
+      "exit_code": 0,
+      "elapsed_s": 17.302244323000195,
+      "started_unix": 1797845349.3602705,
+      "last_project_disk_bytes": 515885129728,
+      "peak_whole_gpu_mib": 1098,
+      "hashes": {
+        "execution.json": "93c2fdfb83c7426fff68cc32f4ed8469bd339f85ff53c455f25ce66848fc13e5",
+        "stdout.log": "c435a952d8bf866dace1aacf0310ebdb1cdde115d008e2c7542d86acbe5ff124",
+        "resources.csv": "a2f1ac3c11a1cac3affc977ef721586b7eec48e423c0232e82dc18985809456b"
+      }
+    }
+  },
+  "results": {
+    "runs/phase4_3a/straight/reach": {
+      "trace": "2d5dbdee6b23fec298424cf50dee67d25c7ebd0f28bc97501c277cc6a718e386",
+      "inputs": "bbe3fc0ae211b7188bf6e436f886c3c1e114a6cee5d53c213b021243a3e1fa58",
+      "files": 746,
+      "outputs": {
+        "buildings.npy": "cd01d09011811d44cc5df653c70d2535df2f6f6f5ee2abf0f617483af86d3e6b",
+        "frames.csv": "09abe99912aaf1e006657aace652b44f62b1c679d7b43171f476379b773de246",
+        "markings.npy": "b60d8ea31171ea944bf62b4829501563fc1907248d725eac1fa216b7daad81d7",
+        "other.npy": "892ae16b7fd23d97df3186c1760fb2928c1aac4f402e198b1074b3ae8d325c02",
+        "posts.npy": "dde8e373169c538f9e47ec6af44e5f6a02ab452f047069698f4d4457de1d6d44",
+        "rail.npy": "1ddd5765670ff012ee735da962b7b0954401fe9e3fd0389e6c35f445dbd32c94",
+        "road.npy": "980ec65ad389bf4ed9087b1ecfe8dec62bf21937dc549a9e525c22dbb945f987",
+        "sidewalk.npy": "d053afcb3c458a194037b9506cc6c415bd472db8ca9878a8a845d6726b2915db",
+        "summary.csv": "848d170e5a76e2f1b57dddcfe6d9231bb10a398a6ab864f20551adddb66300b9",
+        "traffic.npy": "edb4d4de95701c27b3c302e4ea6fc1821efaec6e327f51764cc6578dd7772290",
+        "vegetation.npy": "6f85fd78296b36e255a35828cdc8ca9dd48cf358b564833c5921e918aac563dc"
+      }
+    },
+    "runs/phase4_3a/straight/pairs": {
+      "trace": "b2585a3cf383771f0e3bebf30aa07349a2ac9f35674116ab51d82b02687336b7",
+      "inputs": "e9835d5bfc8e9fd20f6b3a8f0450903bd156ed2736a3954645bd480ef343cef1",
+      "files": 848,
+      "outputs": {
+        "buildings.npz": "5641d3db150d96b8ab86865b09b461850421f372d0885c9f15dff22102b33f2b",
+        "frames.csv": "759fe451f5bf00b09ac968782da1ca4c19e2dcd8033b1f707ee3959aefb47380",
+        "markings.npz": "9e8dd25b165487d0be0ed38a137833133e56de1145776941c8cdf23e67d1d45e",
+        "other.npz": "d12a37fb0e0045b93d46d963f604beed0ea66d92027c3d85ff84de11daaa7176",
+        "posts.npz": "ef143c7ee1ca402425114ade09425e9ff9fa5a62fee68e0bbe0e42cb5285437a",
+        "rail.npz": "9547dd08200481e15e5fd33895ef8c9ce95539f8e82b7a9a5eacb65232197eec",
+        "road.npz": "2c012d35bf352a06ad80b706b515b799d43eb30ad82b0d1f9c729c2bce81a923",
+        "sidewalk.npz": "1a176780cd3b8b536b2af6617d1d2bf9b62ca003157bb7582abfa9ad5375833e",
+        "summary.csv": "0435d618b8065aa33fc917b17f232d817d9f5112c95241248f8b5469ef62d7c3",
+        "traffic.npz": "298ff6405c5638169dc1fa315e0408dffaef4920790bb03420481028de9813d1",
+        "vegetation.npz": "0ec3898bf5d85a7c06f87970c7d23ac795f370511abcc2744bb2a76e050df599"
+      },
+      "f_tangent": 160.5417022705078,
+      "f_fisheye": 231.59557192656433
+    },
+    "runs/phase4_3b/straight/audit": {
+      "trace": "acf2f23fe833b5f888eefd8b484b841ca9604923fd86d6fff1de2f1da6342687",
+      "inputs": "6a80af24c75c8b6edcce94c1b3184a0d9dac7b349e29c15dcf68ab89ba6dae68",
+      "files": 775,
+      "outputs": {
+        "frames.csv": "dd73e35533aafba23038dada1dd15b2fb952f84da7eb038b47f24d73c5603b3a",
+        "summary.csv": "7b6a6c9b4c8156819fac9246db2093279d4abb6a64b9346daa477b8a1212bad7"
+      },
+      "checked": [
+        19525,
+        16910,
+        4577
+      ],
+      "angles": 4000,
+      "checks_per_point": 10
+    },
+    "runs/phase4_3d/straight/support": {
+      "trace": "c30610fcf4d1d0a197f4f45221dadd0b54628f47c74a68292662964f0477fc53",
+      "inputs": "0b86f08aab35b156422c03ab15d2684389e59564eda92c66f74246a1c1b54710",
+      "files": 1389,
+      "outputs": {
+        "frames.csv": "ddc041ea8189da66aa76fd670a120ffcd71aa7c7a7afb99896993ea0aebe9af4",
+        "summary.csv": "cc05e9a68865ef5d745c04468f01b5af3cb5e1039d64bd12acc5c20d76b3e2ca"
+      }
+    },
+    "runs/phase4_3a/turn/reach": {
+      "trace": "c0e17c00754733ec9a9bf911cb96e8d6d7f65c750abb2119b1df22869e2f9d86",
+      "inputs": "cc338fcd0b93b082d99b35c7312de2c3722d83e2c66ae54c110915b94d33de6a",
+      "files": 946,
+      "outputs": {
+        "bridge.npy": "24b70497a28d905791a152d0e6b21451992b846524e41ca23a25d9ea71d670b5",
+        "buildings.npy": "92d8ec7d648ca50085f25f3f078503cb46bd3a5eb1219f6f059495517207235f",
+        "fence.npy": "35d65dc7395d53a9d19317cad60198b4d19ed07fab5d606bb8d0d6126e4f9a99",
+        "frames.csv": "22b4d47aa724c22cfe18b884e3670658f1a89133b5d58ef30abd2c7290b312c6",
+        "markings.npy": "bd467427f9c73e79a656e41a47d82dd3c107a6072a374c1c493f7a257f3470e4",
+        "other.npy": "817f610160747f8609341e1527bcc5cf6d7ee8f8700c198591f5da034d1876b0",
+        "posts.npy": "5913f43684fb5ad395a8548527d228af72cd33cdd937208b682e36918f7636ba",
+        "rail.npy": "ed4614fb3ddf220b15e9b20cbf4550bbbdd5d2483127469847646704745ac7b9",
+        "road.npy": "89a1426514b32355d446d8eec46b3224c3fe9e222145a94710a4b7cd3611e3e7",
+        "sidewalk.npy": "9f9cce3bda71fb85df4479d1e8828c3bb7c08ded6edbf1b22dd674a64a8b44c3",
+        "summary.csv": "9c98e81148748315ca08ef0757f739899a93bb2ed8ff6d25784f19e484f80ec4",
+        "tag23.npy": "2dc5e1e238fea270363fba95248a20192960d530789212a52c0cb8e3adaba747",
+        "traffic.npy": "3b7e084a7ef0ffab6d41da93f654c8768233c362647f8c7ba0fbf044730d5577",
+        "vegetation.npy": "1b1fdd0b8df858f40ee171e426100013038c46e5f1b491c8b12d656a66b13059"
+      }
+    },
+    "runs/phase4_3a/turn/pairs": {
+      "trace": "6477166ad23ea74d924e60e40f6d96533142e57ba31b53d203bd51e3b326d04b",
+      "inputs": "85a041a1d5e30514981ccd26cd2bd504b4eb48a76e676d784b462537a387f35e",
+      "files": 1048,
+      "outputs": {
+        "bridge.npz": "e7787718623992a71e0bde3cfbbb12963b0de0f405ebc163fc6902c269588846",
+        "buildings.npz": "0860bdac953d7a198a70fa60c02a51bd6c554fe56dd28df8e947d995e31a480a",
+        "fence.npz": "2db37e7c4866f97c319d5e094fa6640fa801e77ea17b534841f25a973a02e7eb",
+        "frames.csv": "66c1c98e53c297741dc7e7a87cbadde11f2f8c5e103d1d47477d8365d96b71e8",
+        "markings.npz": "0a93a13243c6de612f0d5e799811aa33f628a4acf1b95ac286b495c371a5717d",
+        "other.npz": "30aeeb8d468700e31b831842ba8df2639514895f65d375ec7d52e241f96651ab",
+        "posts.npz": "8b0d07c4aa799e1c6bb4e3b000f2336988da6cab9a1f71defda6271f880b5bab",
+        "road.npz": "6623a41b948d80bc0bad04c13908446862fa7c4d0cc47369c6752e3bde2a4ed9",
+        "sidewalk.npz": "3a439e243e0ea0c039736e80c709045b84b3f9984e063805f93cd1b33d53b600",
+        "summary.csv": "d3f53bd61b48d4d0309e57e88da62e6b42b7acf31e1ca4da0e463e81359cb97e",
+        "tag23.npz": "661ec518b08d1fe0da998e99b400b92835f599600ccb9a6b907a7cde01bab7e9",
+        "traffic.npz": "ed845b65ad3d6ada20cf2a5145ea929ce3fbb71587040d61ec0063608a29ce3a",
+        "vegetation.npz": "f749df8dc6cfd9ec09247c28ec40a06698c4fa9ed679337504fe7eda1867195e"
+      },
+      "f_tangent": 160.5417022705078,
+      "f_fisheye": 231.59557192656433
+    },
+    "runs/phase4_3b/turn/audit": {
+      "trace": "655797bf84738510f8e24da373337e5b785d3ede47b5b99c81629eaa614b749c",
+      "inputs": "0871e88a65b4bfffacf4e713aadbfc33ba0e6c73ada3146109d52ffe19796d0c",
+      "files": 980,
+      "outputs": {
+        "frames.csv": "a8cc7781be314442f1fd2b06678becfc3c815101643967cbeb3a582e5e2ef189",
+        "summary.csv": "a4e43fe79af47fbca11536fbf7ba9348830ee6d71f321381809e5adbf72d22cc"
+      },
+      "checked": [
+        16936,
+        13688,
+        3356
+      ],
+      "angles": 4000,
+      "checks_per_point": 10
+    },
+    "runs/phase4_3d/turn/support": {
+      "trace": "bb5b4e132e19a6545b66f7b32fededf6eb372273e051fc4ea88538e503554e41",
+      "inputs": "d777f8e7273297a170524a431896702d9422712caee38ed27b0a6c73b7e56293",
+      "files": 1594,
+      "outputs": {
+        "frames.csv": "758763ee0e7143bb802aefd08901e29efce2006d2a8f2c3853e5264692b55772",
+        "summary.csv": "d23389f261b5a0cacf0b2fe89d9aec8693c0349c1a1a8688a0b3efc7f66f291f"
+      }
+    }
+  },
+  "files": {
+    "reach.csv": "f83c14cb7597a949cae420cd565415a90f48a1cbf23c66ac5f7bad766ac4855f",
+    "pairs.csv": "56e0749177749de0f05771a6eb4ad6d9615c96887ff381348f53e65721196e1f",
+    "audit.csv": "3cfeeced9d72ec91a86298a81f806d24bfbd5bc76292274bdb93c5462e62f64a",
+    "support.csv": "a98c1afde660a761ae0b7afaf8d009cca285dc5a1fdd869bd2d062b51ef2a36f",
+    "tag23.csv": "d4ac0141611f88cc687df33f531327ca8d5573bd94d1f78ac5134818020068c6",
+    "overview.csv": "dbbe504a271ba40bbce62a1fa762eabcf9869a7d8423514c05938fbc419b35ec"
+  }
+}

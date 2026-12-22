@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RealityView · 同位置对照</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#101619;color:#ecf2f5;font:15px/1.6 system-ui,sans-serif;--green:#69e6c6;--red:#ff987d;--yellow:#ffdc71}
+main{max-width:1192px;padding:18px 16px;margin:auto}
+h1{font-size:22px;letter-spacing:.02em;font-weight:600;margin:0}
+small,p{color:#acbec6;font-size:14px;margin:6px 0 12px}
+header,nav,.bar,.details{display:flex;gap:7px;align-items:center;flex-wrap:wrap}
+header,.details{justify-content:space-between}
+header{margin-bottom:16px}
+header span{color:var(--green);font-size:13px;letter-spacing:.06em}
+section{display:grid;grid-template-columns:minmax(0,832px) minmax(265px,1fr);gap:24px}
+button,select{color:inherit;background:#202c32;border:1px solid #38474f;border-radius:7px;font:inherit;padding:6px 11px;cursor:pointer;white-space:nowrap}
+select{appearance:none;-webkit-appearance:none;color:#ecf2f5;background:#202c32 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%2369e6c6' stroke-width='2' fill='none'/%3E%3C/svg%3E") no-repeat right 10px center;padding-right:31px!important}
+button:hover,select:hover{border-color:#85c6be}
+button[aria-pressed=true]{background:var(--green);color:#09231f;border-color:var(--green)}
+input{accent-color:var(--green);min-width:82px;flex:1;cursor:pointer}
+output,#now{font-variant-numeric:tabular-nums}
+output{min-width:108px;text-align:right}
+#plane{position:relative;width:100%;aspect-ratio:832/480;background:black;cursor:pointer;margin:10px 0}
+#plane img,canvas{width:100%;height:100%;position:absolute;inset:0;pointer-events:none}
+#plane,#hold{user-select:none;touch-action:none;-webkit-touch-callout:none;-webkit-user-select:none}
+#plane[data-loading]::after{content:attr(data-loading);position:absolute;top:48%;text-align:center;left:0;right:0;color:#eee;background:#131a21}
+aside{border-top:1px solid #39464d}
+h2{font-size:15px;margin:12px 0 8px}
+aside select{width:100%;margin-bottom:6px}
+#legend{min-height:48px;font-size:14px}
+#now{color:var(--green)}
+#readout{margin-top:12px;font-size:14px}
+#readout div{padding:7px 0;border-bottom:1px solid #2e3940}
+#readout b{font-weight:500;font-variant-numeric:tabular-nums}
+.green{color:var(--green)}.red{color:var(--red)}.yellow{color:var(--yellow)}
+#samples{display:grid;gap:5px}
+#samples button{text-align:left;white-space:normal;font-size:14px}
+#samples button[aria-current=true]{border-color:var(--green)}
+#modes{margin-bottom:10px}
+@media(max-width:960px){main{max-width:864px}section{display:block}aside{margin-top:16px}#samples{grid-template-columns:1fr 1fr}#legend{min-height:0}}
+@media(max-width:580px){button,select{font-size:13px;padding:6px}body{font-size:14px}main{padding:10px}output{min-width:auto}.bar{gap:4px}}
+</style>
+<main>
+<header><h1>RealityView　同位置对照</h1><span>CARLA　/　8 米机位　/　202 帧</span></header>
+<section><div>
+<div class="bar">
+<select id="route" aria-label="路线"><option value="straight">直行</option><option value="turn">右转</option></select>
+<button id="prev" aria-label="前一帧">◀</button>
+<input id="time" aria-label="帧号" type="range" min="0" max="100" value="41">
+<button id="next" aria-label="后一帧">▶</button>
+<output id="stamp"></output>
+</div>
+<div id="plane" title="按住显示对照，松开显示当前版本"><canvas width="832" height="480" id="mask" hidden></canvas></div>
+<nav id="modes"><button>原始基线</button><button>仅改间隔</button><button>两项优化</button><button>模拟器参考</button></nav>
+<div class="details"><div class="bar"><button id="hold">按住看基线</button><button id="blink">自动切换</button></div><b id="now"></b></div>
+<p>按住画面或空格键看对照，松开恢复。左右键逐帧查看。自动切换时隐藏标记。</p>
+</div>
+<aside>
+<h2>在两项优化上标出差异</h2>
+<select id="layer" aria-label="标记类型">
+<option>不加标记</option><option>空间通过与退步</option><option>颜色更接近或偏离参考</option><option>两项合计改变了哪里</option><option>只看第二项改变了哪里</option>
+</select>
+<div id="legend"></div>
+<div id="readout"></div>
+<h2>定位到代表帧</h2>
+<nav id="samples"></nav>
+</aside></section>
+<p>无损投影 · 832 × 480 · 10 帧/秒。计数排除自车和无效参考位置。空间通过要求来源有效、类别相同、距离误差不超过 20 厘米或参考距离的 2%（取大值）。颜色按 RGB 三通道绝对差的平均值计算，15/255 仅为统计阈值。</p>
+</main>
+<script>
+'use strict';
+const data=FRAME_DATA;
+const $=id=>document.getElementById(id), modes=[...$('modes').children], plane=$('plane'), mask=$('mask');
+window.maps={};
+const frames=Array.from({length:4},()=>{
+  const im=document.createElement('img'); im.alt=''; plane.insertBefore(im,mask); return im;
+});
+const shortcuts=[
+ ['straight',41,'直行 41　空间净增最多'],
+ ['straight',96,'直行 96　空间净损最多'],
+ ['straight',65,'直行 65　上方树冠和左侧红车'],
+ ['turn',56,'右转 56　颜色改善较多'],
+ ['turn',33,'右转 33　花坛附近仍有缺口']
+];
+const descriptions=[
+ '默认与原始基线对照。选最后一项可单独比较上方校正。',
+ '<span class="green">绿　原来未通过，现在通过</span><br><span class="red">红　原来通过，现在未通过</span>',
+ '<span class="green">绿　更接近参考</span>　<span class="red">红　更偏离</span><br>只看两版都有来源、误差变化超过 15 的位置。',
+ '<span class="yellow">黄　组合与基线相差超过 15</span><br>包含缺口变化。颜色改变不代表改善。',
+ '<span class="yellow">黄　组合与仅改间隔相差超过 15</span><br>按住对照可查看仅改间隔的画面。'
+];
+let mode=2,layer=0,held=false,timer=0,current='',loadId=0;
+const fmt=n=>n.toLocaleString('zh-CN');
+const pct=(a,b)=>(100*a/b).toFixed(2)+'%';
+function show(){
+  const shown=held?(mode===0?2:layer===4?1:0):mode;
+  frames.forEach((im,i)=>im.hidden=i!==shown);
+  modes.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===shown)));
+  $('now').textContent='当前 · '+modes[shown].textContent;
+  $('hold').textContent=mode===0?'按住看两项优化':layer===4?'按住看仅改间隔':'按住看基线';
+  $('blink').textContent=timer?'停止切换':'自动切换';
+  $('blink').setAttribute('aria-pressed',String(!!timer));
+  mask.hidden=!layer||held||!!timer||shown!==2||mask.dataset.key!==current+'-'+layer;
+}
+function draw(){
+  const key=current,which=layer;
+  show();
+  if(!which)return;
+  if(!maps[key]){
+    const s=document.createElement('script');
+    s.src=$('route').value+'/visual/'+$('time').value.padStart(3,'0')+'.js';
+    s.onload=()=>{s.remove();if(key===current&&maps[key])draw()};
+    s.onerror=()=>{s.remove();if(key===current)$('legend').textContent='标记读取失败'};
+    document.head.appendChild(s);
+    return;
+  }
+  const ctx=mask.getContext('2d'),pixels=ctx.createImageData(832,480);
+  const ids=[[],[0,1],[4,5],[2],[3]][which];
+  ids.forEach((id,j)=>{
+    const bits=atob(maps[key][id]),color=ids.length===1?[255,220,48,191]:j?[255,79,47,205]:[0,255,175,205];
+    for(let i=0;i<bits.length;i++){
+      let byte=bits.charCodeAt(i);
+      for(let k=0;byte;k++,byte>>=1)if(byte&1)pixels.data.set(color,4*(8*i+k));
+    }
+  });
+  ctx.putImageData(pixels,0,0);
+  mask.dataset.key=key+'-'+which;
+  show();
+}
+function stop(){
+  clearInterval(timer);timer=0;held=false;
+}
+function select(value){
+  stop();mode=value;
+  if(mode!==2){$('layer').selectedIndex=0;layer=0}
+  $('legend').innerHTML=descriptions[layer];
+  draw();
+}
+function load(){
+  const r=$('route').value,t=+$('time').value,c=data[r][t],p=String(t).padStart(3,'0');
+  const paths=['../phase3_8m/'+r+'/input/frames_pc/0'+p+'.png',...['prefer','mixlocal','gt'].map(n=>r+'/visual/'+n+'_'+p+'.png')];
+  current=r+t;
+  const token=++loadId;
+  plane.dataset.loading='正在读取无损画面';
+  frames.forEach((im,i)=>{im.src=paths[i]});
+  Promise.all(frames.map(im=>im.decode())).then(()=>{
+    if(token===loadId)delete plane.dataset.loading;
+  }).catch(()=>{if(token===loadId)plane.dataset.loading='画面读取失败，请在本机原目录打开'});
+  $('stamp').textContent='第 '+t+' 帧 · '+(t/10).toFixed(1)+' 秒';
+  $('prev').disabled=t===0;$('next').disabled=t===100;
+  const delta=c.gain-c.loss;
+  const rows=[
+   ['空间净增（像素）',(delta>0?'+':'')+fmt(delta)],
+   ['新增通过 / 退步',fmt(c.gain)+' / '+fmt(c.loss)],
+   ['填补 / 新增缺口',fmt(c.new)+' / '+fmt(c.lost)],
+   ['两项合计变化 > 15',pct(c.above15,c.n)],
+   ['仅第二项变化 > 15',pct(c.above15_timer,c.n)]
+  ];
+  $('readout').innerHTML='<strong>当前帧 · 两项优化对比基线</strong>'+rows.map(([s,n])=>'<div class="details"><span>'+s+'</span><b>'+n+'</b></div>').join('');
+  [...$('samples').children].forEach((b,i)=>b.setAttribute('aria-current',String(current===shortcuts[i][0]+shortcuts[i][1])));
+  select(mode);
+}
+shortcuts.forEach(([r,t,name])=>{
+ const b=document.createElement('button');b.textContent=name;
+ b.onclick=()=>{$('route').value=r;$('time').value=t;mode=2;load()};
+ $('samples').appendChild(b);
+});
+modes.forEach((b,i)=>b.onclick=()=>select(i));
+$('layer').onchange=()=>{layer=$('layer').selectedIndex;select(2)};
+$('time').oninput=$('route').onchange=load;
+function step(d){$('time').value=Number($('time').value)+d;load()}
+$('prev').onclick=()=>step(-1);$('next').onclick=()=>step(1);
+function press(){stop();held=true;show()}
+function release(){if(held&&!timer){held=false;show()}}
+for(const el of [plane,$('hold')]){
+  el.onpointerdown=e=>{if(e.button!==0)return;e.preventDefault();el.setPointerCapture(e.pointerId);press()};
+  el.onlostpointercapture=el.onpointerup=el.onpointercancel=release;
+}
+$('blink').onclick=()=>{
+ if(timer)stop();
+ else{mode=2;held=true;timer=setInterval(()=>{held=!held;show()},850)}
+ show();
+};
+window.onkeydown=e=>{
+ if(e.altKey||e.ctrlKey||e.metaKey||e.target.tagName==='SELECT')return;
+ if(e.code==='Space'){e.preventDefault();if(!e.repeat)press()}
+ if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();step(e.key==='ArrowLeft'?-1:1)}
+};
+window.onkeyup=e=>{if(e.code==='Space')release()};
+window.onblur=()=>{stop();show()};
+load();
+</script>
+</html>

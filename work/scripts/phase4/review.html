@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RealityView · 4.1 误差回查</title>
+<style>
+*{box-sizing:border-box}
+body{margin:auto;max-width:1240px;padding:3vw;background:#101820;color:#e6eef2;font:16px/1.65 system-ui,sans-serif}
+header{border-bottom:1px solid #364750;padding-bottom:24px}
+header small{letter-spacing:.15em;color:#8fe1cc}
+h1,h2,h3{line-height:1.32;margin:.7em 0}h1{font-size:clamp(26px,4vw,46px)}h2{margin-top:1.6em}
+p{color:#b5c4cf;font-size:.93em;margin:.7em 0}a{color:#94d8f1;text-underline-offset:.26em}
+.nav{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+button,header a{font:inherit;background:#213543;color:#e9f3f9;border:1px solid #446074;cursor:pointer;border-radius:6px;padding:5px 14px;text-decoration:none}
+button:hover,header a:hover{color:#94ffea;background:#2a4756}
+video,img{background:#172129;width:100%;display:block;border-radius:6px}video{max-height:79vh}
+summary{padding:11px 6px;cursor:pointer}summary b{display:inline-block;min-width:10em}
+details{border-top:1px solid #30414a}details[open]{padding-bottom:12px}
+.gain{color:#ff9877}.both{color:#62e0c9}.loss{color:#ffcc67}h3{margin-top:1.6em}
+</style></head>
+<body id="top"><header><small>REALITYVIEW　 /　 CARLA　 /　 04.1</small>
+<h1>源距离误差与 8 米 Follow</h1>
+<p>两条开发片分别从 0 秒开始，每秒 10 帧，共 101 帧。日期和帧号以实验记录为准。仅复用既有结果。</p>
+<p>“一致”只检查类别和光轴深度。右转草岸有跨实例匹配，银车侧窗存在深度歧义。水面窗口两组均无一致样本，详见连续窗口记录。</p>
+<a href="#straight">Town02　直行 ↓</a>　<a href="#turn">Town01　右转 ↓</a></header>
+<!-- sections -->
+<script>
+for(const section of document.querySelectorAll('section')){
+  const [target,source]=section.querySelectorAll('video');
+  for(const btn of section.querySelectorAll('button')){
+    btn.addEventListener('click',()=>{
+      const isSource='source' in btn.dataset;
+      const video=isSource?source:target;
+      if(isSource)section.querySelector('.source').open=true;
+      const t=btn.dataset.step ? Math.floor(target.currentTime*10+1e-5)+Number(btn.dataset.step)
+             :Number(isSource?btn.dataset.source:btn.dataset.frame);
+      target.pause();
+      source.pause();
+      video.currentTime=(Math.max(0,Math.min(100,t))+.05)/10;
+      if(!btn.dataset.step)video.scrollIntoView({block:'center'});
+    });
+  }
+}
+</script>
+</body></html>

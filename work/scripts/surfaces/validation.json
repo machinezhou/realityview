@@ -1,0 +1,10 @@
+{
+  "reason":"First sealed comparison rejected all new arms. Local searches disturbed stable surfaces and motion. Near-first selection also replaced consistent surfaces.",
+  "parent":"phase4_5c",
+  "stopping":"One further two-factor validation batch. No scene-specific parameters. Use the same selection criteria or retain the two-goal reference.",
+  "patch":"Cross-check prior and local photometric proposals against earlier depth and raw colour using independent viewpoints. Require improved re-observation support and robust nearby scale agreement. Keep ground and limit displacement.",
+  "layers":"Also search for background visible intermittently through occlusion. Demand agreement over a wider time sampling and neighbourhood plus contradiction of old location. Preserve ground.",
+  "guard":"Require alternative cross-time support above the original and reject ambiguous depth changes and motion.",
+  "front":"Same, with a larger margin, neighbourhood support and time spread.",
+  "ages":[1,2,3,4,5,6,7,8,9,10,11,12,14,16,18,20,22,24,27,30,34,38,43,48]
+}

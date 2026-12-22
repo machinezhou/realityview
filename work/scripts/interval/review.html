@@ -1,0 +1,48 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RealityView · 测距间隔对照</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1680px;padding:1.6rem 2vw;background:#10171c;color:#e8eef2;font:15px/1.55 system-ui,sans-serif}
+h1{font-size:clamp(22px,2vw,32px);margin:.15em 0}small,p{color:#acbdc6}b,em{color:#80e2c7;font-style:normal}header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between}
+button,select{color:inherit;background:#203039;border:1px solid #46606d;padding:.5em .7em;border-radius:5px;font:inherit}
+button:hover,select:hover{border-color:#80e2c7}nav{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:.7rem 0}
+section{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}figure{margin:0}img{width:100%;background:#000;display:block}figcaption{margin:0 0 .35rem}
+table{border-collapse:collapse;width:100%;white-space:nowrap}td,th{text-align:right;padding:.42rem;border-bottom:1px solid #34444f}td:first-child,th:first-child{text-align:left}
+article{overflow:auto}tr.active{background:#183c39}a{color:#8ae2ef}strong{font-variant-numeric:tabular-nums}
+@media(max-width:760px){section{grid-template-columns:1fr}body{padding:1rem}}
+</style>
+<header><div><small>RealityView　/　4.5.1　/　CARLA · 8 米 Follow</small><h1>同一时刻，不同测距间隔</h1></div><b id="best"></b></header>
+<nav><select aria-label="片段" id="scene"></select><button id="back">上一帧</button><button id="next">下一帧</button><strong id="time"></strong><select aria-label="候选" id="pick"></select></nav>
+<section id="wall"></section>
+<p id="info"></p>
+<h2>全片结果</h2><nav><select id="route" aria-label="统计范围"><option value="all">全部 202 帧</option><option value="straight">直行 101 帧</option><option value="turn">右转 101 帧</option></select></nav>
+<article><table><thead><tr><th>方案</th><th>空间新增</th><th>空间丢失</th><th>空间净变</th><th>严格净变</th><th>缺口变化</th><th>相邻帧判定切换率</th></tr></thead><tbody id="data"></tbody></table></article>
+<p>统计单位为逐帧累计的环境像素。净变均相对短间隔基线。空间检查类别与深度，严格检查另要求同一物体和颜色相近。缺口变化为负表示缺口减少。相邻帧判定切换包括纠错和退步。上方展示五个事件的 15 张连续时刻样本，可点击查看原图。黑色区域含缺口，自车单列排除。模拟器参考只用于评估。</p>
+<script>
+const D=DATA_HERE, el=id=>document.getElementById(id)
+const names={A_verify:'0.6 秒基线',long:'3 秒整帧',adaptive:'整帧自选',fill:'仅补缺口',prefer:'共同有效时优先长间隔',linear:'线性加权',smooth:'非线性加权',angle:'观察夹角',witness:'夹角与第三帧复核',reference:'模拟器参考'}
+const clips=[['straight',41,'直行 · 车辆交会'],['straight',65,'直行 · 路旁树冠'],['turn',32,'右转 · 路口建筑'],['turn',48,'右转 · 桥边与外车'],['turn',80,'右转 · 桥墙和路面']]
+let offset=0
+const fmt=n=>Number(n).toLocaleString('zh-CN'), diff=n=>(n>0?'+':'')+fmt(n)
+for(let i=0;i<clips.length;i++)el('scene').add(new Option(clips[i][2],i))
+for(const a in names)if(a!=='reference')el('pick').add(new Option(names[a],a))
+el('pick').value=D.win
+el('best').textContent='全片严格净增最高　'+names[D.win]
+function render(){
+ const [r,mid]=clips[+el('scene').value],t=mid+offset,arm=el('pick').value
+ el('time').textContent='第 '+t+' 帧　'+(t/10).toFixed(1)+' 秒'
+ el('wall').innerHTML=['A_verify',arm,'long','reference'].map((a,i)=>{
+ const path=a==='reference'?'review/'+r+'_'+t+'.png':r+'/'+(['prefer','fill'].includes(a)?'morefollow':'follow')+'/'+a+'_'+String(t).padStart(3,'0')+'.png'
+ return '<figure><figcaption>'+(i===1?'<b>当前候选　'+names[a]+'</b>':names[a])+'</figcaption><a target="_blank" href="'+path+'"><img src="'+path+'" alt="'+names[a]+'"></a></figure>'}).join('')
+ const x=D.frames.find(x=>x.route===r&&x.arm===arm&&+x.t===t)
+ el('info').textContent='本帧相对基线　空间净变 '+diff(x.gain-x.loss)+'　严格净变 '+diff(x.strict_gain-x.strict_loss)+'　｜　方向键逐帧切换'
+ el('data').innerHTML=D.scores.filter(x=>x.route===el('route').value).sort((a,b)=>b.strict_net-a.strict_net).map(x=>'<tr class="'+(x.arm===arm?'active':'')+'">'+[names[x.arm],fmt(x.gain),fmt(x.loss),diff(x.net),diff(x.strict_net),diff(x.hole_delta),(x.flip*100).toFixed(2)+'%'].map(k=>'<td>'+k+'</td>').join('')+'</tr>').join('')
+}
+function move(s){offset+=s;if(Math.abs(offset)>1){el('scene').value=(+el('scene').value+s+clips.length)%clips.length;offset=-s}render()}
+el('scene').value=2
+el('scene').onchange=()=>{offset=0;render()}
+el('pick').onchange=el('route').onchange=render
+el('back').onclick=()=>move(-1)
+el('next').onclick=()=>move(1)
+document.onkeydown=e=>{if(e.target.tagName!=='SELECT'&&['ArrowLeft','ArrowRight'].includes(e.key))move(e.key==='ArrowLeft'?-1:1)}
+render()
+</script></html>

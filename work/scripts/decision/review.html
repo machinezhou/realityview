@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RealityView · 判断规则复核</title>
+<style>
+:root{color-scheme:dark;font:15px system-ui,sans-serif;background:#10161d;color:#e9edf2}
+body{max-width:1460px;margin:auto;padding:20px}header,nav,.line{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+h1{font-size:20px;margin:0 auto 0 0}nav{margin:20px 0 14px}a{color:#7fe1ce}select,button{border:1px solid #405166;background:#1d2835;color:inherit;border-radius:7px;padding:8px 11px;font:inherit;cursor:pointer}
+.stage{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+figure{margin:0;min-width:0}img{width:100%;display:block;background:#000;aspect-ratio:832/480}
+figcaption{padding:10px 0;color:#98c3fa}figure+figure figcaption{color:#7fe1ce}
+input{accent-color:#67dfc6;min-width:110px;flex:1}.line{margin:16px 0}output{font-variant-numeric:tabular-nums}
+p{color:#afbecf;line-height:1.7}#badge{font-size:14px;color:#ffcd8a}.solo{grid-template-columns:1fr;max-width:1050px;margin:auto}.solo figure:first-child{display:none}
+@media(max-width:840px){.stage{grid-template-columns:1fr}body{padding:12px}}
+</style>
+<header><h1>RealityView　判断规则复核</h1><span id="badge">开发片 · 无生成 · 8 米</span><a id="movie">连续对照视频</a></header>
+<nav><select aria-label="路线" id="route"><option value="straight">直行</option><option value="turn">右转</option></select>
+<label>左 <select id="left"></select></label><label>右 <select id="right"></select></label>
+<button id="flip">交换</button><button id="solo">单图叠看</button></nav>
+<div class="stage" id="panes">
+<figure><img id="a" alt="左侧对照"><figcaption id="la"></figcaption></figure>
+<figure><img id="b" alt="右侧对照"><figcaption id="lb"></figcaption></figure></div>
+<div class="line"><button id="play">播放</button><button id="prev" aria-label="上一帧">←</button><input aria-label="帧" id="t" type="range" min="0" max="100" value="41"><button id="next" aria-label="下一帧">→</button><output id="time"></output></div>
+<div id="data"></div>
+<p>单图模式中按住画面查看左侧，松开恢复右侧。可用左右键逐帧核对。播放按 10 Hz 请求原尺寸无损帧，连续观看可直接打开视频。统计仅含有效环境位置，空间通过要求类别及深度一致，严格通过另要求同实例及颜色接近。黑色区域含自车和缺口。</p>
+<script>
+const scores=__DATA__;
+const labels={A:"冻结基线",mixlocal:"旧间隔与上方组合",patch_guard:"审计前四项",ground:"① 近地高度",timing:"② 证据不足回短",upper:"③ 回短＋上方复核",local:"④ 回短＋局部校正",history:"⑤ 回短＋历史重选",contact:"④ 回短＋地面复核",contact_history:"⑤ 回短＋地面复核",sym_timing:"② 对称判断",sym_upper:"③ 对称＋上方复核",sym_local:"④ 对称＋局部校正",sym_history:"⑤ 对称＋历史重选",truth:"模拟器参考"};
+const el=x=>document.getElementById(x),left=el("left"),right=el("right"),route=el("route"),t=el("t"),panes=el("panes");
+for(const k in labels)for(const q of [left,right])q.add(new Option(labels[k],k));
+left.value="patch_guard";right.value="sym_history";let job=null;
+function show(hold=false){
+ const n=Number(t.value),r=route.value,s=scores[r],l=left.value,h=right.value;
+ const folder=k=>k.startsWith("sym_")?"../phase4_5d_symmetric/"+r+"/score":r+"/"+(k.startsWith("contact")?"contact_score":"score");
+ const path=k=>folder(k)+"/"+k.replace(/^sym_/,"")+"/"+String(n).padStart(3,"0")+".png";
+ el("a").src=path(l);el("b").src=path(hold?l:h);
+ el("la").textContent=labels[l];el("lb").textContent=labels[hold?l:h];
+ el("time").value="第 "+n+" 帧　"+(n/10).toFixed(1)+" 秒";
+ el("movie").href=folder(h)+"/comparison.mp4";
+ const v=s[l]?.[n],w=s[h]?.[n],fmt=x=>(x>0?"+":"")+x.toLocaleString("zh-CN");
+ el("data").textContent=v&&w?"本帧右侧相对左侧　空间通过 "+fmt(w[0]-v[0])+"　严格通过 "+fmt(w[1]-v[1])+"　缺口 "+fmt(w[2]-v[2]):"参考画面仅用于核验";
+}
+function step(i){t.value=(Number(t.value)+i+101)%101;show()}
+for(const q of [left,right,route,t])q.oninput=()=>show();
+el("flip").onclick=()=>{[left.value,right.value]=[right.value,left.value];show()};
+el("solo").onclick=()=>{const s=panes.classList.toggle("solo");el("solo").textContent=s?"双图并排":"单图叠看";show()};
+el("b").ondragstart=e=>e.preventDefault();
+el("b").onpointerdown=e=>{if(panes.classList.contains("solo")){e.target.setPointerCapture(e.pointerId);show(true)}};
+el("b").onlostpointercapture=()=>show();
+el("prev").onclick=()=>step(-1);el("next").onclick=()=>step(1);
+document.onkeydown=e=>{if(!["ArrowLeft","ArrowRight"].includes(e.key)||e.target.tagName==="SELECT")return;e.preventDefault();step(e.key==="ArrowLeft"?-1:1)};
+el("play").onclick=()=>{if(job){clearInterval(job);job=null}else job=setInterval(()=>step(1),100);el("play").textContent=job?"暂停":"播放"};
+show()
+</script></html>

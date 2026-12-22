@@ -1,0 +1,13 @@
+{
+  "base":"phase4_5b / mixlocal",
+  "seed":0,"future_frames":0,"lags":[2,4,6,9,13,19,27,38,50],
+  "surface":["base","patch","layers"],
+  "history":["off","guard","front"],
+  "arms":"full factorial, same rules across both routes, no per-frame tuning",
+  "patch":"Photometric range sweep. Local corrections require multi-view angular support, lower cost, same-surface spatial agreement and a resolved minimum. Keep estimated ground.",
+  "layers":"patch plus strong, spatially coherent alternatives outside the local range band. No extension across foreground colour edges.",
+  "guard":"Challenge occupied positions only with conflicting nearer historical clusters that survive the original envelope, free-space, stale and low occlusion checks. Preserve simultaneous ground and all valid coverage.",
+  "front":"guard with stronger temporal and spatial support and no near-ground replacements.",
+  "selection":"For surface and final selection require positive geometry and strict on each route versus base, zero source loss, no increases in aggregate fixed mean or severe depth count and no increase in global temporal flips above 0.25 percentage points. Check traffic, road, sidewalk, markings, leakage, holes and large local regressions separately. Require an incremental win of both geometry and strict per route for history over chosen surface. Among eligible candidates prioritize strict gains. No production substitution.",
+  "budget":"One sealed proposal pass per route, three render branches per route, shared provenance for history variants. Keep all outcomes. No new training, inference model, or capture."
+}

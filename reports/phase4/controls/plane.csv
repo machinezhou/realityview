@@ -1,0 +1,13 @@
+route,arm,group,loss,hole,direction,category,near,far
+straight,sidewalk,sidewalk,270581,209689,0,32602,487,27803
+straight,sidewalk,road,14141,322,0,13818,1,0
+straight,sidewalk,markings,0,0,0,0,0,0
+straight,flat,sidewalk,285313,208200,0,48888,489,27736
+straight,flat,road,94165,31289,0,57709,38,5129
+straight,flat,markings,35292,346,0,34591,0,355
+turn,sidewalk,sidewalk,450688,132627,0,44928,118,273015
+turn,sidewalk,road,23143,1413,0,21426,2,302
+turn,sidewalk,markings,0,0,0,0,0,0
+turn,flat,sidewalk,481625,129952,0,78347,121,273205
+turn,flat,road,220156,158117,0,42434,3801,15804
+turn,flat,markings,16173,2528,0,13536,33,76

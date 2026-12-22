@@ -1,0 +1,1691 @@
+{
+  "base": "88059e0d21b3e700ebdb6c34ed1decf0d5a189e2",
+  "entry": "phase4_1",
+  "code": {
+    "audit.py": "a8739042615305ee86604d57cf4b92f84475b7c5b34b95ea443649b60c4550ed",
+    "both.sh": "d379811dccfc691857a1ba98b1e6aac16a1ee68d886e792aa02712c42d845b31",
+    "inputs.py": "6c6abc932ad72521fe12ba65fad4a647a00900341c1b3bae8654fab034530a64",
+    "measure.py": "31d9fb600d9190e03f9a56681f6d124456fd279978e8f0f36f06f15fd9ee7353",
+    "package_results.py": "e4ee161df2b3d49efb994857d537d593c21a71fc0baba7d91c4fee3264259da7",
+    "review.html": "b184a0937e7da41e933a21bda3ffc12daa444f3f5a7f3c8957fcddd0c165e09a",
+    "review.py": "f9c5683c464baacdb27301fef0bd82fc8f0a2dc9740f7ba4ebb57ca730e8ca27",
+    "run.sh": "89ed42b19fd761e01d966cd27af5e21955d92edcb55ac560893239aebb46be3f",
+    "verify.py": "58e7aa898d0664db53c0ccca92b61195190a4a3801b055c4f3fc78392fdc0025"
+  },
+  "config": "45b910d16f90926a30840015a94367fcf83d8e1a1140b3834d8c803d55be4026",
+  "routes": {
+    "straight": {
+      "manifests": {
+        "audit/inputs": "9889f181d5e7331a12a103099e6db6a7cc642c267914e50b7195d727ed5ba258",
+        "audit/frozen": "628a321f54850b3a1a7f1253d80d8658807b2343edd620d334354e04135937fe",
+        "measure1/results": "b61ecaa09bdb02dff86f0ddad5d67264b8785b2839ba2f49c406745a42d40a90",
+        "review/media": "acaea6f75d2270e2c68d312da4eb3cd8c14d6cd007c358c78b68be753c049f07",
+        "verify/checks": "cadc2f7fda56d0c8d3c2ded3b6722e7370a6fa17447036ff4baa55b6d70ff7d2"
+      },
+      "audit_launcher": "5de199a1c595d7fe016a4b3b75fe3667a3aa90d92349197699e06946af261738",
+      "inputs": 1657,
+      "model": [
+        {
+          "repo": "yyfz233/Pi3X",
+          "revision": "bb1deea4d7423de5b30691739cb451a3f57dc1d5",
+          "file": "config.json",
+          "size": 44,
+          "sha256": "0e7d23382f8dc98b6eb15c546a5cb6bfe0021e290d43d72adb0842d57b031967",
+          "linked": false
+        },
+        {
+          "repo": "yyfz233/Pi3X",
+          "revision": "bb1deea4d7423de5b30691739cb451a3f57dc1d5",
+          "file": "model.safetensors",
+          "size": 5440325620,
+          "sha256": "69972d6e1c4492cb4d737a84fe940e357087d81c52f5c9b7c160b49c1f41669a",
+          "linked": false
+        }
+      ],
+      "wrapper": "8693e93bb6ceee6844d3a296fd71fc39ca8514564e02bee960bc8d9b813f6bf0",
+      "seed": 0,
+      "source_actors": [
+        32707,
+        32695,
+        43218
+      ],
+      "min_speed_mps": [
+        5.4999542236328125,
+        4.499969482421875,
+        4.499969482421875
+      ],
+      "time_origin": 0,
+      "stream": "Town02",
+      "numpy": "2.5.5",
+      "opencv": "5.1.0",
+      "intersection": {
+        "A/common": {
+          "n": 3700811,
+          "absrel": 0.121532,
+          "under10": 0.439551,
+          "bias": 0.080687,
+          "mae": 1.22284
+        },
+        "A/edge": {
+          "n": 570337,
+          "absrel": 0.167057,
+          "under10": 0.42225,
+          "bias": -0.018786,
+          "mae": 4.22485
+        },
+        "A/road": {
+          "n": 1587905,
+          "absrel": 0.110749,
+          "under10": 0.419817,
+          "bias": 0.110425,
+          "mae": 0.28769
+        },
+        "A/cars": {
+          "n": 71460,
+          "absrel": 0.147262,
+          "under10": 0.329597,
+          "bias": 0.097646,
+          "mae": 1.3889
+        },
+        "A/green": {
+          "n": 1139121,
+          "absrel": 0.140567,
+          "under10": 0.424076,
+          "bias": 0.031777,
+          "mae": 2.62931
+        },
+        "A/building": {
+          "n": 54754,
+          "absrel": 0.142759,
+          "under10": 0.596431,
+          "bias": -0.086166,
+          "mae": 7.94248
+        },
+        "A/near": {
+          "n": 2239663,
+          "absrel": 0.112916,
+          "under10": 0.424212,
+          "bias": 0.112098,
+          "mae": 0.26661
+        },
+        "A/far": {
+          "n": 415154,
+          "absrel": 0.170966,
+          "under10": 0.426124,
+          "bias": -0.103219,
+          "mae": 6.45102
+        },
+        "A/mid": {
+          "n": 1045994,
+          "absrel": 0.120361,
+          "under10": 0.477725,
+          "bias": 0.086422,
+          "mae": 1.19527
+        },
+        "A/all": {
+          "n": 3705756,
+          "absrel": 0.121875,
+          "under10": 0.439193,
+          "bias": 0.080489,
+          "mae": 1.23596
+        },
+        "A/new": {
+          "n": 0,
+          "absrel": 0.0,
+          "under10": 0.0,
+          "bias": 0.0,
+          "mae": 0.0
+        },
+        "B/common": {
+          "n": 3700811,
+          "absrel": 0.137962,
+          "under10": 0.629668,
+          "bias": 0.08397,
+          "mae": 1.12701
+        },
+        "B/edge": {
+          "n": 570337,
+          "absrel": 0.154983,
+          "under10": 0.516454,
+          "bias": -0.074823,
+          "mae": 4.11172
+        },
+        "B/road": {
+          "n": 1587905,
+          "absrel": 0.148292,
+          "under10": 0.635414,
+          "bias": 0.146821,
+          "mae": 0.31074
+        },
+        "B/cars": {
+          "n": 71460,
+          "absrel": 0.159525,
+          "under10": 0.650042,
+          "bias": 0.104675,
+          "mae": 1.28344
+        },
+        "B/green": {
+          "n": 1139121,
+          "absrel": 0.0994,
+          "under10": 0.674645,
+          "bias": -0.045219,
+          "mae": 2.31933
+        },
+        "B/building": {
+          "n": 54754,
+          "absrel": 0.124565,
+          "under10": 0.65924,
+          "bias": -0.097394,
+          "mae": 7.15059
+        },
+        "B/near": {
+          "n": 2239663,
+          "absrel": 0.166983,
+          "under10": 0.571729,
+          "bias": 0.164909,
+          "mae": 0.34066
+        },
+        "B/far": {
+          "n": 415154,
+          "absrel": 0.165916,
+          "under10": 0.48226,
+          "bias": -0.132874,
+          "mae": 6.21673
+        },
+        "B/mid": {
+          "n": 1045994,
+          "absrel": 0.064728,
+          "under10": 0.812231,
+          "bias": -0.003271,
+          "mae": 0.79062
+        },
+        "B/all": {
+          "n": 3705756,
+          "absrel": 0.138266,
+          "under10": 0.629081,
+          "bias": 0.083692,
+          "mae": 1.14039
+        },
+        "B/new": {
+          "n": 0,
+          "absrel": 0.0,
+          "under10": 0.0,
+          "bias": 0.0,
+          "mae": 0.0
+        },
+        "C/common": {
+          "n": 3700811,
+          "absrel": 0.164595,
+          "under10": 0.628543,
+          "bias": 0.108872,
+          "mae": 1.17629
+        },
+        "C/edge": {
+          "n": 570337,
+          "absrel": 0.154901,
+          "under10": 0.523213,
+          "bias": -0.079675,
+          "mae": 4.11307
+        },
+        "C/road": {
+          "n": 1587905,
+          "absrel": 0.189369,
+          "under10": 0.618714,
+          "bias": 0.186492,
+          "mae": 0.38964
+        },
+        "C/cars": {
+          "n": 71460,
+          "absrel": 0.171248,
+          "under10": 0.579751,
+          "bias": 0.112306,
+          "mae": 1.32534
+        },
+        "C/green": {
+          "n": 1139121,
+          "absrel": 0.095464,
+          "under10": 0.692866,
+          "bias": -0.050694,
+          "mae": 2.29948
+        },
+        "C/building": {
+          "n": 54754,
+          "absrel": 0.125249,
+          "under10": 0.669942,
+          "bias": -0.093904,
+          "mae": 7.14472
+        },
+        "C/near": {
+          "n": 2239663,
+          "absrel": 0.211654,
+          "under10": 0.565169,
+          "bias": 0.208432,
+          "mae": 0.42513
+        },
+        "C/far": {
+          "n": 415154,
+          "absrel": 0.16546,
+          "under10": 0.486241,
+          "bias": -0.134764,
+          "mae": 6.23098
+        },
+        "C/mid": {
+          "n": 1045994,
+          "absrel": 0.063489,
+          "under10": 0.820717,
+          "bias": -0.007604,
+          "mae": 0.77848
+        },
+        "C/all": {
+          "n": 3705756,
+          "absrel": 0.16486,
+          "under10": 0.627968,
+          "bias": 0.108554,
+          "mae": 1.18957
+        },
+        "C/new": {
+          "n": 0,
+          "absrel": 0.0,
+          "under10": 0.0,
+          "bias": 0.0,
+          "mae": 0.0
+        },
+        "D/common": {
+          "n": 3700811,
+          "absrel": 0.140898,
+          "under10": 0.706819,
+          "bias": 0.091516,
+          "mae": 1.07547
+        },
+        "D/edge": {
+          "n": 570337,
+          "absrel": 0.14625,
+          "under10": 0.553813,
+          "bias": -0.06937,
+          "mae": 3.9177
+        },
+        "D/road": {
+          "n": 1587905,
+          "absrel": 0.153741,
+          "under10": 0.717427,
+          "bias": 0.15176,
+          "mae": 0.31569
+        },
+        "D/cars": {
+          "n": 71460,
+          "absrel": 0.158448,
+          "under10": 0.674419,
+          "bias": 0.100774,
+          "mae": 1.27401
+        },
+        "D/green": {
+          "n": 1139121,
+          "absrel": 0.087831,
+          "under10": 0.725355,
+          "bias": -0.042734,
+          "mae": 2.15574
+        },
+        "D/building": {
+          "n": 54754,
+          "absrel": 0.117205,
+          "under10": 0.691876,
+          "bias": -0.08434,
+          "mae": 6.76392
+        },
+        "D/near": {
+          "n": 2239663,
+          "absrel": 0.176968,
+          "under10": 0.676763,
+          "bias": 0.174596,
+          "mae": 0.35059
+        },
+        "D/far": {
+          "n": 415154,
+          "absrel": 0.155843,
+          "under10": 0.514963,
+          "bias": -0.123566,
+          "mae": 5.91637
+        },
+        "D/mid": {
+          "n": 1045994,
+          "absrel": 0.057735,
+          "under10": 0.847322,
+          "bias": -0.001009,
+          "mae": 0.7062
+        },
+        "D/all": {
+          "n": 3705756,
+          "absrel": 0.141194,
+          "under10": 0.706137,
+          "bias": 0.091201,
+          "mae": 1.08899
+        },
+        "D/new": {
+          "n": 0,
+          "absrel": 0.0,
+          "under10": 0.0,
+          "bias": 0.0,
+          "mae": 0.0
+        },
+        "E/common": {
+          "n": 3700811,
+          "absrel": 0.118368,
+          "under10": 0.661389,
+          "bias": 0.068933,
+          "mae": 1.06195
+        },
+        "E/edge": {
+          "n": 570337,
+          "absrel": 0.151992,
+          "under10": 0.512176,
+          "bias": -0.067044,
+          "mae": 4.01439
+        },
+        "E/road": {
+          "n": 1587905,
+          "absrel": 0.107315,
+          "under10": 0.757447,
+          "bias": 0.106605,
+          "mae": 0.2165
+        },
+        "E/cars": {
+          "n": 71460,
+          "absrel": 0.156119,
+          "under10": 0.652631,
+          "bias": 0.10013,
+          "mae": 1.27766
+        },
+        "E/green": {
+          "n": 1139121,
+          "absrel": 0.091239,
+          "under10": 0.709517,
+          "bias": -0.042667,
+          "mae": 2.20611
+        },
+        "E/building": {
+          "n": 54754,
+          "absrel": 0.122092,
+          "under10": 0.677412,
+          "bias": -0.089344,
+          "mae": 7.0167
+        },
+        "E/near": {
+          "n": 2239663,
+          "absrel": 0.136108,
+          "under10": 0.635923,
+          "bias": 0.135095,
+          "mae": 0.27879
+        },
+        "E/far": {
+          "n": 415154,
+          "absrel": 0.159403,
+          "under10": 0.505044,
+          "bias": -0.126374,
+          "mae": 6.03636
+        },
+        "E/mid": {
+          "n": 1045994,
+          "absrel": 0.064098,
+          "under10": 0.777968,
+          "bias": 0.004785,
+          "mae": 0.76449
+        },
+        "E/all": {
+          "n": 4891592,
+          "absrel": 0.116323,
+          "under10": 0.660292,
+          "bias": 0.066416,
+          "mae": 0.99885
+        },
+        "E/new": {
+          "n": 1185836,
+          "absrel": 0.108906,
+          "under10": 0.658811,
+          "bias": 0.059379,
+          "mae": 0.75955
+        },
+        "J/common": {
+          "n": 3700811,
+          "absrel": 0.064943,
+          "under10": 0.86398,
+          "bias": 0.023274,
+          "mae": 0.97979
+        },
+        "J/edge": {
+          "n": 570337,
+          "absrel": 0.146681,
+          "under10": 0.533269,
+          "bias": -0.041292,
+          "mae": 3.91919
+        },
+        "J/road": {
+          "n": 1587905,
+          "absrel": 0.039852,
+          "under10": 0.979168,
+          "bias": 0.038423,
+          "mae": 0.11521
+        },
+        "J/cars": {
+          "n": 71460,
+          "absrel": 0.094843,
+          "under10": 0.766023,
+          "bias": 0.035292,
+          "mae": 1.17836
+        },
+        "J/green": {
+          "n": 1139121,
+          "absrel": 0.103937,
+          "under10": 0.669816,
+          "bias": -0.005403,
+          "mae": 2.26423
+        },
+        "J/building": {
+          "n": 54754,
+          "absrel": 0.137201,
+          "under10": 0.633013,
+          "bias": -0.0596,
+          "mae": 7.63075
+        },
+        "J/near": {
+          "n": 2239663,
+          "absrel": 0.042157,
+          "under10": 0.969758,
+          "bias": 0.040084,
+          "mae": 0.1041
+        },
+        "J/far": {
+          "n": 415154,
+          "absrel": 0.159211,
+          "under10": 0.484266,
+          "bias": -0.101893,
+          "mae": 6.05897
+        },
+        "J/mid": {
+          "n": 1045994,
+          "absrel": 0.076318,
+          "under10": 0.788199,
+          "bias": 0.036958,
+          "mae": 0.8389
+        },
+        "J/all": {
+          "n": 3740926,
+          "absrel": 0.066556,
+          "under10": 0.858918,
+          "bias": 0.02275,
+          "mae": 1.04163
+        },
+        "J/new": {
+          "n": 40115,
+          "absrel": 0.215292,
+          "under10": 0.391948,
+          "bias": -0.0256,
+          "mae": 6.74636
+        },
+        "P/common": {
+          "n": 3700811,
+          "absrel": 0.058165,
+          "under10": 0.779853,
+          "bias": 0.01698,
+          "mae": 0.97033
+        },
+        "P/edge": {
+          "n": 570337,
+          "absrel": 0.147948,
+          "under10": 0.508198,
+          "bias": -0.040054,
+          "mae": 3.93025
+        },
+        "P/road": {
+          "n": 1587905,
+          "absrel": 0.007924,
+          "under10": 0.99758,
+          "bias": 0.007229,
+          "mae": 0.03394
+        },
+        "P/cars": {
+          "n": 71460,
+          "absrel": 0.09529,
+          "under10": 0.763336,
+          "bias": 0.035739,
+          "mae": 1.17944
+        },
+        "P/green": {
+          "n": 1139121,
+          "absrel": 0.104067,
+          "under10": 0.668186,
+          "bias": -0.00527,
+          "mae": 2.26486
+        },
+        "P/building": {
+          "n": 54754,
+          "absrel": 0.137201,
+          "under10": 0.633013,
+          "bias": -0.0596,
+          "mae": 7.63075
+        },
+        "P/near": {
+          "n": 2239663,
+          "absrel": 0.030533,
+          "under10": 0.854073,
+          "bias": 0.029307,
+          "mae": 0.08454
+        },
+        "P/far": {
+          "n": 415154,
+          "absrel": 0.159211,
+          "under10": 0.484266,
+          "bias": -0.101893,
+          "mae": 6.05897
+        },
+        "P/mid": {
+          "n": 1045994,
+          "absrel": 0.077225,
+          "under10": 0.738252,
+          "bias": 0.037765,
+          "mae": 0.84728
+        },
+        "P/all": {
+          "n": 4928293,
+          "absrel": 0.057576,
+          "under10": 0.788035,
+          "bias": 0.008921,
+          "mae": 0.956
+        },
+        "P/new": {
+          "n": 1222537,
+          "absrel": 0.054494,
+          "under10": 0.815301,
+          "bias": -0.015167,
+          "mae": 0.87178
+        }
+      },
+      "count": {
+        "valid": 5739325,
+        "common": 3700811
+      },
+      "follow": {
+        "visual": {
+          "all": 40335360,
+          "unknown": 8594666,
+          "history": 4833372,
+          "environment/n": 37842315,
+          "environment/unknown": 7196063,
+          "environment/correct": 17327562,
+          "environment/behind": 5722489,
+          "traffic/n": 451701,
+          "traffic/unknown": 226299,
+          "traffic/correct": 107301,
+          "traffic/behind": 91990,
+          "road/n": 6418242,
+          "road/unknown": 262737,
+          "road/correct": 6066353,
+          "road/behind": 30895,
+          "green/n": 20146565,
+          "green/unknown": 4227267,
+          "green/correct": 4622454,
+          "green/behind": 4785000,
+          "structures/n": 910630,
+          "structures/unknown": 206417,
+          "structures/correct": 77396,
+          "structures/behind": 474848,
+          "vehicle_history_off": 2024,
+          "directional": 837473,
+          "directional_near": 18952,
+          "far_error": 22023882,
+          "traffic/road": 9869,
+          "traffic/history_road": 1889,
+          "rgb_sum": 966010836,
+          "common": 28998498,
+          "flicker": 4075338,
+          "both": 21693218,
+          "change": 254949990
+        },
+        "reference_depth": {
+          "all": 40335360,
+          "unknown": 7736942,
+          "history": 5038717,
+          "environment/n": 37842315,
+          "environment/unknown": 6247762,
+          "environment/correct": 26603425,
+          "environment/behind": 2409548,
+          "traffic/n": 451701,
+          "traffic/unknown": 216646,
+          "traffic/correct": 178427,
+          "traffic/behind": 53786,
+          "road/n": 6418242,
+          "road/unknown": 231939,
+          "road/correct": 6108524,
+          "road/behind": 1846,
+          "green/n": 20146565,
+          "green/unknown": 3514163,
+          "green/correct": 12369241,
+          "green/behind": 2248041,
+          "structures/n": 910630,
+          "structures/unknown": 227435,
+          "structures/correct": 587648,
+          "structures/behind": 63757,
+          "vehicle_history_off": 2064,
+          "directional": 715604,
+          "directional_near": 3362,
+          "far_error": 13212582,
+          "traffic/road": 2693,
+          "traffic/history_road": 1872,
+          "rgb_sum": 967402098,
+          "common": 28998498,
+          "flicker": 2306459,
+          "both": 23460073,
+          "change": 199511966
+        }
+      },
+      "follow_counts_and_suggested_midpoints": {
+        "environment": {
+          "n": 37842315,
+          "A": 17327562,
+          "B": 26603425,
+          "half_gap_min": 21965494,
+          "half_gap_fraction": 0.580447932426967
+        },
+        "traffic": {
+          "n": 451701,
+          "A": 107301,
+          "B": 178427,
+          "half_gap_min": 142864,
+          "half_gap_fraction": 0.31628001709095177
+        }
+      },
+      "suggested_source_checks": {
+        "max_common_over20": 70568,
+        "max_moving_absrel": 0.057173930712747345,
+        "min_native_covered": 123173013,
+        "common_required": 3700811
+      },
+      "identity": {
+        "A/traffic_ok": 107301,
+        "A/mapped": 107301,
+        "A/different_actor": 0,
+        "B/traffic_ok": 178427,
+        "B/mapped": 178427,
+        "B/different_actor": 0,
+        "gain_no_pred": 2011984,
+        "gain_outside": 808633,
+        "gain_shift5": 6126290,
+        "gain_close": 627966,
+        "gain_mid": 1179685
+      },
+      "actor_map": {
+        "16021": 32695,
+        "21743": 43218
+      },
+      "actor_protocol": "08bda3867ae53ceaa3627ea2d32fa9c4e2b75de9ff94cbcadf2aa7d5d3b43a7c",
+      "silver_left": {},
+      "boundary": [],
+      "assets": {
+        "atlas.png": "8430210f08f4a9a60472125865502b5da610348034990abbf5aa0a27098da7bf",
+        "case_00.png": "c0e948bb46d408e5991efc760e638677b758a8a497565d6f9b797a289496fde4",
+        "case_01.png": "65022828e93da01a32562770466946b07b9ade2d88f39f90f465e6d3034a909c",
+        "case_02.png": "a46944d94f47ebfc2512bf634fa22ae10ce6935f11d99814138bc5aa20812240",
+        "case_03.png": "19e4ccac6f0ab32eb2046802956912c776e72787fc3dcf9485a5e50fe5e86db2",
+        "case_04.png": "1577d2587ef20335dad946edda0f30bbfc69b2f5f26692f653047ea59eeaf52b",
+        "case_05.png": "3250b67b32335ad2829b969d49a3f208b401a86e22661201d4a708e147d5bffc",
+        "case_06.png": "eeac3082cc342bc8399a019bef8fbe7b8eb04fa9229267b10c561fbf454eee1b",
+        "case_07.png": "a0f792ae270d20e7f6d960efae21d3b030d5b422948a0be81f62970ef5a606e0",
+        "case_08.png": "33da6cb093cfce4d81443459f7ca55044f8da924412a20ca4db1c855b05efee1",
+        "case_09.png": "738b23ea6c5956e5716d091a6797f6ce9ec45c92bd98dd661b4592e443545036",
+        "case_10.png": "b936fd467920d33695635466c8d2742e08b40e7aaa061cdd33e8eea5c0bb34dc",
+        "case_11.png": "75b4e724cab58495f6fbcc8edabff4c652005f8084edd4ea3d5fca09b51be369",
+        "case_12.png": "862132083bb5ba7a1f89c027d5ba39963ad0b5462fb5b4bdc00503978424fba2",
+        "case_13.png": "80c93d06b49aed73fb476d8117dda8af098292050c09e3ee790ce48a8d4a37a7",
+        "case_14.png": "1569849a5a03cd2cb8d6b66fdd483c4cf749a5cd54dd57c9a9b60d3fe3079de3",
+        "case_15.png": "93e14b93abe17ab335908e2a187cd4b73dba581f7f3655b455238c395e88b889",
+        "case_16.png": "cf8c4a9bf26f67712fe39910bad92f369f816572cd2ddfdb81ecbf71e72c7de0",
+        "case_17.png": "9d3b40fe8f79961dd00d03645517c25d807ffb22c509e2a1b1c28048cf84bf8c",
+        "case_18.png": "e7b2f7ad5a0e97b7e13c7464c07c8577076e8bf07fde30883caab685384f2810",
+        "case_19.png": "57a42fb5916f77532585480538f8cccdcc285c5f9ded8e7301def72829c704fe",
+        "case_20.png": "4c0e39b3252ce1cdf0a310ff12f81381b97f5c2444ea5cd1ddc745c7b1f1cab5",
+        "case_21.png": "1b9c2e957665e8eb01f0ad75fb59909ba26292f4c27d262b915a53bc6699defd",
+        "cases.json": "9af7bf7ff5e1ebf43f8da9f61c3c9814d6142de4938f341476c9353abe47a5cc",
+        "comparison.mp4": "ea566c5d46fa97b0f1707de2998029bb22dc8e171641beeb8f904c7b43bc37db",
+        "sources.mp4": "28475d6cffb2abe964ba2c965b3cc8e44c64b30f5703965160b552c7a158ecc6"
+      },
+      "log": {
+        "audit_straight": {
+          "elapsed_s": 39.49020255100186,
+          "exit_code": 0,
+          "reason": null,
+          "disk_bytes": 507033722880,
+          "peak_whole_gpu_MiB": 1113,
+          "receipt": "2026b8ff07fd71488f007dc1e11506644be364cdbcf8d775c71d227ccdee58f8",
+          "stdout": "3f121dd9282de11851bfef85be5a7197d9d3f27487d1f9ceab4d2dea94389030",
+          "samples": "56a23ac7c49f5a214dec4a3fca1c668ace3e10c953d582bec42f163caf5ecfb0"
+        },
+        "measure1_straight": {
+          "elapsed_s": 39.50666772099794,
+          "exit_code": 0,
+          "reason": null,
+          "disk_bytes": 514773798912,
+          "peak_whole_gpu_MiB": 1106,
+          "receipt": "4424e5b4007b1d3f15c5985c6d6fe68e2b2b3d9b1fd1a31bd088eead0abf19bd",
+          "stdout": "43e7e66b3dd4061235785a2ea0591488c7126b743b7ebf84b5efe55eddcfd01a",
+          "samples": "6c8b5c3f3d30ad446d381f748afd8717239f738abb8e96b0edb972e3d71cea1f"
+        },
+        "measure_straight": {
+          "elapsed_s": 3.2166401779977605,
+          "exit_code": 1,
+          "reason": null,
+          "disk_bytes": 514773708800,
+          "peak_whole_gpu_MiB": 1100,
+          "receipt": "aaceea83d0cf0e86616b9d42aca9f9f1ecdcefa9ceaf7820bbabcc58bfac75fe",
+          "stdout": "813a6eeef2226b14924ab6154ace53ebfbc1d204c24bc25513145859baeac966",
+          "samples": "2f69997da24b431d5f07a4407ff60e26c9600456811a7fad64c02740d112d31c"
+        },
+        "review_straight": {
+          "elapsed_s": 11.61583215599967,
+          "exit_code": 0,
+          "reason": null,
+          "disk_bytes": 515334623232,
+          "peak_whole_gpu_MiB": 1090,
+          "receipt": "52f77f3d75665940587060e4e0b6b253b4b8077176b256fea46c9d4fdfcad00b",
+          "stdout": "5eb6de77c27ec8c672751c97f9f61797c5d9c0677adc2327f191d2c5ee5569d7",
+          "samples": "f21eea9a7b90e3e89ee780ed5fcb2b5a1155a03fdcb14ec8d6a48f2f337a90c8"
+        },
+        "verify_straight": {
+          "elapsed_s": 5.300020299000607,
+          "exit_code": 0,
+          "reason": null,
+          "disk_bytes": 515456614400,
+          "peak_whole_gpu_MiB": 1087,
+          "receipt": "1a90d4730044dfef86244d63f9d0de26f81f9f8d142aa9036a10cf5acea65804",
+          "stdout": "fd345677446eeb6f0430863c6b1424a12dcb0af328a2d9c431974148196f5008",
+          "samples": "3c823de201a7787209ba36e2d93f4a18e80afdcfb653606703074801ee8cd3bf"
+        }
+      }
+    },
+    "turn": {
+      "manifests": {
+        "audit/inputs": "3607c8f933d5ea1139f41941bfef6089170ed0d79239d086e40ed9650170185e",
+        "audit/frozen": "0c040780c6b91f83fa12630495c4e73515199ad10f731cdfd873d0a91322d878",
+        "measure1/results": "7847379c49445c26134785ed38fef0d1e1ec12a3b3487505ffc8b2ef36613e92",
+        "review/media": "457698fe4b577d35181960d4c1976c1dc45653fb2568c98f6c0e96fd382ad65a",
+        "verify/checks": "a68eeea17147d3da5064ee0d3a455a8ecb94b744538b1443d9b63f5f1bcaf4a7"
+      },
+      "audit_launcher": "5de199a1c595d7fe016a4b3b75fe3667a3aa90d92349197699e06946af261738",
+      "inputs": 1755,
+      "model": [
+        {
+          "repo": "yyfz233/Pi3X",
+          "revision": "bb1deea4d7423de5b30691739cb451a3f57dc1d5",
+          "file": "config.json",
+          "size": 44,
+          "sha256": "0e7d23382f8dc98b6eb15c546a5cb6bfe0021e290d43d72adb0842d57b031967",
+          "linked": false
+        },
+        {
+          "repo": "yyfz233/Pi3X",
+          "revision": "bb1deea4d7423de5b30691739cb451a3f57dc1d5",
+          "file": "model.safetensors",
+          "size": 5440325620,
+          "sha256": "69972d6e1c4492cb4d737a84fe940e357087d81c52f5c9b7c160b49c1f41669a",
+          "linked": false
+        }
+      ],
+      "wrapper": "8693e93bb6ceee6844d3a296fd71fc39ca8514564e02bee960bc8d9b813f6bf0",
+      "seed": 0,
+      "source_actors": [
+        15924,
+        52320,
+        null,
+        52395
+      ],
+      "min_speed_mps": [
+        5.498870943798123,
+        5.498875190123305,
+        4.499969482421875,
+        2.699661551347894
+      ],
+      "time_origin": 100,
+      "stream": "Town01",
+      "numpy": "2.5.5",
+      "opencv": "5.1.0",
+      "intersection": {
+        "A/common": {
+          "n": 2926728,
+          "absrel": 0.073018,
+          "under10": 0.803723,
+          "bias": 0.032713,
+          "mae": 0.94115
+        },
+        "A/edge": {
+          "n": 240406,
+          "absrel": 0.157389,
+          "under10": 0.521405,
+          "bias": 0.009933,
+          "mae": 5.35112
+        },
+        "A/road": {
+          "n": 1681346,
+          "absrel": 0.061839,
+          "under10": 0.853308,
+          "bias": 0.0363,
+          "mae": 0.17875
+        },
+        "A/cars": {
+          "n": 33293,
+          "absrel": 0.106151,
+          "under10": 0.690355,
+          "bias": 0.019293,
+          "mae": 1.87447
+        },
+        "A/green": {
+          "n": 70219,
+          "absrel": 0.217323,
+          "under10": 0.536778,
+          "bias": -0.103945,
+          "mae": 10.74376
+        },
+        "A/building": {
+          "n": 261560,
+          "absrel": 0.085637,
+          "under10": 0.699193,
+          "bias": 0.007232,
+          "mae": 3.40748
+        },
+        "A/near": {
+          "n": 2049839,
+          "absrel": 0.061059,
+          "under10": 0.853449,
+          "bias": 0.034763,
+          "mae": 0.14136
+        },
+        "A/far": {
+          "n": 276104,
+          "absrel": 0.148783,
+          "under10": 0.565932,
+          "bias": -0.050589,
+          "mae": 7.19005
+        },
+        "A/mid": {
+          "n": 600785,
+          "absrel": 0.079003,
+          "under10": 0.743346,
+          "bias": 0.064005,
+          "mae": 0.79818
+        },
+        "A/all": {
+          "n": 2929353,
+          "absrel": 0.073404,
+          "under10": 0.803154,
+          "bias": 0.032536,
+          "mae": 0.96021
+        },
+        "A/new": {
+          "n": 0,
+          "absrel": 0.0,
+          "under10": 0.0,
+          "bias": 0.0,
+          "mae": 0.0
+        },
+        "B/common": {
+          "n": 2926728,
+          "absrel": 0.11415,
+          "under10": 0.664682,
+          "bias": 0.086961,
+          "mae": 0.86863
+        },
+        "B/edge": {
+          "n": 240406,
+          "absrel": 0.13101,
+          "under10": 0.690969,
+          "bias": -0.027356,
+          "mae": 4.94437
+        },
+        "B/road": {
+          "n": 1681346,
+          "absrel": 0.119981,
+          "under10": 0.644346,
+          "bias": 0.110656,
+          "mae": 0.2771
+        },
+        "B/cars": {
+          "n": 33293,
+          "absrel": 0.112624,
+          "under10": 0.694741,
+          "bias": 0.030312,
+          "mae": 1.7754
+        },
+        "B/green": {
+          "n": 70219,
+          "absrel": 0.192427,
+          "under10": 0.660719,
+          "bias": -0.139269,
+          "mae": 10.03344
+        },
+        "B/building": {
+          "n": 261560,
+          "absrel": 0.04594,
+          "under10": 0.901728,
+          "bias": -0.021653,
+          "mae": 2.20799
+        },
+        "B/near": {
+          "n": 2049839,
+          "absrel": 0.134479,
+          "under10": 0.577656,
+          "bias": 0.127143,
+          "mae": 0.28932
+        },
+        "B/far": {
+          "n": 276104,
+          "absrel": 0.117996,
+          "under10": 0.744622,
+          "bias": -0.074293,
+          "mae": 6.09033
+        },
+        "B/mid": {
+          "n": 600785,
+          "absrel": 0.043021,
+          "under10": 0.924872,
+          "bias": 0.023973,
+          "mae": 0.44542
+        },
+        "B/all": {
+          "n": 2929353,
+          "absrel": 0.114487,
+          "under10": 0.664265,
+          "bias": 0.086708,
+          "mae": 0.88783
+        },
+        "B/new": {
+          "n": 0,
+          "absrel": 0.0,
+          "under10": 0.0,
+          "bias": 0.0,
+          "mae": 0.0
+        },
+        "C/common": {
+          "n": 2926728,
+          "absrel": 0.112116,
+          "under10": 0.709613,
+          "bias": 0.066634,
+          "mae": 0.91209
+        },
+        "C/edge": {
+          "n": 240406,
+          "absrel": 0.132664,
+          "under10": 0.687279,
+          "bias": -0.05642,
+          "mae": 5.11368
+        },
+        "C/road": {
+          "n": 1681346,
+          "absrel": 0.125664,
+          "under10": 0.668724,
+          "bias": 0.100178,
+          "mae": 0.29161
+        },
+        "C/cars": {
+          "n": 33293,
+          "absrel": 0.129123,
+          "under10": 0.571742,
+          "bias": -0.056758,
+          "mae": 1.94181
+        },
+        "C/green": {
+          "n": 70219,
+          "absrel": 0.198444,
+          "under10": 0.653228,
+          "bias": -0.159877,
+          "mae": 10.36499
+        },
+        "C/building": {
+          "n": 261560,
+          "absrel": 0.056349,
+          "under10": 0.866306,
+          "bias": -0.045268,
+          "mae": 2.65944
+        },
+        "C/near": {
+          "n": 2049839,
+          "absrel": 0.129748,
+          "under10": 0.647497,
+          "bias": 0.107978,
+          "mae": 0.27511
+        },
+        "C/far": {
+          "n": 276104,
+          "absrel": 0.13025,
+          "under10": 0.70706,
+          "bias": -0.099593,
+          "mae": 6.63691
+        },
+        "C/mid": {
+          "n": 600785,
+          "absrel": 0.043623,
+          "under10": 0.922723,
+          "bias": 0.001963,
+          "mae": 0.45445
+        },
+        "C/all": {
+          "n": 2929353,
+          "absrel": 0.11245,
+          "under10": 0.709157,
+          "bias": 0.066372,
+          "mae": 0.93166
+        },
+        "C/new": {
+          "n": 0,
+          "absrel": 0.0,
+          "under10": 0.0,
+          "bias": 0.0,
+          "mae": 0.0
+        },
+        "D/common": {
+          "n": 2926728,
+          "absrel": 0.086181,
+          "under10": 0.800446,
+          "bias": 0.055906,
+          "mae": 0.80032
+        },
+        "D/edge": {
+          "n": 240406,
+          "absrel": 0.126116,
+          "under10": 0.72049,
+          "bias": -0.038169,
+          "mae": 4.89189
+        },
+        "D/road": {
+          "n": 1681346,
+          "absrel": 0.093558,
+          "under10": 0.767875,
+          "bias": 0.082467,
+          "mae": 0.21955
+        },
+        "D/cars": {
+          "n": 33293,
+          "absrel": 0.102243,
+          "under10": 0.716277,
+          "bias": -0.004227,
+          "mae": 1.75122
+        },
+        "D/green": {
+          "n": 70219,
+          "absrel": 0.190821,
+          "under10": 0.67496,
+          "bias": -0.148867,
+          "mae": 10.017
+        },
+        "D/building": {
+          "n": 261560,
+          "absrel": 0.04578,
+          "under10": 0.906974,
+          "bias": -0.029663,
+          "mae": 2.23537
+        },
+        "D/near": {
+          "n": 2049839,
+          "absrel": 0.095891,
+          "under10": 0.764449,
+          "bias": 0.086627,
+          "mae": 0.2015
+        },
+        "D/far": {
+          "n": 276104,
+          "absrel": 0.11845,
+          "under10": 0.756356,
+          "bias": -0.081529,
+          "mae": 6.12009
+        },
+        "D/mid": {
+          "n": 600785,
+          "absrel": 0.038221,
+          "under10": 0.943529,
+          "bias": 0.014249,
+          "mae": 0.39865
+        },
+        "D/all": {
+          "n": 2929353,
+          "absrel": 0.086538,
+          "under10": 0.799907,
+          "bias": 0.055633,
+          "mae": 0.82035
+        },
+        "D/new": {
+          "n": 0,
+          "absrel": 0.0,
+          "under10": 0.0,
+          "bias": 0.0,
+          "mae": 0.0
+        },
+        "E/common": {
+          "n": 2926728,
+          "absrel": 0.083154,
+          "under10": 0.802207,
+          "bias": 0.047085,
+          "mae": 0.81012
+        },
+        "E/edge": {
+          "n": 240406,
+          "absrel": 0.134588,
+          "under10": 0.652367,
+          "bias": -0.025274,
+          "mae": 4.97396
+        },
+        "E/road": {
+          "n": 1681346,
+          "absrel": 0.076976,
+          "under10": 0.816085,
+          "bias": 0.053305,
+          "mae": 0.17471
+        },
+        "E/cars": {
+          "n": 33293,
+          "absrel": 0.112045,
+          "under10": 0.699396,
+          "bias": 0.021279,
+          "mae": 1.77835
+        },
+        "E/green": {
+          "n": 70219,
+          "absrel": 0.190861,
+          "under10": 0.669733,
+          "bias": -0.145554,
+          "mae": 9.99682
+        },
+        "E/building": {
+          "n": 261560,
+          "absrel": 0.046178,
+          "under10": 0.904611,
+          "bias": -0.028614,
+          "mae": 2.24221
+        },
+        "E/near": {
+          "n": 2049839,
+          "absrel": 0.088456,
+          "under10": 0.787244,
+          "bias": 0.070231,
+          "mae": 0.19066
+        },
+        "E/far": {
+          "n": 276104,
+          "absrel": 0.119069,
+          "under10": 0.750112,
+          "bias": -0.079224,
+          "mae": 6.13044
+        },
+        "E/mid": {
+          "n": 600785,
+          "absrel": 0.048556,
+          "under10": 0.877201,
+          "bias": 0.026158,
+          "mae": 0.47862
+        },
+        "E/all": {
+          "n": 3798861,
+          "absrel": 0.074878,
+          "under10": 0.822398,
+          "bias": 0.040384,
+          "mae": 0.65618
+        },
+        "E/new": {
+          "n": 869508,
+          "absrel": 0.045768,
+          "under10": 0.892246,
+          "bias": 0.018552,
+          "mae": 0.07249
+        },
+        "J/common": {
+          "n": 2926728,
+          "absrel": 0.061386,
+          "under10": 0.85552,
+          "bias": 0.037356,
+          "mae": 0.87221
+        },
+        "J/edge": {
+          "n": 240406,
+          "absrel": 0.152169,
+          "under10": 0.551126,
+          "bias": 0.016385,
+          "mae": 5.17557
+        },
+        "J/road": {
+          "n": 1681346,
+          "absrel": 0.047682,
+          "under10": 0.898763,
+          "bias": 0.037889,
+          "mae": 0.14664
+        },
+        "J/cars": {
+          "n": 33293,
+          "absrel": 0.11055,
+          "under10": 0.646622,
+          "bias": 0.033603,
+          "mae": 1.8503
+        },
+        "J/green": {
+          "n": 70219,
+          "absrel": 0.203687,
+          "under10": 0.592973,
+          "bias": -0.1051,
+          "mae": 10.27328
+        },
+        "J/building": {
+          "n": 261560,
+          "absrel": 0.075193,
+          "under10": 0.796376,
+          "bias": 0.026722,
+          "mae": 3.05195
+        },
+        "J/near": {
+          "n": 2049839,
+          "absrel": 0.047248,
+          "under10": 0.905726,
+          "bias": 0.037978,
+          "mae": 0.11178
+        },
+        "J/far": {
+          "n": 276104,
+          "absrel": 0.139556,
+          "under10": 0.63228,
+          "bias": -0.027169,
+          "mae": 6.7882
+        },
+        "J/mid": {
+          "n": 600785,
+          "absrel": 0.073701,
+          "under10": 0.786814,
+          "bias": 0.064889,
+          "mae": 0.7479
+        },
+        "J/all": {
+          "n": 2974830,
+          "absrel": 0.063335,
+          "under10": 0.849619,
+          "bias": 0.037065,
+          "mae": 1.01244
+        },
+        "J/new": {
+          "n": 48102,
+          "absrel": 0.181868,
+          "under10": 0.490583,
+          "bias": 0.019323,
+          "mae": 9.54495
+        },
+        "P/common": {
+          "n": 2926728,
+          "absrel": 0.050491,
+          "under10": 0.876555,
+          "bias": 0.016557,
+          "mae": 0.84534
+        },
+        "P/edge": {
+          "n": 240406,
+          "absrel": 0.147945,
+          "under10": 0.563401,
+          "bias": 0.009988,
+          "mae": 5.13295
+        },
+        "P/road": {
+          "n": 1681346,
+          "absrel": 0.020353,
+          "under10": 0.958828,
+          "bias": -0.007163,
+          "mae": 0.07681
+        },
+        "P/cars": {
+          "n": 33293,
+          "absrel": 0.111388,
+          "under10": 0.642958,
+          "bias": 0.034445,
+          "mae": 1.85241
+        },
+        "P/green": {
+          "n": 70219,
+          "absrel": 0.203891,
+          "under10": 0.592874,
+          "bias": -0.105279,
+          "mae": 10.28183
+        },
+        "P/building": {
+          "n": 261560,
+          "absrel": 0.075193,
+          "under10": 0.796376,
+          "bias": 0.026722,
+          "mae": 3.05195
+        },
+        "P/near": {
+          "n": 2049839,
+          "absrel": 0.033103,
+          "under10": 0.931527,
+          "bias": 0.011195,
+          "mae": 0.08482
+        },
+        "P/far": {
+          "n": 276104,
+          "absrel": 0.139605,
+          "under10": 0.63228,
+          "bias": -0.027219,
+          "mae": 6.79037
+        },
+        "P/mid": {
+          "n": 600785,
+          "absrel": 0.068862,
+          "under10": 0.801255,
+          "bias": 0.05497,
+          "mae": 0.70805
+        },
+        "P/all": {
+          "n": 3845801,
+          "absrel": 0.045525,
+          "under10": 0.891917,
+          "bias": 0.010462,
+          "mae": 0.78635
+        },
+        "P/new": {
+          "n": 916448,
+          "absrel": 0.028354,
+          "under10": 0.94305,
+          "bias": -0.008503,
+          "mae": 0.53661
+        }
+      },
+      "count": {
+        "valid": 4259248,
+        "common": 2926728
+      },
+      "follow": {
+        "visual": {
+          "all": 40335360,
+          "unknown": 11892997,
+          "history": 2455132,
+          "environment/n": 30972065,
+          "environment/unknown": 7851295,
+          "environment/correct": 16958332,
+          "environment/behind": 3069136,
+          "traffic/n": 204965,
+          "traffic/unknown": 102078,
+          "traffic/correct": 53212,
+          "traffic/behind": 29287,
+          "road/n": 7805824,
+          "road/unknown": 619874,
+          "road/correct": 6973718,
+          "road/behind": 69272,
+          "green/n": 6812922,
+          "green/unknown": 4492039,
+          "green/correct": 237041,
+          "green/behind": 518684,
+          "structures/n": 3238535,
+          "structures/unknown": 616244,
+          "structures/correct": 540039,
+          "structures/behind": 1405677,
+          "vehicle_history_off": 1848,
+          "directional": 5238081,
+          "directional_near": 170739,
+          "far_error": 219025986,
+          "traffic/road": 5776,
+          "traffic/history_road": 744,
+          "rgb_sum": 800687987,
+          "common": 25247540,
+          "flicker": 2424146,
+          "both": 17459389,
+          "change": 164408592,
+          "turn_red_audit": 1,
+          "black_slope": 12232,
+          "matched_slope": 0,
+          "sample_id": -1,
+          "sample_age": 0,
+          "sample_correct": 0
+        },
+        "reference_depth": {
+          "all": 40335360,
+          "unknown": 10922194,
+          "history": 3871083,
+          "environment/n": 30972065,
+          "environment/unknown": 6675134,
+          "environment/correct": 22327714,
+          "environment/behind": 457030,
+          "traffic/n": 204965,
+          "traffic/unknown": 79040,
+          "traffic/correct": 114947,
+          "traffic/behind": 6027,
+          "road/n": 7805824,
+          "road/unknown": 431402,
+          "road/correct": 7268195,
+          "road/behind": 30919,
+          "green/n": 6812922,
+          "green/unknown": 4325119,
+          "green/correct": 1412637,
+          "green/behind": 174249,
+          "structures/n": 3238535,
+          "structures/unknown": 278552,
+          "structures/correct": 2638719,
+          "structures/behind": 105761,
+          "vehicle_history_off": 6705,
+          "directional": 4767750,
+          "directional_near": 44196,
+          "far_error": 167808170,
+          "traffic/road": 1879,
+          "traffic/history_road": 1150,
+          "rgb_sum": 891783716,
+          "common": 25247540,
+          "flicker": 1262281,
+          "both": 19063481,
+          "change": 140121099,
+          "turn_red_audit": 1,
+          "black_slope": 6899,
+          "matched_slope": 2637,
+          "sample_id": 2079484,
+          "sample_age": 46,
+          "sample_correct": 1
+        }
+      },
+      "follow_counts_and_suggested_midpoints": {
+        "environment": {
+          "n": 30972065,
+          "A": 16958332,
+          "B": 22327714,
+          "half_gap_min": 19643023,
+          "half_gap_fraction": 0.6342174149511827
+        },
+        "traffic": {
+          "n": 204965,
+          "A": 53212,
+          "B": 114947,
+          "half_gap_min": 84080,
+          "half_gap_fraction": 0.41021393896518915
+        }
+      },
+      "suggested_source_checks": {
+        "max_common_over20": 25916,
+        "max_moving_absrel": 0.06689427562843822,
+        "min_native_covered": 96161168,
+        "common_required": 2926728
+      },
+      "identity": {
+        "A/traffic_ok": 53212,
+        "A/mapped": 53212,
+        "A/different_actor": 7,
+        "A/all_ok": 16958332,
+        "A/all_different_id": 516505,
+        "A/all_only": 657862,
+        "A/all_only_different_id": 62814,
+        "A/tag23_ok": 0,
+        "A/tag23_different_id": 0,
+        "A/tag23_only": 0,
+        "A/tag23_only_different_id": 0,
+        "A/bank_ok": 0,
+        "A/bank_different_id": 0,
+        "A/bank_only": 0,
+        "A/bank_only_different_id": 0,
+        "B/traffic_ok": 114947,
+        "B/mapped": 114947,
+        "B/different_actor": 155,
+        "B/all_ok": 22327714,
+        "B/all_different_id": 313712,
+        "B/all_only": 6027244,
+        "B/all_only_different_id": 222164,
+        "B/tag23_ok": 235446,
+        "B/tag23_different_id": 135307,
+        "B/tag23_only": 235446,
+        "B/tag23_only_different_id": 135307,
+        "B/bank_ok": 2894,
+        "B/bank_different_id": 2239,
+        "B/bank_only": 2894,
+        "B/bank_only_different_id": 2239,
+        "gain_no_pred": 1350162,
+        "gain_outside": 439711,
+        "gain_shift5": 2857676,
+        "gain_close": 443114,
+        "gain_mid": 936581
+      },
+      "actor_map": {
+        "52320": 52320,
+        "52395": 52395
+      },
+      "actor_protocol": "08bda3867ae53ceaa3627ea2d32fa9c4e2b75de9ff94cbcadf2aa7d5d3b43a7c",
+      "silver_left": {
+        "47_upper": {
+          "n": 422,
+          "covered": 411,
+          "median_gt": 2.3422651290893555,
+          "median_error": 0.12232743948698044,
+          "over20": 93
+        },
+        "47_lower": {
+          "n": 1914,
+          "covered": 1914,
+          "median_gt": 2.131955146789551,
+          "median_error": 0.11465233564376831,
+          "over20": 0
+        },
+        "48_upper": {
+          "n": 812,
+          "covered": 812,
+          "median_gt": 31.380224227905273,
+          "median_error": 0.91862553358078,
+          "over20": 650
+        },
+        "48_lower": {
+          "n": 1914,
+          "covered": 1914,
+          "median_gt": 2.128413200378418,
+          "median_error": 0.07192812860012054,
+          "over20": 0
+        },
+        "49_upper": {
+          "n": 563,
+          "covered": 554,
+          "median_gt": 3.0878782272338867,
+          "median_error": 0.08462268114089966,
+          "over20": 154
+        },
+        "49_lower": {
+          "n": 1914,
+          "covered": 1914,
+          "median_gt": 2.223768711090088,
+          "median_error": 0.019085295498371124,
+          "over20": 0
+        }
+      },
+      "boundary": [
+        {
+          "t": 18,
+          "lens": "right",
+          "x": 331,
+          "y": 411,
+          "p": 9.791421890258789,
+          "g": 8.159518241882324,
+          "float32_rel": 0.20000000298023224,
+          "ratio64": 0.19999999999999996
+        }
+      ],
+      "assets": {
+        "atlas.png": "441e12b6bd85a281d1bcd9bfa7ecdda09b76633041eff5ecb4757e08f6a1af60",
+        "case_00.png": "701c02794627ef9d1b4acafde8003e64925cb4694d0cbcfa73b9e973d02ddc24",
+        "case_01.png": "053d927e901b305db8912f3746e54d1915959df4fc477180c8cffd956cb6b0fd",
+        "case_02.png": "281d6ef766058528cdbbf51ed925c81b0b37b3a2b584adc3f3f0c6e11cb216c0",
+        "case_03.png": "67679cc8a63d93e7c4d64dfd80d7143d7d30c41da03db6d32c74923321252f8a",
+        "case_04.png": "a0b54dc22826691cf25e7bb995f10ff5f09cee720f1c71637c7f76778ba2bccb",
+        "case_05.png": "fcfc9bb00dfd8ed524d4a87608c19408840a620c8d9f36de036ac2d9103b686e",
+        "case_06.png": "e429f0fff6d6c61e8a9c9d237279a5b7159c04425eebf948bf35885ade007e38",
+        "case_07.png": "d514237daa1c51e07e566246ffde6a70b4257d3418da8b64eae16344b56fefe5",
+        "case_08.png": "40bbd6bd01a37bf0978c154ed368cd6c3bf23577335326adccf44dbdc6412609",
+        "case_09.png": "634f077577dcfa9744b9a696ff58928ba924416743997b68dc097df57fefeb5e",
+        "case_10.png": "c7376855b481d8d946175fafa121291293fa8bdcea5cedb2a9e5a85423e5a82b",
+        "case_11.png": "48e483bfcfce6c86a4068f0757d4ff6bf6c1ad303ec6b3227b6d0eeb7dd63088",
+        "case_12.png": "dcb8c733e943e806f77e3cbc9f541b40b1220fa7c6cd7a3c04cd3a34696b5ad0",
+        "case_13.png": "1d8ff4df40c27c6983dcff4ca455df058889ea433b4c5a175b98f32199e4b802",
+        "case_14.png": "c4df4de947c2e0ec8e62a445f0fdd4ece6f0699c67fbc06bff221ab8bd53282e",
+        "case_15.png": "1fa68262f9472af62b9ef2029b20d8a32bf93f22d2ef7e0e7a0f587685705e6b",
+        "cases.json": "aed341891a21024411ea44c42f37f9ad5defec326982fc86cae7155de492a7f0",
+        "comparison.mp4": "e1365cfa4b4803c8b451b97bb35ee1a40475e9a61b54edb6da0540c4878177bf",
+        "sources.mp4": "76da41b05423bc6e54f3ba03ad985e499c9f6742e5108f0168d8667295477c65"
+      },
+      "log": {
+        "audit_turn": {
+          "elapsed_s": 41.50371916199947,
+          "exit_code": 0,
+          "reason": null,
+          "disk_bytes": 507033726976,
+          "peak_whole_gpu_MiB": 1113,
+          "receipt": "81cc2eb3fec0efcfa68d92675c61251e6e392dca1de80c3a3f11f52a599d4001",
+          "stdout": "c0e8604d9746e1c0f4878bf06b9ec2b14114cf3f1bbde36de5ccf333cc16e6ee",
+          "samples": "4043351ffb9016c9455f35986d41280b714be32081faa60920a1be54aae67289"
+        },
+        "measure1_turn": {
+          "elapsed_s": 35.47794780300319,
+          "exit_code": 0,
+          "reason": null,
+          "disk_bytes": 514773798912,
+          "peak_whole_gpu_MiB": 1106,
+          "receipt": "e56761162921bf5f2400f2a2b02594e7abd399fcefc7a982ac2b23a0b2033afc",
+          "stdout": "a96ab30c34655c36e7de5d9110162df00340677cf5a80998730ec729d0222987",
+          "samples": "5321413877f79d672df911497fb14a968708a708ae9d0f72565a7b18d19b23c5"
+        },
+        "measure_turn": {
+          "elapsed_s": 3.217128522999701,
+          "exit_code": 1,
+          "reason": null,
+          "disk_bytes": 514773704704,
+          "peak_whole_gpu_MiB": 1100,
+          "receipt": "37df49da7d0a29e971a49a3a556ebf7e589445202f4e6a4a4ca453ee6654d164",
+          "stdout": "813a6eeef2226b14924ab6154ace53ebfbc1d204c24bc25513145859baeac966",
+          "samples": "d92a2fce9c551eccee0739c36b0d3047d773ea679850e54fb5e463a9e766c439"
+        },
+        "review_turn": {
+          "elapsed_s": 11.618485635997786,
+          "exit_code": 0,
+          "reason": null,
+          "disk_bytes": 515334619136,
+          "peak_whole_gpu_MiB": 1090,
+          "receipt": "5922ece90a70c4eaafa3dceab8b13c2b5df009e364be7ef15b8efb03d4ac5fe4",
+          "stdout": "0dd5a0bf54a31be42ef245339e1c6d29b618f67a75c237fd996f3a8bb6b9e392",
+          "samples": "63c92573918ee3cf8137467413a77ac79da9a57b1dffac1223cd6b4856c93b3c"
+        },
+        "verify_turn": {
+          "elapsed_s": 5.3002892329968745,
+          "exit_code": 0,
+          "reason": null,
+          "disk_bytes": 515456618496,
+          "peak_whole_gpu_MiB": 1087,
+          "receipt": "46887b1e853daa0d93cc93f6d0229d518db5264e9832dea9495fc24923da03a3",
+          "stdout": "96e64c3c6cce33aaa750938eb4dd8bef18db48c228761685a261d3ee2ff21fba",
+          "samples": "f08f6c06924205b0b5ecaec971d42f2b7854569fa37c92d8f82f2dce7d32e2c9"
+        }
+      }
+    }
+  },
+  "files": {
+    "reports/phase4/evidence/straight/source.csv": "6011b5245b8dff5f98f2cdc6c3b32d9157f339a5fc7742ad99a3489791eb65b5",
+    "reports/phase4/evidence/straight/plane.csv": "724b03afbc15d7c9348e1371d853ffc1d135b0df0cb2e68c009b86ba3e5cfea6",
+    "reports/phase4/evidence/straight/links.csv": "641179cdcfec9611a7f7b22c52d63cf676672ffd072b36a27fe5d5fa587d7dc4",
+    "reports/phase4/evidence/straight/target.csv": "0dbc468d9fba0c147442320994db37007721c5d03c908acb6f55b556152c74fb",
+    "reports/phase4/evidence/straight/frames.csv": "3c55e024d0c28748d81b0bbe4cf880598840a64762895cd9a8d7d3bc56c6964e",
+    "reports/phase4/evidence/straight/cases.json": "968155f000dd879bb72bcf5eeac61a917bdc305a870c8adcdedeea57da031cd9",
+    "reports/phase4/evidence/turn/source.csv": "82b739053e651f74215ae390b53e4ffbe18e2d851af21ba4e74fffdb766c685b",
+    "reports/phase4/evidence/turn/plane.csv": "8d8280bbfdd2901c2eecc13552f6e6805a8c73dc8e322a532c5301d9b8437e6e",
+    "reports/phase4/evidence/turn/links.csv": "163d335b14347b1281aaf624bf15aede067c61e3e0f68c06c203cdc0becf56f8",
+    "reports/phase4/evidence/turn/target.csv": "5e471153c1310af73385556a3241c5b976561e703a1de562d28d50f5e4742432",
+    "reports/phase4/evidence/turn/frames.csv": "a980186633936964ec98cdc806b9dc5b47c0c30974184f4bcf48d8a878a58ec7",
+    "reports/phase4/evidence/turn/cases.json": "96c3ddeba619f81e93f612935e838bd7b93bcad5ba93d8cd8a9149888ea0d065",
+    "runs/phase4_1/index.html": "c3a4ae97d1e15b8d78a8d509e8e272b6f643e7831d17543f1f912604e28cf768"
+  }
+}

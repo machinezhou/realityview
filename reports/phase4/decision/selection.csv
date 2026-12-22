@@ -1,0 +1,10 @@
+route,arm,near_offers,far_offers,near,far,removed
+straight,history,849152,1229881,101303,51,45
+turn,history,250575,364817,13972,7,18
+all,history,1099727,1594698,115275,58,63
+straight,contact_history,849152,1229881,101303,51,45
+turn,contact_history,250575,364817,13972,7,18
+all,contact_history,1099727,1594698,115275,58,63
+straight,sym_history,775348,1385536,89836,71,61
+turn,sym_history,271394,699803,17388,16,18
+all,sym_history,1046742,2085339,107224,87,79

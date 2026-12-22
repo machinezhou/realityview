@@ -1,0 +1,3192 @@
+[
+  {
+    "index": 0,
+    "title": "银车",
+    "t": 48,
+    "target": [
+      275,
+      323
+    ],
+    "kind": "gain",
+    "A": {
+      "source": null,
+      "point": null,
+      "stages": {
+        "t": 48,
+        "state": 0,
+        "scene": 3,
+        "policy": 3,
+        "clean": 3,
+        "last": 3,
+        "stale_code": 0,
+        "shadow_levels": 0,
+        "body_z": 7.3359375,
+        "first_z": 8.1484375,
+        "current_owner": -1,
+        "early_decision": 0,
+        "early_low": false
+      }
+    },
+    "B": {
+      "source": {
+        "t": 48,
+        "lens": "left",
+        "xy": [
+          229,
+          389
+        ],
+        "truth": 3.394505500793457,
+        "p": 2.6668472290039062,
+        "simultaneous": 2.3767974376678467,
+        "source": 1,
+        "plane": false,
+        "label": 14,
+        "instance": 52395,
+        "raw_bgr": [
+          53,
+          46,
+          50
+        ],
+        "age_pose": 6,
+        "pose_delta_t_m": 0.024847760878815614,
+        "pose_delta_angle_deg": 0.2500088328493626,
+        "stored_pre_gate": 2.6668472290039062,
+        "score": 0.42041015625,
+        "view": 4,
+        "uv": [
+          234,
+          110
+        ],
+        "native_uv": [
+          229.64569091796875,
+          388.659423828125
+        ],
+        "input_bgr": [
+          57,
+          51,
+          55
+        ],
+        "weight": [
+          0.12066923081874847,
+          0.21990694105625153,
+          0.23363985121250153,
+          0.4257839769124985
+        ],
+        "footprint_gt": [
+          52.34844970703125,
+          52.87871551513672,
+          3.394505500793457,
+          3.4222865104675293
+        ],
+        "max_bgr_rounding": 0.40183910727500916,
+        "footprint_match": [
+          false,
+          false,
+          true,
+          true
+        ],
+        "axis_factor": 0.9696608781814575,
+        "expected_axis_z": 3.2915191650390625,
+        "stored_axis_z": 2.5859375,
+        "gate": "passed",
+        "raw_axis_z": 2.6011433601379395,
+        "raw_range": 2.6825289726257324,
+        "scale": 0.9938037095854024,
+        "sim_pose_range": 2.6688616275787354,
+        "sim_score": 0.42138671875
+      },
+      "point": {
+        "t": 48,
+        "title": "银车",
+        "kind": "gain",
+        "target": [
+          275,
+          323
+        ],
+        "st": 48,
+        "z_actual": 7.879788398742676,
+        "z_target": 7.866204261779785,
+        "label_match": true,
+        "original_face": false,
+        "p": 2.6668472290039062,
+        "gt": 3.394505500793457,
+        "point_at_p": [
+          301.9114362694817,
+          312.33899201288614
+        ],
+        "point_at_g": [
+          274.8109241012174,
+          322.6875353237997
+        ],
+        "z_p": 8.294317342711242,
+        "z_g": 7.879788182024503,
+        "shift": 29.00913836086997,
+        "centered": true
+      },
+      "stages": {
+        "t": 48,
+        "state": 3,
+        "scene": 0,
+        "policy": 0,
+        "clean": 0,
+        "last": 0,
+        "stale_code": 0,
+        "shadow_levels": 0,
+        "body_z": 7.3359375,
+        "first_z": 8.1484375,
+        "current_owner": 1478629,
+        "early_decision": 99,
+        "early_low": false
+      }
+    }
+  },
+  {
+    "index": 1,
+    "title": "银车",
+    "t": 48,
+    "target": [
+      288,
+      338
+    ],
+    "kind": "both",
+    "A": {
+      "source": {
+        "t": 48,
+        "lens": "left",
+        "xy": [
+          182,
+          400
+        ],
+        "truth": 3.1997058391571045,
+        "p": 3.3597235679626465,
+        "simultaneous": 2.978079080581665,
+        "source": 1,
+        "plane": false,
+        "label": 14,
+        "instance": 52395,
+        "raw_bgr": [
+          50,
+          59,
+          71
+        ],
+        "age_pose": 6,
+        "pose_delta_t_m": 0.024847760878815614,
+        "pose_delta_angle_deg": 0.2500088328493626,
+        "stored_pre_gate": 3.3597235679626465,
+        "score": 0.181884765625,
+        "view": 4,
+        "uv": [
+          199,
+          118
+        ],
+        "native_uv": [
+          182.17037963867188,
+          400.7264404296875
+        ],
+        "input_bgr": [
+          60,
+          70,
+          84
+        ],
+        "weight": [
+          0.22695058956742287,
+          0.04660898074507713,
+          0.6026697717607021,
+          0.12377065792679787
+        ],
+        "footprint_gt": [
+          3.1997058391571045,
+          3.1757891178131104,
+          3.1553354263305664,
+          3.133131980895996
+        ],
+        "max_bgr_rounding": 0.38199951499700546,
+        "footprint_match": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "axis_factor": 0.9365307092666626,
+        "expected_axis_z": 2.9966228008270264,
+        "stored_axis_z": 3.146484375,
+        "gate": "passed",
+        "raw_axis_z": 3.165728807449341,
+        "raw_range": 3.380272388458252,
+        "scale": 0.9938037095854024,
+        "sim_pose_range": 3.3638947010040283,
+        "sim_score": 0.182861328125
+      },
+      "point": {
+        "t": 48,
+        "title": "银车",
+        "kind": "both",
+        "target": [
+          288,
+          338
+        ],
+        "st": 48,
+        "z_actual": 7.493509292602539,
+        "z_target": 7.4853901863098145,
+        "label_match": true,
+        "original_face": false,
+        "p": 3.3597235679626465,
+        "gt": 3.1997058391571045,
+        "point_at_p": [
+          287.2688740395961,
+          338.3747883754568
+        ],
+        "point_at_g": [
+          293.0710492625648,
+          334.9025069606539
+        ],
+        "z_p": 7.493509467065529,
+        "z_g": 7.604009164546652,
+        "shift": 6.761802684315608,
+        "centered": false
+      },
+      "stages": {
+        "t": 48,
+        "state": 3,
+        "scene": 0,
+        "policy": 0,
+        "clean": 0,
+        "last": 0,
+        "stale_code": 0,
+        "shadow_levels": 0,
+        "body_z": 6.8125,
+        "first_z": 7.40625,
+        "current_owner": 1487030,
+        "early_decision": 99,
+        "early_low": false
+      }
+    },
+    "B": {
+      "source": {
+        "t": 48,
+        "lens": "left",
+        "xy": [
+          180,
+          399
+        ],
+        "truth": 3.3477375507354736,
+        "p": 18.618072509765625,
+        "simultaneous": 0.0,
+        "source": 1,
+        "plane": false,
+        "label": 14,
+        "instance": 52395,
+        "raw_bgr": [
+          90,
+          99,
+          108
+        ],
+        "age_pose": 6,
+        "pose_delta_t_m": 0.024847760878815614,
+        "pose_delta_angle_deg": 0.2500088328493626,
+        "stored_pre_gate": 18.618072509765625,
+        "score": 0.10638427734375,
+        "view": 4,
+        "uv": [
+          197,
+          117
+        ],
+        "native_uv": [
+          179.65292358398438,
+          399.2095642089844
+        ],
+        "input_bgr": [
+          91,
+          97,
+          104
+        ],
+        "weight": [
+          0.2743416214361787,
+          0.5160941695794463,
+          0.07273479457944632,
+          0.13682941440492868
+        ],
+        "footprint_gt": [
+          17.883615493774414,
+          3.3477375507354736,
+          3.2714006900787354,
+          3.234104633331299
+        ],
+        "max_bgr_rounding": 0.45019840169698,
+        "footprint_match": [
+          false,
+          true,
+          true,
+          true
+        ],
+        "axis_factor": 0.9332330226898193,
+        "expected_axis_z": 3.1242191791534424,
+        "stored_axis_z": 17.375,
+        "gate": "passed",
+        "raw_axis_z": 17.484642028808594,
+        "raw_range": 18.735559463500977,
+        "scale": 0.9938037095854024,
+        "sim_pose_range": 18.735273361206055,
+        "sim_score": 0.10626220703125
+      },
+      "point": {
+        "t": 48,
+        "title": "银车",
+        "kind": "both",
+        "target": [
+          288,
+          338
+        ],
+        "st": 48,
+        "z_actual": 7.4795122146606445,
+        "z_target": 7.4853901863098145,
+        "label_match": true,
+        "original_face": false,
+        "p": 18.618072509765625,
+        "gt": 3.3477375507354736,
+        "point_at_p": null,
+        "point_at_g": [
+          288.1577379657908,
+          338.1876382989079
+        ],
+        "z_p": -3.166969003123395,
+        "z_g": 7.479511794984315,
+        "shift": null,
+        "centered": true
+      },
+      "stages": {
+        "t": 48,
+        "state": 3,
+        "scene": 0,
+        "policy": 0,
+        "clean": 0,
+        "last": 0,
+        "stale_code": 0,
+        "shadow_levels": 0,
+        "body_z": 6.8125,
+        "first_z": 7.40625,
+        "current_owner": 1486260,
+        "early_decision": 99,
+        "early_low": false
+      }
+    }
+  },
+  {
+    "index": 2,
+    "title": "银车",
+    "t": 48,
+    "target": [
+      285,
+      334
+    ],
+    "kind": "loss",
+    "A": {
+      "source": {
+        "t": 48,
+        "lens": "left",
+        "xy": [
+          193,
+          396
+        ],
+        "truth": 3.1307945251464844,
+        "p": 3.328645706176758,
+        "simultaneous": 2.922361135482788,
+        "source": 1,
+        "plane": false,
+        "label": 14,
+        "instance": 52395,
+        "raw_bgr": [
+          120,
+          122,
+          127
+        ],
+        "age_pose": 6,
+        "pose_delta_t_m": 0.024847760878815614,
+        "pose_delta_angle_deg": 0.2500088328493626,
+        "stored_pre_gate": 3.328645706176758,
+        "score": 0.1837158203125,
+        "view": 4,
+        "uv": [
+          207,
+          115
+        ],
+        "native_uv": [
+          192.73838806152344,
+          396.19598388671875
+        ],
+        "input_bgr": [
+          112,
+          112,
+          117
+        ],
+        "weight": [
+          0.21034021396189928,
+          0.5936758993193507,
+          0.05127172451466322,
+          0.14471216220408678
+        ],
+        "footprint_gt": [
+          24.857532501220703,
+          3.1307945251464844,
+          3.071497917175293,
+          3.0448005199432373
+        ],
+        "max_bgr_rounding": 0.44075880106538534,
+        "footprint_match": [
+          false,
+          true,
+          true,
+          true
+        ],
+        "axis_factor": 0.9470349550247192,
+        "expected_axis_z": 2.9649717807769775,
+        "stored_axis_z": 3.15234375,
+        "gate": "passed",
+        "raw_axis_z": 3.1726808547973633,
+        "raw_range": 3.3501200675964355,
+        "scale": 0.9938037095854024,
+        "sim_pose_range": 3.332770347595215,
+        "sim_score": 0.184814453125
+      },
+      "point": {
+        "t": 48,
+        "title": "银车",
+        "kind": "loss",
+        "target": [
+          285,
+          334
+        ],
+        "st": 48,
+        "z_actual": 7.5945634841918945,
+        "z_target": 7.5916056632995605,
+        "label_match": true,
+        "original_face": false,
+        "p": 3.328645706176758,
+        "gt": 3.1307945251464844,
+        "point_at_p": [
+          285.0817796709585,
+          333.51277914321554
+        ],
+        "point_at_g": [
+          292.3731193118337,
+          329.61518321095616
+        ],
+        "z_p": 7.594563243641433,
+        "z_g": 7.726457775045244,
+        "shift": 8.267701482864695,
+        "centered": true
+      },
+      "stages": {
+        "t": 48,
+        "state": 3,
+        "scene": 0,
+        "policy": 0,
+        "clean": 0,
+        "last": 0,
+        "stale_code": 0,
+        "shadow_levels": 0,
+        "body_z": 6.9453125,
+        "first_z": 7.55078125,
+        "current_owner": 1483969,
+        "early_decision": 99,
+        "early_low": false
+      }
+    },
+    "B": {
+      "source": null,
+      "point": null,
+      "stages": {
+        "t": 48,
+        "state": 0,
+        "scene": 3,
+        "policy": 3,
+        "clean": 3,
+        "last": 3,
+        "stale_code": 0,
+        "shadow_levels": 0,
+        "body_z": 6.9453125,
+        "first_z": 7.55078125,
+        "current_owner": -1,
+        "early_decision": 0,
+        "early_low": false
+      }
+    }
+  },
+  {
+    "index": 3,
+    "title": "路灯杆",
+    "t": 48,
+    "target": [
+      386,
+      207
+    ],
+    "kind": "gain",
+    "A": {
+      "source": null,
+      "point": null,
+      "stages": {
+        "t": 48,
+        "state": 0,
+        "scene": 5,
+        "policy": 5,
+        "clean": 7,
+        "last": 7,
+        "stale_code": 1,
+        "shadow_levels": 0,
+        "body_z": 0.0,
+        "first_z": 20.515625,
+        "current_owner": 296014,
+        "early_decision": -1,
+        "early_low": false
+      }
+    },
+    "B": {
+      "source": {
+        "t": 48,
+        "lens": "front",
+        "xy": [
+          331,
+          378
+        ],
+        "truth": 8.745970726013184,
+        "p": 0.0,
+        "simultaneous": 0.0,
+        "source": 0,
+        "plane": false,
+        "label": 6,
+        "instance": 47942,
+        "raw_bgr": [
+          61,
+          61,
+          64
+        ],
+        "age_pose": 6,
+        "pose_delta_t_m": 0.024847760878815614,
+        "pose_delta_angle_deg": 0.2500088328493626,
+        "stored_pre_gate": 11.160329818725586,
+        "score": 0.0830078125,
+        "view": 0,
+        "uv": [
+          309,
+          102
+        ],
+        "native_uv": [
+          331.1574401855469,
+          377.7478942871094
+        ],
+        "input_bgr": [
+          64,
+          63,
+          66
+        ],
+        "weight": [
+          0.2124141426756978,
+          0.039691570214927197,
+          0.6301456717774272,
+          0.1177486153319478
+        ],
+        "footprint_gt": [
+          8.747211456298828,
+          8.726544380187988,
+          8.745970726013184,
+          8.72542953491211
+        ],
+        "max_bgr_rounding": 0.4715506974607706,
+        "footprint_match": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "axis_factor": 0.9114313721656799,
+        "expected_axis_z": 7.9713521003723145,
+        "stored_axis_z": 10.171875,
+        "gate": "score",
+        "raw_axis_z": 10.233355522155762,
+        "raw_range": 11.227785110473633,
+        "scale": 0.9938037095854024,
+        "sim_pose_range": 11.237475395202637,
+        "sim_score": 0.08306884765625
+      },
+      "point": {
+        "t": 48,
+        "title": "路灯杆",
+        "kind": "gain",
+        "target": [
+          386,
+          207
+        ],
+        "st": 48,
+        "z_actual": 19.50961685180664,
+        "z_target": 19.530893325805664,
+        "label_match": true,
+        "original_face": false,
+        "p": 0.0,
+        "gt": 8.745970726013184,
+        "point_at_p": null,
+        "point_at_g": [
+          386.1544962443122,
+          206.7546369509795
+        ],
+        "z_p": null,
+        "z_g": 19.509616130483096,
+        "shift": null,
+        "centered": true
+      },
+      "stages": {
+        "t": 48,
+        "state": 3,
+        "scene": 0,
+        "policy": 0,
+        "clean": 0,
+        "last": 0,
+        "stale_code": 0,
+        "shadow_levels": 0,
+        "body_z": 0.0,
+        "first_z": 19.484375,
+        "current_owner": 290635,
+        "early_decision": 99,
+        "early_low": false
+      }
+    }
+  },
+  {
+    "index": 4,
+    "title": "路灯杆",
+    "t": 48,
+    "target": [
+      386,
+      206
+    ],
+    "kind": "both",
+    "A": {
+      "source": {
+        "t": 40,
+        "lens": "right",
+        "xy": [
+          73,
+          386
+        ],
+        "truth": 14.604393005371094,
+        "p": 14.874524116516113,
+        "simultaneous": 14.546243667602539,
+        "source": 1,
+        "plane": false,
+        "label": 6,
+        "instance": 47942,
+        "raw_bgr": [
+          75,
+          86,
+          85
+        ],
+        "age_pose": 6,
+        "pose_delta_t_m": 0.03254669853304358,
+        "pose_delta_angle_deg": 0.2156284953052367,
+        "stored_pre_gate": 14.874524116516113,
+        "score": 0.135009765625,
+        "view": 6,
+        "uv": [
+          88,
+          108
+        ],
+        "native_uv": [
+          73.38195037841797,
+          385.5325927734375
+        ],
+        "input_bgr": [
+          73,
+          80,
+          80
+        ],
+        "weight": [
+          0.28888085950165987,
+          0.17852636706084013,
+          0.3291687620803714,
+          0.20342401135712862
+        ],
+        "footprint_gt": [
+          14.6041841506958,
+          14.572409629821777,
+          14.604393005371094,
+          14.572617530822754
+        ],
+        "max_bgr_rounding": 0.49315643310546875,
+        "footprint_match": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "axis_factor": 0.690148115158081,
+        "expected_axis_z": 10.079194068908691,
+        "stored_axis_z": 10.265625,
+        "gate": "passed"
+      },
+      "point": {
+        "t": 48,
+        "title": "路灯杆",
+        "kind": "both",
+        "target": [
+          386,
+          206
+        ],
+        "st": 40,
+        "z_actual": 19.806303024291992,
+        "z_target": 19.498945236206055,
+        "label_match": true,
+        "original_face": false,
+        "p": 14.874524116516113,
+        "gt": 14.604393005371094,
+        "point_at_p": [
+          386.4640113837859,
+          205.92486057736465
+        ],
+        "point_at_g": [
+          387.1028942169686,
+          206.87093640462376
+        ],
+        "z_p": 19.80630287203843,
+        "z_g": 19.561320809790896,
+        "shift": 1.141591321559333,
+        "centered": true
+      },
+      "stages": {
+        "t": 48,
+        "state": 3,
+        "scene": 5,
+        "policy": 5,
+        "clean": 5,
+        "last": 5,
+        "stale_code": 0,
+        "shadow_levels": 0,
+        "body_z": 0.0,
+        "first_z": 20.484375,
+        "current_owner": 295246,
+        "early_decision": -1,
+        "early_low": false
+      }
+    },
+    "B": {
+      "source": {
+        "t": 48,
+        "lens": "front",
+        "xy": [
+          331,
+          377
+        ],
+        "truth": 8.747211456298828,
+        "p": 0.0,
+        "simultaneous": 0.0,
+        "source": 0,
+        "plane": false,
+        "label": 6,
+        "instance": 47942,
+        "raw_bgr": [
+          64,
+          61,
+          66
+        ],
+        "age_pose": 6,
+        "pose_delta_t_m": 0.024847760878815614,
+        "pose_delta_angle_deg": 0.2500088328493626,
+        "stored_pre_gate": 11.182775497436523,
+        "score": 0.0745849609375,
+        "view": 0,
+        "uv": [
+          309,
+          101
+        ],
+        "native_uv": [
+          331.05908203125,
+          376.47137451171875
+        ],
+        "input_bgr": [
+          65,
+          63,
+          67
+        ],
+        "weight": [
+          0.4973932206630707,
+          0.03123226761817932,
+          0.4435247480869293,
+          0.02784976363182068
+        ],
+        "footprint_gt": [
+          8.748679161071777,
+          8.727825164794922,
+          8.747211456298828,
+          8.726544380187988
+        ],
+        "max_bgr_rounding": 0.41256219148635864,
+        "footprint_match": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "axis_factor": 0.910300612449646,
+        "expected_axis_z": 7.962592124938965,
+        "stored_axis_z": 10.1796875,
+        "gate": "score",
+        "raw_axis_z": 10.24483585357666,
+        "raw_range": 11.25434398651123,
+        "scale": 0.9938037095854024,
+        "sim_pose_range": 11.242852210998535,
+        "sim_score": 0.07537841796875
+      },
+      "point": {
+        "t": 48,
+        "title": "路灯杆",
+        "kind": "both",
+        "target": [
+          386,
+          206
+        ],
+        "st": 48,
+        "z_actual": 19.496414184570312,
+        "z_target": 19.498945236206055,
+        "label_match": true,
+        "original_face": false,
+        "p": 0.0,
+        "gt": 8.747211456298828,
+        "point_at_p": null,
+        "point_at_g": [
+          386.1315584254355,
+          206.20863957319773
+        ],
+        "z_p": null,
+        "z_g": 19.496413516563777,
+        "shift": null,
+        "centered": true
+      },
+      "stages": {
+        "t": 48,
+        "state": 3,
+        "scene": 0,
+        "policy": 0,
+        "clean": 0,
+        "last": 0,
+        "stale_code": 0,
+        "shadow_levels": 0,
+        "body_z": 0.0,
+        "first_z": 19.46875,
+        "current_owner": 289867,
+        "early_decision": 99,
+        "early_low": false
+      }
+    }
+  },
+  {
+    "index": 5,
+    "title": "栏杆",
+    "t": 48,
+    "target": [
+      720,
+      304
+    ],
+    "kind": "gain",
+    "A": {
+      "source": {
+        "t": 48,
+        "lens": "right",
+        "xy": [
+          374,
+          410
+        ],
+        "truth": 49.806034088134766,
+        "p": 10.075162887573242,
+        "simultaneous": 9.830633163452148,
+        "source": 1,
+        "plane": true,
+        "label": 23,
+        "instance": 49834,
+        "raw_bgr": [
+          117,
+          163,
+          151
+        ],
+        "age_pose": 6,
+        "pose_delta_t_m": 0.024847760878815614,
+        "pose_delta_angle_deg": 0.2500088328493626,
+        "stored_pre_gate": 10.182694435119629,
+        "score": 0.265869140625,
+        "view": 6,
+        "uv": [
+          343,
+          128
+        ],
+        "native_uv": [
+          374.3466796875,
+          409.6112365722656
+        ],
+        "input_bgr": [
+          117,
+          158,
+          149
+        ],
+        "weight": [
+          0.25398704409599304,
+          0.13477638363838196,
+          0.39933326840400696,
+          0.21190330386161804
+        ],
+        "footprint_gt": [
+          50.220279693603516,
+          6.9460272789001465,
+          49.806034088134766,
+          49.99468231201172
+        ],
+        "max_bgr_rounding": 0.2695527672767639,
+        "footprint_match": [
+          true,
+          false,
+          true,
+          true
+        ],
+        "axis_factor": 0.8654389381408691,
+        "expected_axis_z": 43.10408020019531,
+        "stored_axis_z": 8.8125,
+        "gate": "passed",
+        "raw_axis_z": 8.865710258483887,
+        "raw_range": 10.24417781829834,
+        "scale": 0.9938037095854024,
+        "sim_pose_range": 10.191720962524414,
+        "sim_score": 0.266845703125
+      },
+      "point": {
+        "t": 48,
+        "title": "栏杆",
+        "kind": "gain",
+        "target": [
+          720,
+          304
+        ],
+        "st": 48,
+        "z_actual": 10.610559463500977,
+        "z_target": 8.960963249206543,
+        "label_match": false,
+        "original_face": false,
+        "p": 10.075162887573242,
+        "gt": 49.806034088134766,
+        "point_at_p": [
+          721.3433953153741,
+          304.11926476942966
+        ],
+        "point_at_g": [
+          1486.7061508391982,
+          366.6802213288192
+        ],
+        "z_p": 10.610559305661555,
+        "z_g": 13.753503053581758,
+        "shift": 767.9153734811192,
+        "centered": false
+      },
+      "stages": {
+        "t": 48,
+        "state": 1,
+        "scene": 0,
+        "policy": 0,
+        "clean": 0,
+        "last": 0,
+        "stale_code": 0,
+        "shadow_levels": 0,
+        "body_z": 0.0,
+        "first_z": 10.328125,
+        "current_owner": 2084726,
+        "early_decision": 99,
+        "early_low": false
+      }
+    },
+    "B": {
+      "source": {
+        "t": 37,
+        "lens": "right",
+        "xy": [
+          416,
+          390
+        ],
+        "truth": 8.03687572479248,
+        "p": 9.4209623336792,
+        "simultaneous": 9.4209623336792,
+        "source": 2,
+        "plane": false,
+        "label": 5,
+        "instance": 48265,
+        "raw_bgr": [
+          132,
+          137,
+          135
+        ],
+        "age_pose": 6,
+        "pose_delta_t_m": 0.02912507851377788,
+        "pose_delta_angle_deg": 0.10263864747635823,
+        "stored_pre_gate": 9.342235565185547,
+        "score": 0.09820556640625,
+        "view": 7,
+        "uv": [
+          179,
+          112
+        ],
+        "native_uv": [
+          416.4998474121094,
+          390.4444580078125
+        ],
+        "input_bgr": [
+          133,
+          136,
+          135
+        ],
+        "weight": [
+          0.2778557650744915,
+          0.2776862271130085,
+          0.2222968228161335,
+          0.2221611849963665
+        ],
+        "footprint_gt": [
+          8.03687572479248,
+          8.047280311584473,
+          8.045461654663086,
+          8.048337936401367
+        ],
+        "max_bgr_rounding": 0.388763427734375,
+        "footprint_match": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "axis_factor": 0.8931213617324829,
+        "expected_axis_z": 7.177905559539795,
+        "stored_axis_z": 8.34375,
+        "gate": "score"
+      },
+      "point": {
+        "t": 48,
+        "title": "栏杆",
+        "kind": "gain",
+        "target": [
+          720,
+          304
+        ],
+        "st": 37,
+        "z_actual": 8.961583137512207,
+        "z_target": 8.960963249206543,
+        "label_match": true,
+        "original_face": false,
+        "p": 9.4209623336792,
+        "gt": 8.03687572479248,
+        "point_at_p": [
+          735.3661881596715,
+          293.5342027234923
+        ],
+        "point_at_g": [
+          719.8964536230571,
+          304.37166582094136
+        ],
+        "z_p": 9.620013903565447,
+        "z_g": 8.961582898957605,
+        "shift": 18.888178658141996,
+        "centered": true
+      },
+      "stages": {
+        "t": 48,
+        "state": 3,
+        "scene": 5,
+        "policy": 5,
+        "clean": 5,
+        "last": 5,
+        "stale_code": 0,
+        "shadow_levels": 0,
+        "body_z": 0.0,
+        "first_z": 8.859375,
+        "current_owner": -1,
+        "early_decision": -7,
+        "early_low": false
+      }
+    }
+  },
+  {
+    "index": 6,
+    "title": "标线",
+    "t": 48,
+    "target": [
+      471,
+      224
+    ],
+    "kind": "gain",
+    "A": {
+      "source": {
+        "t": 44,
+        "lens": "front",
+        "xy": [
+          524,
+          405
+        ],
+        "truth": 9.824335098266602,
+        "p": 11.451648712158203,
+        "simultaneous": 10.921039581298828,
+        "source": 1,
+        "plane": false,
+        "label": 1,
+        "instance": 41973,
+        "raw_bgr": [
+          178,
+          189,
+          199
+        ],
+        "age_pose": 6,
+        "pose_delta_t_m": 0.02769134814083328,
+        "pose_delta_angle_deg": 0.26170598773876114,
+        "stored_pre_gate": 11.451648712158203,
+        "score": 0.45361328125,
+        "view": 1,
+        "uv": [
+          260,
+          121
+        ],
+        "native_uv": [
+          524.618896484375,
+          404.88372802734375
+        ],
+        "input_bgr": [
+          177,
+          191,
+          203
+        ],
+        "weight": [
+          0.044311657547950745,
+          0.07196031510829926,
+          0.33679185807704926,
+          0.5469361692667007
+        ],
+        "footprint_gt": [
+          10.238018035888672,
+          10.268980979919434,
+          9.824335098266602,
+          9.854129791259766
+        ],
+        "max_bgr_rounding": 0.3455798476934433,
+        "footprint_match": [
+          false,
+          true,
+          true,
+          true
+        ],
+        "axis_factor": 0.9864845871925354,
+        "expected_axis_z": 9.69155502319336,
+        "stored_axis_z": 11.296875,
+        "gate": "passed"
+      },
+      "point": {
+        "t": 48,
+        "title": "标线",
+        "kind": "gain",
+        "target": [
+          471,
+          224
+        ],
+        "st": 44,
+        "z_actual": 19.8460750579834,
+        "z_target": 19.466997146606445,
+        "label_match": false,
+        "original_face": false,
+        "p": 11.451648712158203,
+        "gt": 9.824335098266602,
+        "point_at_p": [
+          470.63388487351517,
+          224.33530203499916
+        ],
+        "point_at_g": [
+          465.81282637342906,
+          229.6244000377643
+        ],
+        "z_p": 19.846074599856678,
+        "z_g": 18.382455034092423,
+        "shift": 7.1566167107165075,
+        "centered": true
+      },
+      "stages": {
+        "t": 48,
+        "state": 1,
+        "scene": 5,
+        "policy": 5,
+        "clean": 5,
+        "last": 5,
+        "stale_code": 0,
+        "shadow_levels": 0,
+        "body_z": 0.0,
+        "first_z": 19.703125,
+        "current_owner": -1,
+        "early_decision": -4,
+        "early_low": false
+      }
+    },
+    "B": {
+      "source": {
+        "t": 48,
+        "lens": "front",
+        "xy": [
+          483,
+          406
+        ],
+        "truth": 9.256770133972168,
+        "p": 10.903608322143555,
+        "simultaneous": 10.545199394226074,
+        "source": 1,
+        "plane": false,
+        "label": 24,
+        "instance": 42185,
+        "raw_bgr": [
+          176,
+          201,
+          221
+        ],
+        "age_pose": 6,
+        "pose_delta_t_m": 0.024847760878815614,
+        "pose_delta_angle_deg": 0.2500088328493626,
+        "stored_pre_gate": 10.903608322143555,
+        "score": 0.439697265625,
+        "view": 1,
+        "uv": [
+          231,
+          122
+        ],
+        "native_uv": [
+          483.3509521484375,
+          405.5251770019531
+        ],
+        "input_bgr": [
+          180,
+          198,
+          214
+        ],
+        "weight": [
+          0.30818284675478935,
+          0.16664015129208565,
+          0.34086500480771065,
+          0.18431199714541435
+        ],
+        "footprint_gt": [
+          9.663775444030762,
+          9.683016777038574,
+          9.256770133972168,
+          9.275203704833984
+        ],
+        "max_bgr_rounding": 0.44826286658644676,
+        "footprint_match": [
+          false,
+          false,
+          true,
+          true
+        ],
+        "axis_factor": 0.9808965921401978,
+        "expected_axis_z": 9.079934120178223,
+        "stored_axis_z": 10.6953125,
+        "gate": "passed",
+        "raw_axis_z": 10.758440017700195,
+        "raw_range": 10.967965126037598,
+        "scale": 0.9938037095854024,
+        "sim_pose_range": 10.895644187927246,
+        "sim_score": 0.4404296875
+      },
+      "point": {
+        "t": 48,
+        "title": "标线",
+        "kind": "gain",
+        "target": [
+          471,
+          224
+        ],
+        "st": 48,
+        "z_actual": 19.43697166442871,
+        "z_target": 19.466997146606445,
+        "label_match": true,
+        "original_face": false,
+        "p": 10.903608322143555,
+        "gt": 9.256770133972168,
+        "point_at_p": [
+          477.78947611523745,
+          218.55122848498252
+        ],
+        "point_at_g": [
+          472.25212267842227,
+          222.75645840394486
+        ],
+        "z_p": 21.204743139808194,
+        "z_g": 19.758538673128022,
+        "shift": 6.953146176770984,
+        "centered": false
+      },
+      "stages": {
+        "t": 48,
+        "state": 3,
+        "scene": 5,
+        "policy": 5,
+        "clean": 8,
+        "last": 8,
+        "stale_code": 2,
+        "shadow_levels": 0,
+        "body_z": 0.0,
+        "first_z": 19.90625,
+        "current_owner": 313059,
+        "early_decision": -7,
+        "early_low": false
+      }
+    }
+  },
+  {
+    "index": 7,
+    "title": "标线",
+    "t": 48,
+    "target": [
+      471,
+      225
+    ],
+    "kind": "both",
+    "A": {
+      "source": {
+        "t": 48,
+        "lens": "right",
+        "xy": [
+          81,
+          420
+        ],
+        "truth": 9.996903419494629,
+        "p": 9.921183586120605,
+        "simultaneous": 10.27307415008545,
+        "source": 1,
+        "plane": true,
+        "label": 24,
+        "instance": 42185,
+        "raw_bgr": [
+          144,
+          223,
+          248
+        ],
+        "age_pose": 6,
+        "pose_delta_t_m": 0.024847760878815614,
+        "pose_delta_angle_deg": 0.2500088328493626,
+        "stored_pre_gate": 11.017189979553223,
+        "score": 0.3359375,
+        "view": 6,
+        "uv": [
+          102,
+          133
+        ],
+        "native_uv": [
+          81.23503112792969,
+          420.3621826171875
+        ],
+        "input_bgr": [
+          159,
+          213,
+          233
+        ],
+        "weight": [
+          0.48791044391691685,
+          0.14990693889558315,
+          0.27705842815339565,
+          0.08512418903410435
+        ],
+        "footprint_gt": [
+          9.996903419494629,
+          10.047052383422852,
+          9.685673713684082,
+          9.697064399719238
+        ],
+        "max_bgr_rounding": 0.30041963420808315,
+        "footprint_match": [
+          true,
+          true,
+          false,
+          false
+        ],
+        "axis_factor": 0.7296835780143738,
+        "expected_axis_z": 7.294576168060303,
+        "stored_axis_z": 8.0390625,
+        "gate": "passed",
+        "raw_axis_z": 8.088303565979004,
+        "raw_range": 11.084672927856445,
+        "scale": 0.9938037095854024,
+        "sim_pose_range": 11.017189979553223,
+        "sim_score": 0.33740234375
+      },
+      "point": {
+        "t": 48,
+        "title": "标线",
+        "kind": "both",
+        "target": [
+          471,
+          225
+        ],
+        "st": 48,
+        "z_actual": 19.23723793029785,
+        "z_target": 19.267261505126953,
+        "label_match": true,
+        "original_face": false,
+        "p": 9.921183586120605,
+        "gt": 9.996903419494629,
+        "point_at_p": [
+          471.0075406130775,
+          225.57896302889625
+        ],
+        "point_at_g": [
+          471.0920985711206,
+          225.3592511227921
+        ],
+        "z_p": 19.12346448969855,
+        "z_g": 19.1945189943595,
+        "shift": 0.2354216853909958,
+        "centered": false
+      },
+      "stages": {
+        "t": 48,
+        "state": 3,
+        "scene": 5,
+        "policy": 5,
+        "clean": 8,
+        "last": 8,
+        "stale_code": 1,
+        "shadow_levels": 0,
+        "body_z": 0.0,
+        "first_z": 19.21875,
+        "current_owner": -1,
+        "early_decision": -2,
+        "early_low": false
+      }
+    },
+    "B": {
+      "source": {
+        "t": 45,
+        "lens": "right",
+        "xy": [
+          115,
+          413
+        ],
+        "truth": 11.333348274230957,
+        "p": 12.741106033325195,
+        "simultaneous": 11.852858543395996,
+        "source": 1,
+        "plane": false,
+        "label": 24,
+        "instance": 42185,
+        "raw_bgr": [
+          130,
+          224,
+          250
+        ],
+        "age_pose": 6,
+        "pose_delta_t_m": 0.02907524133709164,
+        "pose_delta_angle_deg": 0.2646340620750938,
+        "stored_pre_gate": 12.741106033325195,
+        "score": 0.371826171875,
+        "view": 6,
+        "uv": [
+          140,
+          127
+        ],
+        "native_uv": [
+          114.66638946533203,
+          413.3131408691406
+        ],
+        "input_bgr": [
+          135,
+          222,
+          249
+        ],
+        "weight": [
+          0.2291434418875724,
+          0.4577156889718026,
+          0.10446709278039634,
+          0.20867377636022866
+        ],
+        "footprint_gt": [
+          11.772911071777344,
+          11.333348274230957,
+          11.314889907836914,
+          11.335877418518066
+        ],
+        "max_bgr_rounding": 0.43890923145227134,
+        "footprint_match": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "axis_factor": 0.8179725408554077,
+        "expected_axis_z": 9.270367622375488,
+        "stored_axis_z": 10.421875,
+        "gate": "passed"
+      },
+      "point": {
+        "t": 48,
+        "title": "标线",
+        "kind": "both",
+        "target": [
+          471,
+          225
+        ],
+        "st": 45,
+        "z_actual": 19.144886016845703,
+        "z_target": 19.267261505126953,
+        "label_match": true,
+        "original_face": false,
+        "p": 12.741106033325195,
+        "gt": 11.333348274230957,
+        "point_at_p": [
+          472.17340565908773,
+          221.1084923110855
+        ],
+        "point_at_g": [
+          471.3344277661241,
+          225.27174481258965
+        ],
+        "z_p": 20.470089323065324,
+        "z_g": 19.14488673330326,
+        "shift": 4.246946585037547,
+        "centered": true
+      },
+      "stages": {
+        "t": 48,
+        "state": 3,
+        "scene": 5,
+        "policy": 5,
+        "clean": 5,
+        "last": 5,
+        "stale_code": 0,
+        "shadow_levels": 0,
+        "body_z": 0.0,
+        "first_z": 19.21875,
+        "current_owner": 2092113,
+        "early_decision": -7,
+        "early_low": false
+      }
+    }
+  },
+  {
+    "index": 8,
+    "title": "标线",
+    "t": 48,
+    "target": [
+      470,
+      226
+    ],
+    "kind": "loss",
+    "A": {
+      "source": {
+        "t": 48,
+        "lens": "right",
+        "xy": [
+          80,
+          420
+        ],
+        "truth": 9.985480308532715,
+        "p": 9.942482948303223,
+        "simultaneous": 10.319497108459473,
+        "source": 1,
+        "plane": true,
+        "label": 24,
+        "instance": 42185,
+        "raw_bgr": [
+          156,
+          220,
+          245
+        ],
+        "age_pose": 6,
+        "pose_delta_t_m": 0.024847760878815614,
+        "pose_delta_angle_deg": 0.2500088328493626,
+        "stored_pre_gate": 11.061211585998535,
+        "score": 0.330810546875,
+        "view": 6,
+        "uv": [
+          100,
+          133
+        ],
+        "native_uv": [
+          79.69068145751953,
+          420.2551574707031
+        ],
+        "input_bgr": [
+          164,
+          214,
+          237
+        ],
+        "weight": [
+          0.23039360553957522,
+          0.5144489237572998,
+          0.07892493694089353,
+          0.17623253376223147
+        ],
+        "footprint_gt": [
+          9.974271774291992,
+          9.985480308532715,
+          9.6635103225708,
+          9.674488067626953
+        ],
+        "max_bgr_rounding": 0.45984033215790987,
+        "footprint_match": [
+          true,
+          true,
+          true,
+          false
+        ],
+        "axis_factor": 0.726779580116272,
+        "expected_axis_z": 7.2572431564331055,
+        "stored_axis_z": 8.0390625,
+        "gate": "passed",
+        "raw_axis_z": 8.089742660522461,
+        "raw_range": 11.13094425201416,
+        "scale": 0.9938037095854024,
+        "sim_pose_range": 11.061211585998535,
+        "sim_score": 0.332275390625
+      },
+      "point": {
+        "t": 48,
+        "title": "标线",
+        "kind": "loss",
+        "target": [
+          470,
+          226
+        ],
+        "st": 48,
+        "z_actual": 19.041568756103516,
+        "z_target": 19.085229873657227,
+        "label_match": true,
+        "original_face": false,
+        "p": 9.942482948303223,
+        "gt": 9.985480308532715,
+        "point_at_p": [
+          470.37649832724406,
+          225.42862647651316
+        ],
+        "point_at_g": [
+          470.4230193136211,
+          225.30379022791038
+        ],
+        "z_p": 19.15287779641592,
+        "z_g": 19.193266723711954,
+        "shift": 0.13322271254823165,
+        "centered": false
+      },
+      "stages": {
+        "t": 48,
+        "state": 3,
+        "scene": 5,
+        "policy": 5,
+        "clean": 8,
+        "last": 8,
+        "stale_code": 1,
+        "shadow_levels": 0,
+        "body_z": 0.0,
+        "first_z": 19.125,
+        "current_owner": 2092880,
+        "early_decision": -2,
+        "early_low": false
+      }
+    },
+    "B": {
+      "source": {
+        "t": 48,
+        "lens": "right",
+        "xy": [
+          80,
+          421
+        ],
+        "truth": 9.674488067626953,
+        "p": 9.679886817932129,
+        "simultaneous": 9.902740478515625,
+        "source": 1,
+        "plane": true,
+        "label": 1,
+        "instance": 41973,
+        "raw_bgr": [
+          186,
+          197,
+          207
+        ],
+        "age_pose": 6,
+        "pose_delta_t_m": 0.024847760878815614,
+        "pose_delta_angle_deg": 0.2500088328493626,
+        "stored_pre_gate": 10.628117561340332,
+        "score": 0.3359375,
+        "view": 6,
+        "uv": [
+          100,
+          134
+        ],
+        "native_uv": [
+          79.6572494506836,
+          421.66790771484375
+        ],
+        "input_bgr": [
+          183,
+          200,
+          215
+        ],
+        "weight": [
+          0.11382481316104531,
+          0.2182674719952047,
+          0.22892573615536094,
+          0.43898197868838906
+        ],
+        "footprint_gt": [
+          9.6635103225708,
+          9.674488067626953,
+          9.66611385345459,
+          9.677093505859375
+        ],
+        "max_bgr_rounding": 0.4275054931640625,
+        "footprint_match": [
+          false,
+          true,
+          false,
+          true
+        ],
+        "axis_factor": 0.7269925475120544,
+        "expected_axis_z": 7.033280849456787,
+        "stored_axis_z": 7.7265625,
+        "gate": "passed",
+        "raw_axis_z": 7.776350021362305,
+        "raw_range": 10.696601867675781,
+        "scale": 0.9938037095854024,
+        "sim_pose_range": 10.633491516113281,
+        "sim_score": 0.337646484375
+      },
+      "point": {
+        "t": 48,
+        "title": "标线",
+        "kind": "loss",
+        "target": [
+          470,
+          226
+        ],
+        "st": 48,
+        "z_actual": 18.909744262695312,
+        "z_target": 19.085229873657227,
+        "label_match": false,
+        "original_face": false,
+        "p": 9.679886817932129,
+        "gt": 9.674488067626953,
+        "point_at_p": [
+          469.98775672921954,
+          226.65880100455846
+        ],
+        "point_at_g": [
+          469.9817796558554,
+          226.67478599001174
+        ],
+        "z_p": 18.9148194532763,
+        "z_g": 18.909743417320392,
+        "shift": 0.017065906537364,
+        "centered": false
+      },
+      "stages": {
+        "t": 48,
+        "state": 1,
+        "scene": 0,
+        "policy": 0,
+        "clean": 0,
+        "last": 0,
+        "stale_code": 0,
+        "shadow_levels": 0,
+        "body_z": 0.0,
+        "first_z": 19.234375,
+        "current_owner": 2092880,
+        "early_decision": 99,
+        "early_low": false
+      }
+    }
+  },
+  {
+    "index": 9,
+    "title": "草岸",
+    "t": 80,
+    "target": [
+      735,
+      208
+    ],
+    "kind": "gain",
+    "A": {
+      "source": null,
+      "point": null,
+      "stages": {
+        "t": 80,
+        "state": 0,
+        "scene": 0,
+        "policy": 0,
+        "clean": 0,
+        "last": 0,
+        "stale_code": 0,
+        "shadow_levels": 0,
+        "body_z": 0.0,
+        "first_z": 0.0,
+        "current_owner": -1,
+        "early_decision": 0,
+        "early_low": false
+      }
+    },
+    "B": {
+      "source": {
+        "t": 33,
+        "lens": "right",
+        "xy": [
+          508,
+          400
+        ],
+        "truth": 48.82425308227539,
+        "p": 15.779441833496094,
+        "simultaneous": 14.318970680236816,
+        "source": 1,
+        "plane": false,
+        "label": 23,
+        "instance": 49848,
+        "raw_bgr": [
+          102,
+          158,
+          146
+        ],
+        "age_pose": 6,
+        "pose_delta_t_m": 0.037241572104176834,
+        "pose_delta_angle_deg": 0.036732362569217004,
+        "stored_pre_gate": 15.779441833496094,
+        "score": 0.1788330078125,
+        "view": 7,
+        "uv": [
+          248,
+          118
+        ],
+        "native_uv": [
+          507.6618957519531,
+          400.18536376953125
+        ],
+        "input_bgr": [
+          102,
+          158,
+          146
+        ],
+        "weight": [
+          0.2754319701343775,
+          0.5392042603343725,
+          0.06267227791249752,
+          0.12269149161875248
+        ],
+        "footprint_gt": [
+          48.97702407836914,
+          48.82425308227539,
+          48.33906936645508,
+          48.51712417602539
+        ],
+        "max_bgr_rounding": 0.4281724486500025,
+        "footprint_match": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "axis_factor": 0.9842711687088013,
+        "expected_axis_z": 48.056304931640625,
+        "stored_axis_z": 15.53125,
+        "gate": "passed"
+      },
+      "point": {
+        "t": 80,
+        "title": "草岸",
+        "kind": "gain",
+        "target": [
+          735,
+          208
+        ],
+        "st": 33,
+        "z_actual": 31.690914154052734,
+        "z_target": 32.039466857910156,
+        "label_match": true,
+        "original_face": false,
+        "p": 15.779441833496094,
+        "gt": 48.82425308227539,
+        "point_at_p": [
+          1488.8023462217245,
+          519.5681606718152
+        ],
+        "point_at_g": [
+          734.5634063984522,
+          208.02893722026187
+        ],
+        "z_p": 4.713328425959917,
+        "z_g": 31.690914143384518,
+        "shift": 816.0472205053643,
+        "centered": true
+      },
+      "stages": {
+        "t": 80,
+        "state": 3,
+        "scene": 5,
+        "policy": 5,
+        "clean": 5,
+        "last": 5,
+        "stale_code": 0,
+        "shadow_levels": 0,
+        "body_z": 0.0,
+        "first_z": 0.0,
+        "current_owner": -1,
+        "early_decision": -3,
+        "early_low": true
+      }
+    }
+  },
+  {
+    "index": 10,
+    "title": "远路",
+    "t": 80,
+    "target": [
+      404,
+      153
+    ],
+    "kind": "gain",
+    "A": {
+      "source": {
+        "t": 80,
+        "lens": "left",
+        "xy": [
+          741,
+          389
+        ],
+        "truth": 75.76911163330078,
+        "p": 66.22282409667969,
+        "simultaneous": 0.0,
+        "source": 1,
+        "plane": false,
+        "label": 1,
+        "instance": 51984,
+        "raw_bgr": [
+          190,
+          199,
+          208
+        ],
+        "age_pose": 6,
+        "pose_delta_t_m": 0.032211490516895015,
+        "pose_delta_angle_deg": 0.009603586182155488,
+        "stored_pre_gate": 66.22282409667969,
+        "score": 0.10540771484375,
+        "view": 5,
+        "uv": [
+          499,
+          111
+        ],
+        "native_uv": [
+          740.833984375,
+          388.7856750488281
+        ],
+        "input_bgr": [
+          190,
+          199,
+          208
+        ],
+        "weight": [
+          0.03558129072189331,
+          0.1787436604499817,
+          0.1304343342781067,
+          0.6552407145500183
+        ],
+        "footprint_gt": [
+          106.10774993896484,
+          106.09378814697266,
+          75.7791748046875,
+          75.76911163330078
+        ],
+        "max_bgr_rounding": 0.4159218668937683,
+        "footprint_match": [
+          false,
+          false,
+          true,
+          true
+        ],
+        "axis_factor": 0.5398440957069397,
+        "expected_axis_z": 40.903507232666016,
+        "stored_axis_z": 35.75,
+        "gate": "passed"
+      },
+      "point": {
+        "t": 80,
+        "title": "远路",
+        "kind": "gain",
+        "target": [
+          404,
+          153
+        ],
+        "st": 80,
+        "z_actual": 71.9730224609375,
+        "z_target": 74.1233901977539,
+        "label_match": true,
+        "original_face": false,
+        "p": 66.22282409667969,
+        "gt": 75.76911163330078,
+        "point_at_p": [
+          403.6575465938163,
+          153.12537945155893
+        ],
+        "point_at_g": [
+          404.04200552739616,
+          150.87474116962136
+        ],
+        "z_p": 71.97301872105733,
+        "z_g": 80.93355643062091,
+        "shift": 2.283239222624793,
+        "centered": true
+      },
+      "stages": {
+        "t": 80,
+        "state": 1,
+        "scene": 0,
+        "policy": 0,
+        "clean": 0,
+        "last": 0,
+        "stale_code": 0,
+        "shadow_levels": 0,
+        "body_z": 0.0,
+        "first_z": 0.0,
+        "current_owner": 1479141,
+        "early_decision": 99,
+        "early_low": false
+      }
+    },
+    "B": {
+      "source": {
+        "t": 69,
+        "lens": "left",
+        "xy": [
+          742,
+          389
+        ],
+        "truth": 75.79523468017578,
+        "p": 57.158447265625,
+        "simultaneous": 0.0,
+        "source": 1,
+        "plane": false,
+        "label": 1,
+        "instance": 51982,
+        "raw_bgr": [
+          186,
+          195,
+          204
+        ],
+        "age_pose": 6,
+        "pose_delta_t_m": 0.03607486848810977,
+        "pose_delta_angle_deg": 0.046329508899675804,
+        "stored_pre_gate": 57.158447265625,
+        "score": 0.11541748046875,
+        "view": 5,
+        "uv": [
+          502,
+          111
+        ],
+        "native_uv": [
+          742.1172485351562,
+          388.75958251953125
+        ],
+        "input_bgr": [
+          186,
+          195,
+          204
+        ],
+        "weight": [
+          0.21222888305783272,
+          0.028188597410917282,
+          0.6705225817859173,
+          0.08905993774533272
+        ],
+        "footprint_gt": [
+          106.116455078125,
+          106.10526275634766,
+          75.79523468017578,
+          75.78800201416016
+        ],
+        "max_bgr_rounding": 0.4808349609375,
+        "footprint_match": [
+          false,
+          false,
+          true,
+          true
+        ],
+        "axis_factor": 0.5363380312919617,
+        "expected_axis_z": 40.6518669128418,
+        "stored_axis_z": 30.65625,
+        "gate": "passed"
+      },
+      "point": {
+        "t": 80,
+        "title": "远路",
+        "kind": "gain",
+        "target": [
+          404,
+          153
+        ],
+        "st": 69,
+        "z_actual": 75.371826171875,
+        "z_target": 74.1233901977539,
+        "label_match": true,
+        "original_face": false,
+        "p": 57.158447265625,
+        "gt": 75.79523468017578,
+        "point_at_p": [
+          403.06757891912883,
+          158.55705666514189
+        ],
+        "point_at_g": [
+          404.2874038562831,
+          152.5746019314543
+        ],
+        "z_p": 57.877159126589305,
+        "z_g": 75.37182413661812,
+        "shift": 6.105549731017208,
+        "centered": true
+      },
+      "stages": {
+        "t": 80,
+        "state": 3,
+        "scene": 0,
+        "policy": 5,
+        "clean": 5,
+        "last": 5,
+        "stale_code": 0,
+        "shadow_levels": 0,
+        "body_z": 0.0,
+        "first_z": 0.0,
+        "current_owner": -1,
+        "early_decision": -3,
+        "early_low": false
+      }
+    }
+  },
+  {
+    "index": 11,
+    "title": "远路",
+    "t": 80,
+    "target": [
+      403,
+      156
+    ],
+    "kind": "both",
+    "A": {
+      "source": {
+        "t": 80,
+        "lens": "left",
+        "xy": [
+          741,
+          390
+        ],
+        "truth": 58.926883697509766,
+        "p": 59.5582275390625,
+        "simultaneous": 0.0,
+        "source": 1,
+        "plane": false,
+        "label": 1,
+        "instance": 41995,
+        "raw_bgr": [
+          186,
+          196,
+          205
+        ],
+        "age_pose": 6,
+        "pose_delta_t_m": 0.032211490516895015,
+        "pose_delta_angle_deg": 0.009603586182155488,
+        "stored_pre_gate": 59.5582275390625,
+        "score": 0.11761474609375,
+        "view": 5,
+        "uv": [
+          499,
+          112
+        ],
+        "native_uv": [
+          740.9722900390625,
+          389.9583740234375
+        ],
+        "input_bgr": [
+          186,
+          196,
+          205
+        ],
+        "weight": [
+          0.0011534541845321655,
+          0.040472522377967834,
+          0.026556506752967834,
+          0.9318175166845322
+        ],
+        "footprint_gt": [
+          75.7791748046875,
+          75.76911163330078,
+          58.93416213989258,
+          58.926883697509766
+        ],
+        "max_bgr_rounding": 0.16535045206546783,
+        "footprint_match": [
+          false,
+          false,
+          true,
+          true
+        ],
+        "axis_factor": 0.5404375195503235,
+        "expected_axis_z": 31.846298217773438,
+        "stored_axis_z": 32.1875,
+        "gate": "passed"
+      },
+      "point": {
+        "t": 80,
+        "title": "远路",
+        "kind": "both",
+        "target": [
+          403,
+          156
+        ],
+        "st": 80,
+        "z_actual": 65.7745132446289,
+        "z_target": 66.2651138305664,
+        "label_match": true,
+        "original_face": false,
+        "p": 59.5582275390625,
+        "gt": 58.926883697509766,
+        "point_at_p": [
+          403.3566822961823,
+          155.82630846300358
+        ],
+        "point_at_g": [
+          403.32205876533766,
+          156.02749635074966
+        ],
+        "z_p": 65.77450896883549,
+        "z_g": 65.1812978369274,
+        "shift": 0.20414542626245213,
+        "centered": true
+      },
+      "stages": {
+        "t": 80,
+        "state": 3,
+        "scene": 0,
+        "policy": 0,
+        "clean": 0,
+        "last": 0,
+        "stale_code": 0,
+        "shadow_levels": 0,
+        "body_z": 0.0,
+        "first_z": 0.0,
+        "current_owner": 1479909,
+        "early_decision": 99,
+        "early_low": false
+      }
+    },
+    "B": {
+      "source": {
+        "t": 80,
+        "lens": "left",
+        "xy": [
+          741,
+          390
+        ],
+        "truth": 58.926883697509766,
+        "p": 59.5582275390625,
+        "simultaneous": 0.0,
+        "source": 1,
+        "plane": false,
+        "label": 1,
+        "instance": 41995,
+        "raw_bgr": [
+          186,
+          196,
+          205
+        ],
+        "age_pose": 6,
+        "pose_delta_t_m": 0.032211490516895015,
+        "pose_delta_angle_deg": 0.009603586182155488,
+        "stored_pre_gate": 59.5582275390625,
+        "score": 0.11761474609375,
+        "view": 5,
+        "uv": [
+          499,
+          112
+        ],
+        "native_uv": [
+          740.9722900390625,
+          389.9583740234375
+        ],
+        "input_bgr": [
+          186,
+          196,
+          205
+        ],
+        "weight": [
+          0.0011534541845321655,
+          0.040472522377967834,
+          0.026556506752967834,
+          0.9318175166845322
+        ],
+        "footprint_gt": [
+          75.7791748046875,
+          75.76911163330078,
+          58.93416213989258,
+          58.926883697509766
+        ],
+        "max_bgr_rounding": 0.16535045206546783,
+        "footprint_match": [
+          false,
+          false,
+          true,
+          true
+        ],
+        "axis_factor": 0.5404375195503235,
+        "expected_axis_z": 31.846298217773438,
+        "stored_axis_z": 32.1875,
+        "gate": "passed"
+      },
+      "point": {
+        "t": 80,
+        "title": "远路",
+        "kind": "both",
+        "target": [
+          403,
+          156
+        ],
+        "st": 80,
+        "z_actual": 65.1812973022461,
+        "z_target": 66.2651138305664,
+        "label_match": true,
+        "original_face": false,
+        "p": 59.5582275390625,
+        "gt": 58.926883697509766,
+        "point_at_p": [
+          403.3566822961823,
+          155.82630846300358
+        ],
+        "point_at_g": [
+          403.32205876533766,
+          156.02749635074966
+        ],
+        "z_p": 65.77450896883549,
+        "z_g": 65.1812978369274,
+        "shift": 0.20414542626245213,
+        "centered": true
+      },
+      "stages": {
+        "t": 80,
+        "state": 3,
+        "scene": 0,
+        "policy": 0,
+        "clean": 0,
+        "last": 0,
+        "stale_code": 0,
+        "shadow_levels": 0,
+        "body_z": 0.0,
+        "first_z": 0.0,
+        "current_owner": 1479909,
+        "early_decision": 99,
+        "early_low": false
+      }
+    }
+  },
+  {
+    "index": 12,
+    "title": "远路",
+    "t": 80,
+    "target": [
+      404,
+      155
+    ],
+    "kind": "loss",
+    "A": {
+      "source": {
+        "t": 78,
+        "lens": "left",
+        "xy": [
+          742,
+          389
+        ],
+        "truth": 75.77323150634766,
+        "p": 62.460609436035156,
+        "simultaneous": 0.0,
+        "source": 1,
+        "plane": false,
+        "label": 1,
+        "instance": 51984,
+        "raw_bgr": [
+          190,
+          199,
+          208
+        ],
+        "age_pose": 6,
+        "pose_delta_t_m": 0.03565719713941153,
+        "pose_delta_angle_deg": 0.0007441694060266195,
+        "stored_pre_gate": 62.460609436035156,
+        "score": 0.114990234375,
+        "view": 5,
+        "uv": [
+          502,
+          111
+        ],
+        "native_uv": [
+          742.1172485351562,
+          388.75958251953125
+        ],
+        "input_bgr": [
+          190,
+          199,
+          208
+        ],
+        "weight": [
+          0.21222888305783272,
+          0.028188597410917282,
+          0.6705225817859173,
+          0.08905993774533272
+        ],
+        "footprint_gt": [
+          106.02177429199219,
+          106.01160430908203,
+          75.77323150634766,
+          75.76599884033203
+        ],
+        "max_bgr_rounding": 0.1231689453125,
+        "footprint_match": [
+          false,
+          false,
+          true,
+          true
+        ],
+        "axis_factor": 0.5363380312919617,
+        "expected_axis_z": 40.64006423950195,
+        "stored_axis_z": 33.5,
+        "gate": "passed"
+      },
+      "point": {
+        "t": 80,
+        "title": "远路",
+        "kind": "loss",
+        "target": [
+          404,
+          155
+        ],
+        "st": 78,
+        "z_actual": 67.4280014038086,
+        "z_target": 68.69084167480469,
+        "label_match": true,
+        "original_face": false,
+        "p": 62.460609436035156,
+        "gt": 75.77323150634766,
+        "point_at_p": [
+          404.4298894823476,
+          154.5605367706463
+        ],
+        "point_at_g": [
+          405.0564037510898,
+          151.15544016655628
+        ],
+        "z_p": 67.42800334435779,
+        "z_g": 79.92489000222355,
+        "shift": 3.4622540363357293,
+        "centered": true
+      },
+      "stages": {
+        "t": 80,
+        "state": 3,
+        "scene": 0,
+        "policy": 5,
+        "clean": 5,
+        "last": 5,
+        "stale_code": 0,
+        "shadow_levels": 0,
+        "body_z": 0.0,
+        "first_z": 0.0,
+        "current_owner": -1,
+        "early_decision": -2,
+        "early_low": false
+      }
+    },
+    "B": {
+      "source": null,
+      "point": null,
+      "stages": {
+        "t": 80,
+        "state": 0,
+        "scene": 0,
+        "policy": 5,
+        "clean": 7,
+        "last": 7,
+        "stale_code": 2,
+        "shadow_levels": 0,
+        "body_z": 0.0,
+        "first_z": 0.0,
+        "current_owner": -1,
+        "early_decision": 0,
+        "early_low": false
+      }
+    }
+  },
+  {
+    "index": 13,
+    "title": "建筑",
+    "t": 80,
+    "target": [
+      481,
+      122
+    ],
+    "kind": "gain",
+    "A": {
+      "source": {
+        "t": 80,
+        "lens": "right",
+        "xy": [
+          71,
+          352
+        ],
+        "truth": 58.365482330322266,
+        "p": 60.974979400634766,
+        "simultaneous": 0.0,
+        "source": 1,
+        "plane": false,
+        "label": 3,
+        "instance": 48613,
+        "raw_bgr": [
+          221,
+          229,
+          235
+        ],
+        "age_pose": 6,
+        "pose_delta_t_m": 0.032211490516895015,
+        "pose_delta_angle_deg": 0.009603586182155488,
+        "stored_pre_gate": 60.974979400634766,
+        "score": 0.10321044921875,
+        "view": 6,
+        "uv": [
+          76,
+          82
+        ],
+        "native_uv": [
+          70.8011474609375,
+          352.51629638671875
+        ],
+        "input_bgr": [
+          221,
+          229,
+          235
+        ],
+        "weight": [
+          0.09618569165468216,
+          0.38751792162656784,
+          0.10266684740781784,
+          0.41362953931093216
+        ],
+        "footprint_gt": [
+          58.633453369140625,
+          58.365482330322266,
+          58.6204719543457,
+          58.35256576538086
+        ],
+        "max_bgr_rounding": 0.0,
+        "footprint_match": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "axis_factor": 0.651394248008728,
+        "expected_axis_z": 38.01893997192383,
+        "stored_axis_z": 39.71875,
+        "gate": "passed"
+      },
+      "point": {
+        "t": 80,
+        "title": "建筑",
+        "kind": "gain",
+        "target": [
+          481,
+          122
+        ],
+        "st": 80,
+        "z_actual": 63.0108757019043,
+        "z_target": 60.4525260925293,
+        "label_match": true,
+        "original_face": false,
+        "p": 60.974979400634766,
+        "gt": 58.365482330322266,
+        "point_at_p": [
+          480.8036158448822,
+          122.1150832555772
+        ],
+        "point_at_g": [
+          480.5860249468642,
+          123.21990990108644
+        ],
+        "z_p": 63.010877456442316,
+        "z_g": 60.73423451008868,
+        "shift": 1.1260496061575007,
+        "centered": true
+      },
+      "stages": {
+        "t": 80,
+        "state": 1,
+        "scene": 0,
+        "policy": 4,
+        "clean": 4,
+        "last": 4,
+        "stale_code": 0,
+        "shadow_levels": 0,
+        "body_z": 0.0,
+        "first_z": 0.0,
+        "current_owner": 275384,
+        "early_decision": -2,
+        "early_low": false
+      }
+    },
+    "B": {
+      "source": {
+        "t": 80,
+        "lens": "front",
+        "xy": [
+          440,
+          358
+        ],
+        "truth": 56.74760437011719,
+        "p": 57.6129150390625,
+        "simultaneous": 59.3661994934082,
+        "source": 1,
+        "plane": false,
+        "label": 3,
+        "instance": 48613,
+        "raw_bgr": [
+          221,
+          230,
+          235
+        ],
+        "age_pose": 6,
+        "pose_delta_t_m": 0.032211490516895015,
+        "pose_delta_angle_deg": 0.009603586182155488,
+        "stored_pre_gate": 57.6129150390625,
+        "score": 0.1805419921875,
+        "view": 1,
+        "uv": [
+          196,
+          86
+        ],
+        "native_uv": [
+          439.6976318359375,
+          357.68084716796875
+        ],
+        "input_bgr": [
+          221,
+          230,
+          235
+        ],
+        "weight": [
+          0.0965016558766365,
+          0.2226511761546135,
+          0.2058665081858635,
+          0.4749806597828865
+        ],
+        "footprint_gt": [
+          57.018272399902344,
+          56.77580261230469,
+          56.98997116088867,
+          56.74760437011719
+        ],
+        "max_bgr_rounding": 0.3023681640625,
+        "footprint_match": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "axis_factor": 0.8911847472190857,
+        "expected_axis_z": 50.572601318359375,
+        "stored_axis_z": 51.34375,
+        "gate": "passed"
+      },
+      "point": {
+        "t": 80,
+        "title": "建筑",
+        "kind": "gain",
+        "target": [
+          481,
+          122
+        ],
+        "st": 80,
+        "z_actual": 60.50906753540039,
+        "z_target": 60.4525260925293,
+        "label_match": true,
+        "original_face": false,
+        "p": 57.6129150390625,
+        "gt": 56.74760437011719,
+        "point_at_p": [
+          481.5424225790274,
+          121.99070528990453
+        ],
+        "point_at_g": [
+          481.3517815061135,
+          122.40599254852157
+        ],
+        "z_p": 61.254398830978474,
+        "z_g": 60.5090635336026,
+        "shift": 0.45695462121682484,
+        "centered": true
+      },
+      "stages": {
+        "t": 80,
+        "state": 3,
+        "scene": 0,
+        "policy": 0,
+        "clean": 0,
+        "last": 0,
+        "stale_code": 0,
+        "shadow_levels": 0,
+        "body_z": 0.0,
+        "first_z": 0.0,
+        "current_owner": 275384,
+        "early_decision": 99,
+        "early_low": false
+      }
+    }
+  },
+  {
+    "index": 14,
+    "title": "建筑",
+    "t": 80,
+    "target": [
+      479,
+      123
+    ],
+    "kind": "both",
+    "A": {
+      "source": {
+        "t": 80,
+        "lens": "front",
+        "xy": [
+          438,
+          359
+        ],
+        "truth": 57.20886993408203,
+        "p": 57.55096435546875,
+        "simultaneous": 59.27152633666992,
+        "source": 1,
+        "plane": false,
+        "label": 3,
+        "instance": 48613,
+        "raw_bgr": [
+          220,
+          229,
+          235
+        ],
+        "age_pose": 6,
+        "pose_delta_t_m": 0.032211490516895015,
+        "pose_delta_angle_deg": 0.009603586182155488,
+        "stored_pre_gate": 57.55096435546875,
+        "score": 0.173095703125,
+        "view": 1,
+        "uv": [
+          195,
+          87
+        ],
+        "native_uv": [
+          438.3997802734375,
+          358.9549560546875
+        ],
+        "input_bgr": [
+          220,
+          229,
+          235
+        ],
+        "weight": [
+          0.027036264538764954,
+          0.018007680773735046,
+          0.573183462023735,
+          0.38177259266376495
+        ],
+        "footprint_gt": [
+          57.23615646362305,
+          56.98997116088867,
+          57.20886993408203,
+          56.96278381347656
+        ],
+        "max_bgr_rounding": 0.0450439453125,
+        "footprint_match": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "axis_factor": 0.8899720311164856,
+        "expected_axis_z": 50.9142951965332,
+        "stored_axis_z": 51.21875,
+        "gate": "passed"
+      },
+      "point": {
+        "t": 80,
+        "title": "建筑",
+        "kind": "both",
+        "target": [
+          479,
+          123
+        ],
+        "st": 80,
+        "z_actual": 61.421871185302734,
+        "z_target": 60.99796676635742,
+        "label_match": true,
+        "original_face": false,
+        "p": 57.55096435546875,
+        "gt": 57.20886993408203,
+        "point_at_p": [
+          479.0165395841819,
+          123.26180802088291
+        ],
+        "point_at_g": [
+          478.9447077943592,
+          123.42306955094638
+        ],
+        "z_p": 61.421870420156864,
+        "z_g": 61.12589473471145,
+        "shift": 0.1765363619981486,
+        "centered": true
+      },
+      "stages": {
+        "t": 80,
+        "state": 3,
+        "scene": 4,
+        "policy": 4,
+        "clean": 4,
+        "last": 4,
+        "stale_code": 0,
+        "shadow_levels": 0,
+        "body_z": 0.0,
+        "first_z": 0.0,
+        "current_owner": 276150,
+        "early_decision": -7,
+        "early_low": false
+      }
+    },
+    "B": {
+      "source": {
+        "t": 80,
+        "lens": "front",
+        "xy": [
+          438,
+          359
+        ],
+        "truth": 57.20886993408203,
+        "p": 57.55096435546875,
+        "simultaneous": 59.27152633666992,
+        "source": 1,
+        "plane": false,
+        "label": 3,
+        "instance": 48613,
+        "raw_bgr": [
+          220,
+          229,
+          235
+        ],
+        "age_pose": 6,
+        "pose_delta_t_m": 0.032211490516895015,
+        "pose_delta_angle_deg": 0.009603586182155488,
+        "stored_pre_gate": 57.55096435546875,
+        "score": 0.173095703125,
+        "view": 1,
+        "uv": [
+          195,
+          87
+        ],
+        "native_uv": [
+          438.3997802734375,
+          358.9549560546875
+        ],
+        "input_bgr": [
+          220,
+          229,
+          235
+        ],
+        "weight": [
+          0.027036264538764954,
+          0.018007680773735046,
+          0.573183462023735,
+          0.38177259266376495
+        ],
+        "footprint_gt": [
+          57.23615646362305,
+          56.98997116088867,
+          57.20886993408203,
+          56.96278381347656
+        ],
+        "max_bgr_rounding": 0.0450439453125,
+        "footprint_match": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "axis_factor": 0.8899720311164856,
+        "expected_axis_z": 50.9142951965332,
+        "stored_axis_z": 51.21875,
+        "gate": "passed"
+      },
+      "point": {
+        "t": 80,
+        "title": "建筑",
+        "kind": "both",
+        "target": [
+          479,
+          123
+        ],
+        "st": 80,
+        "z_actual": 61.12589645385742,
+        "z_target": 60.99796676635742,
+        "label_match": true,
+        "original_face": false,
+        "p": 57.55096435546875,
+        "gt": 57.20886993408203,
+        "point_at_p": [
+          479.0165395841819,
+          123.26180802088291
+        ],
+        "point_at_g": [
+          478.9447077943592,
+          123.42306955094638
+        ],
+        "z_p": 61.421870420156864,
+        "z_g": 61.12589473471145,
+        "shift": 0.1765363619981486,
+        "centered": true
+      },
+      "stages": {
+        "t": 80,
+        "state": 3,
+        "scene": 0,
+        "policy": 0,
+        "clean": 0,
+        "last": 0,
+        "stale_code": 0,
+        "shadow_levels": 0,
+        "body_z": 0.0,
+        "first_z": 0.0,
+        "current_owner": 276150,
+        "early_decision": 99,
+        "early_low": false
+      }
+    }
+  },
+  {
+    "index": 15,
+    "title": "建筑",
+    "t": 80,
+    "target": [
+      481,
+      127
+    ],
+    "kind": "loss",
+    "A": {
+      "source": {
+        "t": 79,
+        "lens": "front",
+        "xy": [
+          439,
+          363
+        ],
+        "truth": 59.06158447265625,
+        "p": 59.47882080078125,
+        "simultaneous": 67.03998565673828,
+        "source": 1,
+        "plane": false,
+        "label": 3,
+        "instance": 48613,
+        "raw_bgr": [
+          66,
+          69,
+          71
+        ],
+        "age_pose": 6,
+        "pose_delta_t_m": 0.03399087745996016,
+        "pose_delta_angle_deg": 0.008868646078042759,
+        "stored_pre_gate": 59.47882080078125,
+        "score": 0.1873779296875,
+        "view": 1,
+        "uv": [
+          196,
+          90
+        ],
+        "native_uv": [
+          439.3890380859375,
+          362.59161376953125
+        ],
+        "input_bgr": [
+          113,
+          119,
+          124
+        ],
+        "weight": [
+          0.24950843304395676,
+          0.15887779742479324,
+          0.36145348101854324,
+          0.23016028851270676
+        ],
+        "footprint_gt": [
+          58.17436599731445,
+          58.23652648925781,
+          59.06158447265625,
+          59.144412994384766
+        ],
+        "max_bgr_rounding": 0.47305910289287567,
+        "footprint_match": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "axis_factor": 0.8968528509140015,
+        "expected_axis_z": 52.96955108642578,
+        "stored_axis_z": 53.34375,
+        "gate": "passed"
+      },
+      "point": {
+        "t": 80,
+        "title": "建筑",
+        "kind": "loss",
+        "target": [
+          481,
+          127
+        ],
+        "st": 79,
+        "z_actual": 62.978660583496094,
+        "z_target": 62.658077239990234,
+        "label_match": true,
+        "original_face": false,
+        "p": 59.47882080078125,
+        "gt": 59.06158447265625,
+        "point_at_p": [
+          480.7241244566673,
+          127.39944467084501
+        ],
+        "point_at_g": [
+          480.64284292125893,
+          127.57982000935492
+        ],
+        "z_p": 62.97866028042646,
+        "z_g": 62.614876387340864,
+        "shift": 0.19784324790324845,
+        "centered": true
+      },
+      "stages": {
+        "t": 80,
+        "state": 3,
+        "scene": 0,
+        "policy": 5,
+        "clean": 5,
+        "last": 5,
+        "stale_code": 0,
+        "shadow_levels": 0,
+        "body_z": 0.0,
+        "first_z": 0.0,
+        "current_owner": 278456,
+        "early_decision": -7,
+        "early_low": false
+      }
+    },
+    "B": {
+      "source": {
+        "t": 79,
+        "lens": "right",
+        "xy": [
+          71,
+          356
+        ],
+        "truth": 58.40247344970703,
+        "p": 63.25129699707031,
+        "simultaneous": 0.0,
+        "source": 1,
+        "plane": false,
+        "label": 3,
+        "instance": 48613,
+        "raw_bgr": [
+          202,
+          213,
+          222
+        ],
+        "age_pose": 6,
+        "pose_delta_t_m": 0.03399087745996016,
+        "pose_delta_angle_deg": 0.008868646078042759,
+        "stored_pre_gate": 63.25129699707031,
+        "score": 0.10162353515625,
+        "view": 6,
+        "uv": [
+          77,
+          85
+        ],
+        "native_uv": [
+          70.68368530273438,
+          356.1636657714844
+        ],
+        "input_bgr": [
+          184,
+          196,
+          206
+        ],
+        "weight": [
+          0.26454480830579996,
+          0.571789420209825,
+          0.05176988895982504,
+          0.11189588252454996
+        ],
+        "footprint_gt": [
+          60.07475662231445,
+          58.40247344970703,
+          60.06317138671875,
+          60.148963928222656
+        ],
+        "max_bgr_rounding": 0.31781087536364794,
+        "footprint_match": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "axis_factor": 0.6561130285263062,
+        "expected_axis_z": 38.31862258911133,
+        "stored_axis_z": 41.5,
+        "gate": "passed"
+      },
+      "point": {
+        "t": 80,
+        "title": "建筑",
+        "kind": "loss",
+        "target": [
+          481,
+          127
+        ],
+        "st": 79,
+        "z_actual": 60.559452056884766,
+        "z_target": 62.658077239990234,
+        "label_match": true,
+        "original_face": false,
+        "p": 63.25129699707031,
+        "gt": 58.40247344970703,
+        "point_at_p": [
+          481.6293655574633,
+          124.96317363313617
+        ],
+        "point_at_g": [
+          481.2705427933096,
+          126.91079382332539
+        ],
+        "z_p": 64.81492709328326,
+        "z_g": 60.559453200770804,
+        "shift": 1.9803984905335699,
+        "centered": true
+      },
+      "stages": {
+        "t": 80,
+        "state": 1,
+        "scene": 5,
+        "policy": 5,
+        "clean": 5,
+        "last": 5,
+        "stale_code": 0,
+        "shadow_levels": 0,
+        "body_z": 0.0,
+        "first_z": 0.0,
+        "current_owner": 2042951,
+        "early_decision": -7,
+        "early_low": false
+      }
+    }
+  }
+]

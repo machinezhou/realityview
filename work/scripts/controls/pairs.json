@@ -1,0 +1,66 @@
+{
+  "pick": [
+    "A_verify,A_open",
+    "A_verify,A_keep",
+    "A_verify,A_openkeep",
+    "A_verify,A_hold",
+    "A_open,A_openkeep",
+    "A_keep,A_openkeep",
+    "A_open,A_hold",
+    "B,B_open",
+    "B,B_keep",
+    "B,B_openkeep",
+    "B,B_hold",
+    "B_open,B_openkeep",
+    "B_keep,B_openkeep",
+    "B_open,B_hold",
+    "A_verify,B"
+  ],
+  "sky": [
+    "A_verify,skygt",
+    "A_verify,skyfill",
+    "skygt,skyfill"
+  ],
+  "up": [
+    "repeat,upper",
+    "nosky,upper",
+    "A_verify,upper",
+    "A_verify,nosky",
+    "A_verify,repeat"
+  ],
+  "time": [
+    "A_verify,long",
+    "A_verify,adaptive",
+    "long,adaptive",
+    "A_verify,pose",
+    "A_verify,sensor",
+    "A_verify,bothpose",
+    "pose,bothpose",
+    "sensor,bothpose",
+    "A_verify,longsensor",
+    "sensor,longsensor",
+    "long,longsensor",
+    "A_verify,both",
+    "upper,both",
+    "long,both"
+  ],
+  "cross": [
+    "long,long_open",
+    "long,long_hold",
+    "long_open,long_hold",
+    "A_hold,long_hold",
+    "A_verify,long_hold"
+  ],
+  "ground": [
+    "A_verify,flat",
+    "A_verify,sidewalk",
+    "flat,sidewalk",
+    "A_verify,longflat",
+    "long,longflat",
+    "flat,longflat",
+    "A_verify,bridge",
+    "A_verify,bridgefill",
+    "bridge,bridgefill",
+    "A_verify,gate"
+  ]
+}

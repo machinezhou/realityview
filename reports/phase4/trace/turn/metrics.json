@@ -1,0 +1,4424 @@
+{
+  "surfaces": {
+    "box": "BoundingBox(Location(x=-0.000371, y=-0.000000, z=0.692648), Extent(x=2.090605, y=0.997059, z=0.692648), Rotation(pitch=0.000000, yaw=0.000000, roll=0.000000))",
+    "counts": {
+      "silver": {
+        "n": 669297,
+        "covered": 620996,
+        "beyond25": 24828,
+        "beyond1": 24822,
+        "bad20": 66149,
+        "outside_bad20": 22359,
+        "bad50": 22303,
+        "outside_bad50": 20210
+      },
+      "common_silver": {
+        "n": 24766,
+        "covered": 24766,
+        "beyond25": 914,
+        "beyond1": 913,
+        "bad20": 2595,
+        "outside_bad20": 905,
+        "bad50": 878,
+        "outside_bad50": 819
+      },
+      "window": {
+        "n": 1797,
+        "covered": 1777,
+        "beyond25": 564,
+        "beyond1": 564,
+        "bad20": 897,
+        "outside_bad20": 564,
+        "bad50": 564,
+        "outside_bad50": 564
+      },
+      "door": {
+        "n": 5742,
+        "covered": 5742,
+        "beyond25": 0,
+        "beyond1": 0,
+        "bad20": 0,
+        "outside_bad20": 0,
+        "bad50": 0,
+        "outside_bad50": 0
+      }
+    },
+    "raw_samples": [
+      {
+        "t": 47,
+        "area": "window",
+        "lens": "left",
+        "xy": [
+          297,
+          384
+        ],
+        "face": "left_forward",
+        "uv": [
+          150,
+          240
+        ],
+        "raw_z": 2.233743906021118,
+        "truth": 2.399152994155884,
+        "p": 0.0,
+        "outside_m": -0.2481696263556772,
+        "bgr": [
+          96,
+          93,
+          96
+        ]
+      },
+      {
+        "t": 47,
+        "area": "door",
+        "lens": "left",
+        "xy": [
+          292,
+          432
+        ],
+        "face": "left_forward",
+        "uv": [
+          143,
+          291
+        ],
+        "raw_z": 1.9204021692276,
+        "truth": 2.1298024654388428,
+        "p": 2.3717093467712402,
+        "outside_m": -0.046745032064355097,
+        "bgr": [
+          106,
+          101,
+          102
+        ]
+      },
+      {
+        "t": 48,
+        "area": "window",
+        "lens": "left",
+        "xy": [
+          296,
+          384
+        ],
+        "face": "left_forward",
+        "uv": [
+          149,
+          240
+        ],
+        "raw_z": 32.941165924072266,
+        "truth": 35.440765380859375,
+        "p": 2.636188268661499,
+        "outside_m": 29.643083236337702,
+        "bgr": [
+          61,
+          53,
+          56
+        ]
+      },
+      {
+        "t": 48,
+        "area": "door",
+        "lens": "left",
+        "xy": [
+          292,
+          432
+        ],
+        "face": "left_forward",
+        "uv": [
+          143,
+          291
+        ],
+        "raw_z": 1.9181967973709106,
+        "truth": 2.12735652923584,
+        "p": 2.270827531814575,
+        "outside_m": -0.047162101073601526,
+        "bgr": [
+          109,
+          105,
+          106
+        ]
+      },
+      {
+        "t": 49,
+        "area": "window",
+        "lens": "left",
+        "xy": [
+          296,
+          384
+        ],
+        "face": "left_forward",
+        "uv": [
+          149,
+          240
+        ],
+        "raw_z": 3.519714117050171,
+        "truth": 3.786792755126953,
+        "p": 3.02067494392395,
+        "outside_m": -0.2509928587701944,
+        "bgr": [
+          96,
+          85,
+          90
+        ]
+      },
+      {
+        "t": 49,
+        "area": "door",
+        "lens": "left",
+        "xy": [
+          292,
+          432
+        ],
+        "face": "left_forward",
+        "uv": [
+          143,
+          291
+        ],
+        "raw_z": 1.9920469522476196,
+        "truth": 2.209259271621704,
+        "p": 2.2470905780792236,
+        "outside_m": -0.046532997162542666,
+        "bgr": [
+          64,
+          59,
+          59
+        ]
+      }
+    ],
+    "windows": [
+      {
+        "t": 47,
+        "region": "window",
+        "median_truth": 2.3422651290893555,
+        "median_outside_m": -0.20898234428833828,
+        "n": 422,
+        "covered": 411,
+        "beyond25": 60,
+        "beyond1": 60,
+        "bad20": 93,
+        "outside_bad20": 60,
+        "bad50": 60,
+        "outside_bad50": 60
+      },
+      {
+        "t": 47,
+        "region": "door",
+        "median_truth": 2.131955146789551,
+        "median_outside_m": -0.048938467466349,
+        "n": 1914,
+        "covered": 1914,
+        "beyond25": 0,
+        "beyond1": 0,
+        "bad20": 0,
+        "outside_bad20": 0,
+        "bad50": 0,
+        "outside_bad50": 0
+      },
+      {
+        "t": 48,
+        "region": "window",
+        "median_truth": 31.380224227905273,
+        "median_outside_m": 26.35177252544062,
+        "n": 812,
+        "covered": 812,
+        "beyond25": 457,
+        "beyond1": 457,
+        "bad20": 650,
+        "outside_bad20": 457,
+        "bad50": 457,
+        "outside_bad50": 457
+      },
+      {
+        "t": 48,
+        "region": "door",
+        "median_truth": 2.128413200378418,
+        "median_outside_m": -0.04750362678248743,
+        "n": 1914,
+        "covered": 1914,
+        "beyond25": 0,
+        "beyond1": 0,
+        "bad20": 0,
+        "outside_bad20": 0,
+        "bad50": 0,
+        "outside_bad50": 0
+      },
+      {
+        "t": 49,
+        "region": "window",
+        "median_truth": 3.0878782272338867,
+        "median_outside_m": -0.26840942917176047,
+        "n": 563,
+        "covered": 554,
+        "beyond25": 47,
+        "beyond1": 47,
+        "bad20": 154,
+        "outside_bad20": 47,
+        "bad50": 47,
+        "outside_bad50": 47
+      },
+      {
+        "t": 49,
+        "region": "door",
+        "median_truth": 2.223768711090088,
+        "median_outside_m": -0.06235407301043383,
+        "n": 1914,
+        "covered": 1914,
+        "beyond25": 0,
+        "beyond1": 0,
+        "bad20": 0,
+        "outside_bad20": 0,
+        "bad50": 0,
+        "outside_bad50": 0
+      }
+    ],
+    "bank": [
+      {
+        "t": 79,
+        "area": "草岸",
+        "id": [
+          49834
+        ],
+        "height_range": [
+          -3.335629463195801,
+          -1.4582514762878418
+        ],
+        "z_range": [
+          31.021238327026367,
+          34.59322738647461
+        ],
+        "median_bgr": [
+          95.0,
+          148.0,
+          137.0
+        ],
+        "xyxy": [
+          704,
+          196,
+          767,
+          220
+        ]
+      },
+      {
+        "t": 79,
+        "area": "桥边水面",
+        "id": [
+          49836
+        ],
+        "height_range": [
+          -6.382637977600098,
+          -6.3825788497924805
+        ],
+        "z_range": [
+          21.19141960144043,
+          24.559022903442383
+        ],
+        "median_bgr": [
+          86.0,
+          86.0,
+          81.0
+        ],
+        "xyxy": [
+          726,
+          285,
+          780,
+          310
+        ]
+      },
+      {
+        "t": 80,
+        "area": "草岸",
+        "id": [
+          49834
+        ],
+        "height_range": [
+          -3.2142276763916016,
+          -1.3615608215332031
+        ],
+        "z_range": [
+          30.606807708740234,
+          34.26420974731445
+        ],
+        "median_bgr": [
+          95.0,
+          148.0,
+          137.0
+        ],
+        "xyxy": [
+          704,
+          196,
+          767,
+          220
+        ]
+      },
+      {
+        "t": 80,
+        "area": "桥边水面",
+        "id": [
+          49836
+        ],
+        "height_range": [
+          -6.382724761962891,
+          -6.382682800292969
+        ],
+        "z_range": [
+          21.191598892211914,
+          24.559261322021484
+        ],
+        "median_bgr": [
+          85.0,
+          86.0,
+          81.0
+        ],
+        "xyxy": [
+          726,
+          285,
+          780,
+          310
+        ]
+      },
+      {
+        "t": 81,
+        "area": "草岸",
+        "id": [
+          49834
+        ],
+        "height_range": [
+          -3.094132423400879,
+          -1.2806878089904785
+        ],
+        "z_range": [
+          30.192018508911133,
+          33.93620300292969
+        ],
+        "median_bgr": [
+          95.0,
+          148.0,
+          138.0
+        ],
+        "xyxy": [
+          704,
+          196,
+          767,
+          220
+        ]
+      },
+      {
+        "t": 81,
+        "area": "桥边水面",
+        "id": [
+          49836
+        ],
+        "height_range": [
+          -6.3828277587890625,
+          -6.3827972412109375
+        ],
+        "z_range": [
+          21.191776275634766,
+          24.559499740600586
+        ],
+        "median_bgr": [
+          85.0,
+          86.0,
+          81.0
+        ],
+        "xyxy": [
+          726,
+          285,
+          780,
+          310
+        ]
+      }
+    ],
+    "status": "PASS",
+    "route": "turn",
+    "files": 447,
+    "manifest": "ee367ac7a8f42db0ebb92703d7356e80531b7d04d2e4a4169ddc917cde1d7372"
+  },
+  "distance": {
+    "all": {
+      "short": 1012043,
+      "single": 32419,
+      "polar": 485,
+      "main_plane": 31446,
+      "direct": 947693,
+      "same": 401785,
+      "with_closer": 313755,
+      "shared_conflict": 112532,
+      "same_no_conflict": 401785,
+      "score_below_point2": 644246,
+      "score_ge_point4": 12455,
+      "single_within10": 3918
+    },
+    "edge": {
+      "short": 703686,
+      "single": 21614,
+      "polar": 424,
+      "main_plane": 17265,
+      "direct": 664383,
+      "same": 168372,
+      "with_closer": 313755,
+      "shared_conflict": 112532,
+      "same_no_conflict": 168372,
+      "score_below_point2": 449081,
+      "score_ge_point4": 10605,
+      "single_within10": 2600
+    },
+    "plain": {
+      "short": 308357,
+      "single": 10805,
+      "polar": 61,
+      "main_plane": 14181,
+      "direct": 283310,
+      "same": 233413,
+      "with_closer": 0,
+      "shared_conflict": 0,
+      "same_no_conflict": 233413,
+      "score_below_point2": 195165,
+      "score_ge_point4": 1850,
+      "single_within10": 1318
+    },
+    "vegetation": {
+      "short": 313592,
+      "single": 14659,
+      "polar": 315,
+      "main_plane": 4155,
+      "direct": 294463,
+      "same": 114225,
+      "with_closer": 108250,
+      "shared_conflict": 39355,
+      "same_no_conflict": 114225,
+      "score_below_point2": 216828,
+      "score_ge_point4": 3342,
+      "single_within10": 955
+    },
+    "building": {
+      "short": 250055,
+      "single": 7035,
+      "polar": 166,
+      "main_plane": 0,
+      "direct": 242854,
+      "same": 136976,
+      "with_closer": 66019,
+      "shared_conflict": 22765,
+      "same_no_conflict": 136976,
+      "score_below_point2": 177033,
+      "score_ge_point4": 2336,
+      "single_within10": 2016
+    },
+    "bridge": {
+      "short": 104009,
+      "single": 2169,
+      "polar": 0,
+      "main_plane": 1013,
+      "direct": 100827,
+      "same": 59863,
+      "with_closer": 31964,
+      "shared_conflict": 14350,
+      "same_no_conflict": 59863,
+      "score_below_point2": 59975,
+      "score_ge_point4": 368,
+      "single_within10": 23
+    },
+    "tag23": {
+      "short": 112076,
+      "single": 1039,
+      "polar": 0,
+      "main_plane": 26272,
+      "direct": 84765,
+      "same": 40020,
+      "with_closer": 24002,
+      "shared_conflict": 10779,
+      "same_no_conflict": 40020,
+      "score_below_point2": 40191,
+      "score_ge_point4": 177,
+      "single_within10": 0
+    },
+    "vehicle": {
+      "short": 27421,
+      "single": 182,
+      "polar": 0,
+      "main_plane": 0,
+      "direct": 27239,
+      "same": 13191,
+      "with_closer": 10500,
+      "shared_conflict": 3946,
+      "same_no_conflict": 13191,
+      "score_below_point2": 3010,
+      "score_ge_point4": 4877,
+      "single_within10": 14
+    }
+  },
+  "raw48": {
+    "scale": 0.9938037095854024,
+    "paired_scale": 0.9960518956962647,
+    "all": {
+      "n": 8722,
+      "already_short": 8632,
+      "still_metric_short_with_sim_pose": 8677,
+      "pass_both": 8667,
+      "same_no_conflict": 3334,
+      "same_short_raw_and_other": 3296
+    },
+    "edge": {
+      "n": 6768,
+      "already_short": 6704,
+      "still_metric_short_with_sim_pose": 6739,
+      "pass_both": 6732,
+      "same_no_conflict": 1610,
+      "same_short_raw_and_other": 1593
+    },
+    "plain": {
+      "n": 1954,
+      "already_short": 1928,
+      "still_metric_short_with_sim_pose": 1938,
+      "pass_both": 1935,
+      "same_no_conflict": 1724,
+      "same_short_raw_and_other": 1703
+    },
+    "vegetation": {
+      "n": 1723,
+      "already_short": 1713,
+      "still_metric_short_with_sim_pose": 1716,
+      "pass_both": 1714,
+      "same_no_conflict": 627,
+      "same_short_raw_and_other": 627
+    },
+    "building": {
+      "n": 1556,
+      "already_short": 1523,
+      "still_metric_short_with_sim_pose": 1532,
+      "pass_both": 1527,
+      "same_no_conflict": 801,
+      "same_short_raw_and_other": 771
+    },
+    "bridge": {
+      "n": 348,
+      "already_short": 348,
+      "still_metric_short_with_sim_pose": 348,
+      "pass_both": 348,
+      "same_no_conflict": 112,
+      "same_short_raw_and_other": 112
+    },
+    "tag23": {
+      "n": 1077,
+      "already_short": 1077,
+      "still_metric_short_with_sim_pose": 1077,
+      "pass_both": 1077,
+      "same_no_conflict": 609,
+      "same_short_raw_and_other": 609
+    },
+    "vehicle": {
+      "n": 1476,
+      "already_short": 1476,
+      "still_metric_short_with_sim_pose": 1476,
+      "pass_both": 1476,
+      "same_no_conflict": 826,
+      "same_short_raw_and_other": 826
+    },
+    "raw_far_within10": 58733,
+    "raw_far_total": 97101
+  },
+  "supplementary": {
+    "low_correct41": {
+      "t": 41,
+      "lens": "front",
+      "xy": [
+        49,
+        294
+      ],
+      "truth": 40.4897346496582,
+      "p": 0.0,
+      "simultaneous": 0.0,
+      "source": 0,
+      "plane": false,
+      "label": 3,
+      "instance": 48568,
+      "raw_bgr": [
+        125,
+        154,
+        207
+      ],
+      "age_pose": 6,
+      "pose_delta_t_m": 0.033521695733326765,
+      "pose_delta_angle_deg": 0.2479628508449217,
+      "stored_pre_gate": 40.708709716796875,
+      "score": 0.0265655517578125,
+      "view": 0,
+      "uv": [
+        0,
+        20
+      ],
+      "native_uv": [
+        49.30681610107422,
+        293.6418151855469
+      ],
+      "input_bgr": [
+        148,
+        161,
+        190
+      ],
+      "weight": [
+        0.2482879462186247,
+        0.10989686823450029,
+        0.44489595270715654,
+        0.19691923283971846
+      ],
+      "footprint_gt": [
+        1038.837646484375,
+        1039.3826904296875,
+        40.4897346496582,
+        1038.69189453125
+      ],
+      "max_bgr_rounding": 0.1571187898516655,
+      "footprint_match": [
+        false,
+        false,
+        true,
+        false
+      ],
+      "axis_factor": 0.49513357877731323,
+      "expected_axis_z": 20.047826766967773,
+      "stored_axis_z": 20.15625,
+      "gate": "score"
+    },
+    "high_wrong41": {
+      "t": 41,
+      "lens": "rear",
+      "xy": [
+        480,
+        361
+      ],
+      "truth": 22.46308708190918,
+      "p": 10.60175609588623,
+      "simultaneous": 11.304635047912598,
+      "source": 1,
+      "plane": false,
+      "label": 9,
+      "instance": 44438,
+      "raw_bgr": [
+        28,
+        34,
+        42
+      ],
+      "age_pose": 6,
+      "pose_delta_t_m": 0.033521695733326765,
+      "pose_delta_angle_deg": 0.2479628508449217,
+      "stored_pre_gate": 10.60175609588623,
+      "score": 0.40576171875,
+      "view": 3,
+      "uv": [
+        228,
+        90
+      ],
+      "native_uv": [
+        480.64190673828125,
+        361.27545166015625
+      ],
+      "input_bgr": [
+        12,
+        26,
+        24
+      ],
+      "weight": [
+        0.2594558782875538,
+        0.4650924615561962,
+        0.09863738343119621,
+        0.1768142767250538
+      ],
+      "footprint_gt": [
+        22.46308708190918,
+        10.209711074829102,
+        10.318968772888184,
+        22.402000427246094
+      ],
+      "max_bgr_rounding": 0.2947051599621773,
+      "footprint_match": [
+        true,
+        false,
+        false,
+        true
+      ],
+      "axis_factor": 0.9336602091789246,
+      "expected_axis_z": 20.972890853881836,
+      "stored_axis_z": 9.8984375,
+      "gate": "passed"
+    },
+    "prior_slope": {
+      "t": 48,
+      "lens": "right",
+      "xy": [
+        353,
+        402
+      ],
+      "truth": 49.187225341796875,
+      "p": 10.66195297241211,
+      "simultaneous": 11.009247779846191,
+      "source": 1,
+      "plane": false,
+      "label": 23,
+      "instance": 49834,
+      "raw_bgr": [
+        110,
+        161,
+        152
+      ],
+      "age_pose": 6,
+      "pose_delta_t_m": 0.024847760878815614,
+      "pose_delta_angle_deg": 0.2500088328493626,
+      "stored_pre_gate": 10.66195297241211,
+      "score": 0.1671142578125,
+      "view": 6,
+      "uv": [
+        325,
+        121
+      ],
+      "native_uv": [
+        352.8914489746094,
+        401.8719787597656
+      ],
+      "input_bgr": [
+        110,
+        161,
+        152
+      ],
+      "weight": [
+        0.013896836899220943,
+        0.11412440333515406,
+        0.09465418849140406,
+        0.7773245712742209
+      ],
+      "footprint_gt": [
+        49.40818786621094,
+        49.592979431152344,
+        48.97834396362305,
+        49.187225341796875
+      ],
+      "max_bgr_rounding": 0.20320521388202906,
+      "footprint_match": [
+        false,
+        false,
+        false,
+        true
+      ],
+      "axis_factor": 0.8998116850852966,
+      "expected_axis_z": 44.259239196777344,
+      "stored_axis_z": 9.59375,
+      "gate": "passed",
+      "raw_axis_z": 9.65684700012207,
+      "raw_range": 10.732075691223145,
+      "scale": 0.9938037095854024,
+      "sim_pose_range": 10.679317474365234,
+      "sim_score": 0.166748046875
+    },
+    "silver_window": {
+      "t": 48,
+      "lens": "left",
+      "xy": [
+        296,
+        384
+      ],
+      "truth": 35.440765380859375,
+      "p": 2.636188268661499,
+      "simultaneous": 2.325326681137085,
+      "source": 1,
+      "plane": false,
+      "label": 14,
+      "instance": 52395,
+      "raw_bgr": [
+        61,
+        53,
+        56
+      ],
+      "age_pose": 6,
+      "pose_delta_t_m": 0.024847760878815614,
+      "pose_delta_angle_deg": 0.2500088328493626,
+      "stored_pre_gate": 2.636188268661499,
+      "score": 0.302978515625,
+      "view": 4,
+      "uv": [
+        282,
+        107
+      ],
+      "native_uv": [
+        296.40283203125,
+        384.2220458984375
+      ],
+      "input_bgr": [
+        58,
+        50,
+        54
+      ],
+      "weight": [
+        0.4645692706108093,
+        0.3133848309516907,
+        0.13259869813919067,
+        0.08944720029830933
+      ],
+      "footprint_gt": [
+        35.440765380859375,
+        35.00275421142578,
+        35.441463470458984,
+        35.003440856933594
+      ],
+      "max_bgr_rounding": 0.393707811832428,
+      "footprint_match": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "axis_factor": 0.9550069570541382,
+      "expected_axis_z": 33.84617614746094,
+      "stored_axis_z": 2.517578125,
+      "gate": "passed",
+      "raw_axis_z": 2.53253173828125,
+      "raw_range": 2.651846408843994,
+      "scale": 0.9938037095854024,
+      "sim_pose_range": 2.6382334232330322,
+      "sim_score": 0.302734375
+    },
+    "silver_door": {
+      "t": 48,
+      "lens": "left",
+      "xy": [
+        292,
+        432
+      ],
+      "truth": 2.12735652923584,
+      "p": 2.270827531814575,
+      "simultaneous": 2.0473053455352783,
+      "source": 1,
+      "plane": false,
+      "label": 14,
+      "instance": 52395,
+      "raw_bgr": [
+        109,
+        105,
+        106
+      ],
+      "age_pose": 6,
+      "pose_delta_t_m": 0.024847760878815614,
+      "pose_delta_angle_deg": 0.2500088328493626,
+      "stored_pre_gate": 2.270827531814575,
+      "score": 0.4990234375,
+      "view": 4,
+      "uv": [
+        277,
+        140
+      ],
+      "native_uv": [
+        292.63726806640625,
+        431.36505126953125
+      ],
+      "input_bgr": [
+        110,
+        105,
+        107
+      ],
+      "weight": [
+        0.2303161807358265,
+        0.4046325497329235,
+        0.1324157528579235,
+        0.2326355166733265
+      ],
+      "footprint_gt": [
+        2.126901626586914,
+        2.1235013008117676,
+        2.12735652923584,
+        2.1239538192749023
+      ],
+      "max_bgr_rounding": 0.2698974609375,
+      "footprint_match": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "axis_factor": 0.9873878359794617,
+      "expected_axis_z": 2.1005258560180664,
+      "stored_axis_z": 2.2421875,
+      "gate": "passed",
+      "raw_axis_z": 2.255829334259033,
+      "raw_range": 2.2846436500549316,
+      "scale": 0.9938037095854024,
+      "sim_pose_range": 2.276761770248413,
+      "sim_score": 0.499267578125
+    },
+    "short_high": {
+      "t": 48,
+      "lens": "front",
+      "xy": [
+        276,
+        387
+      ],
+      "truth": 90.22735595703125,
+      "p": 13.523069381713867,
+      "simultaneous": 12.829992294311523,
+      "source": 1,
+      "plane": false,
+      "label": 26,
+      "instance": 48276,
+      "raw_bgr": [
+        79,
+        79,
+        83
+      ],
+      "age_pose": 6,
+      "pose_delta_t_m": 0.024847760878815614,
+      "pose_delta_angle_deg": 0.2500088328493626,
+      "stored_pre_gate": 13.523069381713867,
+      "score": 0.40087890625,
+      "view": 0,
+      "uv": [
+        267,
+        109
+      ],
+      "native_uv": [
+        275.8733215332031,
+        387.05682373046875
+      ],
+      "input_bgr": [
+        79,
+        79,
+        83
+      ],
+      "weight": [
+        0.11948012374341488,
+        0.8236961457878351,
+        0.007198343053460121,
+        0.04962538741528988
+      ],
+      "footprint_gt": [
+        90.14716339111328,
+        90.22735595703125,
+        90.15442657470703,
+        90.234619140625
+      ],
+      "max_bgr_rounding": 0.22456356137990952,
+      "footprint_match": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "axis_factor": 0.9694082140922546,
+      "expected_axis_z": 87.4671401977539,
+      "stored_axis_z": 13.109375,
+      "gate": "passed",
+      "raw_axis_z": 13.194716453552246,
+      "raw_range": 13.611104011535645,
+      "scale": 0.9938037095854024,
+      "sim_pose_range": 13.539188385009766,
+      "sim_score": 0.401123046875
+    },
+    "short_clear": {
+      "t": 48,
+      "lens": "front",
+      "xy": [
+        87,
+        368
+      ],
+      "truth": 43.881744384765625,
+      "p": 33.788787841796875,
+      "simultaneous": 0.0,
+      "source": 1,
+      "plane": false,
+      "label": 3,
+      "instance": 48658,
+      "raw_bgr": [
+        66,
+        64,
+        64
+      ],
+      "age_pose": 6,
+      "pose_delta_t_m": 0.024847760878815614,
+      "pose_delta_angle_deg": 0.2500088328493626,
+      "stored_pre_gate": 33.788787841796875,
+      "score": 0.11456298828125,
+      "view": 0,
+      "uv": [
+        103,
+        95
+      ],
+      "native_uv": [
+        86.97958374023438,
+        368.15362548828125
+      ],
+      "input_bgr": [
+        66,
+        64,
+        64
+      ],
+      "weight": [
+        0.01727980189025402,
+        0.829094709828496,
+        0.0031364578753709793,
+        0.15048903040587902
+      ],
+      "footprint_gt": [
+        43.967262268066406,
+        43.881744384765625,
+        43.96263122558594,
+        43.87712478637695
+      ],
+      "max_bgr_rounding": 0.04083251953125,
+      "footprint_match": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "axis_factor": 0.7144566774368286,
+      "expected_axis_z": 31.351604461669922,
+      "stored_axis_z": 24.140625,
+      "gate": "passed",
+      "raw_axis_z": 24.294694900512695,
+      "raw_range": 34.004432678222656,
+      "scale": 0.9938037095854024,
+      "sim_pose_range": 33.920005798339844,
+      "sim_score": 0.1134033203125
+    },
+    "low_correct48": {
+      "t": 48,
+      "lens": "front",
+      "xy": [
+        53,
+        285
+      ],
+      "truth": 35.92918014526367,
+      "p": 0.0,
+      "simultaneous": 0.0,
+      "source": 0,
+      "plane": false,
+      "label": 3,
+      "instance": 48595,
+      "raw_bgr": [
+        64,
+        69,
+        75
+      ],
+      "age_pose": 6,
+      "pose_delta_t_m": 0.024847760878815614,
+      "pose_delta_angle_deg": 0.2500088328493626,
+      "stored_pre_gate": 38.56690979003906,
+      "score": 0.00823211669921875,
+      "view": 0,
+      "uv": [
+        0,
+        10
+      ],
+      "native_uv": [
+        53.10043716430664,
+        284.7937927246094
+      ],
+      "input_bgr": [
+        95,
+        99,
+        104
+      ],
+      "weight": [
+        0.1854964013909921,
+        0.020710873999632895,
+        0.7140664343023673,
+        0.07972629030700773
+      ],
+      "footprint_gt": [
+        1047.7255859375,
+        1048.3487548828125,
+        35.92918014526367,
+        1047.5833740234375
+      ],
+      "max_bgr_rounding": 0.44298766588326544,
+      "footprint_match": [
+        false,
+        false,
+        true,
+        false
+      ],
+      "axis_factor": 0.4894092082977295,
+      "expected_axis_z": 17.58407211303711,
+      "stored_axis_z": 18.875,
+      "gate": "score",
+      "raw_axis_z": 18.987281799316406,
+      "raw_range": 38.796329498291016,
+      "scale": 0.9938037095854024,
+      "sim_pose_range": 38.75846481323242,
+      "sim_score": 0.008087158203125
+    },
+    "high_wrong48": {
+      "t": 48,
+      "lens": "front",
+      "xy": [
+        276,
+        387
+      ],
+      "truth": 90.22735595703125,
+      "p": 13.523069381713867,
+      "simultaneous": 12.829992294311523,
+      "source": 1,
+      "plane": false,
+      "label": 26,
+      "instance": 48276,
+      "raw_bgr": [
+        79,
+        79,
+        83
+      ],
+      "age_pose": 6,
+      "pose_delta_t_m": 0.024847760878815614,
+      "pose_delta_angle_deg": 0.2500088328493626,
+      "stored_pre_gate": 13.523069381713867,
+      "score": 0.40087890625,
+      "view": 0,
+      "uv": [
+        267,
+        109
+      ],
+      "native_uv": [
+        275.8733215332031,
+        387.05682373046875
+      ],
+      "input_bgr": [
+        79,
+        79,
+        83
+      ],
+      "weight": [
+        0.11948012374341488,
+        0.8236961457878351,
+        0.007198343053460121,
+        0.04962538741528988
+      ],
+      "footprint_gt": [
+        90.14716339111328,
+        90.22735595703125,
+        90.15442657470703,
+        90.234619140625
+      ],
+      "max_bgr_rounding": 0.22456356137990952,
+      "footprint_match": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "axis_factor": 0.9694082140922546,
+      "expected_axis_z": 87.4671401977539,
+      "stored_axis_z": 13.109375,
+      "gate": "passed",
+      "raw_axis_z": 13.194716453552246,
+      "raw_range": 13.611104011535645,
+      "scale": 0.9938037095854024,
+      "sim_pose_range": 13.539188385009766,
+      "sim_score": 0.401123046875
+    }
+  },
+  "plane": {
+    "lens_height_m": [
+      0.8499999046325684,
+      0.8499999046325684,
+      1.1499996185302734,
+      1.1499996185302734
+    ],
+    "groups": {
+      "all": {
+        "n": 2232538,
+        "lost": 73330,
+        "won": 134894,
+        "higher_8cm": 457365,
+        "raised_over10": 127291,
+        "overestimated": 550684,
+        "worse": 747114,
+        "absrel_before_sum": 104840.22235867071,
+        "absrel_after_sum": 72952.1194390088,
+        "h_p10_50_90": [
+          -0.016615090891718864,
+          -0.013197318650782108,
+          0.08957326412200928
+        ],
+        "absrel_before": 0.046960106550782435,
+        "absrel_after": 0.03267676493703973
+      },
+      "sidewalk": {
+        "n": 548206,
+        "lost": 71963,
+        "won": 31724,
+        "higher_8cm": 453640,
+        "raised_over10": 124411,
+        "overestimated": 540759,
+        "worse": 433805,
+        "absrel_before_sum": 31662.213269252745,
+        "absrel_after_sum": 47479.383497275296,
+        "h_p10_50_90": [
+          0.06793268397450447,
+          0.0885569155216217,
+          0.09421733021736145
+        ],
+        "absrel_before": 0.05775605022428201,
+        "absrel_after": 0.086608653493897
+      },
+      "road": {
+        "n": 1564799,
+        "lost": 5,
+        "won": 100996,
+        "higher_8cm": 43,
+        "raised_over10": 27,
+        "overestimated": 5676,
+        "worse": 274963,
+        "absrel_before_sum": 68332.28383044954,
+        "absrel_after_sum": 22383.439931740184,
+        "h_p10_50_90": [
+          -0.01727650873363018,
+          -0.013731041923165321,
+          -0.010406170971691608
+        ],
+        "absrel_before": 0.04366840970019123,
+        "absrel_after": 0.014304354700980883
+      },
+      "line": {
+        "n": 114170,
+        "lost": 0,
+        "won": 2049,
+        "higher_8cm": 0,
+        "raised_over10": 0,
+        "overestimated": 331,
+        "worse": 34171,
+        "absrel_before_sum": 3343.536071173934,
+        "absrel_after_sum": 1441.8451909638497,
+        "h_p10_50_90": [
+          -0.01665634848177433,
+          -0.01372157409787178,
+          -0.01001740526407957
+        ],
+        "absrel_before": 0.029285592284960447,
+        "absrel_after": 0.01262893221480117
+      },
+      "sidewalk_lost": {
+        "n": 71963,
+        "lost": 71963,
+        "won": 0,
+        "higher_8cm": 68218,
+        "raised_over10": 71963,
+        "overestimated": 71963,
+        "worse": 71963,
+        "absrel_before_sum": 4851.704432836932,
+        "absrel_after_sum": 8344.328595757484,
+        "h_p10_50_90": [
+          0.08164538741111756,
+          0.08822067826986313,
+          0.09536059200763702
+        ],
+        "absrel_before": 0.06741942988531512,
+        "absrel_after": 0.11595303969758743
+      },
+      "sidewalk_won": {
+        "n": 31724,
+        "lost": 0,
+        "won": 31724,
+        "higher_8cm": 21648,
+        "raised_over10": 0,
+        "overestimated": 31591,
+        "worse": 0,
+        "absrel_before_sum": 3951.6229224950075,
+        "absrel_after_sum": 2600.3877322911485,
+        "h_p10_50_90": [
+          0.06725859194993973,
+          0.08662224933505058,
+          0.09783753380179405
+        ],
+        "absrel_before": 0.12456256848111863,
+        "absrel_after": 0.0819691001226563
+      },
+      "sidewalk_front_back": {
+        "n": 157354,
+        "lost": 71114,
+        "won": 5196,
+        "higher_8cm": 117064,
+        "raised_over10": 122446,
+        "overestimated": 153402,
+        "worse": 105887,
+        "absrel_before_sum": 13786.477980142474,
+        "absrel_after_sum": 16312.359903060711,
+        "h_p10_50_90": [
+          0.04333765432238579,
+          0.086749367415905,
+          0.09545183926820755
+        ],
+        "absrel_before": 0.08761441069272134,
+        "absrel_after": 0.10366663639348674
+      },
+      "sidewalk_sides": {
+        "n": 390852,
+        "lost": 849,
+        "won": 26528,
+        "higher_8cm": 336576,
+        "raised_over10": 1965,
+        "overestimated": 387357,
+        "worse": 327918,
+        "absrel_before_sum": 17875.73528911027,
+        "absrel_after_sum": 31167.023594214574,
+        "h_p10_50_90": [
+          0.07461269199848175,
+          0.08896059542894363,
+          0.09376755356788635
+        ],
+        "absrel_before": 0.04573530463988996,
+        "absrel_after": 0.07974124117111994
+      }
+    },
+    "examples": {
+      "05A": {
+        "t": 48,
+        "camera": "right",
+        "xy": [
+          374,
+          410
+        ],
+        "category": 23,
+        "height": 1.1499996185302734,
+        "elevation": -4.5349626541137695,
+        "before": 10.182694435119629,
+        "p": 10.075162887573242,
+        "truth": 49.806034088134766,
+        "score": 0.265869140625
+      },
+      "07A": {
+        "t": 48,
+        "camera": "right",
+        "xy": [
+          81,
+          420
+        ],
+        "category": 24,
+        "height": 1.1499996185302734,
+        "elevation": -0.008777022361755371,
+        "before": 11.017189979553223,
+        "p": 9.921183586120605,
+        "truth": 9.996903419494629,
+        "score": 0.3359375
+      },
+      "08A": {
+        "t": 48,
+        "camera": "right",
+        "xy": [
+          80,
+          420
+        ],
+        "category": 24,
+        "height": 1.1499996185302734,
+        "elevation": -0.004973292350769043,
+        "before": 11.061211585998535,
+        "p": 9.942482948303223,
+        "truth": 9.985480308532715,
+        "score": 0.330810546875
+      },
+      "08B": {
+        "t": 48,
+        "camera": "right",
+        "xy": [
+          80,
+          421
+        ],
+        "category": 1,
+        "height": 1.1499996185302734,
+        "elevation": 0.0006413459777832031,
+        "before": 10.628117561340332,
+        "p": 9.679886817932129,
+        "truth": 9.674488067626953,
+        "score": 0.3359375
+      },
+      "sidewalk_lost": {
+        "t": 48,
+        "camera": "rear",
+        "xy": [
+          55,
+          410
+        ],
+        "category": 2,
+        "height": 0.8499999046325684,
+        "elevation": 0.08136589785270587,
+        "before": 10.542289733886719,
+        "p": 10.687490463256836,
+        "truth": 9.664434432983398,
+        "score": 0.343017578125,
+        "before_error": 0.09083358943462372,
+        "after_error": 0.10585782676935196
+      },
+      "road_won": {
+        "t": 48,
+        "camera": "front",
+        "xy": [
+          125,
+          520
+        ],
+        "category": 1,
+        "height": 0.8499999046325684,
+        "elevation": -0.012136491928089299,
+        "before": 2.13409423828125,
+        "p": 1.9105840921401978,
+        "truth": 1.937863826751709,
+        "score": 0.498046875,
+        "before_error": 0.1012611985206604,
+        "after_error": -0.014077219180762768
+      },
+      "line_kept": {
+        "t": 48,
+        "camera": "right",
+        "xy": [
+          65,
+          425
+        ],
+        "category": 24,
+        "height": 1.1499996185302734,
+        "elevation": -0.020961345220229077,
+        "before": 10.199261665344238,
+        "p": 9.053210258483887,
+        "truth": 9.218225479125977,
+        "score": 0.336181640625,
+        "before_error": 0.10642354190349579,
+        "after_error": -0.017900975421071053
+      }
+    },
+    "status": "PASS",
+    "route": "turn",
+    "files": 424,
+    "manifest": "497439124a3cd652ca97a652d56e41789d21c21a0e7a59c1a0defb790e5c3d66"
+  },
+  "offset": {
+    "wrong_A/all": {
+      "n": 2158829,
+      "valid": 2158829,
+      "wrong_class_only": 114603,
+      "wrong_depth_only": 1656628,
+      "wrong_both": 387598,
+      "outside": 11360,
+      "alt_miss_cell": 2157917,
+      "shift_over5": 1539105,
+      "shift_under2": 68910,
+      "offset_over5": 1529407,
+      "delta_z_above_tol": 1543151
+    },
+    "wrong_A/current": {
+      "n": 892660,
+      "valid": 892660,
+      "wrong_class_only": 24998,
+      "wrong_depth_only": 745993,
+      "wrong_both": 121669,
+      "outside": 1977,
+      "alt_miss_cell": 892284,
+      "shift_over5": 556178,
+      "shift_under2": 41879,
+      "offset_over5": 556385,
+      "delta_z_above_tol": 638569,
+      "shift_p10_50_90": [
+        2.501195454597473,
+        6.7120208740234375,
+        21.60791988372802
+      ]
+    },
+    "wrong_A/near": {
+      "n": 477030,
+      "valid": 477030,
+      "wrong_class_only": 21186,
+      "wrong_depth_only": 366734,
+      "wrong_both": 89110,
+      "outside": 233,
+      "alt_miss_cell": 476675,
+      "shift_over5": 395990,
+      "shift_under2": 7846,
+      "offset_over5": 395242,
+      "delta_z_above_tol": 223428,
+      "shift_p10_50_90": [
+        3.7645382642745973,
+        11.81943416595459,
+        27.3966968536377
+      ]
+    },
+    "wrong_A/far": {
+      "n": 415630,
+      "valid": 415630,
+      "wrong_class_only": 3812,
+      "wrong_depth_only": 379259,
+      "wrong_both": 32559,
+      "outside": 1744,
+      "alt_miss_cell": 415609,
+      "shift_over5": 160188,
+      "shift_under2": 34033,
+      "offset_over5": 161143,
+      "delta_z_above_tol": 415141,
+      "shift_p10_50_90": [
+        2.1131205558776855,
+        4.219617128372192,
+        9.522916793823246
+      ]
+    },
+    "wrong_A/same_id": {
+      "n": 711861,
+      "valid": 711861,
+      "wrong_class_only": 114,
+      "wrong_depth_only": 711020,
+      "wrong_both": 727,
+      "outside": 1265,
+      "alt_miss_cell": 711489,
+      "shift_over5": 422974,
+      "shift_under2": 37434,
+      "offset_over5": 422945,
+      "delta_z_above_tol": 514522
+    },
+    "wrong_A/near5": {
+      "n": 57773,
+      "valid": 57773,
+      "wrong_class_only": 5066,
+      "wrong_depth_only": 33472,
+      "wrong_both": 19235,
+      "outside": 31,
+      "alt_miss_cell": 57418,
+      "shift_over5": 44911,
+      "shift_under2": 4135,
+      "offset_over5": 44965,
+      "delta_z_above_tol": 11108,
+      "shift_p10_50_90": [
+        2.350754022598267,
+        9.079757690429688,
+        16.61810264587403
+      ]
+    },
+    "wrong_A/five_to_ten": {
+      "n": 246202,
+      "valid": 246202,
+      "wrong_class_only": 11869,
+      "wrong_depth_only": 191378,
+      "wrong_both": 42955,
+      "outside": 48,
+      "alt_miss_cell": 246202,
+      "shift_over5": 214487,
+      "shift_under2": 2722,
+      "offset_over5": 214091,
+      "delta_z_above_tol": 85164,
+      "shift_p10_50_90": [
+        4.323570489883423,
+        14.579244136810303,
+        32.582564163208005
+      ]
+    },
+    "wrong_A/ten_to_twenty": {
+      "n": 173055,
+      "valid": 173055,
+      "wrong_class_only": 4251,
+      "wrong_depth_only": 141884,
+      "wrong_both": 26920,
+      "outside": 154,
+      "alt_miss_cell": 173055,
+      "shift_over5": 136592,
+      "shift_under2": 989,
+      "offset_over5": 136186,
+      "delta_z_above_tol": 127156,
+      "shift_p10_50_90": [
+        3.6214701652526857,
+        10.272926330566406,
+        20.479569625854495
+      ]
+    },
+    "wrong_A/over40": {
+      "n": 282272,
+      "valid": 282272,
+      "wrong_class_only": 1085,
+      "wrong_depth_only": 261773,
+      "wrong_both": 19414,
+      "outside": 1435,
+      "alt_miss_cell": 282251,
+      "shift_over5": 85815,
+      "shift_under2": 31542,
+      "offset_over5": 86639,
+      "delta_z_above_tol": 282257,
+      "shift_p10_50_90": [
+        1.9400765419006347,
+        3.7070071697235107,
+        8.800022220611572
+      ]
+    },
+    "wrong_A/lowerr": {
+      "n": 447641,
+      "valid": 447641,
+      "wrong_class_only": 40286,
+      "wrong_depth_only": 380066,
+      "wrong_both": 27289,
+      "outside": 855,
+      "alt_miss_cell": 430867,
+      "shift_over5": 144368,
+      "shift_under2": 156596,
+      "offset_over5": 144866,
+      "delta_z_above_tol": 163352,
+      "shift_p10_50_90": [
+        0.9209359884262085,
+        2.9959664344787598,
+        10.238178253173828
+      ]
+    },
+    "gain_B/all": {
+      "n": 2479525,
+      "valid": 2479525,
+      "wrong_class_only": 0,
+      "wrong_depth_only": 0,
+      "wrong_both": 0,
+      "outside": 182412,
+      "alt_miss_cell": 2478414,
+      "shift_over5": 1830420,
+      "shift_under2": 59240,
+      "offset_over5": 1824233,
+      "delta_z_above_tol": 1817656
+    },
+    "gain_B/current": {
+      "n": 1098956,
+      "valid": 1098956,
+      "wrong_class_only": 0,
+      "wrong_depth_only": 0,
+      "wrong_both": 0,
+      "outside": 36371,
+      "alt_miss_cell": 1098543,
+      "shift_over5": 715588,
+      "shift_under2": 40144,
+      "offset_over5": 718383,
+      "delta_z_above_tol": 793842,
+      "shift_p10_50_90": [
+        2.682657241821289,
+        7.156614065170288,
+        26.187631607055664
+      ]
+    },
+    "gain_B/near": {
+      "n": 630365,
+      "valid": 630365,
+      "wrong_class_only": 0,
+      "wrong_depth_only": 0,
+      "wrong_both": 0,
+      "outside": 34137,
+      "alt_miss_cell": 629963,
+      "shift_over5": 514860,
+      "shift_under2": 9222,
+      "offset_over5": 516201,
+      "delta_z_above_tol": 325853,
+      "shift_p10_50_90": [
+        3.664958095550537,
+        12.381789207458496,
+        33.38724899291992
+      ]
+    },
+    "gain_B/far": {
+      "n": 468591,
+      "valid": 468591,
+      "wrong_class_only": 0,
+      "wrong_depth_only": 0,
+      "wrong_both": 0,
+      "outside": 2234,
+      "alt_miss_cell": 468580,
+      "shift_over5": 200728,
+      "shift_under2": 30922,
+      "offset_over5": 202182,
+      "delta_z_above_tol": 467989,
+      "shift_p10_50_90": [
+        2.234714984893799,
+        4.50611686706543,
+        9.99806022644043
+      ]
+    },
+    "gain_B/same_id": {
+      "n": 1090451,
+      "valid": 1090451,
+      "wrong_class_only": 0,
+      "wrong_depth_only": 0,
+      "wrong_both": 0,
+      "outside": 36345,
+      "alt_miss_cell": 1090040,
+      "shift_over5": 711301,
+      "shift_under2": 39507,
+      "offset_over5": 714081,
+      "delta_z_above_tol": 785409
+    },
+    "gain_B/near5": {
+      "n": 80814,
+      "valid": 80814,
+      "wrong_class_only": 0,
+      "wrong_depth_only": 0,
+      "wrong_both": 0,
+      "outside": 1783,
+      "alt_miss_cell": 80412,
+      "shift_over5": 52010,
+      "shift_under2": 4813,
+      "offset_over5": 52004,
+      "delta_z_above_tol": 24748,
+      "shift_p10_50_90": [
+        2.456101965904236,
+        7.803935289382935,
+        22.914399528503417
+      ]
+    },
+    "gain_B/five_to_ten": {
+      "n": 331053,
+      "valid": 331053,
+      "wrong_class_only": 0,
+      "wrong_depth_only": 0,
+      "wrong_both": 0,
+      "outside": 19632,
+      "alt_miss_cell": 331053,
+      "shift_over5": 291286,
+      "shift_under2": 3131,
+      "offset_over5": 291937,
+      "delta_z_above_tol": 141936,
+      "shift_p10_50_90": [
+        4.502033424377442,
+        16.67861557006836,
+        40.994949340820305
+      ]
+    },
+    "gain_B/ten_to_twenty": {
+      "n": 218498,
+      "valid": 218498,
+      "wrong_class_only": 0,
+      "wrong_depth_only": 0,
+      "wrong_both": 0,
+      "outside": 12722,
+      "alt_miss_cell": 218498,
+      "shift_over5": 171564,
+      "shift_under2": 1278,
+      "offset_over5": 172260,
+      "delta_z_above_tol": 159169,
+      "shift_p10_50_90": [
+        3.7357160568237306,
+        9.538705825805664,
+        21.490618324279787
+      ]
+    },
+    "gain_B/over40": {
+      "n": 297525,
+      "valid": 297525,
+      "wrong_class_only": 0,
+      "wrong_depth_only": 0,
+      "wrong_both": 0,
+      "outside": 1124,
+      "alt_miss_cell": 297514,
+      "shift_over5": 100386,
+      "shift_under2": 26891,
+      "offset_over5": 101324,
+      "delta_z_above_tol": 297525,
+      "shift_p10_50_90": [
+        2.052890491485596,
+        3.9329276084899902,
+        9.05830745697022
+      ]
+    },
+    "gain_B/lowerr": {
+      "n": 480162,
+      "valid": 480162,
+      "wrong_class_only": 0,
+      "wrong_depth_only": 0,
+      "wrong_both": 0,
+      "outside": 6694,
+      "alt_miss_cell": 449097,
+      "shift_over5": 140861,
+      "shift_under2": 187582,
+      "offset_over5": 141345,
+      "delta_z_above_tol": 149357,
+      "shift_p10_50_90": [
+        0.6852373242378236,
+        2.6761168241500854,
+        10.323715877532964
+      ]
+    },
+    "both_B/all": {
+      "n": 8045307,
+      "valid": 8045307,
+      "wrong_class_only": 0,
+      "wrong_depth_only": 0,
+      "wrong_both": 0,
+      "outside": 1035385,
+      "alt_miss_cell": 8032408,
+      "shift_over5": 7355008,
+      "shift_under2": 59049,
+      "offset_over5": 7239516,
+      "delta_z_above_tol": 3851287
+    },
+    "both_B/current": {
+      "n": 2316319,
+      "valid": 2316319,
+      "wrong_class_only": 0,
+      "wrong_depth_only": 0,
+      "wrong_both": 0,
+      "outside": 116842,
+      "alt_miss_cell": 2315748,
+      "shift_over5": 1832405,
+      "shift_under2": 48957,
+      "offset_over5": 1831535,
+      "delta_z_above_tol": 862146,
+      "shift_p10_50_90": [
+        3.503903388977051,
+        10.10941219329834,
+        30.561161041259766
+      ]
+    },
+    "both_B/near": {
+      "n": 2270726,
+      "valid": 2270726,
+      "wrong_class_only": 0,
+      "wrong_depth_only": 0,
+      "wrong_both": 0,
+      "outside": 116457,
+      "alt_miss_cell": 2270155,
+      "shift_over5": 1817866,
+      "shift_under2": 42084,
+      "offset_over5": 1816744,
+      "delta_z_above_tol": 816687,
+      "shift_p10_50_90": [
+        3.618492841720581,
+        10.313427925109863,
+        30.79014778137207
+      ]
+    },
+    "both_B/far": {
+      "n": 45593,
+      "valid": 45593,
+      "wrong_class_only": 0,
+      "wrong_depth_only": 0,
+      "wrong_both": 0,
+      "outside": 385,
+      "alt_miss_cell": 45593,
+      "shift_over5": 14539,
+      "shift_under2": 6873,
+      "offset_over5": 14791,
+      "delta_z_above_tol": 45459,
+      "shift_p10_50_90": [
+        1.806027317047119,
+        3.581225872039795,
+        10.714521598815928
+      ]
+    },
+    "both_B/same_id": {
+      "n": 2309968,
+      "valid": 2309968,
+      "wrong_class_only": 0,
+      "wrong_depth_only": 0,
+      "wrong_both": 0,
+      "outside": 116567,
+      "alt_miss_cell": 2309399,
+      "shift_over5": 1828268,
+      "shift_under2": 48685,
+      "offset_over5": 1827435,
+      "delta_z_above_tol": 858270
+    },
+    "both_B/near5": {
+      "n": 1260674,
+      "valid": 1260674,
+      "wrong_class_only": 0,
+      "wrong_depth_only": 0,
+      "wrong_both": 0,
+      "outside": 47357,
+      "alt_miss_cell": 1260103,
+      "shift_over5": 978726,
+      "shift_under2": 36190,
+      "offset_over5": 976747,
+      "delta_z_above_tol": 214618,
+      "shift_p10_50_90": [
+        3.3030002117156982,
+        9.226195335388184,
+        21.83680534362793
+      ]
+    },
+    "both_B/five_to_ten": {
+      "n": 851283,
+      "valid": 851283,
+      "wrong_class_only": 0,
+      "wrong_depth_only": 0,
+      "wrong_both": 0,
+      "outside": 64705,
+      "alt_miss_cell": 851283,
+      "shift_over5": 734844,
+      "shift_under2": 2070,
+      "offset_over5": 735216,
+      "delta_z_above_tol": 470016,
+      "shift_p10_50_90": [
+        4.462319087982178,
+        15.829154014587402,
+        42.84389877319336
+      ]
+    },
+    "both_B/ten_to_twenty": {
+      "n": 158769,
+      "valid": 158769,
+      "wrong_class_only": 0,
+      "wrong_depth_only": 0,
+      "wrong_both": 0,
+      "outside": 4395,
+      "alt_miss_cell": 158769,
+      "shift_over5": 104296,
+      "shift_under2": 3824,
+      "offset_over5": 104781,
+      "delta_z_above_tol": 132053,
+      "shift_p10_50_90": [
+        2.9592815399169923,
+        6.534698486328125,
+        22.401462936401384
+      ]
+    },
+    "both_B/over40": {
+      "n": 8411,
+      "valid": 8411,
+      "wrong_class_only": 0,
+      "wrong_depth_only": 0,
+      "wrong_both": 0,
+      "outside": 32,
+      "alt_miss_cell": 8411,
+      "shift_over5": 2312,
+      "shift_under2": 1927,
+      "offset_over5": 2333,
+      "delta_z_above_tol": 8411,
+      "shift_p10_50_90": [
+        1.5628323554992676,
+        3.1195225715637207,
+        8.521345138549805
+      ]
+    },
+    "both_B/lowerr": {
+      "n": 4724358,
+      "valid": 4724358,
+      "wrong_class_only": 0,
+      "wrong_depth_only": 0,
+      "wrong_both": 0,
+      "outside": 4780,
+      "alt_miss_cell": 3810787,
+      "shift_over5": 134834,
+      "shift_under2": 3560812,
+      "offset_over5": 135148,
+      "delta_z_above_tol": 43996,
+      "shift_p10_50_90": [
+        0.28499019145965576,
+        1.2120542526245117,
+        2.9574904441833496
+      ]
+    },
+    "wrong_A/history": {
+      "n": 275431,
+      "valid": 275431,
+      "wrong_class_only": 19269,
+      "wrong_depth_only": 208533,
+      "wrong_both": 47629,
+      "outside": 3183,
+      "alt_miss_cell": 275419,
+      "shift_over5": 164083,
+      "shift_under2": 12359,
+      "offset_over5": 164536,
+      "delta_z_above_tol": 262779
+    },
+    "gain_B/history": {
+      "n": 394797,
+      "valid": 394797,
+      "wrong_class_only": 0,
+      "wrong_depth_only": 0,
+      "wrong_both": 0,
+      "outside": 12918,
+      "alt_miss_cell": 394795,
+      "shift_over5": 282441,
+      "shift_under2": 8222,
+      "offset_over5": 281326,
+      "delta_z_above_tol": 359963
+    },
+    "both_B/history": {
+      "n": 773640,
+      "valid": 773640,
+      "wrong_class_only": 0,
+      "wrong_depth_only": 0,
+      "wrong_both": 0,
+      "outside": 92035,
+      "alt_miss_cell": 773629,
+      "shift_over5": 643308,
+      "shift_under2": 8136,
+      "offset_over5": 639504,
+      "delta_z_above_tol": 584494
+    }
+  },
+  "holes": {
+    "A/all": {
+      "n": 7851295,
+      "unfilled": 6289847,
+      "ego": 148131,
+      "reject1": 234491,
+      "reject2": 135016,
+      "reject3": 150875,
+      "reject4": 112158,
+      "empty_recovery_no_candidate": 6627930,
+      "empty_recovery_negative": 1014441,
+      "empty_recovery_low": 3323,
+      "empty_recovery_not_queried": 208924,
+      "empty_recovery_positive": 0,
+      "empty_recovery_now": 371594,
+      "empty_current_owner": 728138,
+      "empty_first": 1042929,
+      "unfilled_recovery_no_candidate": 5964069,
+      "unfilled_recovery_negative": 325778,
+      "unfilled_recovery_low": 3154,
+      "unfilled_recovery_not_queried": 0,
+      "unfilled_recovery_positive": 0,
+      "unfilled_recovery_now": 87399,
+      "unfilled_current_owner": 163039,
+      "unfilled_first": 238666,
+      "shadow": 40857,
+      "body": 530996,
+      "stale": 632540,
+      "drop": 208924
+    },
+    "A/traffic": {
+      "n": 102078,
+      "unfilled": 11184,
+      "reject1": 441,
+      "reject2": 106,
+      "reject3": 475,
+      "reject4": 115,
+      "empty_recovery_no_candidate": 56114,
+      "empty_recovery_negative": 35475,
+      "empty_recovery_low": 19,
+      "empty_recovery_not_queried": 10489,
+      "empty_recovery_positive": 0,
+      "empty_recovery_now": 41230,
+      "empty_current_owner": 53652,
+      "empty_first": 81194,
+      "unfilled_recovery_no_candidate": 9172,
+      "unfilled_recovery_negative": 2012,
+      "unfilled_recovery_low": 10,
+      "unfilled_recovery_not_queried": 0,
+      "unfilled_recovery_positive": 0,
+      "unfilled_recovery_now": 1419,
+      "unfilled_current_owner": 1507,
+      "unfilled_first": 944,
+      "stale": 1137,
+      "shadow": 4132,
+      "body": 75030,
+      "drop": 10489,
+      "ego": 106
+    },
+    "A/both_empty": {
+      "n": 4718637,
+      "unfilled": 3917137,
+      "ego": 97802,
+      "reject1": 64272,
+      "reject2": 62631,
+      "reject3": 116551,
+      "reject4": 63324,
+      "empty_recovery_no_candidate": 4275014,
+      "empty_recovery_negative": 395981,
+      "empty_recovery_low": 692,
+      "empty_recovery_not_queried": 47642,
+      "empty_recovery_positive": 0,
+      "empty_recovery_now": 89592,
+      "empty_current_owner": 176582,
+      "empty_first": 601338,
+      "unfilled_recovery_no_candidate": 3807194,
+      "unfilled_recovery_negative": 109943,
+      "unfilled_recovery_low": 672,
+      "unfilled_recovery_not_queried": 0,
+      "unfilled_recovery_positive": 0,
+      "unfilled_recovery_now": 24620,
+      "unfilled_current_owner": 42238,
+      "unfilled_first": 170882,
+      "shadow": 25281,
+      "body": 323997,
+      "stale": 306778,
+      "drop": 47642
+    },
+    "A/gain": {
+      "n": 2212791,
+      "unfilled": 1577321,
+      "ego": 50271,
+      "reject1": 143228,
+      "reject2": 57844,
+      "reject3": 26448,
+      "reject4": 33910,
+      "empty_recovery_no_candidate": 1566370,
+      "empty_recovery_negative": 507698,
+      "empty_recovery_low": 968,
+      "empty_recovery_not_queried": 138723,
+      "empty_recovery_positive": 0,
+      "empty_recovery_now": 238848,
+      "empty_current_owner": 462375,
+      "empty_first": 376983,
+      "unfilled_recovery_no_candidate": 1409534,
+      "unfilled_recovery_negative": 167787,
+      "unfilled_recovery_low": 838,
+      "unfilled_recovery_not_queried": 0,
+      "unfilled_recovery_positive": 0,
+      "unfilled_recovery_now": 50887,
+      "unfilled_current_owner": 96083,
+      "unfilled_first": 57428,
+      "shadow": 12684,
+      "body": 172362,
+      "stale": 261430,
+      "drop": 138723
+    },
+    "A/tag23": {
+      "n": 3286603,
+      "unfilled": 2846598,
+      "reject1": 27022,
+      "reject2": 44206,
+      "reject3": 103202,
+      "reject4": 41786,
+      "empty_recovery_no_candidate": 3133537,
+      "empty_recovery_negative": 135978,
+      "empty_recovery_low": 2474,
+      "empty_recovery_not_queried": 17088,
+      "empty_recovery_positive": 0,
+      "empty_recovery_now": 30162,
+      "empty_current_owner": 66461,
+      "empty_first": 426713,
+      "unfilled_recovery_no_candidate": 2802577,
+      "unfilled_recovery_negative": 44021,
+      "unfilled_recovery_low": 2469,
+      "unfilled_recovery_not_queried": 0,
+      "unfilled_recovery_positive": 0,
+      "unfilled_recovery_now": 7692,
+      "unfilled_current_owner": 14808,
+      "unfilled_first": 137520,
+      "stale": 216216,
+      "shadow": 3923,
+      "drop": 17088,
+      "body": 202778
+    },
+    "B/all": {
+      "n": 6675134,
+      "unfilled": 6096763,
+      "ego": 103391,
+      "reject1": 85892,
+      "reject2": 136095,
+      "reject3": 2776,
+      "reject4": 68215,
+      "empty_recovery_no_candidate": 5815833,
+      "empty_recovery_negative": 813261,
+      "empty_recovery_low": 23306,
+      "empty_recovery_not_queried": 43753,
+      "empty_recovery_positive": 2287,
+      "empty_recovery_now": 89916,
+      "empty_current_owner": 157181,
+      "empty_first": 888166,
+      "unfilled_recovery_no_candidate": 5711339,
+      "unfilled_recovery_negative": 385092,
+      "unfilled_recovery_low": 20094,
+      "unfilled_recovery_not_queried": 0,
+      "unfilled_recovery_positive": 332,
+      "unfilled_recovery_now": 37319,
+      "unfilled_current_owner": 56012,
+      "unfilled_first": 642997,
+      "shadow": 33259,
+      "stale": 292978,
+      "drop": 43755,
+      "body": 104988
+    },
+    "B/traffic": {
+      "n": 79040,
+      "unfilled": 6617,
+      "reject1": 279,
+      "reject2": 51,
+      "reject3": 738,
+      "reject4": 616,
+      "empty_recovery_no_candidate": 33130,
+      "empty_recovery_negative": 35156,
+      "empty_recovery_low": 0,
+      "empty_recovery_not_queried": 10754,
+      "empty_recovery_positive": 0,
+      "empty_recovery_now": 13413,
+      "empty_current_owner": 24618,
+      "empty_first": 59826,
+      "unfilled_recovery_no_candidate": 3528,
+      "unfilled_recovery_negative": 3089,
+      "unfilled_recovery_low": 0,
+      "unfilled_recovery_not_queried": 0,
+      "unfilled_recovery_positive": 0,
+      "unfilled_recovery_now": 2812,
+      "unfilled_current_owner": 2827,
+      "unfilled_first": 1437,
+      "stale": 1684,
+      "shadow": 4971,
+      "body": 55011,
+      "drop": 10754,
+      "ego": 3
+    },
+    "B/both_empty": {
+      "n": 4718637,
+      "unfilled": 4378483,
+      "ego": 97802,
+      "reject1": 32819,
+      "reject2": 61784,
+      "reject3": 1129,
+      "reject4": 38642,
+      "empty_recovery_no_candidate": 4282183,
+      "empty_recovery_negative": 413493,
+      "empty_recovery_low": 21990,
+      "empty_recovery_not_queried": 21470,
+      "empty_recovery_positive": 1491,
+      "empty_recovery_now": 33944,
+      "empty_current_owner": 61004,
+      "empty_first": 267350,
+      "unfilled_recovery_no_candidate": 4215356,
+      "unfilled_recovery_negative": 162936,
+      "unfilled_recovery_low": 19100,
+      "unfilled_recovery_not_queried": 0,
+      "unfilled_recovery_positive": 191,
+      "unfilled_recovery_now": 15352,
+      "unfilled_current_owner": 19577,
+      "unfilled_first": 158800,
+      "stale": 134374,
+      "shadow": 18853,
+      "drop": 21471,
+      "body": 67654
+    },
+    "B/loss": {
+      "n": 452395,
+      "unfilled": 358202,
+      "ego": 5416,
+      "reject1": 16313,
+      "reject2": 23131,
+      "reject3": 458,
+      "reject4": 5762,
+      "empty_recovery_no_candidate": 244644,
+      "empty_recovery_negative": 189316,
+      "empty_recovery_low": 16,
+      "empty_recovery_not_queried": 18389,
+      "empty_recovery_positive": 46,
+      "empty_recovery_now": 26623,
+      "empty_current_owner": 56481,
+      "empty_first": 315699,
+      "unfilled_recovery_no_candidate": 230927,
+      "unfilled_recovery_negative": 127259,
+      "unfilled_recovery_low": 16,
+      "unfilled_recovery_not_queried": 0,
+      "unfilled_recovery_positive": 16,
+      "unfilled_recovery_now": 9487,
+      "unfilled_current_owner": 19230,
+      "unfilled_first": 246802,
+      "shadow": 6272,
+      "stale": 45664,
+      "body": 18452,
+      "drop": 18389
+    },
+    "B/tag23": {
+      "n": 3533665,
+      "unfilled": 3506529,
+      "reject1": 7286,
+      "reject2": 13099,
+      "reject3": 130,
+      "reject4": 4804,
+      "empty_recovery_no_candidate": 3487958,
+      "empty_recovery_negative": 45690,
+      "empty_recovery_low": 16886,
+      "empty_recovery_not_queried": 1,
+      "empty_recovery_positive": 16,
+      "empty_recovery_now": 967,
+      "empty_current_owner": 1057,
+      "empty_first": 144893,
+      "unfilled_recovery_no_candidate": 3482610,
+      "unfilled_recovery_negative": 23913,
+      "unfilled_recovery_low": 14392,
+      "unfilled_recovery_not_queried": 0,
+      "unfilled_recovery_positive": 6,
+      "unfilled_recovery_now": 498,
+      "unfilled_current_owner": 574,
+      "unfilled_first": 129011,
+      "stale": 25319,
+      "body": 1184,
+      "shadow": 632,
+      "drop": 1
+    }
+  },
+  "water": [
+    {
+      "t": 79,
+      "arm": "A",
+      "xy": [
+        731,
+        300
+      ],
+      "gt": 22.421241760253906,
+      "id": 49836,
+      "state": 0,
+      "scene": 0,
+      "policy": 0,
+      "clean": 0,
+      "last": 0,
+      "first": 0.0,
+      "body": 0.0,
+      "current": -1,
+      "early_decision": 0,
+      "candidate_depth": [
+        0.0
+      ],
+      "early_point_row": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          -3.0
+        ]
+      ],
+      "mesh": [
+        0.0
+      ]
+    },
+    {
+      "t": 79,
+      "arm": "A",
+      "xy": [
+        731,
+        215
+      ],
+      "gt": 31.736614227294922,
+      "id": 49834,
+      "state": 0,
+      "scene": 0,
+      "policy": 0,
+      "clean": 0,
+      "last": 0,
+      "first": 0.0,
+      "body": 0.0,
+      "current": -1,
+      "early_decision": 0,
+      "candidate_depth": [
+        0.0
+      ],
+      "early_point_row": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          -3.0
+        ]
+      ],
+      "mesh": [
+        0.0
+      ]
+    },
+    {
+      "t": 79,
+      "arm": "A",
+      "xy": [
+        735,
+        208
+      ],
+      "gt": 32.47618865966797,
+      "id": 49834,
+      "state": 0,
+      "scene": 0,
+      "policy": 0,
+      "clean": 0,
+      "last": 0,
+      "first": 0.0,
+      "body": 0.0,
+      "current": -1,
+      "early_decision": 0,
+      "candidate_depth": [
+        0.0
+      ],
+      "early_point_row": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          -3.0
+        ]
+      ],
+      "mesh": [
+        0.0
+      ]
+    },
+    {
+      "t": 79,
+      "arm": "B",
+      "xy": [
+        731,
+        300
+      ],
+      "gt": 22.421241760253906,
+      "id": 49836,
+      "state": 0,
+      "scene": 0,
+      "policy": 0,
+      "clean": 0,
+      "last": 0,
+      "first": 0.0,
+      "body": 0.0,
+      "current": -1,
+      "early_decision": 0,
+      "candidate_depth": [
+        0.0
+      ],
+      "early_point_row": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          -3.0
+        ]
+      ],
+      "mesh": [
+        0.0
+      ]
+    },
+    {
+      "t": 79,
+      "arm": "B",
+      "xy": [
+        731,
+        215
+      ],
+      "gt": 31.736614227294922,
+      "id": 49834,
+      "state": 3,
+      "scene": 0,
+      "policy": 5,
+      "clean": 5,
+      "last": 5,
+      "first": 0.0,
+      "body": 0.0,
+      "current": -1,
+      "early_decision": 0,
+      "candidate_depth": [
+        0.0
+      ],
+      "early_point_row": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          -3.0
+        ]
+      ],
+      "mesh": [
+        0.0
+      ]
+    },
+    {
+      "t": 79,
+      "arm": "B",
+      "xy": [
+        735,
+        208
+      ],
+      "gt": 32.47618865966797,
+      "id": 49834,
+      "state": 3,
+      "scene": 5,
+      "policy": 5,
+      "clean": 5,
+      "last": 5,
+      "first": 0.0,
+      "body": 0.0,
+      "current": -1,
+      "early_decision": -3,
+      "candidate_depth": [
+        32.33138656616211
+      ],
+      "early_point_row": [
+        [
+          2077942.0,
+          50.0,
+          32.33138656616211,
+          3.0,
+          6.0,
+          3.0,
+          8.0,
+          1.0,
+          0.0,
+          1.0,
+          0.03969326242804527,
+          0.0,
+          -3.0
+        ]
+      ],
+      "mesh": [
+        0.0
+      ]
+    },
+    {
+      "t": 80,
+      "arm": "A",
+      "xy": [
+        731,
+        300
+      ],
+      "gt": 22.421361923217773,
+      "id": 49836,
+      "state": 0,
+      "scene": 3,
+      "policy": 3,
+      "clean": 3,
+      "last": 3,
+      "first": 0.0,
+      "body": 8.578125,
+      "current": -1,
+      "early_decision": 0,
+      "candidate_depth": [
+        0.0
+      ],
+      "early_point_row": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          -3.0
+        ]
+      ],
+      "mesh": [
+        0.0
+      ]
+    },
+    {
+      "t": 80,
+      "arm": "A",
+      "xy": [
+        731,
+        215
+      ],
+      "gt": 31.30966567993164,
+      "id": 49834,
+      "state": 0,
+      "scene": 0,
+      "policy": 0,
+      "clean": 0,
+      "last": 0,
+      "first": 0.0,
+      "body": 0.0,
+      "current": -1,
+      "early_decision": 0,
+      "candidate_depth": [
+        0.0
+      ],
+      "early_point_row": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          -3.0
+        ]
+      ],
+      "mesh": [
+        0.0
+      ]
+    },
+    {
+      "t": 80,
+      "arm": "A",
+      "xy": [
+        735,
+        208
+      ],
+      "gt": 32.039466857910156,
+      "id": 49834,
+      "state": 0,
+      "scene": 0,
+      "policy": 0,
+      "clean": 0,
+      "last": 0,
+      "first": 0.0,
+      "body": 0.0,
+      "current": -1,
+      "early_decision": 0,
+      "candidate_depth": [
+        0.0
+      ],
+      "early_point_row": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          -3.0
+        ]
+      ],
+      "mesh": [
+        0.0
+      ]
+    },
+    {
+      "t": 80,
+      "arm": "B",
+      "xy": [
+        731,
+        300
+      ],
+      "gt": 22.421361923217773,
+      "id": 49836,
+      "state": 0,
+      "scene": 0,
+      "policy": 0,
+      "clean": 0,
+      "last": 0,
+      "first": 0.0,
+      "body": 0.0,
+      "current": -1,
+      "early_decision": 0,
+      "candidate_depth": [
+        0.0
+      ],
+      "early_point_row": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          -3.0
+        ]
+      ],
+      "mesh": [
+        0.0
+      ]
+    },
+    {
+      "t": 80,
+      "arm": "B",
+      "xy": [
+        731,
+        215
+      ],
+      "gt": 31.30966567993164,
+      "id": 49834,
+      "state": 3,
+      "scene": 5,
+      "policy": 5,
+      "clean": 5,
+      "last": 5,
+      "first": 0.0,
+      "body": 0.0,
+      "current": -1,
+      "early_decision": -3,
+      "candidate_depth": [
+        31.068021774291992
+      ],
+      "early_point_row": [
+        [
+          2079484.0,
+          46.0,
+          31.068021774291992,
+          3.0,
+          11.0,
+          3.0,
+          8.0,
+          1.0,
+          0.0,
+          0.0,
+          0.013832560740411282,
+          0.0,
+          -3.0
+        ]
+      ],
+      "mesh": [
+        0.0
+      ]
+    },
+    {
+      "t": 80,
+      "arm": "B",
+      "xy": [
+        735,
+        208
+      ],
+      "gt": 32.039466857910156,
+      "id": 49834,
+      "state": 3,
+      "scene": 5,
+      "policy": 5,
+      "clean": 5,
+      "last": 5,
+      "first": 0.0,
+      "body": 0.0,
+      "current": -1,
+      "early_decision": -3,
+      "candidate_depth": [
+        31.932416915893555
+      ],
+      "early_point_row": [
+        [
+          2076281.0,
+          34.0,
+          31.932416915893555,
+          3.0,
+          4.0,
+          3.0,
+          8.0,
+          0.0,
+          0.0,
+          2.0,
+          0.015492476522922516,
+          0.0,
+          -3.0
+        ]
+      ],
+      "mesh": [
+        0.0
+      ]
+    },
+    {
+      "t": 81,
+      "arm": "A",
+      "xy": [
+        731,
+        300
+      ],
+      "gt": 22.421600341796875,
+      "id": 49836,
+      "state": 1,
+      "scene": 0,
+      "policy": 0,
+      "clean": 0,
+      "last": 0,
+      "first": 8.6796875,
+      "body": 0.0,
+      "current": 2064031,
+      "early_decision": 99,
+      "candidate_depth": [],
+      "early_point_row": [],
+      "mesh": []
+    },
+    {
+      "t": 81,
+      "arm": "A",
+      "xy": [
+        731,
+        215
+      ],
+      "gt": 30.89004898071289,
+      "id": 49834,
+      "state": 0,
+      "scene": 0,
+      "policy": 0,
+      "clean": 0,
+      "last": 0,
+      "first": 0.0,
+      "body": 0.0,
+      "current": -1,
+      "early_decision": 0,
+      "candidate_depth": [
+        0.0
+      ],
+      "early_point_row": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          -3.0
+        ]
+      ],
+      "mesh": [
+        0.0
+      ]
+    },
+    {
+      "t": 81,
+      "arm": "A",
+      "xy": [
+        735,
+        208
+      ],
+      "gt": 31.60268211364746,
+      "id": 49834,
+      "state": 0,
+      "scene": 0,
+      "policy": 0,
+      "clean": 0,
+      "last": 0,
+      "first": 0.0,
+      "body": 0.0,
+      "current": -1,
+      "early_decision": 0,
+      "candidate_depth": [
+        0.0
+      ],
+      "early_point_row": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          -3.0
+        ]
+      ],
+      "mesh": [
+        0.0
+      ]
+    },
+    {
+      "t": 81,
+      "arm": "B",
+      "xy": [
+        731,
+        300
+      ],
+      "gt": 22.421600341796875,
+      "id": 49836,
+      "state": 0,
+      "scene": 0,
+      "policy": 0,
+      "clean": 0,
+      "last": 0,
+      "first": 0.0,
+      "body": 0.0,
+      "current": -1,
+      "early_decision": 0,
+      "candidate_depth": [
+        0.0
+      ],
+      "early_point_row": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          -3.0
+        ]
+      ],
+      "mesh": [
+        0.0
+      ]
+    },
+    {
+      "t": 81,
+      "arm": "B",
+      "xy": [
+        731,
+        215
+      ],
+      "gt": 30.89004898071289,
+      "id": 49834,
+      "state": 3,
+      "scene": 5,
+      "policy": 5,
+      "clean": 5,
+      "last": 5,
+      "first": 0.0,
+      "body": 0.0,
+      "current": -1,
+      "early_decision": -3,
+      "candidate_depth": [
+        30.638254165649414
+      ],
+      "early_point_row": [
+        [
+          2078686.0,
+          44.0,
+          30.638254165649414,
+          2.0,
+          6.0,
+          2.0,
+          6.0,
+          1.0,
+          0.0,
+          0.0,
+          0.08678199350833893,
+          0.0,
+          -3.0
+        ]
+      ],
+      "mesh": [
+        0.0
+      ]
+    },
+    {
+      "t": 81,
+      "arm": "B",
+      "xy": [
+        735,
+        208
+      ],
+      "gt": 31.60268211364746,
+      "id": 49834,
+      "state": 3,
+      "scene": 5,
+      "policy": 5,
+      "clean": 5,
+      "last": 5,
+      "first": 0.0,
+      "body": 0.0,
+      "current": -1,
+      "early_decision": -3,
+      "candidate_depth": [
+        31.386516571044922
+      ],
+      "early_point_row": [
+        [
+          900873.0,
+          36.0,
+          31.386516571044922,
+          3.0,
+          12.0,
+          3.0,
+          8.0,
+          0.0,
+          0.0,
+          1.0,
+          0.23620738089084625,
+          0.0,
+          -3.0
+        ]
+      ],
+      "mesh": [
+        0.0
+      ]
+    }
+  ],
+  "windows": [
+    {
+      "t": 47,
+      "arm": "A",
+      "title": "银车",
+      "counts": {
+        "n": 2648,
+        "drop": 8,
+        "body": 2626,
+        "shadow": 14,
+        "reject1": 0,
+        "reject2": 0,
+        "reject3": 0,
+        "reject4": 0,
+        "empty_recovery_no_candidate": 981,
+        "empty_recovery_negative": 1659,
+        "empty_recovery_low": 0,
+        "empty_recovery_not_queried": 8,
+        "empty_recovery_positive": 0,
+        "empty_recovery_now": 57,
+        "empty_current_owner": 65,
+        "empty_first": 2577,
+        "unfilled_recovery_no_candidate": 0,
+        "unfilled_recovery_negative": 0,
+        "unfilled_recovery_low": 0,
+        "unfilled_recovery_not_queried": 0,
+        "unfilled_recovery_positive": 0,
+        "unfilled_recovery_now": 0,
+        "unfilled_current_owner": 0,
+        "unfilled_first": 0
+      }
+    },
+    {
+      "t": 47,
+      "arm": "A",
+      "title": "栏杆",
+      "counts": {
+        "n": 52,
+        "stale": 52,
+        "reject1": 52,
+        "reject2": 0,
+        "reject3": 0,
+        "reject4": 0,
+        "empty_recovery_no_candidate": 40,
+        "empty_recovery_negative": 12,
+        "empty_recovery_low": 0,
+        "empty_recovery_not_queried": 0,
+        "empty_recovery_positive": 0,
+        "empty_recovery_now": 0,
+        "empty_current_owner": 0,
+        "empty_first": 52,
+        "unfilled_recovery_no_candidate": 0,
+        "unfilled_recovery_negative": 0,
+        "unfilled_recovery_low": 0,
+        "unfilled_recovery_not_queried": 0,
+        "unfilled_recovery_positive": 0,
+        "unfilled_recovery_now": 0,
+        "unfilled_current_owner": 0,
+        "unfilled_first": 0
+      }
+    },
+    {
+      "t": 47,
+      "arm": "A",
+      "title": "标线",
+      "counts": {
+        "n": 26,
+        "unfilled": 1,
+        "stale": 25,
+        "reject1": 23,
+        "reject2": 1,
+        "reject3": 1,
+        "reject4": 0,
+        "empty_recovery_no_candidate": 2,
+        "empty_recovery_negative": 24,
+        "empty_recovery_low": 0,
+        "empty_recovery_not_queried": 0,
+        "empty_recovery_positive": 0,
+        "empty_recovery_now": 12,
+        "empty_current_owner": 12,
+        "empty_first": 25,
+        "unfilled_recovery_no_candidate": 0,
+        "unfilled_recovery_negative": 1,
+        "unfilled_recovery_low": 0,
+        "unfilled_recovery_not_queried": 0,
+        "unfilled_recovery_positive": 0,
+        "unfilled_recovery_now": 1,
+        "unfilled_current_owner": 1,
+        "unfilled_first": 1
+      }
+    },
+    {
+      "t": 47,
+      "arm": "B",
+      "title": "银车",
+      "counts": {
+        "n": 2685,
+        "drop": 1,
+        "body": 2496,
+        "shadow": 188,
+        "reject1": 0,
+        "reject2": 0,
+        "reject3": 0,
+        "reject4": 0,
+        "empty_recovery_no_candidate": 667,
+        "empty_recovery_negative": 2017,
+        "empty_recovery_low": 0,
+        "empty_recovery_not_queried": 1,
+        "empty_recovery_positive": 0,
+        "empty_recovery_now": 36,
+        "empty_current_owner": 37,
+        "empty_first": 2682,
+        "unfilled_recovery_no_candidate": 0,
+        "unfilled_recovery_negative": 0,
+        "unfilled_recovery_low": 0,
+        "unfilled_recovery_not_queried": 0,
+        "unfilled_recovery_positive": 0,
+        "unfilled_recovery_now": 0,
+        "unfilled_current_owner": 0,
+        "unfilled_first": 0
+      }
+    },
+    {
+      "t": 47,
+      "arm": "B",
+      "title": "栏杆",
+      "counts": {
+        "n": 29,
+        "unfilled": 5,
+        "stale": 24,
+        "reject1": 0,
+        "reject2": 15,
+        "reject3": 0,
+        "reject4": 9,
+        "empty_recovery_no_candidate": 3,
+        "empty_recovery_negative": 26,
+        "empty_recovery_low": 0,
+        "empty_recovery_not_queried": 0,
+        "empty_recovery_positive": 0,
+        "empty_recovery_now": 1,
+        "empty_current_owner": 1,
+        "empty_first": 29,
+        "unfilled_recovery_no_candidate": 3,
+        "unfilled_recovery_negative": 2,
+        "unfilled_recovery_low": 0,
+        "unfilled_recovery_not_queried": 0,
+        "unfilled_recovery_positive": 0,
+        "unfilled_recovery_now": 0,
+        "unfilled_current_owner": 0,
+        "unfilled_first": 5
+      }
+    },
+    {
+      "t": 47,
+      "arm": "B",
+      "title": "标线",
+      "counts": {
+        "n": 0,
+        "reject1": 0,
+        "reject2": 0,
+        "reject3": 0,
+        "reject4": 0,
+        "empty_recovery_no_candidate": 0,
+        "empty_recovery_negative": 0,
+        "empty_recovery_low": 0,
+        "empty_recovery_not_queried": 0,
+        "empty_recovery_positive": 0,
+        "empty_recovery_now": 0,
+        "empty_current_owner": 0,
+        "empty_first": 0,
+        "unfilled_recovery_no_candidate": 0,
+        "unfilled_recovery_negative": 0,
+        "unfilled_recovery_low": 0,
+        "unfilled_recovery_not_queried": 0,
+        "unfilled_recovery_positive": 0,
+        "unfilled_recovery_now": 0,
+        "unfilled_current_owner": 0,
+        "unfilled_first": 0
+      }
+    },
+    {
+      "t": 48,
+      "arm": "A",
+      "title": "银车",
+      "counts": {
+        "n": 3294,
+        "drop": 149,
+        "body": 3145,
+        "reject1": 0,
+        "reject2": 0,
+        "reject3": 0,
+        "reject4": 0,
+        "empty_recovery_no_candidate": 2061,
+        "empty_recovery_negative": 1084,
+        "empty_recovery_low": 0,
+        "empty_recovery_not_queried": 149,
+        "empty_recovery_positive": 0,
+        "empty_recovery_now": 48,
+        "empty_current_owner": 197,
+        "empty_first": 3083,
+        "unfilled_recovery_no_candidate": 0,
+        "unfilled_recovery_negative": 0,
+        "unfilled_recovery_low": 0,
+        "unfilled_recovery_not_queried": 0,
+        "unfilled_recovery_positive": 0,
+        "unfilled_recovery_now": 0,
+        "unfilled_current_owner": 0,
+        "unfilled_first": 0
+      }
+    },
+    {
+      "t": 48,
+      "arm": "A",
+      "title": "路灯杆",
+      "counts": {
+        "n": 14,
+        "stale": 14,
+        "reject1": 12,
+        "reject2": 0,
+        "reject3": 2,
+        "reject4": 0,
+        "empty_recovery_no_candidate": 0,
+        "empty_recovery_negative": 14,
+        "empty_recovery_low": 0,
+        "empty_recovery_not_queried": 0,
+        "empty_recovery_positive": 0,
+        "empty_recovery_now": 14,
+        "empty_current_owner": 14,
+        "empty_first": 14,
+        "unfilled_recovery_no_candidate": 0,
+        "unfilled_recovery_negative": 0,
+        "unfilled_recovery_low": 0,
+        "unfilled_recovery_not_queried": 0,
+        "unfilled_recovery_positive": 0,
+        "unfilled_recovery_now": 0,
+        "unfilled_current_owner": 0,
+        "unfilled_first": 0
+      }
+    },
+    {
+      "t": 48,
+      "arm": "A",
+      "title": "栏杆",
+      "counts": {
+        "n": 52,
+        "body": 8,
+        "stale": 44,
+        "reject1": 44,
+        "reject2": 0,
+        "reject3": 0,
+        "reject4": 0,
+        "empty_recovery_no_candidate": 46,
+        "empty_recovery_negative": 6,
+        "empty_recovery_low": 0,
+        "empty_recovery_not_queried": 0,
+        "empty_recovery_positive": 0,
+        "empty_recovery_now": 0,
+        "empty_current_owner": 0,
+        "empty_first": 52,
+        "unfilled_recovery_no_candidate": 0,
+        "unfilled_recovery_negative": 0,
+        "unfilled_recovery_low": 0,
+        "unfilled_recovery_not_queried": 0,
+        "unfilled_recovery_positive": 0,
+        "unfilled_recovery_now": 0,
+        "unfilled_current_owner": 0,
+        "unfilled_first": 0
+      }
+    },
+    {
+      "t": 48,
+      "arm": "A",
+      "title": "标线",
+      "counts": {
+        "n": 26,
+        "stale": 26,
+        "reject1": 26,
+        "reject2": 0,
+        "reject3": 0,
+        "reject4": 0,
+        "empty_recovery_no_candidate": 4,
+        "empty_recovery_negative": 22,
+        "empty_recovery_low": 0,
+        "empty_recovery_not_queried": 0,
+        "empty_recovery_positive": 0,
+        "empty_recovery_now": 11,
+        "empty_current_owner": 11,
+        "empty_first": 12,
+        "unfilled_recovery_no_candidate": 0,
+        "unfilled_recovery_negative": 0,
+        "unfilled_recovery_low": 0,
+        "unfilled_recovery_not_queried": 0,
+        "unfilled_recovery_positive": 0,
+        "unfilled_recovery_now": 0,
+        "unfilled_current_owner": 0,
+        "unfilled_first": 0
+      }
+    },
+    {
+      "t": 48,
+      "arm": "B",
+      "title": "银车",
+      "counts": {
+        "n": 2810,
+        "drop": 1,
+        "body": 2809,
+        "reject1": 0,
+        "reject2": 0,
+        "reject3": 0,
+        "reject4": 0,
+        "empty_recovery_no_candidate": 1410,
+        "empty_recovery_negative": 1399,
+        "empty_recovery_low": 0,
+        "empty_recovery_not_queried": 1,
+        "empty_recovery_positive": 0,
+        "empty_recovery_now": 103,
+        "empty_current_owner": 106,
+        "empty_first": 2699,
+        "unfilled_recovery_no_candidate": 0,
+        "unfilled_recovery_negative": 0,
+        "unfilled_recovery_low": 0,
+        "unfilled_recovery_not_queried": 0,
+        "unfilled_recovery_positive": 0,
+        "unfilled_recovery_now": 0,
+        "unfilled_current_owner": 0,
+        "unfilled_first": 0
+      }
+    },
+    {
+      "t": 48,
+      "arm": "B",
+      "title": "路灯杆",
+      "counts": {
+        "n": 1,
+        "stale": 1,
+        "reject1": 0,
+        "reject2": 0,
+        "reject3": 0,
+        "reject4": 1,
+        "empty_recovery_no_candidate": 0,
+        "empty_recovery_negative": 1,
+        "empty_recovery_low": 0,
+        "empty_recovery_not_queried": 0,
+        "empty_recovery_positive": 0,
+        "empty_recovery_now": 1,
+        "empty_current_owner": 1,
+        "empty_first": 1,
+        "unfilled_recovery_no_candidate": 0,
+        "unfilled_recovery_negative": 0,
+        "unfilled_recovery_low": 0,
+        "unfilled_recovery_not_queried": 0,
+        "unfilled_recovery_positive": 0,
+        "unfilled_recovery_now": 0,
+        "unfilled_current_owner": 0,
+        "unfilled_first": 0
+      }
+    },
+    {
+      "t": 48,
+      "arm": "B",
+      "title": "栏杆",
+      "counts": {
+        "n": 19,
+        "unfilled": 3,
+        "stale": 16,
+        "reject1": 0,
+        "reject2": 13,
+        "reject3": 0,
+        "reject4": 3,
+        "empty_recovery_no_candidate": 2,
+        "empty_recovery_negative": 17,
+        "empty_recovery_low": 0,
+        "empty_recovery_not_queried": 0,
+        "empty_recovery_positive": 0,
+        "empty_recovery_now": 0,
+        "empty_current_owner": 0,
+        "empty_first": 19,
+        "unfilled_recovery_no_candidate": 2,
+        "unfilled_recovery_negative": 1,
+        "unfilled_recovery_low": 0,
+        "unfilled_recovery_not_queried": 0,
+        "unfilled_recovery_positive": 0,
+        "unfilled_recovery_now": 0,
+        "unfilled_current_owner": 0,
+        "unfilled_first": 3
+      }
+    },
+    {
+      "t": 48,
+      "arm": "B",
+      "title": "标线",
+      "counts": {
+        "n": 0,
+        "reject1": 0,
+        "reject2": 0,
+        "reject3": 0,
+        "reject4": 0,
+        "empty_recovery_no_candidate": 0,
+        "empty_recovery_negative": 0,
+        "empty_recovery_low": 0,
+        "empty_recovery_not_queried": 0,
+        "empty_recovery_positive": 0,
+        "empty_recovery_now": 0,
+        "empty_current_owner": 0,
+        "empty_first": 0,
+        "unfilled_recovery_no_candidate": 0,
+        "unfilled_recovery_negative": 0,
+        "unfilled_recovery_low": 0,
+        "unfilled_recovery_not_queried": 0,
+        "unfilled_recovery_positive": 0,
+        "unfilled_recovery_now": 0,
+        "unfilled_current_owner": 0,
+        "unfilled_first": 0
+      }
+    },
+    {
+      "t": 49,
+      "arm": "A",
+      "title": "银车",
+      "counts": {
+        "n": 2428,
+        "unfilled": 41,
+        "drop": 507,
+        "body": 1675,
+        "shadow": 205,
+        "reject1": 0,
+        "reject2": 0,
+        "reject3": 0,
+        "reject4": 0,
+        "empty_recovery_no_candidate": 1731,
+        "empty_recovery_negative": 190,
+        "empty_recovery_low": 0,
+        "empty_recovery_not_queried": 507,
+        "empty_recovery_positive": 0,
+        "empty_recovery_now": 114,
+        "empty_current_owner": 630,
+        "empty_first": 1970,
+        "unfilled_recovery_no_candidate": 40,
+        "unfilled_recovery_negative": 1,
+        "unfilled_recovery_low": 0,
+        "unfilled_recovery_not_queried": 0,
+        "unfilled_recovery_positive": 0,
+        "unfilled_recovery_now": 3,
+        "unfilled_current_owner": 3,
+        "unfilled_first": 35
+      }
+    },
+    {
+      "t": 49,
+      "arm": "A",
+      "title": "路灯杆",
+      "counts": {
+        "n": 22,
+        "stale": 22,
+        "reject1": 17,
+        "reject2": 0,
+        "reject3": 4,
+        "reject4": 1,
+        "empty_recovery_no_candidate": 0,
+        "empty_recovery_negative": 22,
+        "empty_recovery_low": 0,
+        "empty_recovery_not_queried": 0,
+        "empty_recovery_positive": 0,
+        "empty_recovery_now": 22,
+        "empty_current_owner": 22,
+        "empty_first": 22,
+        "unfilled_recovery_no_candidate": 0,
+        "unfilled_recovery_negative": 0,
+        "unfilled_recovery_low": 0,
+        "unfilled_recovery_not_queried": 0,
+        "unfilled_recovery_positive": 0,
+        "unfilled_recovery_now": 0,
+        "unfilled_current_owner": 0,
+        "unfilled_first": 0
+      }
+    },
+    {
+      "t": 49,
+      "arm": "A",
+      "title": "栏杆",
+      "counts": {
+        "n": 86,
+        "body": 16,
+        "stale": 70,
+        "reject1": 69,
+        "reject2": 1,
+        "reject3": 0,
+        "reject4": 0,
+        "empty_recovery_no_candidate": 72,
+        "empty_recovery_negative": 14,
+        "empty_recovery_low": 0,
+        "empty_recovery_not_queried": 0,
+        "empty_recovery_positive": 0,
+        "empty_recovery_now": 0,
+        "empty_current_owner": 0,
+        "empty_first": 86,
+        "unfilled_recovery_no_candidate": 0,
+        "unfilled_recovery_negative": 0,
+        "unfilled_recovery_low": 0,
+        "unfilled_recovery_not_queried": 0,
+        "unfilled_recovery_positive": 0,
+        "unfilled_recovery_now": 0,
+        "unfilled_current_owner": 0,
+        "unfilled_first": 0
+      }
+    },
+    {
+      "t": 49,
+      "arm": "A",
+      "title": "标线",
+      "counts": {
+        "n": 11,
+        "unfilled": 1,
+        "stale": 10,
+        "reject1": 8,
+        "reject2": 2,
+        "reject3": 0,
+        "reject4": 0,
+        "empty_recovery_no_candidate": 0,
+        "empty_recovery_negative": 11,
+        "empty_recovery_low": 0,
+        "empty_recovery_not_queried": 0,
+        "empty_recovery_positive": 0,
+        "empty_recovery_now": 7,
+        "empty_current_owner": 10,
+        "empty_first": 8,
+        "unfilled_recovery_no_candidate": 0,
+        "unfilled_recovery_negative": 1,
+        "unfilled_recovery_low": 0,
+        "unfilled_recovery_not_queried": 0,
+        "unfilled_recovery_positive": 0,
+        "unfilled_recovery_now": 0,
+        "unfilled_current_owner": 0,
+        "unfilled_first": 0
+      }
+    },
+    {
+      "t": 49,
+      "arm": "B",
+      "title": "银车",
+      "counts": {
+        "n": 2735,
+        "drop": 631,
+        "body": 2104,
+        "reject1": 0,
+        "reject2": 0,
+        "reject3": 0,
+        "reject4": 0,
+        "empty_recovery_no_candidate": 1512,
+        "empty_recovery_negative": 592,
+        "empty_recovery_low": 0,
+        "empty_recovery_not_queried": 631,
+        "empty_recovery_positive": 0,
+        "empty_recovery_now": 131,
+        "empty_current_owner": 770,
+        "empty_first": 2573,
+        "unfilled_recovery_no_candidate": 0,
+        "unfilled_recovery_negative": 0,
+        "unfilled_recovery_low": 0,
+        "unfilled_recovery_not_queried": 0,
+        "unfilled_recovery_positive": 0,
+        "unfilled_recovery_now": 0,
+        "unfilled_current_owner": 0,
+        "unfilled_first": 0
+      }
+    },
+    {
+      "t": 49,
+      "arm": "B",
+      "title": "路灯杆",
+      "counts": {
+        "n": 1,
+        "stale": 1,
+        "reject1": 0,
+        "reject2": 0,
+        "reject3": 0,
+        "reject4": 1,
+        "empty_recovery_no_candidate": 0,
+        "empty_recovery_negative": 1,
+        "empty_recovery_low": 0,
+        "empty_recovery_not_queried": 0,
+        "empty_recovery_positive": 0,
+        "empty_recovery_now": 1,
+        "empty_current_owner": 1,
+        "empty_first": 1,
+        "unfilled_recovery_no_candidate": 0,
+        "unfilled_recovery_negative": 0,
+        "unfilled_recovery_low": 0,
+        "unfilled_recovery_not_queried": 0,
+        "unfilled_recovery_positive": 0,
+        "unfilled_recovery_now": 0,
+        "unfilled_current_owner": 0,
+        "unfilled_first": 0
+      }
+    },
+    {
+      "t": 49,
+      "arm": "B",
+      "title": "栏杆",
+      "counts": {
+        "n": 25,
+        "unfilled": 6,
+        "stale": 19,
+        "reject1": 0,
+        "reject2": 13,
+        "reject3": 0,
+        "reject4": 6,
+        "empty_recovery_no_candidate": 4,
+        "empty_recovery_negative": 21,
+        "empty_recovery_low": 0,
+        "empty_recovery_not_queried": 0,
+        "empty_recovery_positive": 0,
+        "empty_recovery_now": 0,
+        "empty_current_owner": 0,
+        "empty_first": 24,
+        "unfilled_recovery_no_candidate": 4,
+        "unfilled_recovery_negative": 2,
+        "unfilled_recovery_low": 0,
+        "unfilled_recovery_not_queried": 0,
+        "unfilled_recovery_positive": 0,
+        "unfilled_recovery_now": 0,
+        "unfilled_current_owner": 0,
+        "unfilled_first": 6
+      }
+    },
+    {
+      "t": 49,
+      "arm": "B",
+      "title": "标线",
+      "counts": {
+        "n": 0,
+        "reject1": 0,
+        "reject2": 0,
+        "reject3": 0,
+        "reject4": 0,
+        "empty_recovery_no_candidate": 0,
+        "empty_recovery_negative": 0,
+        "empty_recovery_low": 0,
+        "empty_recovery_not_queried": 0,
+        "empty_recovery_positive": 0,
+        "empty_recovery_now": 0,
+        "empty_current_owner": 0,
+        "empty_first": 0,
+        "unfilled_recovery_no_candidate": 0,
+        "unfilled_recovery_negative": 0,
+        "unfilled_recovery_low": 0,
+        "unfilled_recovery_not_queried": 0,
+        "unfilled_recovery_positive": 0,
+        "unfilled_recovery_now": 0,
+        "unfilled_current_owner": 0,
+        "unfilled_first": 0
+      }
+    },
+    {
+      "t": 79,
+      "arm": "A",
+      "title": "草岸",
+      "counts": {
+        "n": 1541,
+        "unfilled": 1541,
+        "reject1": 0,
+        "reject2": 0,
+        "reject3": 0,
+        "reject4": 0,
+        "empty_recovery_no_candidate": 1445,
+        "empty_recovery_negative": 96,
+        "empty_recovery_low": 0,
+        "empty_recovery_not_queried": 0,
+        "empty_recovery_positive": 0,
+        "empty_recovery_now": 0,
+        "empty_current_owner": 0,
+        "empty_first": 0,
+        "unfilled_recovery_no_candidate": 1445,
+        "unfilled_recovery_negative": 96,
+        "unfilled_recovery_low": 0,
+        "unfilled_recovery_not_queried": 0,
+        "unfilled_recovery_positive": 0,
+        "unfilled_recovery_now": 0,
+        "unfilled_current_owner": 0,
+        "unfilled_first": 0
+      }
+    },
+    {
+      "t": 79,
+      "arm": "A",
+      "title": "远路",
+      "counts": {
+        "n": 264,
+        "unfilled": 238,
+        "stale": 26,
+        "reject1": 0,
+        "reject2": 1,
+        "reject3": 0,
+        "reject4": 25,
+        "empty_recovery_no_candidate": 242,
+        "empty_recovery_negative": 22,
+        "empty_recovery_low": 0,
+        "empty_recovery_not_queried": 0,
+        "empty_recovery_positive": 0,
+        "empty_recovery_now": 1,
+        "empty_current_owner": 1,
+        "empty_first": 0,
+        "unfilled_recovery_no_candidate": 219,
+        "unfilled_recovery_negative": 19,
+        "unfilled_recovery_low": 0,
+        "unfilled_recovery_not_queried": 0,
+        "unfilled_recovery_positive": 0,
+        "unfilled_recovery_now": 1,
+        "unfilled_current_owner": 1,
+        "unfilled_first": 0
+      }
+    },
+    {
+      "t": 79,
+      "arm": "A",
+      "title": "建筑",
+      "counts": {
+        "n": 23,
+        "unfilled": 16,
+        "stale": 7,
+        "reject1": 0,
+        "reject2": 3,
+        "reject3": 0,
+        "reject4": 4,
+        "empty_recovery_no_candidate": 3,
+        "empty_recovery_negative": 20,
+        "empty_recovery_low": 0,
+        "empty_recovery_not_queried": 0,
+        "empty_recovery_positive": 0,
+        "empty_recovery_now": 6,
+        "empty_current_owner": 6,
+        "empty_first": 0,
+        "unfilled_recovery_no_candidate": 3,
+        "unfilled_recovery_negative": 13,
+        "unfilled_recovery_low": 0,
+        "unfilled_recovery_not_queried": 0,
+        "unfilled_recovery_positive": 0,
+        "unfilled_recovery_now": 0,
+        "unfilled_current_owner": 0,
+        "unfilled_first": 0
+      }
+    },
+    {
+      "t": 79,
+      "arm": "A",
+      "title": "桥边水面",
+      "counts": {
+        "n": 1371,
+        "unfilled": 1371,
+        "reject1": 0,
+        "reject2": 0,
+        "reject3": 0,
+        "reject4": 0,
+        "empty_recovery_no_candidate": 1371,
+        "empty_recovery_negative": 0,
+        "empty_recovery_low": 0,
+        "empty_recovery_not_queried": 0,
+        "empty_recovery_positive": 0,
+        "empty_recovery_now": 0,
+        "empty_current_owner": 0,
+        "empty_first": 0,
+        "unfilled_recovery_no_candidate": 1371,
+        "unfilled_recovery_negative": 0,
+        "unfilled_recovery_low": 0,
+        "unfilled_recovery_not_queried": 0,
+        "unfilled_recovery_positive": 0,
+        "unfilled_recovery_now": 0,
+        "unfilled_current_owner": 0,
+        "unfilled_first": 0
+      }
+    },
+    {
+      "t": 79,
+      "arm": "B",
+      "title": "草岸",
+      "counts": {
+        "n": 40,
+        "unfilled": 40,
+        "reject1": 0,
+        "reject2": 0,
+        "reject3": 0,
+        "reject4": 0,
+        "empty_recovery_no_candidate": 38,
+        "empty_recovery_negative": 2,
+        "empty_recovery_low": 2,
+        "empty_recovery_not_queried": 0,
+        "empty_recovery_positive": 0,
+        "empty_recovery_now": 0,
+        "empty_current_owner": 0,
+        "empty_first": 0,
+        "unfilled_recovery_no_candidate": 38,
+        "unfilled_recovery_negative": 2,
+        "unfilled_recovery_low": 2,
+        "unfilled_recovery_not_queried": 0,
+        "unfilled_recovery_positive": 0,
+        "unfilled_recovery_now": 0,
+        "unfilled_current_owner": 0,
+        "unfilled_first": 0
+      }
+    },
+    {
+      "t": 79,
+      "arm": "B",
+      "title": "远路",
+      "counts": {
+        "n": 103,
+        "unfilled": 97,
+        "stale": 6,
+        "reject1": 0,
+        "reject2": 6,
+        "reject3": 0,
+        "reject4": 0,
+        "empty_recovery_no_candidate": 90,
+        "empty_recovery_negative": 13,
+        "empty_recovery_low": 0,
+        "empty_recovery_not_queried": 0,
+        "empty_recovery_positive": 0,
+        "empty_recovery_now": 7,
+        "empty_current_owner": 7,
+        "empty_first": 0,
+        "unfilled_recovery_no_candidate": 86,
+        "unfilled_recovery_negative": 11,
+        "unfilled_recovery_low": 0,
+        "unfilled_recovery_not_queried": 0,
+        "unfilled_recovery_positive": 0,
+        "unfilled_recovery_now": 7,
+        "unfilled_current_owner": 7,
+        "unfilled_first": 0
+      }
+    },
+    {
+      "t": 79,
+      "arm": "B",
+      "title": "建筑",
+      "counts": {
+        "n": 0,
+        "reject1": 0,
+        "reject2": 0,
+        "reject3": 0,
+        "reject4": 0,
+        "empty_recovery_no_candidate": 0,
+        "empty_recovery_negative": 0,
+        "empty_recovery_low": 0,
+        "empty_recovery_not_queried": 0,
+        "empty_recovery_positive": 0,
+        "empty_recovery_now": 0,
+        "empty_current_owner": 0,
+        "empty_first": 0,
+        "unfilled_recovery_no_candidate": 0,
+        "unfilled_recovery_negative": 0,
+        "unfilled_recovery_low": 0,
+        "unfilled_recovery_not_queried": 0,
+        "unfilled_recovery_positive": 0,
+        "unfilled_recovery_now": 0,
+        "unfilled_current_owner": 0,
+        "unfilled_first": 0
+      }
+    },
+    {
+      "t": 79,
+      "arm": "B",
+      "title": "桥边水面",
+      "counts": {
+        "n": 1430,
+        "unfilled": 1430,
+        "reject1": 0,
+        "reject2": 0,
+        "reject3": 0,
+        "reject4": 0,
+        "empty_recovery_no_candidate": 1430,
+        "empty_recovery_negative": 0,
+        "empty_recovery_low": 0,
+        "empty_recovery_not_queried": 0,
+        "empty_recovery_positive": 0,
+        "empty_recovery_now": 0,
+        "empty_current_owner": 0,
+        "empty_first": 0,
+        "unfilled_recovery_no_candidate": 1430,
+        "unfilled_recovery_negative": 0,
+        "unfilled_recovery_low": 0,
+        "unfilled_recovery_not_queried": 0,
+        "unfilled_recovery_positive": 0,
+        "unfilled_recovery_now": 0,
+        "unfilled_current_owner": 0,
+        "unfilled_first": 0
+      }
+    },
+    {
+      "t": 80,
+      "arm": "A",
+      "title": "草岸",
+      "counts": {
+        "n": 1531,
+        "unfilled": 1531,
+        "reject1": 0,
+        "reject2": 0,
+        "reject3": 0,
+        "reject4": 0,
+        "empty_recovery_no_candidate": 1493,
+        "empty_recovery_negative": 38,
+        "empty_recovery_low": 0,
+        "empty_recovery_not_queried": 0,
+        "empty_recovery_positive": 0,
+        "empty_recovery_now": 0,
+        "empty_current_owner": 0,
+        "empty_first": 0,
+        "unfilled_recovery_no_candidate": 1493,
+        "unfilled_recovery_negative": 38,
+        "unfilled_recovery_low": 0,
+        "unfilled_recovery_not_queried": 0,
+        "unfilled_recovery_positive": 0,
+        "unfilled_recovery_now": 0,
+        "unfilled_current_owner": 0,
+        "unfilled_first": 0
+      }
+    },
+    {
+      "t": 80,
+      "arm": "A",
+      "title": "远路",
+      "counts": {
+        "n": 289,
+        "unfilled": 280,
+        "stale": 9,
+        "reject1": 0,
+        "reject2": 0,
+        "reject3": 0,
+        "reject4": 9,
+        "empty_recovery_no_candidate": 242,
+        "empty_recovery_negative": 47,
+        "empty_recovery_low": 0,
+        "empty_recovery_not_queried": 0,
+        "empty_recovery_positive": 0,
+        "empty_recovery_now": 4,
+        "empty_current_owner": 4,
+        "empty_first": 0,
+        "unfilled_recovery_no_candidate": 236,
+        "unfilled_recovery_negative": 44,
+        "unfilled_recovery_low": 0,
+        "unfilled_recovery_not_queried": 0,
+        "unfilled_recovery_positive": 0,
+        "unfilled_recovery_now": 4,
+        "unfilled_current_owner": 4,
+        "unfilled_first": 0
+      }
+    },
+    {
+      "t": 80,
+      "arm": "A",
+      "title": "建筑",
+      "counts": {
+        "n": 49,
+        "unfilled": 41,
+        "stale": 8,
+        "reject1": 0,
+        "reject2": 7,
+        "reject3": 0,
+        "reject4": 1,
+        "empty_recovery_no_candidate": 13,
+        "empty_recovery_negative": 36,
+        "empty_recovery_low": 0,
+        "empty_recovery_not_queried": 0,
+        "empty_recovery_positive": 0,
+        "empty_recovery_now": 8,
+        "empty_current_owner": 9,
+        "empty_first": 0,
+        "unfilled_recovery_no_candidate": 13,
+        "unfilled_recovery_negative": 28,
+        "unfilled_recovery_low": 0,
+        "unfilled_recovery_not_queried": 0,
+        "unfilled_recovery_positive": 0,
+        "unfilled_recovery_now": 3,
+        "unfilled_current_owner": 3,
+        "unfilled_first": 0
+      }
+    },
+    {
+      "t": 80,
+      "arm": "A",
+      "title": "桥边水面",
+      "counts": {
+        "n": 1430,
+        "unfilled": 601,
+        "body": 829,
+        "reject1": 0,
+        "reject2": 0,
+        "reject3": 0,
+        "reject4": 0,
+        "empty_recovery_no_candidate": 1430,
+        "empty_recovery_negative": 0,
+        "empty_recovery_low": 0,
+        "empty_recovery_not_queried": 0,
+        "empty_recovery_positive": 0,
+        "empty_recovery_now": 0,
+        "empty_current_owner": 0,
+        "empty_first": 0,
+        "unfilled_recovery_no_candidate": 601,
+        "unfilled_recovery_negative": 0,
+        "unfilled_recovery_low": 0,
+        "unfilled_recovery_not_queried": 0,
+        "unfilled_recovery_positive": 0,
+        "unfilled_recovery_now": 0,
+        "unfilled_current_owner": 0,
+        "unfilled_first": 0
+      }
+    },
+    {
+      "t": 80,
+      "arm": "B",
+      "title": "草岸",
+      "counts": {
+        "n": 71,
+        "unfilled": 71,
+        "reject1": 0,
+        "reject2": 0,
+        "reject3": 0,
+        "reject4": 0,
+        "empty_recovery_no_candidate": 71,
+        "empty_recovery_negative": 0,
+        "empty_recovery_low": 0,
+        "empty_recovery_not_queried": 0,
+        "empty_recovery_positive": 0,
+        "empty_recovery_now": 0,
+        "empty_current_owner": 0,
+        "empty_first": 0,
+        "unfilled_recovery_no_candidate": 71,
+        "unfilled_recovery_negative": 0,
+        "unfilled_recovery_low": 0,
+        "unfilled_recovery_not_queried": 0,
+        "unfilled_recovery_positive": 0,
+        "unfilled_recovery_now": 0,
+        "unfilled_current_owner": 0,
+        "unfilled_first": 0
+      }
+    },
+    {
+      "t": 80,
+      "arm": "B",
+      "title": "远路",
+      "counts": {
+        "n": 93,
+        "unfilled": 86,
+        "stale": 7,
+        "reject1": 1,
+        "reject2": 6,
+        "reject3": 0,
+        "reject4": 0,
+        "empty_recovery_no_candidate": 77,
+        "empty_recovery_negative": 16,
+        "empty_recovery_low": 0,
+        "empty_recovery_not_queried": 0,
+        "empty_recovery_positive": 0,
+        "empty_recovery_now": 6,
+        "empty_current_owner": 6,
+        "empty_first": 0,
+        "unfilled_recovery_no_candidate": 73,
+        "unfilled_recovery_negative": 13,
+        "unfilled_recovery_low": 0,
+        "unfilled_recovery_not_queried": 0,
+        "unfilled_recovery_positive": 0,
+        "unfilled_recovery_now": 6,
+        "unfilled_current_owner": 6,
+        "unfilled_first": 0
+      }
+    },
+    {
+      "t": 80,
+      "arm": "B",
+      "title": "建筑",
+      "counts": {
+        "n": 11,
+        "unfilled": 1,
+        "stale": 10,
+        "reject1": 8,
+        "reject2": 2,
+        "reject3": 0,
+        "reject4": 0,
+        "empty_recovery_no_candidate": 0,
+        "empty_recovery_negative": 11,
+        "empty_recovery_low": 0,
+        "empty_recovery_not_queried": 0,
+        "empty_recovery_positive": 0,
+        "empty_recovery_now": 3,
+        "empty_current_owner": 3,
+        "empty_first": 1,
+        "unfilled_recovery_no_candidate": 0,
+        "unfilled_recovery_negative": 1,
+        "unfilled_recovery_low": 0,
+        "unfilled_recovery_not_queried": 0,
+        "unfilled_recovery_positive": 0,
+        "unfilled_recovery_now": 1,
+        "unfilled_current_owner": 1,
+        "unfilled_first": 0
+      }
+    },
+    {
+      "t": 80,
+      "arm": "B",
+      "title": "桥边水面",
+      "counts": {
+        "n": 1430,
+        "unfilled": 1430,
+        "reject1": 0,
+        "reject2": 0,
+        "reject3": 0,
+        "reject4": 0,
+        "empty_recovery_no_candidate": 1430,
+        "empty_recovery_negative": 0,
+        "empty_recovery_low": 0,
+        "empty_recovery_not_queried": 0,
+        "empty_recovery_positive": 0,
+        "empty_recovery_now": 0,
+        "empty_current_owner": 0,
+        "empty_first": 0,
+        "unfilled_recovery_no_candidate": 1430,
+        "unfilled_recovery_negative": 0,
+        "unfilled_recovery_low": 0,
+        "unfilled_recovery_not_queried": 0,
+        "unfilled_recovery_positive": 0,
+        "unfilled_recovery_now": 0,
+        "unfilled_current_owner": 0,
+        "unfilled_first": 0
+      }
+    },
+    {
+      "t": 81,
+      "arm": "A",
+      "title": "草岸",
+      "counts": {
+        "n": 1571,
+        "unfilled": 1570,
+        "stale": 1,
+        "reject1": 0,
+        "reject2": 0,
+        "reject3": 0,
+        "reject4": 1,
+        "empty_recovery_no_candidate": 1564,
+        "empty_recovery_negative": 7,
+        "empty_recovery_low": 0,
+        "empty_recovery_not_queried": 0,
+        "empty_recovery_positive": 0,
+        "empty_recovery_now": 0,
+        "empty_current_owner": 0,
+        "empty_first": 0,
+        "unfilled_recovery_no_candidate": 1563,
+        "unfilled_recovery_negative": 7,
+        "unfilled_recovery_low": 0,
+        "unfilled_recovery_not_queried": 0,
+        "unfilled_recovery_positive": 0,
+        "unfilled_recovery_now": 0,
+        "unfilled_current_owner": 0,
+        "unfilled_first": 0
+      }
+    },
+    {
+      "t": 81,
+      "arm": "A",
+      "title": "远路",
+      "counts": {
+        "n": 262,
+        "unfilled": 261,
+        "stale": 1,
+        "reject1": 0,
+        "reject2": 0,
+        "reject3": 0,
+        "reject4": 1,
+        "empty_recovery_no_candidate": 243,
+        "empty_recovery_negative": 19,
+        "empty_recovery_low": 0,
+        "empty_recovery_not_queried": 0,
+        "empty_recovery_positive": 0,
+        "empty_recovery_now": 1,
+        "empty_current_owner": 1,
+        "empty_first": 0,
+        "unfilled_recovery_no_candidate": 242,
+        "unfilled_recovery_negative": 19,
+        "unfilled_recovery_low": 0,
+        "unfilled_recovery_not_queried": 0,
+        "unfilled_recovery_positive": 0,
+        "unfilled_recovery_now": 1,
+        "unfilled_current_owner": 1,
+        "unfilled_first": 0
+      }
+    },
+    {
+      "t": 81,
+      "arm": "A",
+      "title": "建筑",
+      "counts": {
+        "n": 53,
+        "unfilled": 53,
+        "reject1": 0,
+        "reject2": 0,
+        "reject3": 0,
+        "reject4": 0,
+        "empty_recovery_no_candidate": 11,
+        "empty_recovery_negative": 42,
+        "empty_recovery_low": 0,
+        "empty_recovery_not_queried": 0,
+        "empty_recovery_positive": 0,
+        "empty_recovery_now": 2,
+        "empty_current_owner": 2,
+        "empty_first": 0,
+        "unfilled_recovery_no_candidate": 11,
+        "unfilled_recovery_negative": 42,
+        "unfilled_recovery_low": 0,
+        "unfilled_recovery_not_queried": 0,
+        "unfilled_recovery_positive": 0,
+        "unfilled_recovery_now": 2,
+        "unfilled_current_owner": 2,
+        "unfilled_first": 0
+      }
+    },
+    {
+      "t": 81,
+      "arm": "A",
+      "title": "桥边水面",
+      "counts": {
+        "n": 1158,
+        "unfilled": 1158,
+        "reject1": 0,
+        "reject2": 0,
+        "reject3": 0,
+        "reject4": 0,
+        "empty_recovery_no_candidate": 1158,
+        "empty_recovery_negative": 0,
+        "empty_recovery_low": 0,
+        "empty_recovery_not_queried": 0,
+        "empty_recovery_positive": 0,
+        "empty_recovery_now": 0,
+        "empty_current_owner": 0,
+        "empty_first": 21,
+        "unfilled_recovery_no_candidate": 1158,
+        "unfilled_recovery_negative": 0,
+        "unfilled_recovery_low": 0,
+        "unfilled_recovery_not_queried": 0,
+        "unfilled_recovery_positive": 0,
+        "unfilled_recovery_now": 0,
+        "unfilled_current_owner": 0,
+        "unfilled_first": 21
+      }
+    },
+    {
+      "t": 81,
+      "arm": "B",
+      "title": "草岸",
+      "counts": {
+        "n": 88,
+        "unfilled": 88,
+        "reject1": 0,
+        "reject2": 0,
+        "reject3": 0,
+        "reject4": 0,
+        "empty_recovery_no_candidate": 84,
+        "empty_recovery_negative": 4,
+        "empty_recovery_low": 4,
+        "empty_recovery_not_queried": 0,
+        "empty_recovery_positive": 0,
+        "empty_recovery_now": 0,
+        "empty_current_owner": 0,
+        "empty_first": 2,
+        "unfilled_recovery_no_candidate": 84,
+        "unfilled_recovery_negative": 4,
+        "unfilled_recovery_low": 4,
+        "unfilled_recovery_not_queried": 0,
+        "unfilled_recovery_positive": 0,
+        "unfilled_recovery_now": 0,
+        "unfilled_current_owner": 0,
+        "unfilled_first": 2
+      }
+    },
+    {
+      "t": 81,
+      "arm": "B",
+      "title": "远路",
+      "counts": {
+        "n": 106,
+        "unfilled": 105,
+        "stale": 1,
+        "reject1": 0,
+        "reject2": 0,
+        "reject3": 0,
+        "reject4": 1,
+        "empty_recovery_no_candidate": 96,
+        "empty_recovery_negative": 10,
+        "empty_recovery_low": 0,
+        "empty_recovery_not_queried": 0,
+        "empty_recovery_positive": 0,
+        "empty_recovery_now": 5,
+        "empty_current_owner": 5,
+        "empty_first": 0,
+        "unfilled_recovery_no_candidate": 96,
+        "unfilled_recovery_negative": 9,
+        "unfilled_recovery_low": 0,
+        "unfilled_recovery_not_queried": 0,
+        "unfilled_recovery_positive": 0,
+        "unfilled_recovery_now": 5,
+        "unfilled_current_owner": 5,
+        "unfilled_first": 0
+      }
+    },
+    {
+      "t": 81,
+      "arm": "B",
+      "title": "建筑",
+      "counts": {
+        "n": 7,
+        "stale": 7,
+        "reject1": 3,
+        "reject2": 4,
+        "reject3": 0,
+        "reject4": 0,
+        "empty_recovery_no_candidate": 0,
+        "empty_recovery_negative": 7,
+        "empty_recovery_low": 0,
+        "empty_recovery_not_queried": 0,
+        "empty_recovery_positive": 0,
+        "empty_recovery_now": 1,
+        "empty_current_owner": 1,
+        "empty_first": 0,
+        "unfilled_recovery_no_candidate": 0,
+        "unfilled_recovery_negative": 0,
+        "unfilled_recovery_low": 0,
+        "unfilled_recovery_not_queried": 0,
+        "unfilled_recovery_positive": 0,
+        "unfilled_recovery_now": 0,
+        "unfilled_current_owner": 0,
+        "unfilled_first": 0
+      }
+    },
+    {
+      "t": 81,
+      "arm": "B",
+      "title": "桥边水面",
+      "counts": {
+        "n": 1430,
+        "unfilled": 1430,
+        "reject1": 0,
+        "reject2": 0,
+        "reject3": 0,
+        "reject4": 0,
+        "empty_recovery_no_candidate": 1430,
+        "empty_recovery_negative": 0,
+        "empty_recovery_low": 0,
+        "empty_recovery_not_queried": 0,
+        "empty_recovery_positive": 0,
+        "empty_recovery_now": 0,
+        "empty_current_owner": 0,
+        "empty_first": 0,
+        "unfilled_recovery_no_candidate": 1430,
+        "unfilled_recovery_negative": 0,
+        "unfilled_recovery_low": 0,
+        "unfilled_recovery_not_queried": 0,
+        "unfilled_recovery_positive": 0,
+        "unfilled_recovery_now": 0,
+        "unfilled_current_owner": 0,
+        "unfilled_first": 0
+      }
+    }
+  ]
+}

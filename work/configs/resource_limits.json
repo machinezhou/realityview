@@ -1,8 +1,8 @@
 {
-  "project_disk_bytes": 600000000000,
-  "fivefold_conditional_disk_ceiling_bytes": 600000000000,
+  "project_disk_bytes": 700000000000,
+  "fivefold_conditional_disk_ceiling_bytes": 700000000000,
   "model_experiment_seconds": 14400,
-  "updated": "2026-12-20",
-  "authorization": "User authorized 600 GB project storage on 2026-12-20. Continue bounded feasibility diagnostics autonomously through 09:00 Asia/Shanghai. No training or bulk collection.",
+  "updated": "2026-12-21",
+  "authorization": "User added 100 decimal GB to the project storage budget on 2026-12-21. No extra conditional extension. No training or bulk collection.",
   "max_resource_downgrades": 2
 }

@@ -1,0 +1,13 @@
+{
+ "stage":"4.5.1","development":["Town02 straight","Town01 turn"],"holdout":"All other routes and events excluded. No independent validation in this run.",
+ "frames_each":101,"hz":10,"seed":0,"future":0,"commit":"88059e0d21b3e700ebdb6c34ed1decf0d5a189e2",
+ "frozen_controls":"phase4_4a A_verify/long/adaptive (per-frame)",
+ "new_arms":["linear","smooth","angle","witness"],
+ "input":"Visual only. Choose on native ray, after each estimator's own standard processing. Only accept main long proposals. Preserve other A returns and A polar fallback. Fill empty A from valid long. Never mix conflicting depths (>15% of shorter).",
+ "linear":"clip((estimated range - 5m)/25m,0,1); use A as proxy",
+ "smooth":"same anchors, cubic smoothstep x^2(3-2x)",
+ "angle":"use angle between viewing rays, past range agreement and overlap instead of distance alone",
+ "witness":"angle plus photometric recheck from an extra past observation when separable",
+ "primary":"highest total net strict (geometry+instance+MAE<=15), report geometry winner separately; positive geometry and strict on each route required for recommendation; break ties by geometry then fewer flips",
+ "guards":"same 4.6 intersection and nondecreasing valid/moving source counts per route. Report serious errors, class/holes, temporal flips, vehicle and marking regressions. No promotion on structural regressions. No training, no collection, no optimization of other goals."
+}

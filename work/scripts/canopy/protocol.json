@@ -1,0 +1,11 @@
+{
+ "stage":"4.5.2", "frames_per_route":101, "seed":0, "future":0,
+ "development":["Town02 straight","Town01 turn"], "holdout":"No other scenes used. Independent validation pending.",
+ "mask":"No main tangent index, upward supplemental tangent index present, positive elevation. No semantic labels in inference.",
+ "raw":"Existing upward returns before the per-camera overlap multiplier. Preserve support.",
+ "local":"Estimate a multiplier from jointly confident overlapping upward rays per lens and direction, shrink to identity with weak or inconsistent support.",
+ "pair":"Recheck accepted local distances against the saved dual-time upward proposal, combine compatible returns only. Keep old coverage. No changes below or inside the main FOV.",
+ "comparison":"Evaluate raw, local, pair alone and with the selected visual interval candidate on the same timelines. Hold the upward correction independent of the interval to separate interaction.",
+ "ranking":"Select the largest strict net versus the timing winner with positive global geometric net and decreased mean relative error on the original upper vegetation rays. Include the option to retain that winner. Report each route, coverage, movement and structural risk independently. No baseline replacement.",
+ "limits":"same config and visual inputs as 4.5.1; no new model inference, generation, training, capture or changes to selection/occlusion"
+}

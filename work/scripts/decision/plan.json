@@ -1,0 +1,12 @@
+{
+  "scope":"4.5 decision audit follow-up, two development routes only, no training or model calls",
+  "stages":["mixlocal","ground","timing","upper","local","history"],
+  "other_controls":["A","patch_guard"],
+  "causal":true, "seed":0, "frames":101, "hz":10, "view_back_m":8,
+  "ground":"Use unflattened short and long returns. Test a connected local height fit and its agreement with the rig datum. Preserve raised, sloped or unsupported measurements.",
+  "timing":"Compare both admitted primary intervals. Prefer evidenced angular resolution when compatible, use shared withheld views for conflicts, keep a short return on inconclusive disagreement.",
+  "upper":"Deduplicate tangent correspondences. Require consistent scale on separate spatial blocks within angle and range bands. Check transfer with the alternate upper context and held-out observations.",
+  "local":"Treat the first photometric search as proposals only. Check the actual endpoint of each proposed change against new times and the old point. Prevent unsupported transfers across edges.",
+  "history":"Compare both nearer and farther clusters on common evidence. Protect occlusion, motion and weakly observed surfaces. Require independent refutation before discarding a nearer foreground.",
+  "checks":"Physical counterexamples and source preservation first. Report all paired deltas, fixed and severe errors, vehicle, sidewalk, markings, vegetation, building, bridge, ground and missing coverage. No automated promotion, per-clip tuning, holdout or target feedback."
+}

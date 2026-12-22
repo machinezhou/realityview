@@ -1,0 +1,58 @@
+{
+  "comparison": [
+    "mixlocal",
+    "range",
+    "history",
+    "both"
+  ],
+  "seed": 0,
+  "lookahead": 0,
+  "search": [
+    0,
+    9,
+    27,
+    50
+  ],
+  "holdout": [
+    4,
+    15,
+    37
+  ],
+  "history_search": [
+    1,
+    5,
+    10,
+    15,
+    20,
+    25,
+    30,
+    35,
+    40,
+    45,
+    50
+  ],
+  "history_check": [
+    0,
+    3,
+    8,
+    13,
+    18,
+    23,
+    28,
+    33,
+    38,
+    43,
+    48
+  ],
+  "prior": "c2d7c09",
+  "range_limits_m": [
+    0.25,
+    120
+  ],
+  "scope": "Textured measured rays. Static raw correspondences, no learned validation. Exclude uncertain movement. Do not propagate neighbour depth.",
+  "sensor_model": "One native sample of localization uncertainty plus 1% relative scale allowance in time. Require distinguishable alternatives. These are hypotheses, not calibrated probabilities.",
+  "targets": "full fixed environment, source and static pairs. No GT before prediction seal. Preserve all rejections for scope statistics.",
+  "experiment": "independent selection and later-only revocation; no GT in decisions",
+  "original": "phase4_5e",
+  "conditional": "No new source claim can use a future frame. The history decision at t may check shots acquired after the old source and up to t."
+}

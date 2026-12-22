@@ -1,0 +1,4 @@
+{
+ "long_open":"30-frame branch with A_open. Companion to long_hold for testing ordered release.",
+ "long_hold":"30-frame branch with A_hold. Test whether independent main effects add."
+}

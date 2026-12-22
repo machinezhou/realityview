@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RealityView　局部测距与历史取色</title>
+<style>STYLE_HERE
+a{color:var(--green)}#plane[data-loading]::after{top:0;bottom:0;padding-top:25%;background:#111a20}
+</style>
+<main>
+<header><h1>RealityView　局部测距与历史取色</h1><span>CARLA　/　8 米机位　/　202 帧</span></header>
+<section><div>
+<div class="bar">
+<select id="route" aria-label="路线"><option value="turn">右转</option><option value="straight">直行</option></select>
+<button id="prev" aria-label="前一帧">◀</button>
+<input id="time" aria-label="帧号" type="range" min="0" max="100" value="80">
+<button id="next" aria-label="后一帧">▶</button>
+<output id="stamp"></output>
+</div>
+<div id="plane" title="按住看对照，松开恢复"><canvas width="832" height="480" id="mask" hidden></canvas></div>
+<nav id="modes"><button>原始基线</button><button>前两项</button><button>加局部测距</button><button>本轮结果</button><button>模拟器参考</button></nav>
+<div class="details">
+<div class="bar"><button id="hold">按住看前两项</button><button id="blink">自动切换</button></div><b id="now"></b>
+</div>
+<p>按住画面或空格键查看对照，松开恢复。左右键逐帧查看。自动切换时隐藏标记。</p>
+<div class="bar">连续视频　<a href="turn/review/turn.mp4">右转</a>　<a href="straight/review/straight.mp4">直行</a>　<a href="../phase4_5b/compare.html">查看前两项</a></div>
+</div>
+<aside>
+<h2>对照版本</h2>
+<select id="ref" aria-label="对照版本"><option value="1">前两项</option><option value="0">原始基线</option><option value="2">加局部测距</option><option value="4">模拟器参考</option></select>
+<h2>本轮结果相对前两项</h2>
+<select id="layer" aria-label="标记类型">
+<option>不加标记</option><option>空间通过与退步</option><option>画面变化超过 15</option>
+</select>
+<div id="legend"></div><div id="readout"></div>
+<h2>定位到代表帧</h2><nav id="samples"></nav>
+</aside></section>
+<p>无损投影 · 832 × 480 · 10 帧/秒。计数排除自车和无效参考位置。空间通过要求来源有效、类别一致且距离误差不超过 20 厘米或参考距离的 2%（取大值）。严格通过另要求实例相同、颜色相近。模拟器画面只参与评估。空间通过不能证明外观完整。</p>
+</main>
+<script>
+'use strict';
+const data=FRAME_DATA, samples=SHORTCUTS, [surface,chosen]=CHOICE;
+const $=id=>document.getElementById(id),modes=[...$('modes').children],plane=$('plane'),mask=$('mask');
+window.maps={};
+const frames=modes.map(()=>{
+ const img=document.createElement('img');img.alt='';plane.insertBefore(img,mask);return img;
+});
+if(surface==='base'||surface===chosen){modes[2].hidden=true;$('ref').options[2].disabled=true}
+const legends=[
+ '标记和统计始终与前两项比较，按住对照只切换画面。',
+ '<span class="green">绿　新增通过</span>　<span class="red">红　原通过变为未通过</span>',
+ '<span class="yellow">黄　RGB 三通道平均绝对变化超过 15/255</span>，包括缺口变化。'
+];
+let mode=3,layer=0,held=false,timer=0,current='',serial=0;
+const fmt=n=>n.toLocaleString('zh-CN');
+const delta=n=>(n>0?'+':'')+fmt(n);
+function show(){
+ const ref=+$('ref').value,compare=ref===mode?3:ref,shown=held?compare:mode;
+ frames.forEach((img,i)=>img.hidden=i!==shown);
+ modes.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===shown)));
+ $('now').textContent='当前 · '+modes[shown].textContent;
+ $('hold').textContent='按住看'+modes[compare].textContent;
+ $('blink').textContent=timer?'停止切换':'自动切换';
+ $('blink').setAttribute('aria-pressed',String(!!timer));
+ mask.hidden=!layer||held||!!timer||shown!==3||mask.dataset.key!==current+'-'+layer;
+}
+function draw(){
+ const key=current,which=layer;
+ show();if(!which)return;
+ if(!maps[key]){
+   const s=document.createElement('script');
+   s.src=$('route').value+'/review/'+$('time').value.padStart(3,'0')+'.js';
+   s.onload=()=>{s.remove();if(key===current&&maps[key])draw()};
+   s.onerror=()=>{s.remove();if(key===current)$('legend').textContent='标记读取失败'};
+   document.head.appendChild(s);
+   return;
+ }
+ const ctx=mask.getContext('2d'),pixels=ctx.createImageData(832,480);
+ const ids=[[],[0,1],[2]][which];
+ ids.forEach((id,j)=>{
+  const bits=atob(maps[key][id]),color=ids.length===1?[255,220,48,191]:j?[255,79,47,205]:[0,255,175,205];
+  for(let i=0;i<bits.length;i++){
+   let byte=bits.charCodeAt(i);
+   for(let k=0;byte;k++,byte>>=1)if(byte&1)pixels.data.set(color,4*(8*i+k));
+  }
+ });
+ ctx.putImageData(pixels,0,0);mask.dataset.key=key+'-'+which;show();
+}
+function stop(){clearInterval(timer);timer=0;held=false}
+function select(n){
+ stop();mode=n;
+ if(mode!==3){$('layer').selectedIndex=0;layer=0}
+ $('legend').innerHTML=legends[layer];draw();
+}
+function load(){
+ const r=$('route').value,t=+$('time').value,p=String(t).padStart(3,'0'),c=data[r][t];
+ const old='../phase4_5b/'+r+'/visual/',dir=r+'/review/';
+ const mix=old+'mixlocal_'+p+'.png',final=dir+'final_'+p+'.png';
+ const paths=['../phase3_8m/'+r+'/input/frames_pc/0'+p+'.png',mix,surface==='base'?mix:surface===chosen?final:dir+'surface_'+p+'.png',final,old+'gt_'+p+'.png'];
+ current=r+t;const token=++serial;
+ plane.dataset.loading='正在读取无损画面';
+ frames.forEach((img,i)=>{img.src=paths[i]});
+ Promise.all(frames.map(img=>img.decode())).then(()=>{if(token===serial)delete plane.dataset.loading})
+ .catch(()=>{if(token===serial)plane.dataset.loading='画面读取失败，请在本机原目录打开'});
+ $('stamp').textContent='第 '+t+' 帧 · '+(t/10).toFixed(1)+' 秒';
+ $('prev').disabled=t===0;$('next').disabled=t===100;
+ const rows=[['空间净增',delta(c.gain-c.loss)],['新增通过 / 退步',fmt(c.gain)+' / '+fmt(c.loss)],
+ ['严格净增',delta(c.strict_gain-c.strict_loss)],['填补 / 新增缺口',fmt(c.coverage_plus)+' / '+fmt(c.coverage_minus)],
+ ['其中历史重选空间净增',delta(c.gainS-c.lossS)]];
+ $('readout').innerHTML=rows.map(([s,n])=>'<div class="details"><span>'+s+'</span><b>'+n+'</b></div>').join('');
+ [...$('samples').children].forEach((b,i)=>b.setAttribute('aria-current',String(current===samples[i][0]+samples[i][1])));
+ select(mode);
+}
+samples.forEach(([r,t,name])=>{
+ const b=document.createElement('button');b.textContent=name;
+ b.onclick=()=>{$('route').value=r;$('time').value=t;mode=3;load()};
+ $('samples').appendChild(b);
+});
+modes.forEach((b,i)=>b.onclick=()=>select(i));
+$('layer').onchange=()=>{layer=$('layer').selectedIndex;select(3)};
+$('ref').onchange=()=>select(3);
+$('time').oninput=$('route').onchange=load;
+function step(d){$('time').value=Number($('time').value)+d;load()}
+$('prev').onclick=()=>step(-1);$('next').onclick=()=>step(1);
+function press(){stop();held=true;show()}
+function release(){if(held&&!timer){held=false;show()}}
+for(const el of [plane,$('hold')]){
+ el.onpointerdown=e=>{if(e.button!==0)return;e.preventDefault();el.setPointerCapture(e.pointerId);press()};
+ el.onlostpointercapture=el.onpointerup=el.onpointercancel=release;
+}
+$('blink').onclick=()=>{
+ if(timer)stop();else{mode=3;held=true;timer=setInterval(()=>{held=!held;show()},850)}
+ show();
+};
+window.onkeydown=e=>{
+ if(e.altKey||e.ctrlKey||e.metaKey||e.target.tagName==='SELECT')return;
+ if(e.code==='Space'){e.preventDefault();if(!e.repeat)press()}
+ if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();step(e.key==='ArrowLeft'?-1:1)}
+};
+window.onkeyup=e=>{if(e.code==='Space')release()};
+window.onblur=()=>{stop();show()};
+load();
+</script></html>
