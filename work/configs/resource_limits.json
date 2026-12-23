@@ -1,8 +1,8 @@
 {
-  "project_disk_bytes": 700000000000,
-  "fivefold_conditional_disk_ceiling_bytes": 700000000000,
-  "model_experiment_seconds": 14400,
-  "updated": "2026-12-21",
-  "authorization": "User added 100 decimal GB to the project storage budget on 2026-12-21. No extra conditional extension. No training or bulk collection.",
+  "project_disk_bytes": 800000000000,
+  "fivefold_conditional_disk_ceiling_bytes": 800000000000,
+  "model_experiment_seconds": 64800,
+  "updated": "2026-12-22",
+  "authorization": "User approved the current project disk and model experiment limits and resumed Pi3X output head fine-tuning and comparison. No extra conditional extension.",
   "max_resource_downgrades": 2
 }

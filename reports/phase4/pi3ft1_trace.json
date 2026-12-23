@@ -1,0 +1,194 @@
+[
+  {
+    "code": "21c9c682ea0784b0b1af1e536e969a193a304c558cbd8265b938df6ee8587d6e",
+    "effects": {
+      "environment": {
+        "correct_to_hole": 1128493,
+        "correct_to_wrong": 1226399,
+        "hole_to_correct": 828488,
+        "wrong_to_correct": 1270664
+      },
+      "sidewalk": {
+        "correct_to_hole": 552676,
+        "correct_to_wrong": 207943,
+        "hole_to_correct": 429191,
+        "wrong_to_correct": 141198
+      },
+      "traffic": {
+        "correct_to_hole": 19484,
+        "correct_to_wrong": 18082,
+        "hole_to_correct": 19296,
+        "wrong_to_correct": 11216
+      }
+    },
+    "identical_confidence": 404,
+    "raw": {
+      "depth": {
+        "fixed": {
+          "n": 3700810,
+          "new20": 290616,
+          "old20": 326235,
+          "original": 449766.52726465464,
+          "updated": 443817.75791597366
+        },
+        "moving": {
+          "n": 1787887,
+          "new20": 173435,
+          "old20": 201446,
+          "original": 265473.3414991498,
+          "updated": 261441.44727176428
+        },
+        "sidewalk": {
+          "n": 13336077,
+          "new20": 285681,
+          "old20": 512577,
+          "original": 1454632.369848311,
+          "updated": 1359867.9939389229
+        }
+      },
+      "joint": {
+        "fixed": {
+          "n": 3700811,
+          "new20": 184675,
+          "old20": 176353,
+          "original": 240343.54476177692,
+          "updated": 230079.64564424753
+        },
+        "moving": {
+          "n": 1792249,
+          "new20": 124476,
+          "old20": 91723,
+          "original": 174991.29056185484,
+          "updated": 178970.97932231426
+        },
+        "sidewalk": {
+          "n": 13341315,
+          "new20": 146410,
+          "old20": 234028,
+          "original": 702214.5567969084,
+          "updated": 599586.5662193894
+        }
+      },
+      "long": {
+        "fixed": {
+          "n": 3688517,
+          "new20": 171391,
+          "old20": 164402,
+          "original": 201528.63682973385,
+          "updated": 200071.331682086
+        },
+        "moving": {
+          "n": 1792244,
+          "new20": 118247,
+          "old20": 91032,
+          "original": 131840.99184972048,
+          "updated": 158500.14370775223
+        },
+        "sidewalk": {
+          "n": 13340220,
+          "new20": 135043,
+          "old20": 224872,
+          "original": 542553.3759384751,
+          "updated": 443533.5024545193
+        }
+      }
+    },
+    "route": "straight"
+  },
+  {
+    "code": "21c9c682ea0784b0b1af1e536e969a193a304c558cbd8265b938df6ee8587d6e",
+    "effects": {
+      "environment": {
+        "correct_to_hole": 642244,
+        "correct_to_wrong": 1068748,
+        "hole_to_correct": 247016,
+        "wrong_to_correct": 712939
+      },
+      "sidewalk": {
+        "correct_to_hole": 366980,
+        "correct_to_wrong": 324240,
+        "hole_to_correct": 125319,
+        "wrong_to_correct": 130494
+      },
+      "traffic": {
+        "correct_to_hole": 13290,
+        "correct_to_wrong": 10497,
+        "hole_to_correct": 7852,
+        "wrong_to_correct": 6100
+      }
+    },
+    "identical_confidence": 404,
+    "raw": {
+      "depth": {
+        "fixed": {
+          "n": 2926728,
+          "new20": 82056,
+          "old20": 118041,
+          "original": 213705.17348068953,
+          "updated": 171460.29790830612
+        },
+        "moving": {
+          "n": 833433,
+          "new20": 82715,
+          "old20": 87439,
+          "original": 88319.72290432453,
+          "updated": 86196.35819995403
+        },
+        "sidewalk": {
+          "n": 15205422,
+          "new20": 157161,
+          "old20": 493962,
+          "original": 1057506.5532138348,
+          "updated": 748609.1857803464
+        }
+      },
+      "joint": {
+        "fixed": {
+          "n": 2926727,
+          "new20": 58052,
+          "old20": 66925,
+          "original": 179661.12377530336,
+          "updated": 125991.00180727243
+        },
+        "moving": {
+          "n": 835015,
+          "new20": 71766,
+          "old20": 74875,
+          "original": 92590.0460588336,
+          "updated": 89673.82712650299
+        },
+        "sidewalk": {
+          "n": 15222095,
+          "new20": 108546,
+          "old20": 250995,
+          "original": 968993.8031069636,
+          "updated": 535271.5595401525
+        }
+      },
+      "long": {
+        "fixed": {
+          "n": 2923583,
+          "new20": 50125,
+          "old20": 51360,
+          "original": 126977.40411430597,
+          "updated": 146734.4249252677
+        },
+        "moving": {
+          "n": 835425,
+          "new20": 65853,
+          "old20": 53563,
+          "original": 68744.45157176256,
+          "updated": 76951.41214323044
+        },
+        "sidewalk": {
+          "n": 15230290,
+          "new20": 99135,
+          "old20": 147963,
+          "original": 667798.6715598702,
+          "updated": 743146.0983333588
+        }
+      }
+    },
+    "route": "turn"
+  }
+]
