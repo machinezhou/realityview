@@ -1,0 +1,384 @@
+{
+  "straight": {
+    "lamp_off_on_unknown": [
+      [
+        200,
+        0,
+        0
+      ],
+      [
+        200,
+        0,
+        0
+      ],
+      [
+        200,
+        0,
+        0
+      ]
+    ],
+    "optical": "a15610c8c7929e9e6e9105595860c8a4f29e80c0a71867517b1af257657ec31a",
+    "sequence": "straight",
+    "frames": 100,
+    "start": 140,
+    "end": 239,
+    "manifest": "2e8793c2f9c63f9556ac77d1c15547fc94f0b5621e32618c2c7887a683ec6873",
+    "inputs": "6326578b5e18910b0218fa933941c76fac5b3a454714de0752d4db09f6d010b1",
+    "review": "25c462cded5e5bb1ef54dec9e4587e76da9e584dc398c42e04a5b2bb8a8c0b2d",
+    "videos": {
+      "pair": "1920,1080,10/1,100",
+      "target": "1280,720,10/1,100",
+      "lights": "960,540,10/1,100",
+      "clean": "1920,1080,10/1,100"
+    },
+    "capture_source": "c90f2f774ecb9555cf99e9d369b59f5218021a964c2b107f86e84c6a0ab26357",
+    "video_sha256": {
+      "pair": "87a4c44959ee402657157930521b08b541c7eb1d6def996549fbaacbff44e959",
+      "target": "d562f79ba1390139d16c080c1b9d9cfad23876e576799b8274eb76a3b817de2c",
+      "lights": "0939ecce5707866e8341a7e9f3eaf29dbcd1459bbbda1478dee00b3446efec1f",
+      "clean": "1c2fe4b5d1d304b4e0c772510ef91d185fa3adf6ada2928d9ad3ffd0ae645d0b"
+    }
+  },
+  "brake": {
+    "lamp_off_on_unknown": [
+      [
+        118,
+        78,
+        4
+      ],
+      [
+        200,
+        0,
+        0
+      ],
+      [
+        200,
+        0,
+        0
+      ]
+    ],
+    "optical": "e8389f6181c9318e8a6cc7d2bcc884ec86f8f4817bca5697001f4fe728b998b1",
+    "sequence": "brake",
+    "frames": 100,
+    "start": 30,
+    "end": 129,
+    "manifest": "82e801afcd0256647163adaa9684754d822e5f82278a9101db580e0589fce3b4",
+    "inputs": "5e2fc3a7311fe42278db6331ed8cb81140f1971e6e5c7c42dd80903f60e53afb",
+    "review": "ed785a8c7fc6371f53b6ab78f90efde8c760f2d81fb76cc5eb44f8e994e0bc07",
+    "videos": {
+      "pair": "1920,1080,10/1,100",
+      "target": "1280,720,10/1,100",
+      "lights": "960,540,10/1,100"
+    },
+    "capture_source": "c90f2f774ecb9555cf99e9d369b59f5218021a964c2b107f86e84c6a0ab26357",
+    "video_sha256": {
+      "pair": "22e2b77412be6b0f284693ba14fd8785e36f6c907de4ab28a0a8a9cf1ac69fee",
+      "target": "77ec45dcd0ddc0e4c3b81ff92f62ffea98f0a27e261c051bda1be87767e6e88c",
+      "lights": "ba2045e0833b54bc49852228b2b821bd640700120fbc345b91b4208524340d10"
+    }
+  },
+  "cut": {
+    "lamp_off_on_unknown": [
+      [
+        200,
+        0,
+        0
+      ],
+      [
+        200,
+        0,
+        0
+      ],
+      [
+        170,
+        22,
+        8
+      ]
+    ],
+    "optical": "69784e018b2b03940881067f760c5730f5ca855068b5eb7a4db8f8c9d50c1c38",
+    "sequence": "cut",
+    "frames": 100,
+    "start": 29,
+    "end": 128,
+    "manifest": "f676291bb481c84d53cabf2fa19d2782a7f06cdb0abc2ffb9015e6797655e690",
+    "inputs": "57e74b05feae949c708d625363f40bb22bed09ca5308501c36a2a315a4f5f054",
+    "review": "da9814447c3ac114360882ab6f5f0df0f9f13d37c94d5fd50894c50349e52d52",
+    "videos": {
+      "pair": "1920,1080,10/1,100",
+      "target": "1280,720,10/1,100",
+      "lights": "960,540,10/1,100"
+    },
+    "capture_source": "27b5c7dbc124266b482efd6ed06e81348f7bb4171c6f8ef48d4076f5297231e1",
+    "video_sha256": {
+      "pair": "38f5cd20ccf13462610b332d232addd3a7db18b02aaed9078b3c526366e55a76",
+      "target": "837f2a63d9dc466af70e090c9c77e633644b69b3d54b345de59835e1ddc812f2",
+      "lights": "fa1e58022c60ac44ce2e997b4adb6bf59b1b0bf3182fac0fb7e7bd74bfb3baa2"
+    }
+  },
+  "empty": {
+    "lamp_off_on_unknown": [
+      [
+        100,
+        0,
+        0
+      ],
+      [
+        100,
+        0,
+        0
+      ],
+      [
+        100,
+        0,
+        0
+      ]
+    ],
+    "optical": "6f69bbc80892c46c983a368322273e9da4ff6601ccd69f816848dd427f2500d4",
+    "sequence": "empty",
+    "frames": 100,
+    "start": 249,
+    "end": 348,
+    "manifest": "c697a1c89cb4cf73c1969a15dcce86104b133e72793f16287add475b60dab5d1",
+    "inputs": "fccd8faa299458cc4b438b1bbca169338dbe900db6b30a937b3cac1faf511801",
+    "review": "66e6347833e01ca8078cd7bff426b3f2f0e2207bd9bc19ed84ca21af8d271307",
+    "videos": {
+      "pair": "1920,1080,10/1,100",
+      "target": "1280,720,10/1,100",
+      "lights": "960,540,10/1,100"
+    },
+    "capture_source": "27b5c7dbc124266b482efd6ed06e81348f7bb4171c6f8ef48d4076f5297231e1",
+    "video_sha256": {
+      "pair": "ea79210cab5bf5eb572a95032ff63aa2ed7aa750597af634af87740d4e5b3ae2",
+      "target": "9f08ed7d2954ad4320342928bad5c46de855e1742fb643bed66d16e88e3e254e",
+      "lights": "6ed6025c8e373dc1c7c9c3dfb8e3916b9822ff4560b220e7d84ec1a56d2973d8"
+    }
+  },
+  "hazard": {
+    "lamp_off_on_unknown": [
+      [
+        118,
+        78,
+        4
+      ],
+      [
+        144,
+        42,
+        14
+      ],
+      [
+        136,
+        43,
+        21
+      ]
+    ],
+    "optical": "69915566f4fcfe258359975a4f47b9f347631d0cdb7359207a81c3be0b15c880",
+    "sequence": "hazard",
+    "frames": 100,
+    "start": 30,
+    "end": 129,
+    "manifest": "be32266bc7d70ad2482725c5ea9b965e4455d81be048dd49fd21383552bb2808",
+    "inputs": "1b5ca1605c9c72f4b774b90f9f64037b1a827a75ef3fca4d5405087847eaa0d1",
+    "review": "1f16b8f8a4ef4aecd6cc3af8e8b069bf57ceec4bbabfa3fdaae59476b73e9df3",
+    "videos": {
+      "pair": "1920,1080,10/1,100",
+      "target": "1280,720,10/1,100",
+      "lights": "960,540,10/1,100"
+    },
+    "capture_source": "c90f2f774ecb9555cf99e9d369b59f5218021a964c2b107f86e84c6a0ab26357",
+    "video_sha256": {
+      "pair": "fd61726a66ac729a09cb337fb6012c4248e216ee67ac3185c28c8ee3a2c2471d",
+      "target": "7443b08db8cd8f9c90f42e77414296bc15f9de3a56c3dc7f875773947769cc89",
+      "lights": "4a4f3f222e5c27cdafc354b8d2ffbdd9b6ed57d09fc9db8b2650712bb75e25af"
+    }
+  },
+  "left": {
+    "lamp_off_on_unknown": [
+      [
+        200,
+        0,
+        0
+      ],
+      [
+        144,
+        42,
+        14
+      ],
+      [
+        200,
+        0,
+        0
+      ]
+    ],
+    "optical": "d60950192da92f76de58ac88e52064d54d4e5f888933370bad71b26470918187",
+    "sequence": "left",
+    "frames": 100,
+    "start": 140,
+    "end": 239,
+    "manifest": "6f85ef511e0e322cd3f8db576de12fe01ff6f15e4e5ccada72432382d4fd6b85",
+    "inputs": "c716e5676b04c7ce40391dd758b3e51d26f77f4b826fa8460adad472d15e1ed6",
+    "review": "e01d9d327f7acf2d557945c7424245e56134a39413cd43677943400bd0228022",
+    "videos": {
+      "pair": "1920,1080,10/1,100",
+      "target": "1280,720,10/1,100",
+      "lights": "960,540,10/1,100"
+    },
+    "capture_source": "c90f2f774ecb9555cf99e9d369b59f5218021a964c2b107f86e84c6a0ab26357",
+    "video_sha256": {
+      "pair": "0d6472da149ddf0a0223019bec2059b8149100ba9e4bb10395cc14289eeeb342",
+      "target": "ac7902eec9f1125b5aacb9c9990b18f2e26a83b70038e646b3017e31b3f4b32b",
+      "lights": "e0e673ceba29ec6df19fe39d3efd221fa9008c7141304467284ddfee4a951cf0"
+    }
+  },
+  "occlusion": {
+    "lamp_off_on_unknown": [
+      [
+        177,
+        117,
+        6
+      ],
+      [
+        300,
+        0,
+        0
+      ],
+      [
+        300,
+        0,
+        0
+      ]
+    ],
+    "optical": "d59c3ce72def64bb6591876d706412980aaa8049b447a7941df705c905093cd3",
+    "sequence": "occlusion",
+    "frames": 100,
+    "start": 29,
+    "end": 128,
+    "manifest": "d1a05c66c7a22834a10ebdc3e0c590cff1bf74cbbe73b5534e6066ce5d6532f5",
+    "inputs": "f3824af4c92be99ac88206494ac4cb9b97e0558a078ff6109ceb6ac8bf17923a",
+    "review": "8baf51fc8347878f2d9e348be6722f189bb0e494ba56b10ed96797cfe55bf1a0",
+    "videos": {
+      "pair": "1920,1080,10/1,100",
+      "target": "1280,720,10/1,100",
+      "lights": "960,540,10/1,100"
+    },
+    "capture_source": "547d9ccc13ebd004786bcb66cf42af071a703a2d3b1c62b7b35d5e36aa9c5228",
+    "video_sha256": {
+      "pair": "da9bcfc65b36978bd868137fd7e9006a043035a7e54d0b63ed682ec145a738fb",
+      "target": "65c3bc9a200a64ad095c2b3fbf55417a691891dbb47fe468bcff47f6c53ab63b",
+      "lights": "af5e4e0a06e7c3974239eb7f5b4ee4195b6b2d60b14a2f9d938d67595168c601"
+    }
+  },
+  "right": {
+    "lamp_off_on_unknown": [
+      [
+        200,
+        0,
+        0
+      ],
+      [
+        200,
+        0,
+        0
+      ],
+      [
+        135,
+        44,
+        21
+      ]
+    ],
+    "optical": "991e2c98a4854a8938b63171983294fcd750be8b832e89d044f69aaf99be480c",
+    "sequence": "right",
+    "frames": 100,
+    "start": 250,
+    "end": 349,
+    "manifest": "3cf048075c5ade1db3aefbdb85b401ca9a9e27ca739f9246ad44995901b4a1ff",
+    "inputs": "bcdd37c003a8335ad1d05dc72871f9855800f1889851b59cfa461d4497f84331",
+    "review": "125800fc3217b60b6386ec62c236f20152d8107d4936746858dab5a9c306574f",
+    "videos": {
+      "pair": "1920,1080,10/1,100",
+      "target": "1280,720,10/1,100",
+      "lights": "960,540,10/1,100"
+    },
+    "capture_source": "c90f2f774ecb9555cf99e9d369b59f5218021a964c2b107f86e84c6a0ab26357",
+    "video_sha256": {
+      "pair": "dc6eef1faa8f2052a2b59ae50ada35c1a7bfabcf1312d1cdf5e24e6b9bf84391",
+      "target": "1f4319278e117406547396e76c816c0460cd95d047dcedba77c5ea83b1352679",
+      "lights": "264f8afc2d4a637afdc6bc55174e392bfc0eb5211363b8424dba406c2515cb11"
+    }
+  },
+  "turn": {
+    "lamp_off_on_unknown": [
+      [
+        199,
+        0,
+        1
+      ],
+      [
+        60,
+        63,
+        77
+      ],
+      [
+        200,
+        0,
+        0
+      ]
+    ],
+    "optical": "577f4186874a07df5c68f3ad6e629270accfa2c897e3fb4d69cf759ead4a494b",
+    "sequence": "turn",
+    "frames": 100,
+    "start": 359,
+    "end": 458,
+    "manifest": "d7ce06b9030c12e58d5d230af0813bc591682d74f9dfb50fb921460deb896677",
+    "inputs": "fe888a94b25d09bc9b3f307d27c68c4d65ef9dde2f8d413a91a1ec5ddb944962",
+    "review": "c36e97b15476bad622b219a51392305ef6e3b575121215169ffac022935e32cf",
+    "videos": {
+      "pair": "1920,1080,10/1,100",
+      "target": "1280,720,10/1,100",
+      "lights": "960,540,10/1,100"
+    },
+    "capture_source": "27b5c7dbc124266b482efd6ed06e81348f7bb4171c6f8ef48d4076f5297231e1",
+    "video_sha256": {
+      "pair": "8b253fbc38df8e54e035d2bb84184c0230355a5507efbba971aed6ab957fa2d5",
+      "target": "174198d967c38f8714a669d9644ae7c7a5379c88744298b6b474caedfc830bfb",
+      "lights": "d378594b6dc34081faf1c0aaf9801db9ff2cc492a365c7fd460339cdfa288c94"
+    }
+  },
+  "turn_brake": {
+    "lamp_off_on_unknown": [
+      [
+        117,
+        79,
+        4
+      ],
+      [
+        199,
+        0,
+        1
+      ],
+      [
+        73,
+        57,
+        70
+      ]
+    ],
+    "optical": "019980daa29b41ada6696cfe89f317097f4a12f10d547961c0c5be2f1f98adb4",
+    "sequence": "turn_brake",
+    "frames": 100,
+    "start": 469,
+    "end": 568,
+    "manifest": "a315caf5f5bce59e34d3deb8376440fdabf7fc5dd6e01b77d5f50404a04daa60",
+    "inputs": "569d4088fb509d8ccc12b7f321a3e2f91dc85223f57d969c8a4c9df69935a86f",
+    "review": "8bda0db0b0d91a81fab3d22697bb64f5d5183f4f557622b5b6207d34d3c48fba",
+    "videos": {
+      "pair": "1920,1080,10/1,100",
+      "target": "1280,720,10/1,100",
+      "lights": "960,540,10/1,100"
+    },
+    "capture_source": "27b5c7dbc124266b482efd6ed06e81348f7bb4171c6f8ef48d4076f5297231e1",
+    "video_sha256": {
+      "pair": "20dbcffaf29447bed68bd4665c14f45d57ca8cdda1429fcf91fc33a0592afb3a",
+      "target": "b6367d2413d9248254a8a2a640b48b573565cff33e15a2742ca5baa7e20f11f1",
+      "lights": "56a95866d5822b18d571c39532001274c0662432f8cd36fa2b41eba8a2935c6b"
+    }
+  }
+}

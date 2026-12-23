@@ -3,6 +3,7 @@ import json, struct
 from pathlib import Path
 import numpy as np
 import moderngl as gl
+from scenery import mesh
 
 ASSET = Path('data/models/dr_mesh/sedan.glb')
 W,H = 1280,720
@@ -115,19 +116,21 @@ void main(){
     z=pos.z;
     vec3 n=normalize(cross(dFdx(pos),dFdy(pos)));
     norm=vec4(dot(n,pos)>0 ? -n:n,0);
-    sem=idx==0 ? 1u:2u;
-    inst=uint(idx);
+    bool fixedObject=zone<0;
+    sem=fixedObject ? uint(-zone)>>16 : (idx==0 ? 1u:2u);
+    inst=fixedObject ? uint(-zone)&65535u : uint(idx);
     vec2 wh=vec2(textureSize(lastZ,0));
     vec2 px=prev.xy*focal/max(prev.z,0.001)+wh*0.5;
     bool ok=prior>=0 && prev.z>0.1 && all(greaterThanEqual(px,vec2(0))) && all(lessThan(px,wh));
-    if(ok) ok=texelFetch(lastID,ivec2(px),0).r==uint(prior)
+    if(ok) ok=texelFetch(lastID,ivec2(px),0).r==(fixedObject?inst:uint(prior))
             && abs(texelFetch(lastZ,ivec2(px),0).r-prev.z)<max(.04,prev.z*.006);
     motion=ok ? px-gl_FragCoord.xy:vec2(0);
-    attr=uvec4(idx==0?0:zone,idx==0?(zone==3?1:zone):0,idx==0&&zone>=2?255:0,1+(ok?2:0)+(idx==0&&zone>=2?4:0));
+    if(fixedObject) attr=uvec4(0,0,0,1+(ok?2:0));
+    else attr=uvec4(idx==0?0:zone,idx==0?(zone==3?1:zone):0,idx==0&&zone>=2?255:0,1+(ok?2:0)+(idx==0&&zone>=2?4:0));
 }"""
 
 class Renderer:
-    def __init__(self,rig,segments,markings=None):
+    def __init__(self,rig,segments,markings=None,layer=None):
         ctx=gl.create_standalone_context(backend='egl')
         self.ctx=ctx
         assert min(ctx.info[k] for k in ('GL_MAX_DRAW_BUFFERS','GL_MAX_COLOR_ATTACHMENTS'))>=6
@@ -136,8 +139,10 @@ class Renderer:
         p['focal'].value=F
         p['lastZ'].value=0
         p['lastID'].value=1
+        fixed=roads(segments,markings)
+        if layer:fixed=np.vstack((fixed,mesh(layer)))
         self.mesh=[ctx.simple_vertex_array(p,ctx.buffer(v.tobytes()),'vertex')
-                   for v in (roads(segments,markings),sedan(rig['size']))]
+                   for v in (fixed,sedan(rig['size']))]
         self.spec=[(1,'f4'),(4,'f2'),(1,'u2'),(1,'u4'),(2,'f2'),(4,'u1')]
         self.targets=[]
         for _ in range(2):

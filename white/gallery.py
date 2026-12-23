@@ -2,6 +2,7 @@
 from pathlib import Path
 import subprocess,sys,json
 import numpy as np
+from scenery import PALETTE
 from PIL import Image
 
 def replay(d):
@@ -19,7 +20,7 @@ def replay(d):
                 c=g['semantic']
                 white=Image.fromarray((c>0).astype('uint8')*255)
                 im.paste(white.resize((640,360)),(1280,0))
-                v=np.zeros((720,1280,3),np.uint8)
+                v=PALETTE[c]
                 v[c==1]=[75,89,107]
                 v[g['instance']==1]=[89,190,255]
                 v[g['instance']==2]=[255,175,90]
@@ -54,6 +55,6 @@ p{{line-height:1.6}}small{{color:#72d3cf}}</style>
 <script>const dirs={json.dumps(folders)}, video=document.querySelector('video');let n=0;
 function choose(i){{n=i;[...document.querySelectorAll('#seq button')].forEach((b,j)=>b.classList.toggle('on',i===j));clean.disabled=i!==0;clean.hidden=i!==0;video.src='';playFile(i?'pair':'clean',0)}}
 function playFile(mode,t=video.currentTime||0){{video.src='../'+dirs[n]+'/'+mode+'.mp4';video.currentTime=t;
-desc.textContent=mode==='lights'?'左为灯具近景，右为目标机位局部。B 制动，L 左转，R 右转。':mode==='clean'?'左上为 CARLA 目标，右上为纯白覆盖与实例调试图。蓝色自车，橙色前车。':mode==='pair'?'右上为几何与叠图。绿色为表面边界，紫色为底面中心，青色为道路参考和提取的标线。':'原生目标机位 · 1280 × 720'}}
+desc.textContent=mode==='lights'?'左为灯具近景，右为目标机位局部。B 制动，L 左转，R 右转。':mode==='clean'?'左上为 CARLA 目标，右上为纯白覆盖与实例调试图。蓝色自车，橙色前车，灰紫建筑，黄色路灯，绿色植被。':mode==='pair'?'右上为几何与叠图。绿色为表面边界，紫色为底面中心，青色为道路参考和提取的标线。':'原生目标机位 · 1280 × 720'}}
 function step(d){{video.pause();video.currentTime=(Math.min(99,Math.max(0,Math.floor(video.currentTime*10+.001)+d))+.1)/10}}
 video.ontimeupdate=()=>pos.textContent='第 '+Math.min(99,Math.floor(video.currentTime*10+.001))+' 帧 / 0–99';choose(0)</script>""")

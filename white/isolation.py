@@ -6,7 +6,7 @@ from pair import load,save
 
 def test(src,dst):
     rig=load(src.parent/'rig.json')
-    renderer=Renderer(rig,load(src.parent/'roads.json'),load(src.parent/'markings.json'))
+    renderer=Renderer(rig,load(src.parent/'roads.json'),load(src.parent/'markings.json'),load(dst/'input/static.json'))
     rows=[]
     last=None
     for t in range(38,53):

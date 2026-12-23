@@ -1,5 +1,6 @@
 """Produce geometry first, then review RGB in a separate pass. Run from repo root."""
 import hashlib, subprocess, sys, os
+from scenery import compile_map,BASE,PALETTE
 from PIL import Image, ImageDraw
 from geometry import (np, json, Path, ASSET, W, H, F, FLIP, OPT, Renderer, snapshot)
 
@@ -25,10 +26,13 @@ def project(points,rig):
         result.append(np.column_stack((320+right*scale,320-h*scale,forward)))
     return result
 
-def build(src,dst,rig):
+def build(src,dst,rig,inventory):
     roads=src.parent/'roads.json'
     marks=src.parent/'markings.json'
-    g=Renderer(rig,load(roads),load(marks))
+    layer=compile_map(load(inventory))
+    assert rig['map']==layer['map']
+    g=Renderer(rig,load(roads),load(marks),layer)
+    table=np.array([o['semantic'] for o in layer['elements']])
     target,attrs=rig['sensors']['target']
     assert [float(attrs[k]) for k in ('image_size_x','image_size_y','fov')]==[W,H,110]
     pitch=np.radians(21)
@@ -36,6 +40,8 @@ def build(src,dst,rig):
     np.testing.assert_allclose(np.array(target)[:3,:3],[[co,0,si],[0,1,0],[-si,0,co]],atol=1e-6)
     out=dst/'input'
     out.mkdir()
+    save(out/'static.json',layer)
+    static_hash=sha(out/'static.json')
     prev=None
     frames=[]
     for t in range(100):
@@ -48,12 +54,18 @@ def build(src,dst,rig):
         sr,prev,view=snapshot(frame,rig,prev)
         signal=load(src/(name+'_ego2.json'))
         assert signal['frame']==sr['frame']
+        sr['static_layer']='static.json'
         sr['ego_lights']=signal['state']
         sr['ego_valid']=signal['valid']
         z,n,c,k,m,a=g.draw(sr,view)
         valid=z>0
         assert np.array_equal(valid,c>0) and np.array_equal(valid,a[:,:,3]&1)
-        assert np.array_equal(c==2,k>0) and k.max()<=len(sr['actors'])
+        assert np.array_equal(c==2,(k>0)&(k<BASE))
+        assert np.all(k[c==2]<=len(sr['actors']))
+        fixed=k>=BASE
+        assert np.array_equal(c>=3,fixed)
+        assert np.array_equal(c[fixed],table[k[fixed]-BASE])
+        assert not a[fixed,:3].any()
         assert all(np.isfinite(v).all() for v in [z,n,m])
         assert np.allclose(np.linalg.norm(n[:,:,:3][valid].astype('f4'),axis=1),1,atol=.002)
         assert not np.any(m[(a[:,:,3]&2)==0])
@@ -68,9 +80,10 @@ def build(src,dst,rig):
         save(out/(name+'.json'),sr)
         frames.append(dict(frame=sr['frame'],ns=sr['ns'],source=sha(path),geometry=sha(path_g),
                            anchors=anchors,history=int(np.count_nonzero(a[:,:,3]&2)),
-                           vehicle_pixels=np.bincount(k.ravel().astype(int))[1:].tolist()))
+                           static_pixels=np.bincount(c.ravel(),minlength=len(PALETTE))[3:].tolist(),
+                           vehicle_pixels=np.bincount(k[c==2],minlength=1+len(sr['actors']))[1:].tolist()))
     save(dst/'manifest.json',dict(source=str(src),rig=sha(src.parent/'rig.json'),roads=sha(roads),
-        markings=sha(marks),asset=sha(ASSET),renderer=g.ctx.info['GL_RENDERER'],gl=g.ctx.info['GL_VERSION'],
+        static=static_hash,inventory=sha(inventory),markings=sha(marks),asset=sha(ASSET),renderer=g.ctx.info['GL_RENDERER'],gl=g.ctx.info['GL_VERSION'],
         sources={p.name:sha(p) for p in Path('white').glob('*.py')},frames=frames))
 
 def edges(x):
@@ -101,7 +114,7 @@ def review(src,dst,rig):
             raw.stdin.write(gt.tobytes())
             with np.load(dst/'input'/(stem+'.npz')) as g:
                 z,c,k,a=[g[s] for s in ('z','semantic','instance','attributes')]
-            debug=np.array([[12,18,28],[85,98,110],[238,241,242]],np.uint8)[c]
+            debug=PALETTE[c]
             line=a[:,:,1]>0
             debug[line]=[88,190,224]
             debug[a[:,:,0]>0]=[245,88,64]
@@ -143,10 +156,10 @@ def review(src,dst,rig):
     save(dst/'review.json',log)
 
 if __name__=='__main__':
-    src,dst=map(Path,sys.argv[1:])
+    src,dst,inventory=map(Path,sys.argv[1:])
     assert dst.resolve().parent==Path('runs').resolve()
     assert int(subprocess.check_output(['du','-sB1','.']).split()[0])+8*10**9<load(Path('work/configs/resource_limits.json'))['project_disk_bytes']
     dst.mkdir()
     rig=load(src.parent/'rig.json')
-    build(src,dst,rig)
+    build(src,dst,rig,inventory)
     review(src,dst,rig)

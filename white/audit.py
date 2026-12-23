@@ -15,6 +15,7 @@ def audit(d):
     manifest=load(d/'manifest.json')
     src=Path(manifest['source'])
     rig=load(src.parent/'rig.json')
+    assert sha(d/'input/static.json')==manifest['static']
     assert sha(src.parent/'markings.json')==manifest['markings']
     assert sha(src.parent/'rig.json')==manifest['rig'] and sha(src.parent/'roads.json')==manifest['roads']
     assert [r[0] for r in rig['rig']]==['front','rear','left','right']
@@ -61,7 +62,7 @@ def audit(d):
         front=np.load(fish,mmap_mode='r')[0]
         # Contact strip for the locked ego and straight-ahead lead. No phase labels inferred here.
         lamp.append(np.hstack((rgb[510:550,580:700],rgb[290:330,610:670],front[300:340,290:350])))
-    save(d/'inputs.json',dict(rig=rig['rig'],fish=rig['fish'],frames=index))
+    save(d/'inputs.json',dict(static=str(d/'input/static.json'),static_sha=manifest['static'],rig=rig['rig'],fish=rig['fish'],frames=index))
     sheet=np.vstack([np.hstack(lamp[t:t+5]) for t in range(0,100,5)])
     Image.fromarray(sheet).save(d/'lamps.png')
     save(d/'optical_hashes.json',optical)
