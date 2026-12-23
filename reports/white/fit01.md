@@ -35,3 +35,11 @@ source white/env.sh
 python3 -B work/scripts/bounded_run.py --name fit_repeat -- .conda/envs/white_fit/bin/python -B white/fit.py runs/fit_repeat runs/fit_capture01 3
 python3 -B work/scripts/bounded_run.py --name controls_repeat -- .conda/envs/white_fit/bin/python -B white/fit_ablation.py runs/fit_repeat runs/controls_repeat
 ```
+
+## 数据覆盖与模糊复核
+
+按清单回查逐帧位姿，五组车辆轨迹只对应两条自车路线，直行 80 段、转弯 20 段。位姿矩阵保留四位小数后有 200 个自车位姿、475 个全车位姿组合。单地图、单车型。10000 个周车车帧中左、右转向光学亮帧分别为 149、113，未知分别为 806、732。亮帧数不能代替独立事件数。
+
+使用冻结权重检查直行、07 直行、遮挡、转弯共 400 帧。选取白模相邻像素同属静态环境同类、目标 RGB 水平相邻绝对差的通道均值大于 20 的位置，逐帧求均值后汇总。原图 33.49，完整生成 1.59，逐帧清空历史 1.66。直行与转弯视频 40–42 帧可见墙面、岩石纹理在清空历史后仍模糊。对照位于本机 `runs/blur01/`。同位置指标也会受边缘错位影响。
+
+**根因未定位。** 原始预测在编码成视频前已模糊，单帧也有相同问题。160×90 融合是实现事实，现有实验没有单独改变融合分辨率，也未排除源视角缺失、投影错位或训练拟合不足。样本重复限制覆盖，尚不能解释训练片本身的模糊。
