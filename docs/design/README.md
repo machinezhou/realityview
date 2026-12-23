@@ -17,5 +17,5 @@
 
 - `white/` 放新路线通用代码。[环境入口](../../white/env.sh)与[采集原型](../../white/capture.py)复用旧脚本的四光心、切面定义和隔离启动器。旧脚本依赖保留在 `work/scripts/`。后续按实际需要增加渲染、训练和评估模块。
 - `upstream/carla-0.9.15/` 为模拟器，扩展地图独立存放于 `upstream/carla-0.9.15-extra/`。可复用同步队列、标定核对、FFmpeg 和对照审片工具。旧机位、旧六路数据和旧评分阈值不用于新路线验收。
-- `.conda/envs/white11/` 为 Python 3.10.22 虚拟环境，继承 `g3_carla` 的包，当前工具路径还引用 `g3_train/bin`。新增依赖只写入独立环境。冻结的 [P0 环境记录](../../reports/p0/p0_environment.md)仅供复核，不能据此推断新环境已经支持训练。
+- `.conda/envs/white11/` 为 Python 3.10.22 虚拟环境，继承 `g3_carla` 的包，当前工具路径还引用 `g3_train/bin`。训练环境 `.conda/envs/white_fit/` 为 Python 3.12 虚拟环境，继承 `g3_train` 的 PyTorch。新增依赖只写入独立环境。冻结的 [P0 环境记录](../../reports/p0/p0_environment.md)仅供复核，不能据此推断新环境已经支持训练。
 - 仿真输入放在 `data/`，试跑、日志和视频放在 `runs/`，临时文件和缓存留在项目内，轻量报告放在 `reports/`。实车资料及一切派生产物仅限项目根目录 `private/`，遵循[隐私规则](../../AGENTS.md#实车数据隐私)。

@@ -157,15 +157,22 @@ def run():
     events.append('fence')
     selected=os.environ.get('WHITE_EVENTS','straight').split(',')
     assert set(selected)<=set(events)
-    save(out/'plan.json',dict(events=selected,height='Roads collision ray at lane and vehicle centers',
+    save(out/'plan.json',dict(events=selected,variants=int(os.getenv('WHITE_VARIANTS','0')),height='Roads collision ray at lane and vehicle centers',
         seed=0,source=hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),fps=10))
-    for event in selected:
+    variants=int(os.getenv('WHITE_VARIANTS','0'))
+    for variant,event in ([(v,e) for v in range(1,variants+1) for e in selected]
+                          if variants else [(0,e) for e in selected]):
         j=events.index(event)
-        folder=out/event
+        folder=out/(f'{variant:02}_{event}' if variant else event)
         folder.mkdir()
         path=tracks['turn' if event.startswith('turn') else 'straight']
         if event=='fence':path=fence_route(m,w)
-        w.set_weather(c.WeatherParameters.CloudyNoon)
+        weather=c.WeatherParameters.CloudyNoon
+        if variant:
+            weather.cloudiness=float([15,45,75][(variant-1)%3])
+            weather.sun_altitude_angle=float([35,55,75][(variant-1)//3])
+            weather.sun_azimuth_angle=float(variant*37)
+        w.set_weather(weather)
         for t in range(-10,N):
             i=max(t,0)
             lights=[]
@@ -192,6 +199,13 @@ def run():
                 blink=15+4*a<=i<85+4*a and (event!='cut' or a==1)
                 left=blink and event in ('left','hazard','turn')
                 right=blink and event in ('right','hazard','cut','turn_brake')
+                if variant:
+                    # Independent schedules per actor, held requests, no synthetic flash.
+                    start=8+(variant*13+a*19+j*7)%45
+                    brake=(variant+j+a)%3!=0 and start<=i<start+33
+                    phase=5+(variant*7+j*3+13*a)%32
+                    mode=(variant+j+3*a)%4 if phase<=i<phase+53 else 0
+                    left,right=bool(mode&1),bool(mode&2)
                 lights.append([brake,left,right])
                 mask=sum(int(bit) for on,bit in zip(lights[-1],[L.Brake,L.LeftBlinker,L.RightBlinker]) if on)
                 masks.append(mask)
@@ -231,4 +245,4 @@ if __name__=='__main__':
     else:
         out.mkdir()
         os.environ['WHITE_CHILD']='1'
-        launch(out,Path(__file__).resolve(),40*10**9)
+        launch(out,Path(__file__).resolve(),(80 if os.getenv("WHITE_VARIANTS") else 40)*10**9)
