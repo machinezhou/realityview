@@ -1,3 +1,5 @@
+> 非执行归档。仅用于复核旧路线，所有计划已停止。
+
 # Follow 虚拟相机
 
 [专项索引](../README.md) · [8 米全帧恢复对照](../../../reports/phase2/recovery.md)

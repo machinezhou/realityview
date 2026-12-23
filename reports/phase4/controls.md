@@ -1,6 +1,6 @@
 # 4.4 哪些因素改变了 8 米 Follow
 
-2026-12-21 · [专项](../../docs/design/depth/README.md#44-控制变量与归因) · [基线](distribution.md) · [逐环节追踪](trace.md) · [影响范围与可观测性](observability.md) · [总表](controls/overview.csv) · [逐项成对比较](controls/contrasts.csv) · [封存](controls/receipt.json)
+2026-12-21 · [专项](../../docs/retired/depth/README.md#44-控制变量与归因) · [基线](distribution.md) · [逐环节追踪](trace.md) · [影响范围与可观测性](observability.md) · [总表](controls/overview.csv) · [逐项成对比较](controls/contrasts.csv) · [封存](controls/receipt.json)
 
 **最值得先优化的是主分支的取帧时隔。最大的已定位植被问题是上方已有返回的局部错距。** 前者已有纯视觉全片收益，后者的收益主要由真值干预证实。来源选择能救一部分树和建筑，但全局放开会把已正确的路面纹理换掉。没有一组可以直接替换 A。工程核验 PASS，空间质量仍 FAIL，4.5 和独立验收 NOT_RUN。
 

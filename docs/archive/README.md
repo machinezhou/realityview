@@ -7,8 +7,8 @@
 - [原始Kickoff](2026-12-16/kickoff/a429fc7f52dc1886b71779761bff1611.md)及[最初目录要求](2026-12-16/kickoff/说明.txt)
 - [从零CNN的旧执行计划](2026-12-16/g3_cnn_execution_plan.md)
 - [过时Generation-first设计](2026-12-16/generation_first_prior/README.md)
-- [合并前交接副本](2026-12-16/handoffs/CODEX_HANDOFF.md)：有效内容已合并入根STATUS及当前专项。
+- [合并前交接副本](2026-12-16/handoffs/CODEX_HANDOFF.md)：仅供追溯。
 
-Kickoff仍有效的目标（同步环视RGB→第三人称Follow、结构/时序优先、离线可接受）、预训练优先、隔离与真实证据原则已分别提取到README和AGENTS。旧P阶段门槛、几何Teacher方案、硬编码环境/资源和过时下载命令不迁入当前方案。
+- [旧视觉估深与生成补全](../retired/README.md)（含旧机位和验收协议）
 
-实验报告、失败产物、视频和Git历史原址保留；移动映射见[归档清单](../../reports/documentation/archive_map.json)。归档内链接仅用于历史查阅，不恢复旧路线。
+旧预训练优先、未来帧使用和视觉估深专项均已停止。旧报告中的本地路径可能涉及已清理的缓存或筛除样本。历史移动记录见[归档清单](../../reports/documentation/archive_map.json)。

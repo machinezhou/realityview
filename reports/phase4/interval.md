@@ -1,6 +1,6 @@
 # 4.5.1 测距间隔与全片净变化
 
-2026-12-21 · [专项](../../docs/design/depth/README.md#45-针对性优化) · [全片和分路线](interval/overview.csv) · [逐类](interval/targets.csv) · [逐帧](interval/frames.csv) · [源距离](interval/source.csv) · [时序](interval/temporal.csv) · [核验回执](interval/receipt.json)
+2026-12-21 · [专项](../../docs/retired/depth/README.md#45-针对性优化) · [全片和分路线](interval/overview.csv) · [逐类](interval/targets.csv) · [逐帧](interval/frames.csv) · [源距离](interval/source.csv) · [时序](interval/temporal.csv) · [核验回执](interval/receipt.json)
 
 **在这两段片和已测方案中，共同有效时优先长间隔（prefer）排名第一。** 选择条件是长短两次主估深都能给出有效距离。只有短间隔有效时保留它。原来无值而长间隔主估深有效时补入。短间隔已靠其他分支回退的位置维持原结果。空间和严格净增均最高，保住了原有源覆盖，但扩大部分人行道缺口，连续性仍需改善。只作为与第二项目标组合的候选，未替换冻结基线。
 

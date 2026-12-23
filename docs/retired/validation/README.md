@@ -1,3 +1,5 @@
+> 非执行归档。仅用于复核旧路线，所有计划已停止。
+
 # 三阶段验收与解耦对照
 
 [专项索引](../README.md) · [空间接口](../geometry/README.md) · [机位](../follow/README.md)

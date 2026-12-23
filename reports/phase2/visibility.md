@@ -1,6 +1,6 @@
 # 8 米小黑块的原始观测核对
 
-2026-12-20 · [机位](../../docs/design/follow/README.md) · [被测版本](environment.md#连续位移复核) · [验证协议](../../docs/design/validation/README.md) · [复核脚本](../../work/scripts/space/truth_check.py)
+2026-12-20 · [机位](../../docs/retired/follow/README.md) · [被测版本](environment.md#连续位移复核) · [验证协议](../../docs/retired/validation/README.md) · [复核脚本](../../work/scripts/space/truth_check.py)
 
 后续修改与视频见[全帧恢复](recovery.md)。以下结果保留调查时的基线。
 

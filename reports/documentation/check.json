@@ -1,6 +1,6 @@
 {
   "status": "PASS",
-  "markdown_files": 122,
+  "markdown_files": 125,
   "local_links_checked": 1135,
   "broken_links": [],
   "active_conflicts": [],
@@ -8,10 +8,8 @@
     "README.md",
     "AGENTS.md",
     "STATUS.md",
+    "docs/design/pairs.md",
     "docs/design/README.md",
-    "docs/design/geometry/README.md",
-    "docs/design/validation/README.md",
-    "docs/design/follow/README.md",
-    "docs/design/depth/README.md"
+    "docs/design/network.md"
   ]
 }

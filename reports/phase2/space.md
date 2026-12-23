@@ -1,6 +1,6 @@
 # 第二阶段无生成几何验证
 
-2026-12-20，开发诊断。[后续 8 米全环境复核](environment.md) · [对照设计](../../docs/design/validation/README.md#第二阶段无生成对照) · [既有路段](../phase1/paired.md) · [本轮入口](../../work/scripts/space/sequence.sh)
+2026-12-20，开发诊断。[后续 8 米全环境复核](environment.md) · [对照设计](../../docs/retired/validation/README.md#第二阶段无生成对照) · [既有路段](../phase1/paired.md) · [本轮入口](../../work/scripts/space/sequence.sh)
 
 **结论**　六轮执行完毕，工程 PASS，空间、真实纹理完整度与时序 FAIL。理想源几何能放对大部分道路纹理，仍会把后方内容写到近车上。视觉距离的损失远大于短窗位姿替换造成的增量。保留原生取色与显式未知，长历史、假设占据和动态贴图均未达到默认启用条件。第三阶段 NOT_RUN。
 

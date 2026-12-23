@@ -1,6 +1,6 @@
 # 4.5.2 上方测距与两项组合
 
-2026-12-21 · [专项](../../docs/design/depth/README.md#45-针对性优化) · [全片总表](canopy/overview.csv) · [按类别](canopy/targets.csv) · [逐帧](canopy/frames.csv) · [上方统计](canopy/upper.csv) · [全源距离](canopy/source.csv) · [时序统计](canopy/temporal.csv) · [封存回执](canopy/receipt.json)
+2026-12-21 · [专项](../../docs/retired/depth/README.md#45-针对性优化) · [全片总表](canopy/overview.csv) · [按类别](canopy/targets.csv) · [逐帧](canopy/frames.csv) · [上方统计](canopy/upper.csv) · [全源距离](canopy/source.csv) · [时序统计](canopy/temporal.csv) · [封存回执](canopy/receipt.json)
 
 **首选候选为优先长间隔并保留短间隔覆盖，加上方局部校正（mixlocal）。** 两段空间一致率从 49.82% 升到 51.50%，严格一致率从 31.42% 升到 32.55%。右转主要受益于第一项，直行主要受益于第二项。两项目标对照和工程核验 PASS，空间质量仍 FAIL，不替换冻结基线。第三项未启动。
 

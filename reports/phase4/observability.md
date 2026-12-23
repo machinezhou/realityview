@@ -1,6 +1,6 @@
 # 4.3 四路观测能解释多少 Follow 错误
 
-2026-12-21 · [专项设计](../../docs/design/depth/README.md#43-可观测性) · [4.1 基线](distribution.md) · [4.2 影响排序](trace.md#影响范围) · [全片及分路线总表](observability/overview.csv) · [校验记录](observability/receipt.json)
+2026-12-21 · [专项设计](../../docs/retired/depth/README.md#43-可观测性) · [4.1 基线](distribution.md) · [4.2 影响排序](trace.md#影响范围) · [全片及分路线总表](observability/overview.csv) · [校验记录](observability/receipt.json)
 
 **已定位三处大面积问题。直行植被大量向上射线没有双时刻主切面索引。右转建筑的固定时隔经常给不出足够视差。两类都有现成的纯视觉点能投准，最终输出仍不一致。** 前两项说明现有输入选择限制了可利用的信息，第三项直接说明仅改善估深仍会留下问题。能否在不知道真值时找对对应、保留对的来源，以及各项改动能净增多少，尚未验证。
 

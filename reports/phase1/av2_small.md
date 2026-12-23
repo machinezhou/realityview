@@ -1,6 +1,6 @@
 # AV2 路口短诊断
 
-[对照协议](../../docs/design/validation/README.md) · [控制实现](../../work/scripts/av2_control.py) · [条件反证](../../work/scripts/av2_dependency.py) · [独立核查](../../work/scripts/av2_verify.py)
+[对照协议](../../docs/retired/validation/README.md) · [控制实现](../../work/scripts/av2_control.py) · [条件反证](../../work/scripts/av2_dependency.py) · [独立核查](../../work/scripts/av2_verify.py)
 
 ## 判定
 

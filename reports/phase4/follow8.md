@@ -1,6 +1,6 @@
 # 第四阶段 · 正式接入长短间隔与上方局部校正
 
-2026-12-22 · [有效设计](../../docs/design/depth/README.md#45-针对性优化) · [间隔全片表](interval/overview.csv) · [组合全片表](canopy/overview.csv)
+2026-12-22 · [有效设计](../../docs/retired/depth/README.md#45-针对性优化) · [间隔全片表](interval/overview.csv) · [组合全片表](canopy/overview.csv)
 
 **当前 8 米无生成 Follow 版本为 `mixlocal`。** 第一项采用 `prefer`，第二项采用向上重叠区域的局部倍率 `local`。第三项局部表面传播、第四项对已占位置重新选择历史来源都不接入。原近地规则不变。保留原始对照 A、历史代码、封存输入和失败样本。
 

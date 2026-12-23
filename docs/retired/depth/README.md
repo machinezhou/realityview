@@ -1,3 +1,5 @@
+> 非执行归档。仅用于复核旧路线，所有计划已停止。
+
 # 第四阶段 · CARLA 深度估计专项
 
 [专项索引](../README.md) · [执行状态](../../../STATUS.md) · [空间接口](../geometry/README.md) · [固定机位](../follow/README.md) · [首轮对照协议](../validation/README.md)

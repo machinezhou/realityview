@@ -1,6 +1,6 @@
 # 8 米全帧观测复用与遮挡复核
 
-2026-12-20 · [小黑块归因](visibility.md) · [前一版](environment.md#连续位移复核) · [几何方案](../../docs/design/geometry/README.md) · [评估代码](../../work/scripts/space/recover_review.py)
+2026-12-20 · [小黑块归因](visibility.md) · [前一版](environment.md#连续位移复核) · [几何方案](../../docs/retired/geometry/README.md) · [评估代码](../../work/scripts/space/recover_review.py)
 
 ## 查看结果
 
