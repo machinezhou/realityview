@@ -1,0 +1,445 @@
+{
+  "fence1": [
+    51881,
+    100,
+    [
+      10.0,
+      49.0
+    ],
+    [
+      17.8489813226422,
+      47.81831499007344
+    ]
+  ],
+  "fence2": [
+    51881,
+    100,
+    [
+      8.0,
+      10.0
+    ],
+    [
+      15.429694878664636,
+      51.43272103467551
+    ]
+  ],
+  "peak_abs_rgb": {
+    "1280/0/B/0": [
+      59,
+      22.0,
+      33.0,
+      64.19999999999999
+    ],
+    "1280/1/B/0": [
+      59,
+      15.0,
+      28.0,
+      47.0
+    ],
+    "1280/0/L/0": [
+      72,
+      9.55,
+      43.0,
+      83.60000000000002
+    ],
+    "1280/1/L/0": [
+      72,
+      7.65,
+      23.0,
+      42.80000000000001
+    ],
+    "1280/0/R/0": [
+      63,
+      22.1,
+      45.0,
+      73.89999999999998
+    ],
+    "1280/1/R/0": [
+      72,
+      14.100000000000001,
+      28.0,
+      47.45
+    ],
+    "960/0/B/0": [
+      59,
+      13.0,
+      20.0,
+      43.099999999999994
+    ],
+    "960/1/B/0": [
+      59,
+      10.0,
+      18.0,
+      39.0
+    ],
+    "960/0/L/0": [
+      72,
+      5.550000000000001,
+      29.5,
+      62.050000000000026
+    ],
+    "960/1/L/0": [
+      72,
+      3.5500000000000003,
+      13.0,
+      30.15000000000002
+    ],
+    "960/0/R/0": [
+      63,
+      14.0,
+      30.0,
+      52.0
+    ],
+    "960/1/R/0": [
+      72,
+      8.0,
+      17.5,
+      32.35000000000001
+    ],
+    "832/0/B/0": [
+      59,
+      12.0,
+      17.0,
+      32.099999999999994
+    ],
+    "832/1/B/0": [
+      59,
+      7.0,
+      16.0,
+      31.099999999999994
+    ],
+    "832/0/L/0": [
+      72,
+      5.0,
+      29.0,
+      61.15000000000002
+    ],
+    "832/1/L/0": [
+      72,
+      3.0,
+      12.0,
+      26.900000000000006
+    ],
+    "832/0/R/0": [
+      63,
+      11.1,
+      22.0,
+      53.599999999999994
+    ],
+    "832/1/R/0": [
+      72,
+      5.550000000000001,
+      14.5,
+      27.450000000000003
+    ],
+    "512/0/B/0": [
+      59,
+      7.0,
+      11.0,
+      19.099999999999994
+    ],
+    "512/1/B/0": [
+      59,
+      4.9,
+      9.0,
+      30.0
+    ],
+    "512/0/L/0": [
+      72,
+      3.0,
+      21.0,
+      38.35000000000001
+    ],
+    "512/1/L/0": [
+      72,
+      1.5500000000000003,
+      7.0,
+      16.450000000000003
+    ],
+    "512/0/R/0": [
+      63,
+      7.0,
+      15.0,
+      35.9
+    ],
+    "512/1/R/0": [
+      72,
+      4.0,
+      9.0,
+      16.450000000000003
+    ],
+    "1280/0/L/1": [
+      21,
+      85.0,
+      108.0,
+      122.0
+    ],
+    "1280/1/L/1": [
+      21,
+      47.0,
+      68.0,
+      83.0
+    ],
+    "1280/0/R/1": [
+      23,
+      84.4,
+      106.0,
+      126.0
+    ],
+    "1280/1/R/1": [
+      21,
+      42.0,
+      67.0,
+      86.0
+    ],
+    "960/0/L/1": [
+      21,
+      77.0,
+      100.0,
+      115.0
+    ],
+    "960/1/L/1": [
+      21,
+      30.0,
+      49.0,
+      59.0
+    ],
+    "960/0/R/1": [
+      23,
+      64.4,
+      96.0,
+      114.0
+    ],
+    "960/1/R/1": [
+      21,
+      27.0,
+      54.0,
+      74.0
+    ],
+    "832/0/L/1": [
+      21,
+      75.0,
+      98.0,
+      112.0
+    ],
+    "832/1/L/1": [
+      21,
+      32.0,
+      50.0,
+      62.0
+    ],
+    "832/0/R/1": [
+      23,
+      64.4,
+      90.0,
+      108.6
+    ],
+    "832/1/R/1": [
+      21,
+      28.0,
+      45.0,
+      55.0
+    ],
+    "512/0/L/1": [
+      21,
+      52.0,
+      63.0,
+      70.0
+    ],
+    "512/1/L/1": [
+      21,
+      16.0,
+      26.0,
+      33.0
+    ],
+    "512/0/R/1": [
+      23,
+      42.2,
+      59.0,
+      67.0
+    ],
+    "512/1/R/1": [
+      21,
+      9.0,
+      22.0,
+      30.0
+    ],
+    "1280/0/B/1": [
+      39,
+      101.7,
+      159.0,
+      170.0
+    ],
+    "960/0/B/1": [
+      39,
+      89.9,
+      143.0,
+      148.0
+    ],
+    "832/0/B/1": [
+      39,
+      87.5,
+      150.0,
+      159.1
+    ],
+    "512/0/B/1": [
+      39,
+      67.5,
+      120.0,
+      124.0
+    ],
+    "1280/1/B/1": [
+      39,
+      105.3,
+      180.0,
+      191.3
+    ],
+    "960/1/B/1": [
+      39,
+      55.9,
+      114.0,
+      131.1
+    ],
+    "832/1/B/1": [
+      39,
+      66.2,
+      137.0,
+      156.2
+    ],
+    "512/1/B/1": [
+      39,
+      28.0,
+      62.0,
+      70.1
+    ]
+  },
+  "views": {
+    "target": {
+      "visible": 5998,
+      "partial": 2
+    },
+    "front": {
+      "out_or_back": 3000,
+      "visible": 2830,
+      "partial": 20,
+      "blocked": 150
+    },
+    "rear": {
+      "out_or_back": 6000
+    },
+    "left": {
+      "out_or_back": 5636,
+      "visible": 358,
+      "partial": 6
+    },
+    "right": {
+      "out_or_back": 5720,
+      "visible": 280
+    }
+  },
+  "height_under_two": {
+    "1280": 2693,
+    "960": 2928,
+    "832": 2956,
+    "512": 3000
+  },
+  "isolation": {
+    "runs/pair06": {
+      "frames": 100,
+      "denied": 500,
+      "digest": "d0ecb6101b25fb894c393853f926ab24330ef8d7fe317f3e8aebdb558256f22a"
+    },
+    "runs/pair06_brake": {
+      "frames": 100,
+      "denied": 500,
+      "digest": "991eb78da505debfa4524add10973a37516a10e15cc8c32b5153d024bb4badd3"
+    },
+    "runs/pair06_cut": {
+      "frames": 100,
+      "denied": 500,
+      "digest": "bc0c939c3a473f4d706313a892b03f906e8a0f08e47603efad1842e8b7963a15"
+    },
+    "runs/pair06_empty": {
+      "frames": 100,
+      "denied": 500,
+      "digest": "30920b40263e797f0cd744a8c29cbf049d80e19f1514587a5f60e34f3858de18"
+    },
+    "runs/pair06_hazard": {
+      "frames": 100,
+      "denied": 500,
+      "digest": "e8c5b442efe9795f34befcddd9500f28c955ae6e309b6a5205dd1749e1c160be"
+    },
+    "runs/pair06_left": {
+      "frames": 100,
+      "denied": 500,
+      "digest": "e9b04be102cbe0fd32328e74f254b3d8e284038304af2c4c56b48ddad95bfbc6"
+    },
+    "runs/pair06_occlusion": {
+      "frames": 100,
+      "denied": 500,
+      "digest": "4310d4b4cc3b55f65769dfca9445ab405e740f5e3ed1eaed663de856e82edd30"
+    },
+    "runs/pair06_right": {
+      "frames": 100,
+      "denied": 500,
+      "digest": "a61a4ccc65995c6298e91ed084d90e1bd1a3c65b64d7a551b515a4f8c2dd3752"
+    },
+    "runs/pair06_turn": {
+      "frames": 100,
+      "denied": 500,
+      "digest": "df9132f5963416ac3c93565b7a0b4ebd19f5f2ee09403d307d2ab0ed2e56b30f"
+    },
+    "runs/pair06_turn_brake": {
+      "frames": 100,
+      "denied": 500,
+      "digest": "d7737450a6d88bce929f0d5282a547def552fb6ca646bf11186b2eb9e3d4b67e"
+    },
+    "runs/fence_pair02": {
+      "frames": 100,
+      "denied": 500,
+      "digest": "3072f1ee1b81639e4178782f891f0fd79f8e37ee44906dacbf3e42cdc5b7ac93"
+    }
+  },
+  "sha256": {
+    "runs/light_eval01/straight.json": "8bae2752db9d793cd92ac051fb0916f480cca4eb406b6d97c412e61302a2aaa1",
+    "runs/light_eval01/empty.json": "0605f218c5e643695b8bef82e8f7c57a8a37ef4cb9f1d0f147831d9a1843f473",
+    "runs/light_eval01/cut.json": "409362d004b6fc5cc96ed0fcf33875140e080af77952e66151697310f824c483",
+    "runs/light_eval01/brake.json": "a46beba769635128470679352133fdf0c2ba01bc61ef0acd6678bed6cf6b91f7",
+    "runs/light_eval01/counts.json": "68163050ca79a3ac6a1e869782a53e61994ea409bf3085e774111ecc660fcdbf",
+    "runs/light_eval01/fence.json": "2c65acb18024f3a237226c7e26a2b55811da5c6657ada4d2014ff73f9055247f",
+    "runs/light_eval01/hazard.json": "4cd2be23d850fc9d48c0538da5759e656634a6cd7ca8c1583cd228da53cb0d95",
+    "runs/light_eval01/right.json": "f75ed831d8eec425c0ff44af03d912f018732a28e7fcbed9e53ca417dd3257fd",
+    "runs/light_eval01/left.json": "08bd16e286544fd03dee4d7b38bad3970d52565e1b6c608a60c8fd9a0dced4b0",
+    "runs/light_eval01/turn.json": "f4ec105dc1427c0c96183750064de1f5d699ee7526a4d5275656ec9d05357c5e",
+    "runs/light_eval01/occlusion.json": "4a2a362f2a09ee23243ef0e9d681189b4effee6f8cd90c2e1941ab280749db9a",
+    "runs/light_eval01/turn_brake.json": "7699736694d09c952d737b3db481a4fb51a3db3e8ab7dbc16deb89c7732a7a00",
+    "runs/review02/scale.mp4": "60109f576b84781542616ea672e969186e4e8fc55ae450057309954083af7532",
+    "runs/review02/fence.mp4": "fb123650ae1282558f0e032e6649b858a4766faf7043308793d5636cad41fd24",
+    "runs/review02/scale-web.mp4": "c4787cce693e19b9f735e3de5aa038b04ce7d3ca190aca8c0fe150016063e55e",
+    "runs/review02/views-web.mp4": "4074f7b894ac67f786f0afc703c8ab6a3bbc6ad2fa74f040cf7f510b72e78173",
+    "runs/review02/views.mp4": "393e3e0c3424161b8aaaaf7f4b96e7387399f58266bce274bc72c242104884b5",
+    "runs/review02/fence-web.mp4": "d57329571f6e5d3fc93701a2889ffcf8c0aa206e36a8e54252431feab594ef65",
+    "white/scenery.py": "e05ed4de20a63063aa6b2389a823f804fd12f5f41fb0e428be27b4c0ba73e413",
+    "white/readability.py": "bb47cf2240e4edfe9ffb4a96d2835f1a6957b27142620403fe0f2c3701f049a9",
+    "white/receipt.py": "e37383a71daab29ddf94e0e9c1b72a2347fdbdb250e7f205d1106737c75627e5",
+    "white/signals.py": "51dc4c47a34d4af05c5538f2a0d4eebbadf621e99b895656233475bdb51090d3",
+    "white/compare_static.py": "894f6fbb360576651233e4e869d18bc150f4dd4317dc3f3189a870e416527315",
+    "white/isolation.py": "07eec0b91394026f4bd3065381748e7a0cb642c477ae312e7c6e2d1c624cd71c",
+    "white/audit.py": "c6680723bf5316631ce3c84cccc6caad7bc3f71ae63650c11adedd0ef00b0a64",
+    "white/visibility_replay.py": "aedf7476e1523296c809b3b9ec545b00626ccc528cd6dc4b765d818f1baf1d5a",
+    "white/markings.py": "9a0e9635d30676df9ea74e87399782624b942973434ce1704f22e447dedb8f11",
+    "white/static_export.py": "9ba7ad5f4705e875626f6a45d7d76f6ef9f4a626159fe3818d8394213277fb6e",
+    "white/probe.py": "28a85e4b3ab6189e52c40195e1e0e797f85e91e67f41331663ad30ce6691179d",
+    "white/check.py": "4a34847e2edef13f233709e09c8fb68100afa12628c940532d15e99aeffc6c46",
+    "white/sandbox_test.py": "4475fcd6c061a3286f55ce9f68e7568e5b843379afd87ac2e40576f0162fb78b",
+    "white/capture.py": "3f324c97546129b500fd18a2a0e26e5313b5d429549c622bef17f57fb918f097",
+    "white/input_only.py": "b2e434657f9f5d08bd7821bc920598ea08d5fac4d61844b5de054e4fb7d0f019",
+    "white/gallery.py": "fda229381461148523af7bf7f2b10cffcea43ccffb7c33d10bb85c6715dcb932",
+    "white/geometry.py": "1e5a36d6bc5804fb688150417f3898e30feaeaac764592224da5fe4f57cb2bf5",
+    "white/verify.py": "be5c51a08a5ffdb5a93bf2ee2e03139ac40ba8c5664fdedd4d998a3ff7104945",
+    "white/pair.py": "a669218a5182861096a82401a28bfe17b26aed9f5bc7e97a350f28bafdb1820a",
+    "white/lamp_visibility.py": "65fc1b0a6ad6e55efd2b6117826adc91ab451e0bf0066b433b772bd94517344c",
+    "runs/visibility02/plan.json": "756e29ef44e8f4d782f230a9cceb95978d35acab61a0a4cfed134677606dd114",
+    "runs/fence_pair02/audit.json": "5489e69a0766c3b60fc1a2b303d06dc5e15f83e91fb43878cf98139ed8d295f8"
+  }
+}

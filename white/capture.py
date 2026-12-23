@@ -37,6 +37,28 @@ def routes(m):
             if len(found)==2: return found
     raise ValueError(list(found))
 
+def fence_route(m,w):
+    """Rank smooth 10 s road segments by nearby fence coverage, without RGB."""
+    fences=np.array([xyz(o.bounding_box.location) for o in
+                     w.get_environment_objects(c.CityObjectLabel.Fences)])
+    best=None
+    for start in sorted(m.generate_waypoints(8.),key=lambda a:a.id):
+        path=[start]
+        for i in range(140):
+            opts=sorted(path[-1].next(.4),key=lambda a:a.id)
+            if not opts:break
+            path.append(min(opts,key=lambda a:1-np.cos(np.deg2rad(
+                a.transform.rotation.yaw-path[-1].transform.rotation.yaw))))
+        if len(path)<141:continue
+        yaw=np.unwrap(np.radians([a.transform.rotation.yaw for a in path]))
+        if np.max(abs(np.diff(yaw)))>.13:continue
+        points=np.array([xyz(a.transform.location) for a in path[:100:4]])
+        dist=np.linalg.norm(points[:,None,:2]-fences[None,:,:2],axis=-1)
+        score=np.sum(np.exp(-dist/7)*np.clip(fences[:,2],.4,3))
+        if best is None or score>best[0]:best=(score,path)
+    if best is None:raise RuntimeError('no continuous fence route')
+    return best[1]
+
 def ground(w, point):
     x,y,z=map(float,point)
     hits=w.cast_ray(c.Location(x,y,z+1.5),c.Location(x,y,z-1.5))
@@ -132,6 +154,7 @@ def run():
     k,row,col,invalid=lut()
     L=c.VehicleLightState
     events=['straight','left','right','hazard','brake','turn','turn_brake','cut','occlusion','empty']
+    events.append('fence')
     selected=os.environ.get('WHITE_EVENTS','straight').split(',')
     assert set(selected)<=set(events)
     save(out/'plan.json',dict(events=selected,height='Roads collision ray at lane and vehicle centers',
@@ -141,6 +164,7 @@ def run():
         folder=out/event
         folder.mkdir()
         path=tracks['turn' if event.startswith('turn') else 'straight']
+        if event=='fence':path=fence_route(m,w)
         w.set_weather(c.WeatherParameters.CloudyNoon)
         for t in range(-10,N):
             i=max(t,0)

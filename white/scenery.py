@@ -31,7 +31,8 @@ def compile_map(inventory):
         elif sem==7:
             if 'stone' in o['name'].lower(): continue
             form='tree' if h[2]>2 else 'bush'
-        elif sem in (9,10):form='rail'
+        elif sem==9:form='fence'
+        elif sem==10:form='rail'
         elif sem==11:form='post'
         if h.min()<.005:continue
         key=(sem,*np.round(np.r_[c,h,rot.ravel()],3))
@@ -41,7 +42,7 @@ def compile_map(inventory):
                              center=c.tolist(),half=h.tolist(),rotation=rot.tolist(),
                              anchor=anchor.tolist(),form=form))
     assert len(elements)+BASE<2**16
-    return dict(map='Town02',version='static-v1',coordinates='CARLA world metres',
+    return dict(map='Town02',version='static-v2',coordinates='CARLA world metres',
                 semantics=NAMES,elements=elements)
 
 def cube():
@@ -91,6 +92,15 @@ def shape(o):
         trunk=bar(base,base+up*h[2],min(.37,h[0]*.055))
         return np.vstack([trunk,crown(c+up*h[2]*.28,h*[.80,.80,.72])])
     if mode=='bush':return crown(c,h)
+    if mode=='fence':
+        # The posts span the full panel. Bound the top and bottom rails inside
+        # the panel and leave the opening transparent, without an opaque slab.
+        axis=int(h[1]>h[0])
+        radius=min(h[1-axis],.04)
+        d=r[:,axis]*(h[axis]-radius)
+        dz=r[:,2]*(h[2]-radius)
+        return np.vstack([bar(c-d+v,c+d+v,radius*.65) for v in (-dz,dz)]
+                         +[bar(c+b-dz,c+b+dz,radius) for b in (-d,d)])
     if mode=='rail':
         axis=int(h[1]>h[0])
         d=r[:,axis]*h[axis]
