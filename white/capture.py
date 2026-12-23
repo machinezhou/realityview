@@ -81,6 +81,11 @@ def run():
     m=w.get_map()
     tracks=routes(m)
     save(out/'roads.json',list(roads(m,w)))
+    from markings import extract
+    objects=[[o.name,o.transform.get_matrix(),str(o.bounding_box)]
+             for o in w.get_environment_objects(c.CityObjectLabel.RoadLines)]
+    save(out/'lines.json',objects)
+    extract(objects,out)
     lib=w.get_blueprint_library()
     cars=[]
     for i,color in enumerate(['25,40,90','200,30,20','180,190,190']):
@@ -96,20 +101,33 @@ def run():
     base=xyz(box.location)-[0,0,box.extent.z]
     streams=[]
     spec={}
-    def camera(name,pos,yaw,pitch,width,height,fov):
+    def camera(name,pos,yaw,pitch,width,height,fov,owner=0):
         bp=lib.find('sensor.camera.rgb')
         for key,val in dict(image_size_x=width,image_size_y=height,fov=fov,motion_blur_intensity=0,exposure_mode='manual',shutter_speed=1200,exposure_compensation=0).items():
             bp.set_attribute(key,str(val))
         tr=c.Transform(c.Location(*(base+pos)),c.Rotation(yaw=yaw,pitch=pitch))
-        s=w.spawn_actor(bp,tr,attach_to=cars[0])
+        s=w.spawn_actor(bp,tr,attach_to=cars[owner])
         q=queue.Queue()
         s.listen(q.put)
-        streams.append((s,q,tr.get_matrix()))
+        streams.append((s,q,tr.get_matrix(),owner))
         spec[name]=[tr.get_matrix(),s.attributes]
     for name,x,y,z,yaw in RIG:
         for face,az,el in FACES:
             camera(name+face,[x,y,z],yaw+az,el,480,480,93)
     camera('target',[-8,0,6],0,-21,1280,720,110)
+    # Close-up witnesses are evaluation only. No target RGB is used for ego signals.
+    for a in range(len(cars)):
+        # Keep the meter inside the free gap between 6.4 m spaced cars.
+        # Preserve projected scale at the rear lamp plane.
+        near='occlusion' in os.environ.get('WHITE_EVENTS','').split(',')
+        distance=float(os.environ.get('WHITE_METER_M','3.65' if near else '6'))
+        assert distance in (3.65,6)
+        if near:
+            assert distance==3.65, 'use a close meter for near occluders'
+        plane=2.22
+        factor=(distance-plane)/(6-plane)
+        fov=float(2*np.degrees(np.arctan(np.tan(np.radians(27.5))/factor)))
+        camera('witness'+str(a),[-distance,0,1]-base,0,0,640,320,fov,a)
     save(out/'rig.json',dict(sensors=spec,base=base.tolist(),size=(2*xyz(box.extent)).tolist(),rig=RIG,fish='equidistant 640 diameter 180deg',map='Town02',split='dev',seed=0,version=client.get_server_version()))
     k,row,col,invalid=lut()
     L=c.VehicleLightState
@@ -123,13 +141,15 @@ def run():
         folder=out/event
         folder.mkdir()
         path=tracks['turn' if event.startswith('turn') else 'straight']
-        w.set_weather(c.WeatherParameters.ClearNoon if j!=6 else c.WeatherParameters.CloudyNoon)
+        w.set_weather(c.WeatherParameters.CloudyNoon)
         for t in range(-10,N):
             i=max(t,0)
             lights=[]
+            masks=[]
+            commands=[]
             active=3 if event=='occlusion' else 1 if event=='empty' else 2
             for a,car in enumerate(cars):
-                raw=path[i+[0,32,16][a]].transform
+                raw=path[(i if a<active else 0)+[0,32,16][a]].transform
                 tr=c.Transform(raw.location,raw.rotation)
 
                 if a>=active: tr.location.z-=100
@@ -142,25 +162,32 @@ def run():
                     h=ground(w,xyz(tr.location))
                     if h is None: raise ValueError(('no ground',event,t,a))
                     tr.location.z=h-base[2]
-                car.set_transform(tr)
-                brake=event in ('brake','hazard','turn_brake','occlusion') and 30<=i<70
-                blink=15<=i<85 and i%10<5
+                commands.append(c.command.ApplyTransform(car.id,tr))
+                # Request an interval. CARLA's indicator material already flashes.
+                brake=event in ('brake','hazard','turn_brake','occlusion') and 30+6*a<=i<70+6*a
+                blink=15+4*a<=i<85+4*a and (event!='cut' or a==1)
                 left=blink and event in ('left','hazard','turn')
                 right=blink and event in ('right','hazard','cut','turn_brake')
                 lights.append([brake,left,right])
                 mask=sum(int(bit) for on,bit in zip(lights[-1],[L.Brake,L.LeftBlinker,L.RightBlinker]) if on)
-                car.set_light_state(L(mask))
+                masks.append(mask)
+                commands.append(c.command.SetVehicleLightState(car.id,L(mask)))
+            responses=client.apply_batch_sync(commands,False)
+            assert not any(reply.has_error() for reply in responses)
             fid=w.tick(60)
             snap=w.get_snapshot()
             assert snap.frame==fid
-            poses=[snap.find(car.id).get_transform().get_matrix() for car in cars[:active]]
+            all_poses=[snap.find(car.id).get_transform().get_matrix() for car in cars]
+            poses=all_poses[:active]
+            actual=[int(car.get_light_state()) for car in cars[:active]]
+            assert masks[:active]==actual
             imgs=[]
             times=[]
-            for sensor,q,local in streams:
+            for sensor,q,local,owner in streams:
                 im=q.get(timeout=30)
                 while im.frame<fid: im=q.get(timeout=30)
                 assert im.frame==fid and abs(im.timestamp-snap.timestamp.elapsed_seconds)<1e-6
-                np.testing.assert_allclose(im.transform.get_matrix(),np.array(poses[0])@local,atol=.0002,rtol=0)
+                np.testing.assert_allclose(im.transform.get_matrix(),np.array(all_poses[owner])@local,atol=.0002,rtol=0)
                 times.append(round(im.timestamp*1e9))
                 imgs.append(np.frombuffer(im.raw_data,np.uint8).reshape(im.height,im.width,4)[:,:,:3].copy())
             if t<0: continue
@@ -168,11 +195,12 @@ def run():
             fish[:,invalid]=0
             stem=folder/f'{i:03}'
             np.save(str(stem)+'_fish.npy',fish[...,::-1].copy())
-            np.save(str(stem)+'_gt.npy',imgs[-1][...,::-1].copy())
-            save(stem.with_suffix('.json'),dict(frame=fid,ns=round(im.timestamp*1e9),poses=poses,ids=[car.id for car in cars[:active]],ego_request=lights[0],exposure_ns=times[:20:5]))
-            save(folder/f'{i:03}_labels.json',dict(request=lights[:active],phase_valid=False))
+            np.save(str(stem)+'_gt.npy',imgs[20][...,::-1].copy())
+            save(stem.with_suffix('.json'),dict(frame=fid,ns=times[20],poses=poses,ids=[car.id for car in cars[:active]],ego_request=lights[0],exposure_ns=times[:20:5]))
+            np.save(str(stem)+'_witness.npy',np.array(imgs[21:21+active])[:,140:200,180:460,::-1].copy())
+            save(folder/f'{i:03}_labels.json',dict(request=lights[:active],readback=actual,phase_valid=False))
         print(event,flush=True)
-    for s,_,_ in streams: s.stop()
+    for s,_,_,_ in streams: s.stop()
 
 if __name__=='__main__':
     if os.getenv('WHITE_CHILD'): run()

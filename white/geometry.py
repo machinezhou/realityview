@@ -45,12 +45,13 @@ def sedan(size):
     xyz*=size
     return v.astype('f4')
 
-def roads(records):
+def roads(records,markings=None):
     # Broken lines are type corridors only: dash phase absent from waypoint export.
     batches=[]
     for a,b,l,r in records:
         p=np.array([a,b])*[1,-1,1]
         batches.append(np.column_stack((p.reshape(4,3),np.zeros(4))))
+        if markings is not None: continue
         for k,(name,width) in enumerate((l,r)):
             if name=='NONE' or width<=0: continue
             across=p[:,1]-p[:,0]
@@ -58,7 +59,10 @@ def roads(records):
             strip=np.stack((p[:,k]-d,p[:,k]+d),1).reshape(4,3)
             strip[:,2]+=.006
             batches.append(np.column_stack((strip,np.full(4,1 if name=='Broken' else 2))))
-    return np.array(batches,'f4')[:,[0,1,2,2,1,3]].reshape(-1,4)
+    surface=np.array(batches,'f4')[:,[0,1,2,2,1,3]].reshape(-1,4)
+    if markings is None: return surface
+    xyz=np.array(markings['xyz'])*[1,-1,1]
+    return np.vstack((surface,np.column_stack((xyz,np.full(len(xyz),3))))).astype('f4')
 
 def snapshot(frame,rig,previous=None):
     base=np.eye(4)
@@ -119,11 +123,11 @@ void main(){
     if(ok) ok=texelFetch(lastID,ivec2(px),0).r==uint(prior)
             && abs(texelFetch(lastZ,ivec2(px),0).r-prev.z)<max(.04,prev.z*.006);
     motion=ok ? px-gl_FragCoord.xy:vec2(0);
-    attr=uvec4(idx==0?0:zone,idx==0?zone:0,idx==0&&zone==2?255:0,1+(ok?2:0)+(idx==0&&zone==2?4:0));
+    attr=uvec4(idx==0?0:zone,idx==0?(zone==3?1:zone):0,idx==0&&zone>=2?255:0,1+(ok?2:0)+(idx==0&&zone>=2?4:0));
 }"""
 
 class Renderer:
-    def __init__(self,rig,segments):
+    def __init__(self,rig,segments,markings=None):
         ctx=gl.create_standalone_context(backend='egl')
         self.ctx=ctx
         assert min(ctx.info[k] for k in ('GL_MAX_DRAW_BUFFERS','GL_MAX_COLOR_ATTACHMENTS'))>=6
@@ -133,7 +137,7 @@ class Renderer:
         p['lastZ'].value=0
         p['lastID'].value=1
         self.mesh=[ctx.simple_vertex_array(p,ctx.buffer(v.tobytes()),'vertex')
-                   for v in (roads(segments),sedan(rig['size']))]
+                   for v in (roads(segments,markings),sedan(rig['size']))]
         self.spec=[(1,'f4'),(4,'f2'),(1,'u2'),(1,'u4'),(2,'f2'),(4,'u1')]
         self.targets=[]
         for _ in range(2):

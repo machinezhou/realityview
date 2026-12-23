@@ -27,7 +27,8 @@ def project(points,rig):
 
 def build(src,dst,rig):
     roads=src.parent/'roads.json'
-    g=Renderer(rig,load(roads))
+    marks=src.parent/'markings.json'
+    g=Renderer(rig,load(roads),load(marks))
     target,attrs=rig['sensors']['target']
     assert [float(attrs[k]) for k in ('image_size_x','image_size_y','fov')]==[W,H,110]
     pitch=np.radians(21)
@@ -45,6 +46,10 @@ def build(src,dst,rig):
             assert frame['frame']==frames[-1]['frame']+1
             assert abs(frame['ns']-prev[0]-100000000)<1000
         sr,prev,view=snapshot(frame,rig,prev)
+        signal=load(src/(name+'_ego2.json'))
+        assert signal['frame']==sr['frame']
+        sr['ego_lights']=signal['state']
+        sr['ego_valid']=signal['valid']
         z,n,c,k,m,a=g.draw(sr,view)
         valid=z>0
         assert np.array_equal(valid,c>0) and np.array_equal(valid,a[:,:,3]&1)
@@ -65,7 +70,7 @@ def build(src,dst,rig):
                            anchors=anchors,history=int(np.count_nonzero(a[:,:,3]&2)),
                            vehicle_pixels=np.bincount(k.ravel().astype(int))[1:].tolist()))
     save(dst/'manifest.json',dict(source=str(src),rig=sha(src.parent/'rig.json'),roads=sha(roads),
-        asset=sha(ASSET),renderer=g.ctx.info['GL_RENDERER'],gl=g.ctx.info['GL_VERSION'],
+        markings=sha(marks),asset=sha(ASSET),renderer=g.ctx.info['GL_RENDERER'],gl=g.ctx.info['GL_VERSION'],
         sources={p.name:sha(p) for p in Path('white').glob('*.py')},frames=frames))
 
 def edges(x):
@@ -128,7 +133,7 @@ def review(src,dst,rig):
                 cue[y,x]=[20,220,255]
                 canvas.paste(Image.fromarray(cue).resize((360,360)),(360*i,720))
                 draw.text((360*i+10,730),rig['rig'][i][0].upper(),fill='white')
-            draw.multiline_text((1460,760),f"{src.name}    {t:03} / 099    CARLA {entry['frame']}\n\nTOP     Original RGB | Geometry / Overlay\nGREEN   Surface boundaries\nPINK    Bottom centers\nCYAN    Road guides (dash phase unknown)\nRED     Lamp zones, not emission\n\n10 Hz   |   V1.1   |   Geometry review",fill='white',spacing=9)
+            draw.multiline_text((1460,760),f"{src.name}    {t:03} / 099    CARLA {entry['frame']}\n\nTOP     Original RGB | Geometry / Overlay\nGREEN   Surface boundaries\nPINK    Bottom centers\nCYAN    Asset lane markings / road guides\nRED     Lamp zones, not emission\n\n10 Hz   |   V1.1   |   Geometry review",fill='white',spacing=9)
             pair.stdin.write(canvas.tobytes())
             if t in (0,49,99): canvas.save(dst/(stem+'.png'))
             log.append(dict(t=t,gt=sha(gtfile),fish=sha(fishfile),labels=sha(src/(stem+'_labels.json'))))

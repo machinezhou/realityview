@@ -48,12 +48,12 @@ p{{line-height:1.6}}small{{color:#72d3cf}}</style>
 <small>REALITYVIEW · V1.1　/　Town02　/　10 Hz</small><h2>第一阶段 · 配对审片</h2>
 <div id="seq">{buttons}</div><video controls id="v" preload="metadata"></video>
 <button onclick="playFile('pair')">配对叠图</button><button onclick="playFile('target')">目标原片预览</button>
-<button id="clean" onclick="playFile('clean')">直行无叠线版</button>
+<button onclick="playFile('lights')">逐车灯态</button><button id="clean" onclick="playFile('clean')">直行无叠线版</button>
 <button onclick="step(-1)">上一帧</button><button onclick="step(1)">下一帧</button> <span id="pos"></span>
-<p id="desc"></p><p>底排从左至右为前、后、左、右。灯区颜色只标灯具位置。灯控请求未作为实际亮灭标签。视频为压缩预览，监督保留原始 RGB。</p>
+<p id="desc"></p><p>底排从左至右为前、后、左、右。灯区颜色只标灯具位置。逐车灯态中斜杠左侧为请求，右侧为近景光学判读，问号表示未知。视频为压缩预览，监督保留原始 RGB。</p>
 <script>const dirs={json.dumps(folders)}, video=document.querySelector('video');let n=0;
 function choose(i){{n=i;[...document.querySelectorAll('#seq button')].forEach((b,j)=>b.classList.toggle('on',i===j));clean.disabled=i!==0;clean.hidden=i!==0;video.src='';playFile(i?'pair':'clean',0)}}
 function playFile(mode,t=video.currentTime||0){{video.src='../'+dirs[n]+'/'+mode+'.mp4';video.currentTime=t;
-desc.textContent=mode==='clean'?'左上为 CARLA 目标，右上为纯白覆盖与实例调试图。蓝色自车，橙色前车。':mode==='pair'?'右上为几何与叠图。绿色为表面边界，紫色为底面中心，青色为道路参考，虚线相位未知。':'原生目标机位 · 1280 × 720'}}
+desc.textContent=mode==='lights'?'左为灯具近景，右为目标机位局部。B 制动，L 左转，R 右转。':mode==='clean'?'左上为 CARLA 目标，右上为纯白覆盖与实例调试图。蓝色自车，橙色前车。':mode==='pair'?'右上为几何与叠图。绿色为表面边界，紫色为底面中心，青色为道路参考和提取的标线。':'原生目标机位 · 1280 × 720'}}
 function step(d){{video.pause();video.currentTime=(Math.min(99,Math.max(0,Math.floor(video.currentTime*10+.001)+d))+.1)/10}}
 video.ontimeupdate=()=>pos.textContent='第 '+Math.min(99,Math.floor(video.currentTime*10+.001))+' 帧 / 0–99';choose(0)</script>""")
