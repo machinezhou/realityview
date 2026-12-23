@@ -1,0 +1,132 @@
+{
+  "pair03": {
+    "sequence": "straight",
+    "frames": 100,
+    "start": 30,
+    "end": 129,
+    "manifest": "4e30632719f7d23f5c8f5499f546644ac6246ebeadbaeddeb3c358966577daf9",
+    "inputs": "848143feb9cc5628546ccf4f217b34d32dc85683934b040e000cf70da22a70e8",
+    "review": "ee67e0b672d2b32b25d4c7ccbcfca42b147ea1d727c2a244f0bf037ce9acf299",
+    "videos": {
+      "pair": "1920,1080,10/1,100",
+      "target": "1280,720,10/1,100"
+    }
+  },
+  "pair03_brake": {
+    "sequence": "brake",
+    "frames": 100,
+    "start": 30,
+    "end": 129,
+    "manifest": "d7afe7378da644bb754fd22580b1d1c0b62abbc68faf6b740c577b9495122620",
+    "inputs": "0b1f82b41f1c92f6330665f27b32c641bbbc91ea41081fd76868a075926cbb7a",
+    "review": "02ece1f21abde2416049c4a9b83f5b71ff2a8c2c17c0eaf9c55328a38ca520f2",
+    "videos": {
+      "pair": "1920,1080,10/1,100",
+      "target": "1280,720,10/1,100"
+    }
+  },
+  "pair03_cut": {
+    "sequence": "cut",
+    "frames": 100,
+    "start": 470,
+    "end": 569,
+    "manifest": "ea721ddea7e968769f678983d9426adf90157de56bcd0a098dd2d36ab5ac0b7d",
+    "inputs": "cbaafb5bf79c96ec69b3f6e3b4135ace8afe09435cc1a572e9cacdc93c3eaa34",
+    "review": "b4b658d29b8fddd8fa6a04df9f9b5326ae3920cc1b30dc740c31190e6dc89457",
+    "videos": {
+      "pair": "1920,1080,10/1,100",
+      "target": "1280,720,10/1,100"
+    }
+  },
+  "pair03_empty": {
+    "sequence": "empty",
+    "frames": 100,
+    "start": 690,
+    "end": 789,
+    "manifest": "e0920525156c1d77f2e8507f36460610c2aa476f677c25a80fd56b5bd08e0368",
+    "inputs": "2fa400039548671e414a79facac4813bae82d2d4a35d19572be8819510ce84af",
+    "review": "c658f34334a7f61aef6d163afcbb47f580f48198e942024a07d3dd4f2369c401",
+    "videos": {
+      "pair": "1920,1080,10/1,100",
+      "target": "1280,720,10/1,100"
+    }
+  },
+  "pair03_hazard": {
+    "sequence": "hazard",
+    "frames": 100,
+    "start": 360,
+    "end": 459,
+    "manifest": "5a8e6a777ae7ce70b4132e60eaacd7967c1ff975474a725a87d3e722932de096",
+    "inputs": "230273c2b3068ba7ac4db10912ad77536511461f4e3aab9dc3b188cf7f003d20",
+    "review": "fc21af3f05120ad6dadb581966d2fab16747ead3aeeba2ca7c7369886027b9f0",
+    "videos": {
+      "pair": "1920,1080,10/1,100",
+      "target": "1280,720,10/1,100"
+    }
+  },
+  "pair03_left": {
+    "sequence": "left",
+    "frames": 100,
+    "start": 140,
+    "end": 239,
+    "manifest": "ddae942fee36be64f75dc57700a39eb7a4eefa5ccef2f12d4bceb6b6e06f8982",
+    "inputs": "d1cc8b3a68ce8e752a8868f3931d6a74662cc5b4d65cf6bf46d62396b9e5f049",
+    "review": "ec389bde26461297a2c81d11633b91c207d15deff39afd4cb7a70e855b70efe4",
+    "videos": {
+      "pair": "1920,1080,10/1,100",
+      "target": "1280,720,10/1,100"
+    }
+  },
+  "pair03_occlusion": {
+    "sequence": "occlusion",
+    "frames": 100,
+    "start": 580,
+    "end": 679,
+    "manifest": "97496a799b4f32922f274e62db8120b69fe7f935922a2688aec3274ce09d5b64",
+    "inputs": "133c183ca725188d5a508bf459026241291e2a29839f53d0c79a8eb61858498b",
+    "review": "dcad5103c7629041c504637f78aca1ee69a46666396abe16ebdb0e588e158d18",
+    "videos": {
+      "pair": "1920,1080,10/1,100",
+      "target": "1280,720,10/1,100"
+    }
+  },
+  "pair03_right": {
+    "sequence": "right",
+    "frames": 100,
+    "start": 250,
+    "end": 349,
+    "manifest": "4d5b06199f58dded32b477682a976e6a443bf6b04176949cec4c84275838cf0c",
+    "inputs": "af205a707e9bc2cb41adbc7c93087a42f0750855721a65cce3a49d08546cd863",
+    "review": "7db1dbeafeaa76edab9df702098479e95945157b8cfcb134730ec925fb2f36a5",
+    "videos": {
+      "pair": "1920,1080,10/1,100",
+      "target": "1280,720,10/1,100"
+    }
+  },
+  "pair03_turn": {
+    "sequence": "turn",
+    "frames": 100,
+    "start": 800,
+    "end": 899,
+    "manifest": "417d0c161ade5e6b93e06d31ffa42c1b159e1f052bf297075ae5845860640d83",
+    "inputs": "07c30616cc117c0b8d21ec6891e982e2f58317109267fe1816dbeb27bfea6736",
+    "review": "2163cadd4286a0cd5a34cd29843ab7087704c49c7271b71e73d2828d653eeee6",
+    "videos": {
+      "pair": "1920,1080,10/1,100",
+      "target": "1280,720,10/1,100"
+    }
+  },
+  "pair03_turn_brake": {
+    "sequence": "turn_brake",
+    "frames": 100,
+    "start": 910,
+    "end": 1009,
+    "manifest": "74f6c99af3d706ff69c420ea542b35873513aa439969bd442c07404a2d6b3fb7",
+    "inputs": "7688d80088598613386302dc6c8ae7aa2e6ee464ae2f4c3fc6f9ebb6e3b6161b",
+    "review": "4cd6a33b63d84a12221205772c0827a6177869d66ad0d6827882380216d98ccf",
+    "videos": {
+      "pair": "1920,1080,10/1,100",
+      "target": "1280,720,10/1,100"
+    }
+  }
+}

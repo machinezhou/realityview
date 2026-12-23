@@ -37,15 +37,26 @@ def routes(m):
             if len(found)==2: return found
     raise ValueError(list(found))
 
-def roads(m):
+def ground(w, point):
+    x,y,z=map(float,point)
+    hits=w.cast_ray(c.Location(x,y,z+1.5),c.Location(x,y,z-1.5))
+    heights=[a.location.z for a in hits if a.label==c.CityObjectLabel.Roads]
+    return min(heights,key=lambda h:abs(h-z)) if heights else None
+
+def roads(m,world):
     for a in m.generate_waypoints(1.0):
         for b in a.next(1.02):
             def edges(w):
                 t=w.transform
                 x=xyz(t.location)
+                height=ground(world,x)
+                if height is None: return None
+                x[2]=height
                 d=xyz(t.get_right_vector())*w.lane_width/2
                 return [(x-d).tolist(),(x+d).tolist()]
-            yield [edges(a),edges(b),*[ [str(l.type),l.width] for l in (a.left_lane_marking,a.right_lane_marking)]]
+            u,v=edges(a),edges(b)
+            if u is None or v is None: continue
+            yield [u,v,*[ [str(l.type),l.width] for l in (a.left_lane_marking,a.right_lane_marking)]]
 
 def lut():
     v,u=np.mgrid[:640,:640]+.5-320
@@ -69,7 +80,7 @@ def run():
     w.apply_settings(cfg)
     m=w.get_map()
     tracks=routes(m)
-    save(out/'roads.json',list(roads(m)))
+    save(out/'roads.json',list(roads(m,w)))
     lib=w.get_blueprint_library()
     cars=[]
     for i,color in enumerate(['25,40,90','200,30,20','180,190,190']):
@@ -102,7 +113,13 @@ def run():
     save(out/'rig.json',dict(sensors=spec,base=base.tolist(),size=(2*xyz(box.extent)).tolist(),rig=RIG,fish='equidistant 640 diameter 180deg',map='Town02',split='dev',seed=0,version=client.get_server_version()))
     k,row,col,invalid=lut()
     L=c.VehicleLightState
-    for j,event in enumerate(['straight','left','right','hazard','brake','turn','turn_brake','cut','occlusion','empty']):
+    events=['straight','left','right','hazard','brake','turn','turn_brake','cut','occlusion','empty']
+    selected=os.environ.get('WHITE_EVENTS','straight').split(',')
+    assert set(selected)<=set(events)
+    save(out/'plan.json',dict(events=selected,height='Roads collision ray at lane and vehicle centers',
+        seed=0,source=hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),fps=10))
+    for event in selected:
+        j=events.index(event)
         folder=out/event
         folder.mkdir()
         path=tracks['turn' if event.startswith('turn') else 'straight']
@@ -114,13 +131,17 @@ def run():
             for a,car in enumerate(cars):
                 raw=path[i+[0,32,16][a]].transform
                 tr=c.Transform(raw.location,raw.rotation)
-                tr.location.z+=.03
+
                 if a>=active: tr.location.z-=100
                 elif a==2 or (a==1 and event=='cut'):
                     frac=np.clip((i-15)/60,0,1)
                     offset=3.5*(1+np.cos(np.pi*frac))/2
                     tr.location-=tr.get_right_vector()*float(offset)
                     tr.rotation.yaw+=float(np.degrees(np.arctan(1.75*np.pi/24*np.sin(np.pi*frac))))
+                if a<active:
+                    h=ground(w,xyz(tr.location))
+                    if h is None: raise ValueError(('no ground',event,t,a))
+                    tr.location.z=h-base[2]
                 car.set_transform(tr)
                 brake=event in ('brake','hazard','turn_brake','occlusion') and 30<=i<70
                 blink=15<=i<85 and i%10<5
@@ -134,11 +155,13 @@ def run():
             assert snap.frame==fid
             poses=[snap.find(car.id).get_transform().get_matrix() for car in cars[:active]]
             imgs=[]
+            times=[]
             for sensor,q,local in streams:
                 im=q.get(timeout=30)
                 while im.frame<fid: im=q.get(timeout=30)
                 assert im.frame==fid and abs(im.timestamp-snap.timestamp.elapsed_seconds)<1e-6
                 np.testing.assert_allclose(im.transform.get_matrix(),np.array(poses[0])@local,atol=.0002,rtol=0)
+                times.append(round(im.timestamp*1e9))
                 imgs.append(np.frombuffer(im.raw_data,np.uint8).reshape(im.height,im.width,4)[:,:,:3].copy())
             if t<0: continue
             fish=np.array([np.stack(imgs[n:n+5])[k,row,col] for n in range(0,20,5)])
@@ -146,7 +169,7 @@ def run():
             stem=folder/f'{i:03}'
             np.save(str(stem)+'_fish.npy',fish[...,::-1].copy())
             np.save(str(stem)+'_gt.npy',imgs[-1][...,::-1].copy())
-            save(stem.with_suffix('.json'),dict(frame=fid,ns=round(im.timestamp*1e9),poses=poses,ids=[car.id for car in cars[:active]],ego_request=lights[0]))
+            save(stem.with_suffix('.json'),dict(frame=fid,ns=round(im.timestamp*1e9),poses=poses,ids=[car.id for car in cars[:active]],ego_request=lights[0],exposure_ns=times[:20:5]))
             save(folder/f'{i:03}_labels.json',dict(request=lights[:active],phase_valid=False))
         print(event,flush=True)
     for s,_,_ in streams: s.stop()
