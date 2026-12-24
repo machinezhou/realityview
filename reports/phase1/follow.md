@@ -2,7 +2,7 @@
 
 工程 PASS。两段构图评审建议保留 6 米作为下一轮默认对照，4.5 米用于视差敏感性，8 米用于遮挡压力测试。模型和真实域质量 NOT_RUN。样本只覆盖一张地图、一种天气、一台自车。三组同时改变距离、俯角与视场以配平构图，不能做单变量高度因果推断。
 
-[参数、统计和文件哈希](follow.json) · [机位定义](../../docs/retired/follow/README.md) · [采集](../../work/scripts/follow_gt.py) · [导出](../../work/scripts/follow_media.py)
+[参数、统计和文件哈希](follow.json) · [机位定义](../../docs/archive/retired/follow/README.md) · [采集](../../work/scripts/follow_gt.py) · [导出](../../work/scripts/follow_media.py)
 
 CARLA 0.9.15，Town02，Epic，ClearNoon，交通灯统一绿灯，Traffic Manager 种子 20261220 和 20261229，出生点 23 和 68。每段一次世界运行，三台 RGB 和三台评估用半分辨率实例相机刚性固定。每个时刻核对世界帧号和相机时间，无偏差。每路原生 960×540、20 fps、240 帧。4.5、6、8 米分别后移 9.5、10、10.5 米，下俯 14.6094°、21°、28.2828°，水平视场 113.4071°、110°、104.8779°。横移、偏航和横滚均为零。完整 UE 偏移、传感器设置、车体包围盒见清单。
 

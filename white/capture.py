@@ -95,25 +95,38 @@ def lut():
 def run():
     client=c.Client('127.0.0.1',2200)
     client.set_timeout(90)
-    w=client.load_world('Town02')
+    town=os.environ.get('WHITE_MAP')
+    batch=json.loads(os.environ.get('RV_BATCH','{}'))
+    if town:
+        from multi_scene import PLAN,COLORS,choose,inventory,label,schedule
+        plan=batch.get('events',PLAN[town])
+        os.environ['WHITE_EVENTS']=','.join(a[0] for a in plan)
+    w=client.load_world(town or 'Town02')
     cfg=w.get_settings()
     cfg.synchronous_mode=True
     cfg.fixed_delta_seconds=.1
     w.apply_settings(cfg)
     m=w.get_map()
-    tracks=routes(m)
+    if town:
+        inventory(w,client,out)
+        tracks=choose(m,w,plan,batch.get('avoid',[]))
+        save(out/'tracks.json',{k:[[a.road_id,a.lane_id,a.s,*xyz(a.transform.location)] for a in v]
+                                for k,v in tracks.items()})
+    else:tracks=routes(m)
     save(out/'roads.json',list(roads(m,w)))
     from markings import extract
     objects=[[o.name,o.transform.get_matrix(),str(o.bounding_box)]
              for o in w.get_environment_objects(c.CityObjectLabel.RoadLines)]
     save(out/'lines.json',objects)
-    extract(objects,out)
+    if not town or town=='Town02':extract(objects,out)
+    else:save(out/'markings.json',dict(method='OpenDRIVE'))
     lib=w.get_blueprint_library()
     cars=[]
     for i,color in enumerate(['25,40,90','200,30,20','180,190,190']):
-        bp=lib.find('vehicle.tesla.model3')
+        bp=lib.find('vehicle.'+(batch.get('model','tesla.model3') if i==1 else 'tesla.model3'))
+        if town and i==1:color=batch.get('color',COLORS[int(town[-1])-1])
         bp.set_attribute('color',color)
-        spawn=tracks['straight'][i*20].transform
+        spawn=next(iter(tracks.values()))[i*20].transform
         spawn.location.z+=.5
         actor=w.spawn_actor(bp,spawn)
         actor.set_simulate_physics(False)
@@ -121,12 +134,13 @@ def run():
     w.tick()
     box=cars[0].bounding_box
     base=xyz(box.location)-[0,0,box.extent.z]
+    fleet=[dict(model=a.type_id[8:],base=(xyz(a.bounding_box.location)-[0,0,a.bounding_box.extent.z]).tolist(),size=(2*xyz(a.bounding_box.extent)).tolist()) for a in cars]
     streams=[]
     spec={}
     def camera(name,pos,yaw,pitch,width,height,fov,owner=0):
-        bp=lib.find('sensor.camera.rgb')
+        bp=lib.find('sensor.camera.'+(name if name in ('depth','instance_segmentation') else 'rgb'))
         for key,val in dict(image_size_x=width,image_size_y=height,fov=fov,motion_blur_intensity=0,exposure_mode='manual',shutter_speed=1200,exposure_compensation=0).items():
-            bp.set_attribute(key,str(val))
+            if bp.has_attribute(key):bp.set_attribute(key,str(val))
         tr=c.Transform(c.Location(*(base+pos)),c.Rotation(yaw=yaw,pitch=pitch))
         s=w.spawn_actor(bp,tr,attach_to=cars[owner])
         q=queue.Queue()
@@ -150,14 +164,18 @@ def run():
         factor=(distance-plane)/(6-plane)
         fov=float(2*np.degrees(np.arctan(np.tan(np.radians(27.5))/factor)))
         camera('witness'+str(a),[-distance,0,1]-base,0,0,640,320,fov,a)
-    save(out/'rig.json',dict(sensors=spec,base=base.tolist(),size=(2*xyz(box.extent)).tolist(),rig=RIG,fish='equidistant 640 diameter 180deg',map='Town02',split='dev',seed=0,version=client.get_server_version()))
+    if town:
+        for key in ('instance_segmentation','depth'):
+            camera(key,[-8,0,6],0,-21,1280,720,110)
+    save(out/'rig.json',dict(sensors=spec,fleet=fleet,base=base.tolist(),size=(2*xyz(box.extent)).tolist(),rig=RIG,fish='equidistant 640 diameter 180deg',map=town or 'Town02',split=('validation' if town=='Town05' else 'train' if town else 'dev'),seed=0,version=client.get_server_version()))
     k,row,col,invalid=lut()
     L=c.VehicleLightState
     events=['straight','left','right','hazard','brake','turn','turn_brake','cut','occlusion','empty']
     events.append('fence')
+    if town:events=[a[0] for a in plan]
     selected=os.environ.get('WHITE_EVENTS','straight').split(',')
     assert set(selected)<=set(events)
-    save(out/'plan.json',dict(events=selected,variants=int(os.getenv('WHITE_VARIANTS','0')),height='Roads collision ray at lane and vehicle centers',
+    save(out/'plan.json',dict(events=selected,settings=plan if town else None,variants=int(os.getenv('WHITE_VARIANTS','0')),height='Roads collision ray at lane and vehicle centers',
         seed=0,source=hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),fps=10))
     variants=int(os.getenv('WHITE_VARIANTS','0'))
     for variant,event in ([(v,e) for v in range(1,variants+1) for e in selected]
@@ -165,13 +183,19 @@ def run():
         j=events.index(event)
         folder=out/(f'{variant:02}_{event}' if variant else event)
         folder.mkdir()
-        path=tracks['turn' if event.startswith('turn') else 'straight']
+        path=tracks[plan[j][1] if town else ('turn' if event.startswith('turn') else 'straight')]
         if event=='fence':path=fence_route(m,w)
         weather=c.WeatherParameters.CloudyNoon
         if variant:
             weather.cloudiness=float([15,45,75][(variant-1)%3])
             weather.sun_altitude_angle=float([35,55,75][(variant-1)//3])
             weather.sun_azimuth_angle=float(variant*37)
+        if town:
+            _,_,step,gap,alt,cloud,wet,mode=plan[j]
+            weather.sun_altitude_angle=float(alt)
+            weather.sun_azimuth_angle=float(55*int(town[-1]))
+            weather.cloudiness=float(cloud)
+            weather.wetness=float(wet)
         w.set_weather(weather)
         for t in range(-10,N):
             i=max(t,0)
@@ -179,20 +203,25 @@ def run():
             masks=[]
             commands=[]
             active=3 if event=='occlusion' else 1 if event=='empty' else 2
+            if town and mode=='empty':active=1
             for a,car in enumerate(cars):
-                raw=path[(i if a<active else 0)+[0,32,16][a]].transform
+                route_i=i
+                if town and plan[j][1].startswith('stop_'):
+                    route_i=i-min(20,max(0,i-30))
+                raw=path[(route_i if a<active else 0)+[0,gap if town else 32,16][a]].transform
                 tr=c.Transform(raw.location,raw.rotation)
+                if town and abs(tr.rotation.pitch)<.1:tr.rotation.pitch=0.
 
                 if a>=active: tr.location.z-=100
-                elif a==2 or (a==1 and event=='cut'):
+                elif a==2 or (a==1 and (event=='cut' or (town and plan[j][1].startswith('merge_')))):
                     frac=np.clip((i-15)/60,0,1)
                     offset=3.5*(1+np.cos(np.pi*frac))/2
                     tr.location-=tr.get_right_vector()*float(offset)
-                    tr.rotation.yaw+=float(np.degrees(np.arctan(1.75*np.pi/24*np.sin(np.pi*frac))))
+                    tr.rotation.yaw+=float(np.degrees(np.arctan(1.75*np.pi/(60*step if town else 24)*np.sin(np.pi*frac))))
                 if a<active:
                     h=ground(w,xyz(tr.location))
                     if h is None: raise ValueError(('no ground',event,t,a))
-                    tr.location.z=h-base[2]
+                    tr.location.z=h-fleet[a]['base'][2]
                 commands.append(c.command.ApplyTransform(car.id,tr))
                 # Request an interval. CARLA's indicator material already flashes.
                 brake=event in ('brake','hazard','turn_brake','occlusion') and 30+6*a<=i<70+6*a
@@ -206,6 +235,7 @@ def run():
                     phase=5+(variant*7+j*3+13*a)%32
                     mode=(variant+j+3*a)%4 if phase<=i<phase+53 else 0
                     left,right=bool(mode&1),bool(mode&2)
+                if town:brake,left,right=schedule(mode,a,i)
                 lights.append([brake,left,right])
                 mask=sum(int(bit) for on,bit in zip(lights[-1],[L.Brake,L.LeftBlinker,L.RightBlinker]) if on)
                 masks.append(mask)
@@ -229,6 +259,7 @@ def run():
                 times.append(round(im.timestamp*1e9))
                 imgs.append(np.frombuffer(im.raw_data,np.uint8).reshape(im.height,im.width,4)[:,:,:3].copy())
             if t<0: continue
+            if town:label(folder,i,imgs,poses,spec)
             fish=np.array([np.stack(imgs[n:n+5])[k,row,col] for n in range(0,20,5)])
             fish[:,invalid]=0
             stem=folder/f'{i:03}'

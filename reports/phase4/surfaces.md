@@ -1,6 +1,6 @@
 # 4.5 第三、四项 · 局部测距与历史来源选择
 
-2026-12-21 · [专项](../../docs/retired/depth/README.md#45-针对性优化) · [前两项](canopy.md) · [全片对照](surfaces/overview.csv) · [分类与实例](surfaces/targets.csv) · [源测距](surfaces/source.csv) · [逐帧](surfaces/frames.csv) · [时序](surfaces/temporal.csv) · [复核回执](surfaces/receipt.json)
+2026-12-21 · [专项](../../docs/archive/retired/depth/README.md#45-针对性优化) · [前两项](canopy.md) · [全片对照](surfaces/overview.csv) · [分类与实例](surfaces/targets.csv) · [源测距](surfaces/source.csv) · [逐帧](surfaces/frames.csv) · [时序](surfaces/temporal.csv) · [复核回执](surfaces/receipt.json)
 
 **推荐保留局部小幅校正加历史复核（patch_guard）作开发候选。桥类与植被有净收益，右侧草坡仍未恢复。** 全片空间一致率再增 0.517 个百分点，缺口增加 0.013 个百分点。工程核验 PASS，空间及观感验收仍 FAIL。未替换冻结基线，独立场景 NOT_RUN。
 

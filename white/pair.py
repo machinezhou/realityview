@@ -26,12 +26,13 @@ def project(points,rig):
         result.append(np.column_stack((320+right*scale,320-h*scale,forward)))
     return result
 
-def build(src,dst,rig,inventory):
+def build(src,dst,rig,inventory,omit_traffic=False):
     roads=src.parent/'roads.json'
     marks=src.parent/'markings.json'
     layer=compile_map(load(inventory))
     assert rig['map']==layer['map']
-    g=Renderer(rig,load(roads),load(marks),layer)
+    marking_data=load(marks)
+    g=Renderer(rig,load(roads),None if marking_data.get("method")=="OpenDRIVE" else marking_data,layer)
     table=np.array([o['semantic'] for o in layer['elements']])
     target,attrs=rig['sensors']['target']
     assert [float(attrs[k]) for k in ('image_size_x','image_size_y','fov')]==[W,H,110]
@@ -52,6 +53,7 @@ def build(src,dst,rig,inventory):
             assert frame['frame']==frames[-1]['frame']+1
             assert abs(frame['ns']-prev[0]-100000000)<1000
         sr,prev,view=snapshot(frame,rig,prev)
+        if omit_traffic:sr['actors']=sr['actors'][:1]
         signal=load(src/(name+'_ego2.json'))
         assert signal['frame']==sr['frame']
         sr['static_layer']='static.json'
@@ -82,7 +84,7 @@ def build(src,dst,rig,inventory):
                            anchors=anchors,history=int(np.count_nonzero(a[:,:,3]&2)),
                            static_pixels=np.bincount(c.ravel(),minlength=len(PALETTE))[3:].tolist(),
                            vehicle_pixels=np.bincount(k[c==2],minlength=1+len(sr['actors']))[1:].tolist()))
-    save(dst/'manifest.json',dict(source=str(src),rig=sha(src.parent/'rig.json'),roads=sha(roads),
+    save(dst/'manifest.json',dict(source=str(src),omit_traffic=omit_traffic,rig=sha(src.parent/'rig.json'),roads=sha(roads),
         static=static_hash,inventory=sha(inventory),markings=sha(marks),asset=sha(ASSET),renderer=g.ctx.info['GL_RENDERER'],gl=g.ctx.info['GL_VERSION'],
         sources={p.name:sha(p) for p in Path('white').glob('*.py')},frames=frames))
 

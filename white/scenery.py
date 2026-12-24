@@ -13,7 +13,7 @@ CODES=dict(Buildings=3,Poles=11,TrafficLight=5,TrafficSigns=6,Vegetation=7,
 BASE=1024
 
 def compile_map(inventory):
-    assert inventory['map'].endswith('/Town02') and inventory['version'].startswith('0.9.15')
+    assert inventory['map'].split('/')[-1] in ('Town01','Town02','Town03','Town04','Town05') and inventory['version'].startswith('0.9.15')
     elements=[]
     seen=set()
     for o in sorted(inventory['objects'],key=lambda o:o['id']):
@@ -42,7 +42,7 @@ def compile_map(inventory):
                              center=c.tolist(),half=h.tolist(),rotation=rot.tolist(),
                              anchor=anchor.tolist(),form=form))
     assert len(elements)+BASE<2**16
-    return dict(map='Town02',version='static-v2',coordinates='CARLA world metres',
+    return dict(map=inventory['map'].split('/')[-1],version='static-v2',coordinates='CARLA world metres',
                 semantics=NAMES,elements=elements)
 
 def cube():

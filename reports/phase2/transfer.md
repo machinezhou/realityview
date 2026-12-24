@@ -1,6 +1,6 @@
 # Town01 未使用路段的 8 米验证
 
-2026-12-20 · [开发路段结果](recovery.md) · [空间方案](../../docs/retired/geometry/README.md) · [对照协议](../../docs/retired/validation/README.md)
+2026-12-20 · [开发路段结果](recovery.md) · [空间方案](../../docs/archive/retired/geometry/README.md) · [对照协议](../../docs/archive/retired/validation/README.md)
 
 ## 先看右转
 

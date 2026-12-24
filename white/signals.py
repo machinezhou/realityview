@@ -13,8 +13,9 @@ def measure(crop):
     return [min(chroma(x,27,20,9,0) for x in (45,215)),
             chroma(28,27,12,8,1),chroma(240,27,12,8,1)]
 
-def sample(crop,request,previous):
-    scores=measure(crop)
+def sample(crop,request,previous,model='tesla.model3'):
+    from rear_meter import scores as read_meter
+    scores=measure(crop) if model=='tesla.model3' else read_meter(crop,model)
     state=[]
     for cmd,value,(low,high) in zip(request,scores,[(52,85),(31,55),(31,55)]):
         # A stable OFF request precludes emission. Check for conflicting optical
@@ -30,6 +31,7 @@ def sample(crop,request,previous):
     return dict(state=state,valid=[v is not None for v in state],chroma=scores)
 
 def run(src):
+    fleet=json.loads((src.parent/'rig.json').read_text()).get('fleet')
     history={}
     last_ego=[True]*3
     for i in range(100):
@@ -44,7 +46,8 @@ def run(src):
             json.dump(dict(frame=frame['frame'],state=ego['state'],valid=ego['valid']),f)
         control=json.loads(Path(str(stem)+'_labels.json').read_text())
         assert len(control['request'])==len(witness)==len(frame['ids'])
-        labels=[sample(img,cmd,prior) for img,cmd,prior in zip(witness,control['request'],previous)]
+        labels=[sample(img,cmd,prior,fleet[j]['model'] if fleet else 'tesla.model3')
+                for j,(img,cmd,prior) in enumerate(zip(witness,control['request'],previous))]
         history=dict(zip(frame['ids'],control['request']))
         with open(str(stem)+'_optical2.json','x') as f:
             json.dump(dict(frame=frame['frame'],actors=labels,readback=control['readback']),f)

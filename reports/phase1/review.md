@@ -1,6 +1,6 @@
 # RealityView 第一阶段技术评审
 
-2026-12-19 至 2026-12-20，本机离线研究。以[总体设计](../../README.md)和[对照协议](../../docs/retired/validation/README.md)为准。历史视频复审见[冻结路线证据](history.md)。本次没有训练、追加微调、大批量采集或改动 P0。
+2026-12-19 至 2026-12-20，本机离线研究。以[总体设计](../../README.md)和[对照协议](../../docs/archive/retired/validation/README.md)为准。历史视频复审见[冻结路线证据](history.md)。本次没有训练、追加微调、大批量采集或改动 P0。
 
 ## 结论
 

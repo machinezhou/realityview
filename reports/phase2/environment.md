@@ -1,6 +1,6 @@
 # 8 米 Follow 全环境观测恢复
 
-2026-12-20 · 第二阶段研究对照 · [前一版](lines.md#路面重投影与近机位) · [六轮结果](space.md) · [机位定义](../../docs/retired/follow/README.md) · [复跑步骤](../../work/scripts/space/environment.sh)
+2026-12-20 · 第二阶段研究对照 · [前一版](lines.md#路面重投影与近机位) · [六轮结果](space.md) · [机位定义](../../docs/archive/retired/follow/README.md) · [复跑步骤](../../work/scripts/space/environment.sh)
 
 [8 米同位参考与小黑块核对](visibility.md) · [连续位移复核](#连续位移复核) · [自车误判修正](#自车误判复核)
 

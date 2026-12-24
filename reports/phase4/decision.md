@@ -1,6 +1,6 @@
 # 4.5 五项判断规则复核
 
-[专项设计](../../docs/retired/depth/README.md#45-针对性优化) · [前次审计](logic.md) · [全片结果](decision/overview.csv) · [分组](decision/targets.csv) · [源距离](decision/source.csv) · [回执](decision/receipt.json)
+[专项设计](../../docs/archive/retired/depth/README.md#45-针对性优化) · [前次审计](logic.md) · [全片结果](decision/overview.csv) · [分组](decision/targets.csv) · [源距离](decision/source.csv) · [回执](decision/receipt.json)
 
 2026-12-21 至 22。**工程复核 PASS，空间质量 FAIL，独立场景 NOT_RUN。五项组合不替换基线。** 近地先区分高度、局部写入必须有本点依据、远近来源均可举证的原则保留。撤销缺证回短与邻域推定同高的方案，不以同类估深的多时刻表决裁决冲突。上方重分组的检验保留，整套换倍率方案不采用。旧基线与旧四项保留作对照，不因此认可其中已知错误。
 

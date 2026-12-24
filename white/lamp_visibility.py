@@ -63,16 +63,19 @@ def one_view(points,view,rig,arrays,idx):
         blocked[ii]=(~own&(depth>0)&(depth<x-.14))|(own&(depth<x-.14))
     return uv,active,visible,blocked
 
-def evaluate(frame,rig,a):
+def evaluate(frame,rig,a,views=VIEWS):
     poses=a['poses']
     np.testing.assert_allclose(frame['poses'],poses,atol=.0001,rtol=0)
     relative=np.linalg.inv(poses[0])@poses
-    lamps=apertures()
+    from rear_meter import rear
     result=[]
     for idx,transform in enumerate(relative,1):
+        fleet=rig.get('fleet')
+        actor=fleet[idx-1] if fleet else None
+        lamps=rear(actor) if actor and actor['model']!='tesla.model3' else apertures()
         by_view={}
         points=np.vstack([p for _,_,_,p in lamps])@transform[:3,:3].T+transform[:3,3]
-        for view in VIEWS:
+        for view in views:
             eye=np.array(rig['sensors']['target' if view=='target' else view+'forward'][0])[:3,3]
             camera=(eye-transform[:3,3])@transform[:3,:3]
             uv,active,visible,blocked=one_view(points,view,rig,a,idx)

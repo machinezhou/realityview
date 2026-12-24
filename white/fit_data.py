@@ -86,7 +86,12 @@ def supervision(src,group,t,regions):
     for row in regions:
         a=row['actor']
         k='BLR'.index(row['channel'])
-        state=labels[a]['state'][k]
+        states=labels[a]['state']
+        state=states[k]
+        if k and states[1]!=states[2]:
+            # During a hazard request conflicting optical evidence is unknown.
+            request=read(src/f'{t:03}_labels.json')['request'][a]
+            if request[1] and request[2]:state=None
         for part in row['regions']['target'].values():
             if part['status']!='visible':continue
             x,y,r,b=part['box']

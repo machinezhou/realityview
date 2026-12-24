@@ -1,9 +1,9 @@
 # 当前状态
 
-[总体设计](README.md) · [阶段 02 设计](docs/design/network.md) · [长期规则](AGENTS.md) · [资源配置](work/configs/resource_limits.json)
+[项目首页](README.md) · [设计总目录](docs/design/README.md) · [实验报告](reports/README.md) · [长期规则](AGENTS.md)
 
-**阶段 02 细节传递对照完成，待审核。画质与灯态未通过。** [控制变量报告](reports/white/detail01.md) · [首轮结果](reports/white/fit01.md) · 本机审片 `runs/detail_review02/index.html`。
+**阶段 2.3 万帧 S/M 容量对照完成，等待用户审核。** [结果与视频说明](reports/white/m23.md)。工程通过，跨地图画质未通过。两版第 15 轮最佳，M 改善部分车辆细节，背景、车色与灯态仍有缺陷。
 
-- 保留原 1280×720 监督及首轮权重。六组续训未恢复清晰度。仅监督对齐边缘能恢复部分纹理，但出现错贴、网格纹，整帧误差升高。诊断分支未替换原模型。
-- 下一步待审核。建议保留全图损失，检验能否仅靠推理输入辨别可靠纹理。原网络的实际选点与投影对齐需分开评估。
-- [场景覆盖计划](docs/design/pairs.md#场景覆盖计划)尚未执行。未进入第三阶段。
+- 先看 runs/m23train/review/common.mp4 与 new.mp4。两版权重分别在 runs/s23train/ 和 runs/m23train/，保留 best15.pt、末轮与全部配对缓存。清单 runs/s23/coverage.json。
+- 下一步建议先诊断环视可见区域内的细节传递及颜色错误。L、五万帧未启动。Town10HD 保持封存。
+- CARLA 阶段验收后按[实车迁移设计](docs/design/sim2real.md)从 ParkOcc 最小包核验开始。目前仅核对公开说明，实包、直接迁移与适配均未运行。

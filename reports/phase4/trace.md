@@ -1,6 +1,6 @@
 # 4.2 逐环节追踪与影响范围排序
 
-2026-12-21 · [专项](../../docs/retired/depth/README.md) · [4.1 基线](distribution.md) · [完整优先级表](trace/priority.csv) · [执行和校验记录](trace/receipt.json)
+2026-12-21 · [专项](../../docs/archive/retired/depth/README.md) · [4.1 基线](distribution.md) · [完整优先级表](trace/priority.csv) · [执行和校验记录](trace/receipt.json)
 
 **结论。** 先查大面积植被、建筑的距离与覆盖，再查人行道和桥。前两类占两段环境净增的 **74.00%**，前四类占 **89.05%**。已确认部分远处值在模型原始输出中就偏近，近地规则会把高于路面的物体投远，车体包围区域会限制补入。仍未确定各机制的独立收益，也未找到一个能解释全片的共同根因。
 

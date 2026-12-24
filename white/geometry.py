@@ -69,6 +69,9 @@ def snapshot(frame,rig,previous=None):
     base=np.eye(4)
     base[:3,3]=rig['base']
     poses=np.array(frame['poses'])@base
+    fleet=rig.get('fleet',[rig]*len(poses))[:len(poses)]
+    for i,actor in enumerate(fleet):
+        poses[i,:3,3]+=poses[i,:3,:3]@(np.array(actor['base'])-base[:3,3])
     ids=frame['ids']
     assert len(set(ids))==len(ids)==len(poses)
     world=FLIP@poses@FLIP
@@ -82,7 +85,7 @@ def snapshot(frame,rig,previous=None):
         if previous and key in previous[1]:
             vel=(world[0,:3,:3].T@(m[:3,3]-previous[1][key][:3,3]) / ((frame['ns']-previous[0])*1e-9)).tolist()
         actors.append(dict(track=key,category='sedan',bottom=t[:3,3].tolist(),rotation=t[:3,:3].tolist(),
-                           size=rig['size'],confidence=1,velocity=vel))
+                           size=fleet[len(actors)]['size'],confidence=1,velocity=vel))
     sr=dict(frame=frame['frame'],ns=frame['ns'],ego=world[0].tolist(),actors=actors,
             ego_lights=[None]*3,ego_valid=[False]*3)
     return sr,(frame['ns'],dict(zip(ids,world))),view
@@ -143,6 +146,7 @@ class Renderer:
         if layer:fixed=np.vstack((fixed,mesh(layer)))
         self.mesh=[ctx.simple_vertex_array(p,ctx.buffer(v.tobytes()),'vertex')
                    for v in (fixed,sedan(rig['size']))]
+        self.vehicles={tuple(rig['size']):self.mesh[1]}
         self.spec=[(1,'f4'),(4,'f2'),(1,'u2'),(1,'u4'),(2,'f2'),(4,'u1')]
         self.targets=[]
         for _ in range(2):
@@ -173,7 +177,14 @@ class Renderer:
                 self.program[name].write(val.T.astype('f4').tobytes())
             self.program['idx'].value=i
             self.program['prior'].value=prior
-            self.mesh[int(i>0)].render()
+            if not i:
+                self.mesh[0].render()
+            else:
+                size=tuple(a['size'])
+                if size not in self.vehicles:
+                    buf=self.ctx.buffer(sedan(size).tobytes())
+                    self.vehicles[size]=self.ctx.simple_vertex_array(self.program,buf,'vertex')
+                self.vehicles[size].render()
         self.last=current
         self.targets.reverse()
         result=[np.frombuffer(t.read(),dtype).reshape(H,W,n).squeeze()

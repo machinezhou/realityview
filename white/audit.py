@@ -48,7 +48,11 @@ def audit(d):
         assert row['source']==sha(path) and frame['ns']==sr['ns']==row['ns']
         assert frame['frame']==row['frame']==sr['frame']
         assert frame['exposure_ns']==[frame['ns']]*4
-        assert frame['ids']==[a['track'] for a in sr['actors']]
+        expected=frame['ids']
+        if manifest.get('omit_traffic'):
+            assert len(expected)==2
+            expected=expected[:1]
+        assert expected==[a['track'] for a in sr['actors']]
         if prev:
             assert prev['frame']+1==row['frame'] and abs(row['ns']-prev['ns']-10**8)<1000
         prev=row

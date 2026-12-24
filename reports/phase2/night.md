@@ -1,6 +1,6 @@
 # 8 米 Follow 的估深、空间占据与历史复核
 
-2026-12-21 · [设计](../../docs/retired/geometry/README.md) · [协议](../../docs/retired/validation/README.md) · [上版全帧恢复](recovery.md) · [转弯与草坡问题](transfer.md)
+2026-12-21 · [设计](../../docs/archive/retired/geometry/README.md) · [协议](../../docs/archive/retired/validation/README.md) · [上版全帧恢复](recovery.md) · [转弯与草坡问题](transfer.md)
 
 ## 看哪段
 

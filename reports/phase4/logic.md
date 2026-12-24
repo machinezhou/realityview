@@ -1,6 +1,6 @@
 # 4.5 判断逻辑审计
 
-2026-12-21 · [专项设计](../../docs/retired/depth/README.md#45-针对性优化) · [分路线计数](logic.json) · [只读复核程序](../../work/scripts/phase4/logic_audit.py)
+2026-12-21 · [专项设计](../../docs/archive/retired/depth/README.md#45-针对性优化) · [分路线计数](logic.json) · [只读复核程序](../../work/scripts/phase4/logic_audit.py)
 
 **建议先修近地高度假设，再处理长短间隔冲突。** 四项组合仍保留了绝大多数已查明的人行道偏差。原四项中，间隔选择影响最广，局部校正的实际证据范围与此前说明有明显差距。保留开发对照，暂不晋升为通用方案。
 

@@ -9,6 +9,6 @@
 - [过时Generation-first设计](2026-12-16/generation_first_prior/README.md)
 - [合并前交接副本](2026-12-16/handoffs/CODEX_HANDOFF.md)：仅供追溯。
 
-- [旧视觉估深与生成补全](../retired/README.md)（含旧机位和验收协议）
+- [旧视觉估深与生成补全](retired/README.md)（含旧机位和验收协议）
 
 旧预训练优先、未来帧使用和视觉估深专项均已停止。旧报告中的本地路径可能涉及已清理的缓存或筛除样本。历史移动记录见[归档清单](../../reports/documentation/archive_map.json)。
