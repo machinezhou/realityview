@@ -12,5 +12,6 @@
 |2.3 背景模糊|[架构复审](white/architecture_review.md) · [坐标修正](white/coordinates.md)|[冻结权重追踪与分辨率对照](white/trace.md) · [细节还原与扩散](white/appearance_review.md)|
 |2.3 选点与细节|[重放深度强制取样](white/gt_sample01.md) · [独立选点训练与验证](white/selector01.md)|[单路选点与平均化](white/depth_choice.md)|
 |2.3 建筑墙面|[独立几何纠偏与纹理重建](white/wall01.md)|当前与历史鱼眼对照，无训练|
+|2.3 生成式修复|[Fixer 与 Difix 同帧对照](white/fixer01.md) · [Difix 五帧对照](white/difix01.md)|冻结 M，含算力实测及关键区域保护对照|
 
 V1.1 报告和轻量证据集中在 [white/](white/)。报告中的实现、行号和结论对应各自记录的版本，实验建议不构成执行授权。现行方案查[设计总目录](../docs/design/README.md)。旧路线证据保留原路径，见[历史归档](../docs/archive/README.md)。
