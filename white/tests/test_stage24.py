@@ -2,11 +2,13 @@
 from collections import Counter
 from pathlib import Path
 import unittest
+import tempfile
+from types import SimpleNamespace
 from unittest.mock import patch
 
 import numpy as np
 
-from collect24 import jobs, models
+from collect24 import jobs, models, original_jobs, allocation, groups, members
 from multi_data import Windows
 from multi_train import Schedule
 
@@ -38,9 +40,44 @@ class Stage24(unittest.TestCase):
                     self.assertEqual(event[1:-1],primary[original][1:-1])
                     self.assertEqual(factor,mode)
             counts[town] += len(job['events'])+len(job['omit'])
-        self.assertEqual(counts,{f'Town{i:02}':75 for i in range(1,5)})
+        self.assertEqual(counts,dict(Town01=87,Town02=38,Town03=87,Town04=88))
         self.assertEqual(len(routes),240)
         self.assertEqual(len(names),292)
+
+    def test_redistribute_only_unrecorded_groups(self):
+        batches = list(jobs())
+        self.assertEqual(len(set(b['prefix'] for b in batches)),48)
+        self.assertEqual(allocation(batches)['routes'],dict(Town01=70,Town02=30,Town03=70,Town04=70))
+        for before,after in zip(original_jobs(),batches,strict=True):
+            if before['town']!='Town02' or int(before['prefix'][3:])<6:
+                self.assertEqual(before,after)
+            for e,f in zip(before['events'],after['events'],strict=True):
+                self.assertEqual(e[2:],f[2:])
+                self.assertEqual(e[0].partition('_')[2],f[0].partition('_')[2])
+                self.assertEqual(f[0][1],after['town'][-1])
+        all_names = [n for b in batches for rows in groups(b).values() for n,_,_ in members(b,rows)]
+        self.assertEqual(len(set(all_names)),300)
+        self.assertEqual(sum(n.endswith('_missing') for n in all_names),8)
+
+    def test_rejection_is_group_local_and_replayable(self):
+        from prepare24 import qualify
+        b = next(jobs())
+        events = next(iter(groups(b).values()))
+        with tempfile.TemporaryDirectory(dir='work/tmp') as d:
+            root = Path(d)
+            for sub in ['logs','accepted','attempts']:
+                (root/sub).mkdir()
+            raw = root/'capture'
+            with (patch('prepare24.ROOT',root),patch('prepare24.guard'),
+                  patch('prepare24.verify_pair',return_value={}),
+                  patch('prepare24.subprocess.run',side_effect=[
+                      SimpleNamespace(returncode=42),SimpleNamespace(returncode=1)]) as start):
+                self.assertFalse(qualify(b,raw,events))
+                self.assertFalse(qualify(b,raw,events))
+                self.assertEqual(start.call_count,1)
+                self.assertEqual(list((root/'accepted').iterdir()),[])
+                with self.assertRaises(RuntimeError):
+                    qualify(b,root/'next',events)
 
     def test_one_use_in_regular_and_paired_windows(self):
         # Replace I/O only. Track the actual clip and frame passed to the model loader.

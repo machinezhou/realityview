@@ -45,7 +45,7 @@ def geometry_screen():
     return visible
 
 
-def choose(m,w,plan,avoid=(),dense=False):
+def choose(m,w,plan,avoid=(),dense=False,spacing=12.):
     # Reject paths that drive the elevated virtual camera through signal heads.
     heads=np.array([xyz(o.bounding_box.location) for o in
                     w.get_environment_objects(c.CityObjectLabel.TrafficLight)])
@@ -60,7 +60,7 @@ def choose(m,w,plan,avoid=(),dense=False):
             s=np.r_[0,np.cumsum(np.linalg.norm(np.diff(p,axis=0),axis=1))]
             return np.stack([np.interp(np.arange(0,s[-1],1.),s,x) for x in p.T],axis=1)
         # Include intermediate road points when the original spawn list is exhausted.
-        starts=m.get_spawn_points()+[a.transform for a in m.generate_waypoints(12.)]
+        starts=m.get_spawn_points()+[a.transform for a in m.generate_waypoints(spacing)]
     for file in avoid:
         with open(file) as f:
             for name,v in json.load(f).items():

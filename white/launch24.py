@@ -1,33 +1,11 @@
 """Hand off verified stage 2.4 data to one bounded training job. No restarts or cleanup."""
 from pathlib import Path
 import argparse
-import json
 import subprocess
 import sys
 import time
 
-from collect24 import ROOT, LIMITS, digest, guard, plan, read, write
-
-
-def await_inputs(dirs):
-    while True:
-        complete = True
-        for folder in dirs:
-            try:
-                status = read(folder/'execution.json')
-            except json.JSONDecodeError:
-                # The executor replaces the initial record with exit fields at teardown.
-                time.sleep(1)
-                status = read(folder/'execution.json')
-            if status.get('exit_code',0) or status.get('stop_reason'):
-                raise RuntimeError(f'{folder} did not complete, see stdout.log')
-            if 'exit_code' not in status:
-                complete = False
-                if time.time()>status['started_unix']+status['timeout_s']+120:
-                    raise TimeoutError(str(folder))
-        if complete:
-            return
-        time.sleep(30)
+from collect24 import ROOT, LIMITS, digest, guard, initialize, plan, read, write
 
 
 def sources():
@@ -43,17 +21,27 @@ def launch(queue,collector,prepare,name):
            '.conda/envs/white_fit/bin/python','-B','white/multi_train.py',
            str(dest),str(ROOT/'pairs'),'--expanded','--medium','--stage24']
     frozen=sources()
-    assert read(ROOT/'plan.json')==plan()
+    initialize()
+    setup = [[sys.executable,'-B','work/scripts/bounded_run.py','--kind','setup',
+              '--name',folder.name,'--',sys.executable,'-B',*script]
+             for folder,script in zip(jobs,[['white/collect24.py'],['white/prepare24.py','seal']])]
     write(queue/'submitted.json',dict(submitted=time.time(),jobs=list(map(str,jobs)),
-          command=cmd,sources=frozen,plan=digest(ROOT/'plan.json'),seed=4127,
+          command=cmd,setup=setup,sources=frozen,plan=digest(ROOT/'plan.json'),seed=4127,
           init='random',grid='40000 train, 1000 validation, full M',max_epochs=25))
-    print('Waiting for two bounded setup jobs',flush=True)
-    await_inputs(jobs)
+    for folder,command in zip(jobs,setup):
+        assert sources()==frozen and read(ROOT/'plan.json')==plan()
+        if not folder.exists():
+            subprocess.run(command,check=True)
+        status = read(folder/'execution.json')
+        assert status['command']==command[command.index('--')+1:]
+        assert status['exit_code']==0 and not status['stop_reason']
     assert sources()==frozen and read(ROOT/'plan.json')==plan()
     data=read(ROOT/'prepared.json')
     assert len(data['clips'])==300 and data['plan']==digest(ROOT/'plan.json')
     coverage=read(ROOT/'coverage.json')
-    assert not coverage['overlap']
+    assert data['coverage']==digest(ROOT/'coverage.json')
+    assert data['collected']==digest(ROOT/'collected.json')
+    assert not coverage['overlap'] and coverage['summary']['train']['routes']==320
     assert coverage['summary']['train']['frames']==40000
     assert coverage['summary']['validation']['frames']==1000
     assert all(digest(Path(k))==v for k,v in data['sources'].items())

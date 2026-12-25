@@ -112,7 +112,7 @@ def run():
         inventory(w,client,out)
         if dense:
             save(out/'roads.json',list(roads(m,w)))
-        tracks=choose(m,w,plan,batch.get('avoid',[]),dense=dense)
+        tracks=choose(m,w,plan,batch.get('avoid',[]),dense=dense,spacing=batch.get('spacing',12.))
         save(out/'tracks.json',{k:[[a.road_id,a.lane_id,a.s,*xyz(a.transform.location)] for a in v]
                                 for k,v in tracks.items()})
     else:tracks=routes(m)

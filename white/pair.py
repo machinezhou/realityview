@@ -4,6 +4,10 @@ from scenery import compile_map,BASE,PALETTE
 from PIL import Image, ImageDraw
 from geometry import (np, json, Path, ASSET, W, H, F, FLIP, OPT, Renderer, snapshot)
 
+class RouteRejected(Exception):
+    """Unusable initial association or ego occlusion in a captured route."""
+
+
 def sha(p):
     return hashlib.sha256(p.read_bytes()).hexdigest()
 
@@ -88,7 +92,8 @@ def build(src,dst,rig,inventory,omit_traffic=False,compressed=False):
         assert np.allclose(np.linalg.norm(n[:,:,:3][valid].astype('f4'),axis=1),1,atol=.002)
         assert not np.any(m[(a[:,:,3]&2)==0])
         if not t: assert not (a[:,:,3]&2).any()
-        assert (k==1).any() and (a[:,:,0]==5).any() and (a[:,:,0]==6).any()
+        if not ((k==1).any() and (a[:,:,0]==5).any() and (a[:,:,0]==6).any()):
+            raise RouteRejected((t,"occluded ego or lamp anchors"))
         anchors=[]
         for actor in sr['actors']:
             p=view@sr['ego']@np.r_[actor['bottom'],1]
