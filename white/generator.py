@@ -3,7 +3,7 @@ import math
 import torch
 from torch import nn
 import torch.nn.functional as F
-from temporal import Temporal, sample
+from temporal import Temporal, register_projection_grid, sample, target_rays
 
 
 def direction_lookup(rig,rays):
@@ -47,16 +47,10 @@ class Generator(Temporal):
         detail=width*3//8
         self.mode=mode
         s=self.surround
-        # Exact centre of indexed depth, with 4 px stride at fine scale.
-        y,x=torch.meshgrid(torch.arange(2,720,4)+.5,torch.arange(2,1280,4)+.5,indexing='ij')
-        a=math.radians(21)
-        f=640/math.tan(math.radians(55))
-        v=(y-360)/f
-        self.register_buffer('fine_rays',torch.stack([math.cos(a)-v*math.sin(a),
-            (640-x)/f,-math.sin(a)-v*math.cos(a)]))
+        self.register_buffer('fine_rays',target_rays(4))
         ids,grid=direction_lookup(s.rig,s.rays)
         self.register_buffer('directions',F.one_hot(ids,257)[:,:256].float().contiguous())
-        self.register_buffer('angular_grid',grid)
+        register_projection_grid(self,'angular_grid',grid)
         self.register_buffer('counts',ids.bincount(minlength=257)[:256].float())
         self.environment=nn.Conv2d(width+1,width,1,bias=False)
         self.reduce=nn.Conv2d(s.encoder[1][0].out_channels,detail,1)

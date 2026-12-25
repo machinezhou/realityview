@@ -9,9 +9,6 @@ class Search(Surround):
     def __init__(self,rig,shared):
         super().__init__(rig)
         self.shared=shared
-        # Depth is indexed at pixel centres, not the upper left corners.
-        self.rays += (0.5/8)*((self.rays[:,:,1]-self.rays[:,:,0])[:,:,None]+
-                         (self.rays[:,1]-self.rays[:,0])[:,None,:])
         self.query=nn.Sequential(block(128,64),nn.Conv2d(64,16*8,1))
         self.match=nn.Sequential(nn.Conv2d(32+8+3,24,1),nn.SiLU(),nn.Conv2d(24,4,1))
         nn.init.zeros_(self.match[-1].weight)

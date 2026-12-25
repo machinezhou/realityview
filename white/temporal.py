@@ -1,5 +1,6 @@
 """Causal, randomly initialized white-geometry + equidistant surround renderer."""
 import math
+from functools import partial
 import torch
 from torch import nn
 import torch.nn.functional as F
@@ -16,6 +17,24 @@ class Residual(nn.Module):
 def sample(x,grid):
     return F.grid_sample(x.float(),grid.float(),align_corners=False).to(x.dtype)
 
+def target_rays(stride):
+    # Depth is read at integer indices stride//2::stride. Project their pixel centres.
+    y,x=torch.meshgrid(torch.arange(stride//2,720,stride)+.5,
+                       torch.arange(stride//2,1280,stride)+.5,indexing='ij')
+    f=640/math.tan(math.radians(55))
+    a=math.radians(21)
+    down=(y-360)/f
+    return torch.stack([math.cos(a)-down*math.sin(a),(640-x)/f,
+                        -math.sin(a)-down*math.cos(a)])
+
+def _drop_legacy_grid(name,module,state_dict,prefix,*args):
+    state_dict.pop(prefix+name,None)
+
+def register_projection_grid(module,name,grid):
+    # Rebuild from the camera model. Old checkpoints cached corner-based grids.
+    module.register_buffer(name,grid,persistent=False)
+    module.register_load_state_dict_pre_hook(partial(_drop_legacy_grid,name))
+
 class Surround(nn.Module):
     """Two near-surface hypotheses and two independent ray depths per camera."""
     def __init__(self,rig,width=32):
@@ -26,12 +45,7 @@ class Surround(nn.Module):
         self.query=nn.Sequential(block(4*w,2*w),nn.Conv2d(2*w,4*4*3,1))
         self.match=nn.Sequential(nn.Conv2d(w,w//2,1),nn.SiLU(),nn.Conv2d(w//2,1,1))
         self.register_buffer('rig',torch.tensor([r[1:] for r in rig],dtype=torch.float))
-        y,x=torch.meshgrid(torch.arange(4,720,8),torch.arange(4,1280,8),indexing='ij')
-        f=640/math.tan(math.radians(55))
-        a=math.radians(21)
-        down=(y-360)/f
-        self.register_buffer('rays',torch.stack([math.cos(a)-down*math.sin(a),(640-x)/f,
-            -math.sin(a)-down*math.cos(a)]))
+        register_projection_grid(self,'rays',target_rays(8))
 
     def project(self,z):
         # [batch, hypothesis, H, W] -> [batch, camera, hypothesis, H, W, xy]
@@ -89,6 +103,18 @@ class Temporal(nn.Module):
         self.aux=nn.Sequential(nn.Conv2d(2*w,9*16,1),nn.PixelShuffle(4))
         y,x=torch.meshgrid(torch.arange(720),torch.arange(1280),indexing='ij')
         self.register_buffer('xy',torch.stack([(x+.5)/640-1,(y+.5)/360-1])[None])
+        y,x=torch.meshgrid(torch.arange(90),torch.arange(160),indexing='ij')
+        self.register_buffer('history_xy',torch.stack([(x+.5)/80-1,(y+.5)/45-1])[None],
+                             persistent=False)
+
+    def warp_history(self,history,offset,valid):
+        # Normalized displacements are scale independent. The identity grid is not.
+        shift=offset[:,:,4::8,4::8]
+        grid=(self.history_xy+shift).permute(0,2,3,1)
+        prev=sample(history,grid)
+        # Avoid round-off from normalized grid coordinates at stationary sites.
+        prev=torch.where((shift==0).all(1,keepdim=True),history,prev)
+        return prev*valid[:,None,4::8,4::8]
 
     def observe(self,fish,q,z,k):
         return self.surround(fish,q,z[:,None,4::8,4::8]),None
@@ -111,11 +137,12 @@ class Temporal(nn.Module):
         q=self.down(near)
         surround,detail=self.observe(fish,q,z,k)
         x=self.fuse(torch.cat([q,surround],1))
-        grid=(self.xy+m/self.xy.new_tensor([640,360])[None,:,None,None]).permute(0,2,3,1)
+        offset=m/self.xy.new_tensor([640,360])[None,:,None,None]
+        grid=(self.xy+offset).permute(0,2,3,1)
         warped=[]
         for i,cur in enumerate(x.split(1)):
             prev=torch.zeros_like(cur) if history is None else (
-                sample(history,grid[i:i+1,4::8,4::8])*valid[i:i+1,None,4::8,4::8])
+                self.warp_history(history,offset[i:i+1],valid[i:i+1]))
             r,u=self.gates(torch.cat([cur,prev],1)).sigmoid().chunk(2,1)
             proposal=self.update(torch.cat([cur,r*prev],1)).tanh()
             history=u*prev+(1-u)*proposal
