@@ -1,0 +1,9357 @@
+{
+ "date": "2026-12-25",
+ "head": "e97717ea3092d0fb14979088d28b8124be2c7f5d",
+ "seed": 4127,
+ "numpy": "2.5.5",
+ "opencv": "5.1.0",
+ "sha256": {
+  "runs/blur_review01/range.py": "c2d8e3150d43b8f7e90553e2bab9e5bc9e08a6eb92d86ba73b2c9ce3097d3bb0",
+  "runs/blur_review01/check.py": "f1efa8536258e3ffae63d2c5a0085512000abb174ca79e60b7ec4dab1d1daab1",
+  "runs/blur_review01/check2.py": "23a8611558c4a11f36444ea860724979486012393a291a78120bc2d9cff5a2fb",
+  "runs/blur_review01/summarize.py": "a3eeb292f90b8ca126008ab813ecc2f407cb626cdc0ff6601d0ac27ee15c81c9",
+  "runs/blur_review01/measure_videos.py": "2ed2a4a9b304a79de634d91127719a3d8b9cf44583e3eb38abf1d2b3a6c61c43",
+  "runs/split_review01/buildings.mp4": "5a33f1b4bc1e411ddffd32ef0ccec8cafd079cefb1b870f3f6fb6739e8a53348",
+  "runs/split_review01/turn.mp4": "aaf281974092c166f44bc0402884721250c2336f9d1a3030f9a7dac492cadaa2",
+  "runs/split_review01/trees.mp4": "be6663dee0c77daf538a249b0c119469cbc6601d38893b063c559dab6b9b7578",
+  "runs/split_review01/city.mp4": "dd93d0b0de7d93add15e28bf41b161adb430f26819433d095cdb37866f1d2018",
+  "white/multi_train.py": "639bbc367c3bdf17bdc5398f91dea398983ecbf2ce3dbb1cb50a639df8e61fee",
+  "white/scenery.py": "7404ff2119a499a70bd1ff63346dfaecb7b81ac9792edf6cb467f7fc41ec6d4c",
+  "white/readability.py": "bb47cf2240e4edfe9ffb4a96d2835f1a6957b27142620403fe0f2c3701f049a9",
+  "white/multi_report.py": "8041e0483fb97601a3fa1b30caec6a7126657c0e5876e6939ba2fcc62d7712a7",
+  "white/receipt.py": "e37383a71daab29ddf94e0e9c1b72a2347fdbdb250e7f205d1106737c75627e5",
+  "white/signals.py": "37c1f8b396ad7e3b2ae36c57b6cb761ab0591dec331d65e0a00749b585079e18",
+  "white/overfit_tail.py": "f13311ffb39d737bde18266f0600d412e4595156be7692a3399352fd838026b2",
+  "white/overfit.py": "cda87be72eb34304c440f848b6339aeef81aa70f7fd5fab06625c4a46717c1e8",
+  "white/trace_review.py": "298b9bd3a29759f050ff943b9a0195b3b0246c23a57b25daaaf655fa506b67fb",
+  "white/compare_static.py": "894f6fbb360576651233e4e869d18bc150f4dd4317dc3f3189a870e416527315",
+  "white/ray_review.py": "3bf71b2b5ec3c8f2efd0f1c7fc32e36ebf329972c57cad376e4be4f46d857629",
+  "white/isolation.py": "07eec0b91394026f4bd3065381748e7a0cb642c477ae312e7c6e2d1c624cd71c",
+  "white/fit_probe.py": "8b650966cd08f666b28b76bda770a606abfc4367e7d05c8526e3c198a0150bc8",
+  "white/audit.py": "ef92c2a0b2ed0ecc4d56fd3594dfdf4ba9638a340d6bb557ff37c8c35d431d3e",
+  "white/visibility_replay.py": "aedf7476e1523296c809b3b9ec545b00626ccc528cd6dc4b765d818f1baf1d5a",
+  "white/markings.py": "9a0e9635d30676df9ea74e87399782624b942973434ce1704f22e447dedb8f11",
+  "white/trace_peak.py": "7530ed588d3ef86729b2ce4e3ac9143db56ad6681ba4765dfba7e9e64903d61c",
+  "white/fit_data.py": "9f0e72b7c925614484e33fddcc05a243c5516848eea2185fe48df7b1fda8e65e",
+  "white/detail_cost.py": "feb6e17c5e148c51603bfcf3609dd36f13ee2882d9df1bcb306f25ca4e1574d7",
+  "white/ray_search.py": "439f090ad4fa45e873d7218f3f6efbf4fde48a7e7242ec204aa2aabfcdef52dd",
+  "white/review23.py": "00f63f954a3ffc67dc1200a9e59ea77154e5ed9dab94305e64ee6e2a073c2dfe",
+  "white/static_export.py": "9ba7ad5f4705e875626f6a45d7d76f6ef9f4a626159fe3818d8394213277fb6e",
+  "white/res_review.py": "efec473ce8d9c1f42698d665e5624b1c357aec34035c6f57f48e6fc388530852",
+  "white/detail_trial.py": "1fcacbdbeff1759e35b0d6f65d7fe06e00321d287638e09b701d5363e95e11df",
+  "white/fit_review.py": "fa1e02aaf6457db2e8689afbb346aba9dba1047a81db6a75a1133c1135a3f2f0",
+  "white/coverage23.py": "0072b0ef51081103bae055b2a3cf7e36b0ffd659befa2c0e98520a4c4c21705c",
+  "white/trace_shift.py": "36f294d9129fb0aeb2b6db894d031f34a525ac9e53f58cae2bcfc2eefe679320",
+  "white/probe.py": "28a85e4b3ab6189e52c40195e1e0e797f85e91e67f41331663ad30ce6691179d",
+  "white/multi_scene.py": "14beb1e14db4eadf47596dd1e971169fec353d8fa00f45e6bea4df225087b042",
+  "white/check.py": "4a34847e2edef13f233709e09c8fb68100afa12628c940532d15e99aeffc6c46",
+  "white/gen_trial.py": "9be153a72efa66c83a51f817c78d24ce462176c37884d48da4b00b4d69d50ff7",
+  "white/prepare23.py": "59a859465b563a25e8f3fbee8d6a7219e54d6407bded1b75b77afddab6cae6f5",
+  "white/gen_data.py": "400614875e01e523fc714ede03018a8c1da3ad895ddd5bbc34331a89582556b8",
+  "white/sandbox_test.py": "4475fcd6c061a3286f55ce9f68e7568e5b843379afd87ac2e40576f0162fb78b",
+  "white/res_train.py": "68be391c3bb14a97bb7f5e7cd85e8796bfff852b18f9754ae91187c48e7686f2",
+  "white/rear_meter.py": "0fb24042061be9686af2de5541c919dd35a9cc9d5d933143660ee5459950f8ac",
+  "white/res_capture.py": "0792f47c73cf481cb2a5944ef0d680b955d5ede692c7a9a7d4acaf193f79f2a8",
+  "white/capture.py": "35acecb2baa9ab5a377b55028444cb6df036609a2d44bbac7444d2206d210602",
+  "white/trace_layers.py": "7913557af001eb53bc86a2282dc3869193d44b770779c150e66779d8bcf380a9",
+  "white/input_only.py": "b2e434657f9f5d08bd7821bc920598ea08d5fac4d61844b5de054e4fb7d0f019",
+  "white/collect23.py": "82bfb78c868316a71eeed9138b205f69696a14754ccdf4e57a6e390fb1751f36",
+  "white/check_trace.py": "a16a7d45aef85e6e82dc9490c089d54f82c38d01832cdecc04e053c1c281e305",
+  "white/trace_tail.py": "df510989e7e0b4302d3a6e45252c9cf8ecca85ac0877b4ae39a7a65eab1247cb",
+  "white/trace_inputs.py": "d099f77daa34f0263212465df4c34d5acdb5206cfc7e843f272c620bd527c0fc",
+  "white/detail_review.py": "f01088e8a15c27fa49af618015ebdb22cffeaac8a94e25c3120efcf50e31b803",
+  "white/capacity_review.py": "8818a063623e789dfd5e85de27eb6cee336cce4900a58073304506509943dfb9",
+  "white/trace_summary.py": "9782aea91f0969fbec0c01832ce10e435ed0fdaba9c814ceb55985001001eaff",
+  "white/gallery.py": "fda229381461148523af7bf7f2b10cffcea43ccffb7c33d10bb85c6715dcb932",
+  "white/res_fit_review.py": "c3aabdbc81aaa89367971cf214cc50ea7cbc4feb6face6e918dde45ba84e9d3d",
+  "white/res_eval.py": "58d79ecbf37e4cc77339a81b0e8ac47bf2baf52ec7dfb7b2fbab479c78b43332",
+  "white/fit_compare.py": "18b7117a747352fc052a032fe6a10266b3cdec4ce79edbf6b524013389125a86",
+  "white/trace_depth.py": "ddbc743cd1f26e6bd9e8b886854e15c68582d7141d207d1531c96966b26bc13b",
+  "white/detail_focus.py": "4c52e12faa0383ec08b808c59cdd237a10e10c3ab7c7bc1d3cddada0c494d214",
+  "white/generator.py": "fa1cbd3cc273c20e9f1796af5917e9e0ae1a2522f300d963d767903c49aa3131",
+  "white/detail_probe.py": "3e031cc6cec6fe1f39aaa943cdc3c3481b2ba00e83d021445af7410558d34dbc",
+  "white/multi_data.py": "5a83c5a47a81caaccf872ce249b013b5e8bf6fb8eda606a7a972e850ecacd70f",
+  "white/multi_cache.py": "322ef6f0525952816bc8fdec8242d1296b7e1b5aebde4fb6820ab925098073ae",
+  "white/geometry.py": "d29699da7badfd840f1bef40f6cf07277f41c07cb2bef3280cc8ee0f5a458495",
+  "white/fit_ablation.py": "9630617aae442997e928be4b95f95838fa4e26341ae3645e43856c48ef2bb883",
+  "white/res_edges.py": "9f486d41135aa51baad606cec6bf35f66515eb7c80dd17400a7a456c92dbc504",
+  "white/overfit_loss.py": "03b561b25056b488c8d9d7ec266e88d29793be21ee906c3f3db8938001d074db",
+  "white/ray_trial.py": "1794cd2efc0cdd668c36debbc882c1a26e8182f8711a4de9e29bb44288f65717",
+  "white/calibrate23.py": "d3af3d038f52a050cd0e33e454b9c07504c7e14e2d5efd8e973f00ecebd1f0d4",
+  "white/multi_pair.py": "da332ff7e96dcd56e099419b5ed02c5d2f22b47f83d02d8dd980da0566eec87c",
+  "white/temporal.py": "201e701ca24c877144148747f74ffad14a84789aa2d5b05b9e618cd5a28d0b2f",
+  "white/res_fit.py": "43100e76eedfa879769cc12eadef80246e7d10363e023b7bd3cac926a8d30b74",
+  "white/gen_review.py": "7aa680e92ea14116b417979b813e25d8d577623add4390f01f198e9803214c7f",
+  "white/fit.py": "eda1bfdfd51c558f8cf2b54d2b36bf0be78d90fdd9e24050af90898925f5b4ce",
+  "white/smoke23.py": "bed85d7b6c4c7817a0a575e33c796dfe24b0cef34ee5ffc26d076364e4f4c7a2",
+  "white/verify.py": "be5c51a08a5ffdb5a93bf2ee2e03139ac40ba8c5664fdedd4d998a3ff7104945",
+  "white/pair.py": "f2df5d6c1b2a0d5133c4c8a7f9c2e2a6742e45112679fa4dc452e922298e1eb7",
+  "white/lamp_visibility.py": "b6d877727865f50f20de4d18a03d6db7e0faa547572f7beb8743b569ab43fc1a",
+  "white/scale_check.py": "ee52c8c9bbaf98c22edb5815bcb34bcf45f06e5ef8622924bae90fbc1bb07504",
+  "docs/design/RealityView-V1.1.pdf": "d65ad58c75da953342bf924a77bb4fe9b3948240ad2585587a3de57cfd46345a",
+  "runs/s23/coverage.json": "4d2a16774d4628f0f6ea5744230cccbb1d662d10155b8ade5a1e0f69fa1a5b06",
+  "work/configs/resource_limits.json": "6844dbb4dbdc1868ce0a8d879fb531cbae03ee63dd572aead6ec60e7b264816d",
+  "runs/s23train/config.json": "ad831c8bad38c61341bdafe6aeb83cb3bc858af55400fefd151cbcf081a46abb",
+  "runs/s23train/execution.json": "d9e983ae61515ebb2ea5d95ade436d0ef9516d1c419e39e97c3a107cfc864932",
+  "runs/s23train/result.json": "adf81491a396bae3f6dbd115870c2f0dc53b12155736693e7e230a3a40cb338c",
+  "runs/s23train/curve.csv": "f77c25248add8adbfc9c1ab61e254cc035c85af3848dd5c3ea5c7ed963a11dd4",
+  "runs/s23train/resources.csv": "d9f900000f32b1807fe4b8a21bc4fda217a957cac2c743861111e73cbd4809da",
+  "runs/m23train/config.json": "9cdb82feb693e80949749bc1a5630ba4a2c637cdb4ac730b5800e784993af170",
+  "runs/m23train/execution.json": "684b0b22ba1486618b288dcedc5178caf0ede8d8b8b637500162f4fe5c6473ae",
+  "runs/m23train/result.json": "49cb7de3d1434851cfe068cb0c008797aaa884e47efdac1fe54a1456650479aa",
+  "runs/m23train/curve.csv": "ab5471a79957c58491dbcf533205c462ebdc5c43f8cb9ec0546ccbf4548e1a30",
+  "runs/m23train/resources.csv": "aa0331169c171b68ae578bb7230c37377af0772b75b6c0dc3ef67d7158a5d47c",
+  "runs/multi_train01/config.json": "ca67e94143ce19df26bb9d44b78ed99e7b9d3119a33705f5643b3532ca071fbe",
+  "runs/multi_train01/execution.json": "35f40f61197f737c0e1c9212a1f1f15d8be89dec08548dd8bae422bf17edd96b",
+  "runs/multi_train01/result.json": "78055a5f35cbe01b047446dbe7e619cf47b43162381950e8e746b443e2d98008",
+  "runs/multi_train01/curve.csv": "ce83fdadc168d48216f2fe3b6599213174a80750b1e93c9d787ee19513700e3d",
+  "runs/multi_train01/resources.csv": "5a4eb6e9b21cda3c9d7218fc1ec4ee00aed9f4ea15e25cdc4457bb9b7d99ce30",
+  "runs/ray02/config.json": "447d1c648b99140da47195d2fa714436f8c455aea722187583b23c3d6df6a514",
+  "runs/ray02/execution.json": "c1916fae8b7bad55a9af6ef74ca30d4077205699019a5423178978bc615f7e00",
+  "runs/ray02/resources.csv": "b9081f8526b73ec73026ea732be506f7d2fa8f834c953d2de1ec0a4770d38937",
+  "runs/gen02/config.json": "139e038e1d271334484576f49fa38ca2e9d0e890e06f5bb10be2f765aa046784",
+  "runs/gen02/execution.json": "400db5ea0725df1898dca8c01b3f96a49dc98cbd3c2fded9ae39e3af244265b3",
+  "runs/gen02/resources.csv": "ecf1319382475d9984f7e54450ede1dfe467f8bf99420c7ef128b38f368267df",
+  "runs/memorize02/config.json": "a7cc48a8c5d826825b980ef160ddc800fcc6a5fe45261faf52a8cb9507ecefb4",
+  "runs/memorize02/execution.json": "b8bff325818db5b025c0f300c683ce777992f020d834df4005f1eb60a43d473c",
+  "runs/memorize02/resources.csv": "cd4e2a55dccb7213517cd7fe0fe7811862ce7ddc5e067e692e53d66c14cb42d0",
+  "runs/memorize03/config.json": "025570510104da53a98286434cc6b1f1b2f368e0001fa7d8d082c54abfacea04",
+  "runs/memorize03/execution.json": "2fb174e08a314cb2efe56088ae555373e9c6f6d050cb1efaa411f469f7ea44d1",
+  "runs/memorize03/resources.csv": "8ccb014e946be5267af2c3dc19465461c5a50ad946656fde0baa6212331b536e",
+  "runs/memorize04/config.json": "781875a6bcc7093d77cfd63428f5e704c004ab5038a025c65ad269819a44496b",
+  "runs/memorize04/execution.json": "bda6ba8697a1ae3f50e9b8abb08a13f12a83141e8021e09c689ded1fc3e1386c",
+  "runs/memorize04/resources.csv": "e47fd54fb293a4e75863e10f481d6833ba568414e89ad39da6dcca33187e8acf",
+  "runs/res_train01/config.json": "80c6da06b306ce56c4813c3e9947127c5ea72851de55ffb91ae2983fce861214",
+  "runs/res_train01/execution.json": "d79a931893437f75b0e0febd977f1ab0bf00d58fbd2db22f04da0d9eaa0c5072",
+  "runs/res_train01/resources.csv": "da5c4b4c0aa159e1e91bef925089184bf16385b33c14d403ac52189916161e96",
+  "runs/res_verify01/config.json": "c09ff055664821649cacd86d2fca6db89ac4fe53229b90c25e550e44d572b3ed",
+  "runs/res_verify01/execution.json": "8dbae1649a21ed52aff1996e13af38e7f8f61f7e93a2f4b8b964f9ce5f3ed130",
+  "runs/res_verify01/resources.csv": "9f92a875f14c55fa387fe323d90b4c4f7b55c1ccbe6cbe035898aace05231033",
+  "runs/res_eval01/execution.json": "b70c50b4386d1529de48ac72e922eb951a2e0fd628478866029e869f954b306d",
+  "runs/res_eval01/result.json": "62d01a05b25f99f7c66c9a01bd49d35f3cfb240e2d10b7c519874db05a9028af",
+  "runs/res_eval01/resources.csv": "a6b465cc5411f4e0a8460814efa88dcddc02c7644af9843421c6025d95df26c9",
+  "runs/trace_inputs01/execution.json": "dd742865ebd32e28dc4798fde7c4a8a03d4c00c13b17d62a0c067c963f5cbc23",
+  "runs/trace_inputs01/resources.csv": "7a5930df037e6f333b7f927218fb103a4f2994b3a50e480851b05013a7939048",
+  "runs/trace_depth01/config.json": "e4254abfd590f5723ad4f8a4ab18d384c133360521c682428395fa54af93f493",
+  "runs/trace_layers02/execution.json": "cdb3c45e1d3a0546836c3fdb0560c30d95022325a8e83a31559286d3e3313728",
+  "runs/trace_layers02/resources.csv": "949bdfc9e350457813955ed8421c18999ed20024b4ace1c4b69b9b8a67482d68",
+  "runs/trace_tail01/execution.json": "b04542994d73c2a69ac7ddc38dea0e049a1804236b5dc906b41ac3bc282d14c2",
+  "runs/trace_tail01/resources.csv": "fb8c96858d4e38cd26315b124dcf05d680b48b1c187043ae4e2649425ecd4af7",
+  "runs/trace_shift01/execution.json": "78991362a73f233202277a68cdbca8fd2a40d4b27a0c761a65db42fa6c98ecd8",
+  "runs/trace_shift01/resources.csv": "348722f36ad2970848c9c3a96a8ba709f9653ed9e59c7ee7f16805cb55724cdf",
+  "runs/blur_evidence01/execution.json": "c60830ffc2ba928235f579b7c2ffd5def95676ce61c17b66397692fd75857e05",
+  "runs/blur_evidence01/resources.csv": "1b4581d34c88b2169e1e2c896aa4c6ecdbfae128ad52577d273a840d45c9bea3",
+  "runs/blur_evidence02/execution.json": "560fcd38bd87ea165eea5b2008dc0fd72f8053325794dddff1d263d54f5afe61",
+  "runs/blur_evidence02/resources.csv": "4f57e40219ed7e877abcc4fce7589a38aed30f59b609ae4801017a36acc1a3c7",
+  "runs/blur_range01/execution.json": "85353595651c33858f8a2f0c3a8fcfa6a4ce0eb10e7e062aedc3b5b267ebd7fd",
+  "runs/blur_range01/resources.csv": "ade1b18aa327cad35a6c2ceb02615f9b74c2e1134542bef329b168067c4bf14f",
+  "runs/trace_review/summary.json": "03b71f55269572c7a4cde2ed9c300975b241e31d343b3cbff33fc37a66cf9168",
+  "runs/trace_review/peaks.json": "ec98c0ea0d83471f612d9df1dec9774e84258fb40b1afb9879ee3ba1fed86560",
+  "runs/res_eval01/edges.json": "2220040f34e1e5ffe26014fbd91e0c9572df99388eceb46800ae4ea659d232c0",
+  "runs/scale01/scales.json": "37a1bc218d36530a784090a8117f8e9d70aa21ccee55a5474f928e7778008b29",
+  "runs/res_train01/comparison.json": "56fd70011fe11b6593ce017bcff10bfbf90e0d88280cbfd5e3432c9914baa8e0",
+  "runs/memorize03/one/oracle.json": "9cfd10a24b9da4cc2efef3e47652d4015c6649c59323b3deb0a8e5ce3829eb58",
+  "runs/memorize03/study.json": "1c0ae9daeeedb652381ce96700b5f5b31b0edd12af29b8f5e13f141c67d49405",
+  "runs/blur_contrast01/execution.json": "ccd2a998c9456687c6157521452dfa3034dca28269fe73ab127c4e7734f4463d",
+  "runs/blur_contrast01/resources.csv": "8a4869113fd9a932294e2ec832de8a73473228bb424e766a15d1b6bd88c08e0e",
+  "runs/blur_contrast01/stdout.log": "fd86b1f9939d30068d20897746c97a444f8ab99bf520d483c80cf073c586dd7a",
+  "runs/blur_contrast02/city.json": "5f35b7d2b92cb6120eaf7baf0f830983489db17f93a3179c3326e3c30528c924",
+  "runs/blur_contrast02/cross.json": "eb9f90461cdf5444a358b3e4d95e405ae78b4625adc5384d660f0e8022dff11d",
+  "runs/blur_contrast02/execution.json": "0aa92a3c362972216c08124dedd4e077fa87ff10babe927759e0a42d60641e26",
+  "runs/blur_contrast02/m5r02.json": "76751ae7dbc0d940bef8fa7b9f739406f7f065e2bb416c47a2bd774fe8b86d0e",
+  "runs/blur_contrast02/resources.csv": "6e5de8d1d63b5e082a66ef6d63157c7ce9857694632591bb36f9ef54874c6a91",
+  "runs/blur_contrast02/stdout.log": "69ab18e7eb4357ef68db216bc6cf9edb28334b12d10a8191a9d8ec8a0cc47210",
+  "runs/blur_contrast02/valcurve.json": "3a0e4198870b6c6835c06e39fba6737c4306033cd1e12f6e67290a8b8e29578f",
+  "runs/blur_contrast02/validation.json": "cae47fa44855cbcbf4a0ff1c7606af2fbab5b81fb6d07d224e5cd5b57e34d1a8",
+  "runs/blur_review01/append_contrast.py": "e93fe8be7697491485351724579ad83e8c34a8e08623876c687bbe10b3b6d54c",
+  "runs/blur_review01/contrast.py": "d57bdf2297ff39c365822d2620af3659d5e524c406f25c636cb92897a8a3b448",
+  "runs/blur_review01/contrast2.py": "81ea0abf73a8e7d6fcdc45536700195b29efaf6c715992fb2858a1fefb5aed75",
+  "runs/blur_review01/measure.log": "79fdb1f780f80f66261d0892849535f14f841e9e498cac2971e312fcb1256cf3",
+  "runs/blur_evidence01/stdout.log": "e33340569cd2a5a4b4806d863884d34345f70fae12816dccea82e26defdb88e5",
+  "runs/blur_evidence02/m_city.json": "afe929a3917742f4bbd1ab2369ddadca5d202dd849768d02074f5db57aa168dd",
+  "runs/blur_evidence02/m_cross.json": "b6e58b8c1a2a3fc8ae466532c009dab65c479a252adae27090f101d2510b0a77",
+  "runs/blur_evidence02/m_m5r02.json": "22a4244b7177af5e676c3615544ba49ebcfe11eba64b0c4bee8e984804761ceb",
+  "runs/blur_evidence02/m_valcurve.json": "8b297a488ee19d579ebe0c1ebf0718a1ceada3782e278def5c454caae747eb82",
+  "runs/blur_evidence02/m_validation.json": "84a75627a786d5cc9f0d761a75713901409bd11915d9946ddd26ed042096f20b",
+  "runs/blur_evidence02/s_city.json": "ed2ea4ef29bfa5390dc78ccdc064dd13025946f8b2e53756fd149c0d50cdba0b",
+  "runs/blur_evidence02/s_cross.json": "96e88108d744c63217e16fd8a1f7abe924b7588671ba6e063d6047084dc353cc",
+  "runs/blur_evidence02/s_m5r02.json": "690d8a38c7db07ac980b7d5c5ab502772eb67997f3e60adedd93ae39ce4f9735",
+  "runs/blur_evidence02/s_valcurve.json": "bf57effa3f20a96429b74c64e468b7d649fac9da0243ed88fed4ef971644206a",
+  "runs/blur_evidence02/s_validation.json": "08aeb2b1a8c4c4086a58c8d6121830f4549ba162cd7c8344e6f7dcc1d57b9222",
+  "runs/blur_evidence02/stdout.log": "359d11cdd0c9917b166d13e85cccaddf60f05bc69bf5f6f3ee0a2b625b50f6a7",
+  "runs/blur_range01/city.json": "ad38702f9169cd30b18f5b6eb907033709f920220e7f5d9fa23eac3ee8af70a4",
+  "runs/blur_range01/cross.json": "f349c50ea2856b0d29a3777a3b1d1d4c6b9f175b1e266de27cd002313109c34c",
+  "runs/blur_range01/m5r02.json": "2b286eed2fa1dc894e975a4689fb2251ceda283023efe9ac549536a2ba21d812",
+  "runs/blur_range01/stdout.log": "1d28a45cd29cff25af2eff9eab78249c784b34c3fe0161cfce5fdeb5a026a0bc",
+  "runs/blur_range01/valcurve.json": "34e6514038bdc1bda3b2436ccacefbe1bb49134da84f857fe522a23a84158ab9",
+  "runs/blur_range01/validation.json": "309175eb0d1761165c3b6d1971e1faf009db73d78393228cf605f2e5fcd50e18"
+ },
+ "inventory_sha256": {
+  "blur_review01/film": "c00824292135994bf42329c49dcae03c2b15727b02224cb28d9fed9ef65e0b80",
+  "blur_evidence02": "bc14628aa3191d80072efe78e2ee05261853e0f21e1c086533af540843902ee9",
+  "blur_range01": "5aab2e89ed53c401909014babbce8c602361784174614c974e06876aa299f568",
+  "trace_layers02": "c977510ca8621e523e4755738e545150b165eb7b39137759834529cf41fb3fee",
+  "trace_tail01": "24e6e33aa32950432fe6d28f1fa9aee90333cf12f6b54bd72806b44f3b51e0eb",
+  "trace_shift01": "cd752ca6bbfbba7f1183bf901634a187320b88b14e7229dc046c1b62294973bb",
+  "ray_eval03": "5f4acf3174f493f48029467a4f1f7f4e122ad383e6c921fb4d9eafcd64cddcf6"
+ },
+ "sources": {
+  "rig": [
+   [
+    "front",
+    2.48,
+    0,
+    0.85,
+    0
+   ],
+   [
+    "rear",
+    -2.48,
+    0,
+    0.85,
+    180
+   ],
+   [
+    "left",
+    0.65,
+    -1.14,
+    1.15,
+    -90
+   ],
+   [
+    "right",
+    0.65,
+    1.14,
+    1.15,
+    90
+   ]
+  ],
+  "clips": {
+   "avenue": [
+    "train",
+    "Town01",
+    [
+     27,
+     3003723953
+    ],
+    [
+     126,
+     12903724101
+    ],
+    "3f83699b588fdc74adb090119f3b015da44de6780e9e715e938cb8d3a6baccaf"
+   ],
+   "avenue_left": [
+    "train",
+    "Town01",
+    [
+     137,
+     14003724117
+    ],
+    [
+     236,
+     23903724265
+    ],
+    "0b7781db97d8ba1aa381acc1d7e76b867cced52987fdc9282e0227e65bc39fb4"
+   ],
+   "bend": [
+    "train",
+    "Town01",
+    [
+     247,
+     25003724281
+    ],
+    [
+     346,
+     34903724428
+    ],
+    "59e0af4afcbe0f75640a0506699860a6027771537119643f9da2f8e8342b6b4f"
+   ],
+   "city": [
+    "train",
+    "Town03",
+    [
+     247,
+     25568858724
+    ],
+    [
+     346,
+     35468858871
+    ],
+    "6ebcaf951cbee484464f1b2dcffaa91b969088b7bda20a96012f04b7b091b1ef"
+   ],
+   "cross": [
+    "train",
+    "Town03",
+    [
+     27,
+     3568858396
+    ],
+    [
+     126,
+     13468858543
+    ],
+    "f5838ad6ecda2885f1cd7d4efb0a4f91809a4fd8e021b029474a6f885a60190c"
+   ],
+   "cross_right": [
+    "train",
+    "Town03",
+    [
+     137,
+     14568858560
+    ],
+    [
+     236,
+     24468858707
+    ],
+    "2a6452f7d8effd2f42736e53e25d0fedb68b0f7afcade225fd178ff0a3b887b5"
+   ],
+   "follow": [
+    "train",
+    "Town02",
+    [
+     30,
+     2884247426
+    ],
+    [
+     129,
+     12784247573
+    ],
+    "a3eedc7c7aec0c5d006119ec778225aa32c8dfb7736edbefd5a94e2204c68b6c"
+   ],
+   "grove": [
+    "train",
+    "Town02",
+    [
+     140,
+     13884247590
+    ],
+    [
+     239,
+     23784247737
+    ],
+    "29331b3e6d5d5a1bdc39a9d5341a7c8d5fc3323a66f7bb7f522e4a5be16c0642"
+   ],
+   "m1r00": [
+    "train",
+    "Town01",
+    [
+     30,
+     3012187986
+    ],
+    [
+     129,
+     12912188133
+    ],
+    "106852614988033e542266db7993459f440f57415bd5af21f0464009b675677b"
+   ],
+   "m1r00_right": [
+    "train",
+    "Town01",
+    [
+     140,
+     14012188150
+    ],
+    [
+     239,
+     23912188297
+    ],
+    "483838eb10077aa990a99e9e22ba6a0b2da9f645de2533b81d1ff4f11b6c80d4"
+   ],
+   "m1r01": [
+    "train",
+    "Town01",
+    [
+     30,
+     2983303243
+    ],
+    [
+     129,
+     12883303391
+    ],
+    "40ae4c42cc2393e6585b1ad6039b87db65efb06a7ac4d4707ef3f9d4529ea33e"
+   ],
+   "m1r01_brake": [
+    "train",
+    "Town01",
+    [
+     140,
+     13983303407
+    ],
+    [
+     239,
+     23883303555
+    ],
+    "4ac5f1be2a4b24ba695422238784a77ea84555dd0bea60af2b8bf2d2fa387555"
+   ],
+   "m1r02": [
+    "train",
+    "Town01",
+    [
+     27,
+     3157627355
+    ],
+    [
+     126,
+     13057627502
+    ],
+    "a853b0b20f7456ea6d75f1677d46d93fe231405b9a2a8038a61505fdea740d80"
+   ],
+   "m1r02_light": [
+    "train",
+    "Town01",
+    [
+     137,
+     14157627519
+    ],
+    [
+     236,
+     24057627666
+    ],
+    "e84fc1f989ef76e71d90088551c3dd38df4675d7694b0228c8356aab77e22ef5"
+   ],
+   "m1r03": [
+    "train",
+    "Town01",
+    [
+     27,
+     3343521602
+    ],
+    [
+     126,
+     13243521749
+    ],
+    "a12d435e8c41905c6ab2b839d03bdda2ef6aedee5a332fe58d31e648a165bc1c"
+   ],
+   "m1r03_empty": [
+    "train",
+    "Town01",
+    [
+     137,
+     14343521766
+    ],
+    [
+     236,
+     24243521913
+    ],
+    "3ca8194c65180fad46fa8ec36e1ba3f8d0d8b8414a04fff17f33ae9218eebb9f"
+   ],
+   "m1r04": [
+    "train",
+    "Town01",
+    [
+     250,
+     25012188314
+    ],
+    [
+     349,
+     34912188461
+    ],
+    "eca2fbc50ece9800fe75ac5c7b3bc57fd04e84930fdc04e4da27be6501f31599"
+   ],
+   "m1r05": [
+    "train",
+    "Town01",
+    [
+     250,
+     24983303571
+    ],
+    [
+     349,
+     34883303719
+    ],
+    "066a631a02b129d5a05060a1894424ba556443c412ca0ba53ce2e3be5010b6f4"
+   ],
+   "m1r06": [
+    "train",
+    "Town01",
+    [
+     247,
+     25157627682
+    ],
+    [
+     346,
+     35057627830
+    ],
+    "271b23c92c3708b5d86763140aa649c8e2a72ac75e0499bd268413961bd8ad9b"
+   ],
+   "m1r07": [
+    "train",
+    "Town01",
+    [
+     247,
+     25343521930
+    ],
+    [
+     346,
+     35243522077
+    ],
+    "8d67f5993ee045897d5d254c982c17434bfd0963d647814c64560bcc08bd7617"
+   ],
+   "m1r08": [
+    "train",
+    "Town01",
+    [
+     360,
+     36012188477
+    ],
+    [
+     459,
+     45912188625
+    ],
+    "3d11520e90014d52aef470e9837e20c0d2418556b50637f431c11899bf4a9f78"
+   ],
+   "m1r09": [
+    "train",
+    "Town01",
+    [
+     360,
+     35983303735
+    ],
+    [
+     459,
+     45883303883
+    ],
+    "d9bd05b0132c0d35a3a9189c0b3c0ba16fe4c9235b40acedcb185950dba941fe"
+   ],
+   "m1r10": [
+    "train",
+    "Town01",
+    [
+     357,
+     36157627846
+    ],
+    [
+     456,
+     46057627994
+    ],
+    "8ca0be87644245aeecb5c4cb89959904cae1c54263034cae1e6fc7e2df4f1d56"
+   ],
+   "m1r11": [
+    "train",
+    "Town01",
+    [
+     357,
+     36343522093
+    ],
+    [
+     456,
+     46243522241
+    ],
+    "9a2df3b97063028da8721db22829d9c4c70cd7bbf7fc78ca08613bde8eb85ec7"
+   ],
+   "m1r12": [
+    "train",
+    "Town01",
+    [
+     470,
+     47012188641
+    ],
+    [
+     569,
+     56912188789
+    ],
+    "66ec856fefd8962d0fc12af013a7257280ef9e80c1972fd2f7fc62d1faaaac83"
+   ],
+   "m1r13": [
+    "train",
+    "Town01",
+    [
+     470,
+     46983303899
+    ],
+    [
+     569,
+     56883304046
+    ],
+    "b626892f99c96f90778062d8a34ccae4b630cc7176fe8ca4813a7b976132afd2"
+   ],
+   "m1r14": [
+    "train",
+    "Town01",
+    [
+     467,
+     47157628010
+    ],
+    [
+     566,
+     57057628158
+    ],
+    "e67ebf3678528a0c1290e24cfc4365a131d9c532de1ad2535b07dd24bc6c80f4"
+   ],
+   "m1r15": [
+    "train",
+    "Town01",
+    [
+     467,
+     47343522257
+    ],
+    [
+     566,
+     57243522405
+    ],
+    "79cb2bc7f34920f1b2e9c7720682974d97dd304ed2107607d58e7e2e5fc7003e"
+   ],
+   "m1r16": [
+    "train",
+    "Town01",
+    [
+     580,
+     58012188805
+    ],
+    [
+     679,
+     67912188953
+    ],
+    "d7f0dc6669b7a223abc3b5f2193818a0acdc359094a55219c8d878c35e622ea8"
+   ],
+   "m2r00": [
+    "train",
+    "Town02",
+    [
+     27,
+     3212177567
+    ],
+    [
+     126,
+     13112177714
+    ],
+    "0c7c0d374da36f03eecfbf3604a8a68267af5aeabf2209498839dff04a26dca9"
+   ],
+   "m2r00_left": [
+    "train",
+    "Town02",
+    [
+     137,
+     14212177731
+    ],
+    [
+     236,
+     24112177878
+    ],
+    "316d8be26350c9169f1c45047418123bf37746a8aa6be26a49ab52792b0b1611"
+   ],
+   "m2r01": [
+    "train",
+    "Town02",
+    [
+     27,
+     3052882253
+    ],
+    [
+     126,
+     12952882400
+    ],
+    "3a094195a6661d0501177740d44766a6dd4127832d28c31b45d57a18331c60ec"
+   ],
+   "m2r01_right": [
+    "train",
+    "Town02",
+    [
+     137,
+     14052882417
+    ],
+    [
+     236,
+     23952882564
+    ],
+    "b858b60272da18a268874a49a50bda1a87022a8b4d42d3cf95a69dfae91864a4"
+   ],
+   "m2r02": [
+    "train",
+    "Town02",
+    [
+     27,
+     3030000410
+    ],
+    [
+     126,
+     12930000557
+    ],
+    "12994b7e4cbef40a830cdacc826c876d73c8148477beed8e96e0c0c0c7a6cbde"
+   ],
+   "m2r02_brake": [
+    "train",
+    "Town02",
+    [
+     137,
+     14030000573
+    ],
+    [
+     236,
+     23930000721
+    ],
+    "4b7efee7671161a2653da97fc971af016513b85a2a4ddbfb529f989e90966612"
+   ],
+   "m2r03": [
+    "train",
+    "Town02",
+    [
+     27,
+     3071662524
+    ],
+    [
+     126,
+     12971662672
+    ],
+    "fcbe35e800fcf802fb663d514e39e5b78793e3fd5159efecdda53ab88c7ce307"
+   ],
+   "m2r03_light": [
+    "train",
+    "Town02",
+    [
+     137,
+     14071662688
+    ],
+    [
+     236,
+     23971662836
+    ],
+    "d9e637c2fce6a567bd38bc50ff9fe87862903e0acedfd241b572cb64b13f28f0"
+   ],
+   "m2r04": [
+    "train",
+    "Town02",
+    [
+     247,
+     25212177895
+    ],
+    [
+     346,
+     35112178042
+    ],
+    "7677197b59676edf23a063003fffcbcc1debd6233fe625c503a9052670ee82a7"
+   ],
+   "m2r04_missing": [
+    "train",
+    "Town02",
+    [
+     247,
+     25212177895
+    ],
+    [
+     346,
+     35112178042
+    ],
+    "c79bac455ad94ca95c4e6348ad4d38307460c5c62ed993441fad192669ec4b60"
+   ],
+   "m2r05": [
+    "train",
+    "Town02",
+    [
+     247,
+     25052882581
+    ],
+    [
+     346,
+     34952882728
+    ],
+    "c95fdfc1416e70d53c2e5640718015ecd622b0fdb66419eb805803f1fe35cea0"
+   ],
+   "m2r06": [
+    "train",
+    "Town02",
+    [
+     247,
+     25030000737
+    ],
+    [
+     346,
+     34930000885
+    ],
+    "4767cc6af00aef9e3479c817b859fa9d5637d818bb542fccf86d6fa7791141fb"
+   ],
+   "m2r07": [
+    "train",
+    "Town02",
+    [
+     247,
+     25071662852
+    ],
+    [
+     346,
+     34971663000
+    ],
+    "bc0f90415d1effe64cd2f7ce931484db5e99823529beb6f225f075e85b7f8082"
+   ],
+   "m2r08": [
+    "train",
+    "Town02",
+    [
+     357,
+     36212178059
+    ],
+    [
+     456,
+     46112178206
+    ],
+    "b1cbff03fdb506ec246840011ce6e07fba40b5514cb1481bd04f8b9304c20db6"
+   ],
+   "m2r09": [
+    "train",
+    "Town02",
+    [
+     357,
+     36052882745
+    ],
+    [
+     456,
+     45952882892
+    ],
+    "2fe8c69d116c55d370a211832e647bf8f12f3bcfb20b8043328304de9f1ebd81"
+   ],
+   "m2r10": [
+    "train",
+    "Town02",
+    [
+     357,
+     36030000901
+    ],
+    [
+     456,
+     45930001049
+    ],
+    "2e502a110b5ed2f0a7948e1cac2408d856fb204dc66d6a2be10517568d156856"
+   ],
+   "m2r11": [
+    "train",
+    "Town02",
+    [
+     357,
+     36071663016
+    ],
+    [
+     456,
+     45971663164
+    ],
+    "edf93c742a3c683860d87c18f5ed393d7c3172d0f30c59e4499cff0994bbddd8"
+   ],
+   "m2r12": [
+    "train",
+    "Town02",
+    [
+     467,
+     47212178223
+    ],
+    [
+     566,
+     57112178370
+    ],
+    "f5a23b9aeb78cd9f91cd11430048ee69d6c5518ec0d4429ef6c181e8a8f421e0"
+   ],
+   "m2r13": [
+    "train",
+    "Town02",
+    [
+     467,
+     47052882909
+    ],
+    [
+     566,
+     56952883056
+    ],
+    "37461e4683c00404a120022b7960a4e032021381dc1973ee8d8ebac1d6c11fe6"
+   ],
+   "m2r14": [
+    "train",
+    "Town02",
+    [
+     467,
+     47030001065
+    ],
+    [
+     566,
+     56930001213
+    ],
+    "3a40070ff78c52f1c850ea840f42c87ed70534f9245ac5c54aceb59a79e66044"
+   ],
+   "m2r15": [
+    "train",
+    "Town02",
+    [
+     467,
+     47071663180
+    ],
+    [
+     566,
+     56971663327
+    ],
+    "a0efd6aead65af011674b1b4b6108c02f6518fb5901f91457f4fa664440ff4af"
+   ],
+   "m2r16": [
+    "train",
+    "Town02",
+    [
+     577,
+     58212178387
+    ],
+    [
+     676,
+     68112178534
+    ],
+    "fd7da2364910459130568e7bd1aa7d6cf00c2e45e3e72223d8c2659f7b765ead"
+   ],
+   "m3r00": [
+    "train",
+    "Town03",
+    [
+     28,
+     3906002713
+    ],
+    [
+     127,
+     13806002860
+    ],
+    "8b7d02eaef290909ecde1f785d685afeee91590088441a68d9e44b230fa727f6"
+   ],
+   "m3r00_left": [
+    "train",
+    "Town03",
+    [
+     138,
+     14906002877
+    ],
+    [
+     237,
+     24806003024
+    ],
+    "ba9213e7835fd52369ea34919e5566897853667aaa3f9e3918032a95de19630a"
+   ],
+   "m3r01": [
+    "train",
+    "Town03",
+    [
+     27,
+     3562391982
+    ],
+    [
+     126,
+     13462392130
+    ],
+    "1c751940b753a89e37cd25775909d2bc6e9e29776acc863b763529cabdbe664c"
+   ],
+   "m3r01_brake": [
+    "train",
+    "Town03",
+    [
+     137,
+     14562392146
+    ],
+    [
+     236,
+     24462392294
+    ],
+    "3808997528757cda9a344c4de5bf1ba840d19bee66efe5169a2289fe60037506"
+   ],
+   "m3r02": [
+    "train",
+    "Town03",
+    [
+     29,
+     3657649303
+    ],
+    [
+     128,
+     13557649450
+    ],
+    "398dc43633c1a6b4d5cd0f34cc01b39a9fcb0f8a880ca0d974103e88c8e52e2f"
+   ],
+   "m3r02_light": [
+    "train",
+    "Town03",
+    [
+     139,
+     14657649467
+    ],
+    [
+     238,
+     24557649614
+    ],
+    "f3b4e88c18c9fdb3fb07f6b811ffaf6513d7bcb0bc9c4ce4f78079adc79fbeaa"
+   ],
+   "m3r03": [
+    "train",
+    "Town03",
+    [
+     27,
+     3578517581
+    ],
+    [
+     126,
+     13478517728
+    ],
+    "db13bed8afe6bfbbb5927d6c58afe05532d7df7e87762a4682b1354503194b09"
+   ],
+   "m3r03_empty": [
+    "train",
+    "Town03",
+    [
+     137,
+     14578517745
+    ],
+    [
+     236,
+     24478517892
+    ],
+    "b530598aa2d117e5d149e4c49a7ad4a5e787045cd910280048ed51c2870b519b"
+   ],
+   "m3r04": [
+    "train",
+    "Town03",
+    [
+     248,
+     25906003041
+    ],
+    [
+     347,
+     35806003188
+    ],
+    "d15ad178ba2bd1c5ab7bab502f0b3ded07ed2891e313dac97f6670a319a28a0a"
+   ],
+   "m3r05": [
+    "train",
+    "Town03",
+    [
+     247,
+     25562392310
+    ],
+    [
+     346,
+     35462392458
+    ],
+    "b34eeeb55e840ae5aa608ef69bf916a1cadd64c683aef497b5874fdbaefe65e4"
+   ],
+   "m3r06": [
+    "train",
+    "Town03",
+    [
+     249,
+     25657649631
+    ],
+    [
+     348,
+     35557649778
+    ],
+    "314e6e91ae2e6f6b12ffdd49895eefb00b3f9a53e6e5108fbedcaf5c92ac95f7"
+   ],
+   "m3r07": [
+    "train",
+    "Town03",
+    [
+     247,
+     25578517909
+    ],
+    [
+     346,
+     35478518056
+    ],
+    "4018865b526571900d6020d9df35b23af60afa9eb4326c6fb0316fcbbd215f2e"
+   ],
+   "m3r08": [
+    "train",
+    "Town03",
+    [
+     358,
+     36906003205
+    ],
+    [
+     457,
+     46806003352
+    ],
+    "2eb43608d193714ece5f7eb63b83c1148c15f851e4870770106acb5d6403dc09"
+   ],
+   "m3r09": [
+    "train",
+    "Town03",
+    [
+     357,
+     36562392474
+    ],
+    [
+     456,
+     46462392622
+    ],
+    "af7945a5ff67afc686f16f726bfa26c4735d78e2a9cab2405274f546e206213a"
+   ],
+   "m3r10": [
+    "train",
+    "Town03",
+    [
+     359,
+     36657649795
+    ],
+    [
+     458,
+     46557649942
+    ],
+    "c917be2563522205e8144eb64976dcd66e343d41c3a2a6b8a47bd9806274f8f8"
+   ],
+   "m3r11": [
+    "train",
+    "Town03",
+    [
+     357,
+     36578518073
+    ],
+    [
+     456,
+     46478518220
+    ],
+    "c2bad3a26a2751ad304e1135014d42e762bdf73b7370966d352d336c9a43e5f7"
+   ],
+   "m3r12": [
+    "train",
+    "Town03",
+    [
+     468,
+     47906003369
+    ],
+    [
+     567,
+     57806003516
+    ],
+    "1d347b55d08481315f94ae4d22db8d9117619124f3527e5c7aca01db8e328299"
+   ],
+   "m3r13": [
+    "train",
+    "Town03",
+    [
+     467,
+     47562392638
+    ],
+    [
+     566,
+     57462392785
+    ],
+    "2c51bcb81fed9631f3cf55f722b11c1d9c614ce8d02dc17680b978ab1d1b5aaa"
+   ],
+   "m3r14": [
+    "train",
+    "Town03",
+    [
+     469,
+     47657649959
+    ],
+    [
+     568,
+     57557650106
+    ],
+    "d94201ff24eea43afe3359184febbb005e960cb2fbc61f35caaf9b8090843f94"
+   ],
+   "m3r15": [
+    "train",
+    "Town03",
+    [
+     467,
+     47578518237
+    ],
+    [
+     566,
+     57478518384
+    ],
+    "f6030a53c04d4701435c4981995284af0744c2b5f902acbc1e94536dd0134cce"
+   ],
+   "m3r16": [
+    "train",
+    "Town03",
+    [
+     578,
+     58906003532
+    ],
+    [
+     677,
+     68806003680
+    ],
+    "efbbbe53e668960c12762d5c6b2389feab72485efbaa525998f277bb7e124f58"
+   ],
+   "m4r00": [
+    "train",
+    "Town04",
+    [
+     28,
+     2972591707
+    ],
+    [
+     127,
+     12872591855
+    ],
+    "a6bb22dc2d664c92a0ab8d3fccb4b21a1257f9ca9f99a9c1f719a8f597f066cd"
+   ],
+   "m4r00_left": [
+    "train",
+    "Town04",
+    [
+     138,
+     13972591871
+    ],
+    [
+     237,
+     23872592018
+    ],
+    "723569adc4628a44ae85c647ddd1120009172ee652b11abd52cf0791c9e34247"
+   ],
+   "m4r01": [
+    "train",
+    "Town04",
+    [
+     30,
+     2967094549
+    ],
+    [
+     129,
+     12867094697
+    ],
+    "81221d84e1cd53931de94e5ea6b2a9738f99fc0184d5d53936a9e26e806857a3"
+   ],
+   "m4r01_right": [
+    "train",
+    "Town04",
+    [
+     140,
+     13967094713
+    ],
+    [
+     239,
+     23867094861
+    ],
+    "574fbc30f78f7cd95a71113c792d8e410cc9981cb28c6a0377aae232b83862e0"
+   ],
+   "m4r02": [
+    "train",
+    "Town04",
+    [
+     30,
+     2960772043
+    ],
+    [
+     129,
+     12860772190
+    ],
+    "84b06f252cd7cfc807373c21080bb6cecc842ea267ff627f4d26b1e3ef384c04"
+   ],
+   "m4r02_brake": [
+    "train",
+    "Town04",
+    [
+     140,
+     13960772207
+    ],
+    [
+     239,
+     23860772354
+    ],
+    "80f0d9f4c011135f08f1a52f284b83360eb2fa0201b3aa6d87d4f879bb578f35"
+   ],
+   "m4r03": [
+    "train",
+    "Town04",
+    [
+     27,
+     2965373360
+    ],
+    [
+     126,
+     12865373507
+    ],
+    "236d8738aee281c70a28581f67dfe4ad0da26f5e298228a9af38f49eca176f51"
+   ],
+   "m4r03_empty": [
+    "train",
+    "Town04",
+    [
+     137,
+     13965373524
+    ],
+    [
+     236,
+     23865373671
+    ],
+    "9f921dd112360735c65513f6618a6ecaa4bdbf6d0c99c9b9ec863bd74bea2cf4"
+   ],
+   "m4r04": [
+    "train",
+    "Town04",
+    [
+     248,
+     24972592035
+    ],
+    [
+     347,
+     34872592182
+    ],
+    "0f3ea55311841d27169db9736e8ee17c225fd4299531826e633110a7ecd6127e"
+   ],
+   "m4r04_missing": [
+    "train",
+    "Town04",
+    [
+     248,
+     24972592035
+    ],
+    [
+     347,
+     34872592182
+    ],
+    "0b09a8b0fdcf2f415da4be14d7007c3c8e01f719474f9f154b86cb230f1a17bd"
+   ],
+   "m4r05": [
+    "train",
+    "Town04",
+    [
+     250,
+     24967094877
+    ],
+    [
+     349,
+     34867095025
+    ],
+    "ac6af0b14126fe9572b22d8a8ad261d5ebfef184f1a6e11d6669dd46a5ddcdce"
+   ],
+   "m4r06": [
+    "train",
+    "Town04",
+    [
+     250,
+     24960772370
+    ],
+    [
+     349,
+     34860772518
+    ],
+    "8d94653f5e114ed8db39e9d5ddd8585e874fba9e93944c2bf2b98a291c3711cd"
+   ],
+   "m4r07": [
+    "train",
+    "Town04",
+    [
+     247,
+     24965373688
+    ],
+    [
+     346,
+     34865373835
+    ],
+    "f635f344719889310056ad734926ad810106bf8e9df3d8f44d0ee857bcdc797c"
+   ],
+   "m4r08": [
+    "train",
+    "Town04",
+    [
+     358,
+     35972592199
+    ],
+    [
+     457,
+     45872592346
+    ],
+    "6a7ec9718fe81c5487843c21e4e61b9ca14ed6ddda8c32b606fb1982dacdd021"
+   ],
+   "m4r09": [
+    "train",
+    "Town04",
+    [
+     360,
+     35967095041
+    ],
+    [
+     459,
+     45867095188
+    ],
+    "3c2d2cf9487a51ede38826d678120cebffd727b63e3df23d6eab5b749d8bfa20"
+   ],
+   "m4r10": [
+    "train",
+    "Town04",
+    [
+     360,
+     35960772534
+    ],
+    [
+     459,
+     45860772682
+    ],
+    "44fddce664838e6fa42d9815c55a35ccc236e8722ca1226904efb6b81e5a89e2"
+   ],
+   "m4r11": [
+    "train",
+    "Town04",
+    [
+     357,
+     35965373852
+    ],
+    [
+     456,
+     45865373999
+    ],
+    "e1bda042eb57401f9e687c0f03669bfec17e9c48490cb6f3d5a273adc7d47663"
+   ],
+   "m4r12": [
+    "train",
+    "Town04",
+    [
+     468,
+     46972592363
+    ],
+    [
+     567,
+     56872592510
+    ],
+    "0905f524fe262d37f2c7a394ec50db58d633472f64eb758e2cf78579666f4f85"
+   ],
+   "m4r13": [
+    "train",
+    "Town04",
+    [
+     470,
+     46967095205
+    ],
+    [
+     569,
+     56867095352
+    ],
+    "c239ed5173a29b5e377ebfa7eb83347a6f12bfd980eed197e09e6892a887a6c6"
+   ],
+   "m4r14": [
+    "train",
+    "Town04",
+    [
+     470,
+     46960772698
+    ],
+    [
+     569,
+     56860772846
+    ],
+    "dc618c469a01b675b6e54fce9069232657a4fdea49f86c5b7a2743eb914f4cd5"
+   ],
+   "m4r15": [
+    "train",
+    "Town04",
+    [
+     467,
+     46965374016
+    ],
+    [
+     566,
+     56865374163
+    ],
+    "e2e1bc63ddc465b194e29b6e7fcf621f5341f87b9c84d56726d89820a3c9058f"
+   ],
+   "m4r16": [
+    "train",
+    "Town04",
+    [
+     578,
+     57972592527
+    ],
+    [
+     677,
+     67872592674
+    ],
+    "a218391cc3d726ab85dcebcbd4f81a1ca881046cf7c5738b65c8771beaf8db6c"
+   ],
+   "m5r00": [
+    "validation",
+    "Town05",
+    [
+     30,
+     2983895542
+    ],
+    [
+     129,
+     12883895689
+    ],
+    "6c76c1ea3cb7a3a96962895a046d916e81323c36c023e79f74cf615e85a18f3c"
+   ],
+   "m5r00_left": [
+    "validation",
+    "Town05",
+    [
+     140,
+     13983895706
+    ],
+    [
+     239,
+     23883895853
+    ],
+    "485d199e0fa53b3a2f4e76b5eeeda4e68bd848cf6615af0b324e12e72faaff88"
+   ],
+   "m5r01": [
+    "validation",
+    "Town05",
+    [
+     27,
+     2904594667
+    ],
+    [
+     126,
+     12804594815
+    ],
+    "cddebd60811c5356763a22c0471163ca7172beaeb6dc7cafdd5d9903938993c6"
+   ],
+   "m5r01_right": [
+    "validation",
+    "Town05",
+    [
+     137,
+     13904594831
+    ],
+    [
+     236,
+     23804594979
+    ],
+    "9dee4d6e5cb880a067500282fd20ad31270e46302ff13ba6f686bb1e29400606"
+   ],
+   "m5r02": [
+    "validation",
+    "Town05",
+    [
+     250,
+     24983895870
+    ],
+    [
+     349,
+     34883896017
+    ],
+    "7661d288feb0291a37a7df94b92a0b973254fae2a8839b3fa32b2b2796f12d48"
+   ],
+   "m5r03": [
+    "validation",
+    "Town05",
+    [
+     247,
+     24904594995
+    ],
+    [
+     346,
+     34804595142
+    ],
+    "c963d716b1c8697205534ebf734473fd2b518adf1fa872db00ad9dce8861c9c8"
+   ],
+   "m5r04": [
+    "validation",
+    "Town05",
+    [
+     360,
+     35983896034
+    ],
+    [
+     459,
+     45883896181
+    ],
+    "ebebd5c2a86919f66292bbffc2dec5ca494dacfb949b62c70a6dc2482f314917"
+   ],
+   "m5r05": [
+    "validation",
+    "Town05",
+    [
+     357,
+     35904595159
+    ],
+    [
+     456,
+     45804595306
+    ],
+    "5ced7a4fc64f7f9dc454f8412688b734ac857262974566229100672c84c6f866"
+   ],
+   "occlusion": [
+    "train",
+    "Town04",
+    [
+     31,
+     2948418143
+    ],
+    [
+     130,
+     12848418290
+    ],
+    "66d0c7792af2f360937c60bd9b9de124a1eb8164df075c0429f28c47a8450d87"
+   ],
+   "open": [
+    "train",
+    "Town04",
+    [
+     141,
+     13948418307
+    ],
+    [
+     240,
+     23848418454
+    ],
+    "7fc80fa0c19eaed6d02bc176f898bf0d27e78a7a0c6089e3405e832fc82627e5"
+   ],
+   "trial01": [
+    "train",
+    "Town01",
+    [
+     29,
+     2944693210
+    ],
+    [
+     128,
+     12844693358
+    ],
+    "52c0bc549abc0bc3208065275e81cc7d5bac0a588c12c337e6e3b8246f636f11"
+   ],
+   "trial02": [
+    "train",
+    "Town02",
+    [
+     31,
+     2858039088
+    ],
+    [
+     130,
+     12758039236
+    ],
+    "872f3bfa81cedcf3fe1c603a9f48a04882092d52893c22c248148027949de9a6"
+   ],
+   "trial03": [
+    "train",
+    "Town03",
+    [
+     30,
+     3718309531
+    ],
+    [
+     129,
+     13618309679
+    ],
+    "5a5903457a4c6e09d22fa20e8fd3318780e461488e0f07d838e276ea35b3cdce"
+   ],
+   "trial04": [
+    "train",
+    "Town04",
+    [
+     30,
+     2962885533
+    ],
+    [
+     129,
+     12862885680
+    ],
+    "2482bf68b50bd6b2bc7582917b3f5a3a433b2993fe674d5a02f57e395970d28e"
+   ],
+   "valcurve": [
+    "validation",
+    "Town05",
+    [
+     137,
+     14049620479
+    ],
+    [
+     236,
+     23949620626
+    ],
+    "d5e0efe955ce72bbd22ae71fa291828d949e0e25b6e1b29ff32e2b2de239e804"
+   ],
+   "validation": [
+    "validation",
+    "Town05",
+    [
+     27,
+     3049620315
+    ],
+    [
+     126,
+     12949620462
+    ],
+    "9a1c97188c895c4216168475cfab055178688dd7f9e1abf06777503af5fc9abf"
+   ]
+  },
+  "capture_plans": {
+   "8e193b1da05cd0611bea59ff33e18e9bf0840e584bae2d84c31e5accad9f6e38": 3,
+   "682c6578a911c17e09a01687a82d88f66c8650512ea3648cba908ac0c3be5fde": 9,
+   "35acecb2baa9ab5a377b55028444cb6df036609a2d44bbac7444d2206d210602": 94,
+   "a870f129f33fd8653fd04a3aa37be65e098b0efa98a220044c8d675913324293": 4
+  },
+  "geometry_versions": {
+   "pair.py": {
+    "f2df5d6c1b2a0d5133c4c8a7f9c2e2a6742e45112679fa4dc452e922298e1eb7": 106,
+    "85446bc1c4dd964818986c06e8483fb46e64387ee131636882d822ac8703e780": 4
+   },
+   "geometry.py": {
+    "d29699da7badfd840f1bef40f6cf07277f41c07cb2bef3280cc8ee0f5a458495": 110
+   },
+   "scenery.py": {
+    "7404ff2119a499a70bd1ff63346dfaecb7b81ac9792edf6cb467f7fc41ec6d4c": 110
+   }
+  }
+ },
+ "models": {
+  "s": {
+   "best_epoch": 15,
+   "best_sha": "5d0caab38b55f9282c94527ae7f378c41cd58e254f36db0386f7d92d8c5789b5",
+   "final_sha": "57e1b21d7f14dff1a3157e04869e579f2445ab5780a5c77daf48dd8fdf092ade",
+   "peak": 5174535168,
+   "epoch": 55,
+   "steps": 137500,
+   "reason": "overfit",
+   "train_s": 19493.938704746004,
+   "verified_sources": 54,
+   "gpu": "NVIDIA GeForce RTX 5070 Ti",
+   "params": 9376605,
+   "torch": "2.11.0+cu130",
+   "prefix_delta": 0.0,
+   "run_s": 20398.693171584004,
+   "seconds_to_update_37500": 5387.417149611007,
+   "step_seconds_median": 0.13579696499800775,
+   "grad_gt1": 0.009541818181818183,
+   "pair_pixels_positive": 0.04502545454545454,
+   "best": {
+    "train": {
+     "mae": 9.458981669664382,
+     "gradient": 2.6853048048138617,
+     "edge_ratio": 0.18346698965765537,
+     "contrast": 0.2662375111356378,
+     "false_per_million": 235.65339300098418,
+     "vehicle": 6.354755513102774,
+     "lamp": 6.290214506873579,
+     "temporal": 7.845043534301348
+    },
+    "validation": {
+     "mae": 15.553247366905211,
+     "gradient": 2.877269922971726,
+     "edge_ratio": 0.1615921727567911,
+     "contrast": 0.26557112331688404,
+     "false_per_million": 210.74406732940673,
+     "vehicle": 11.97713042547984,
+     "lamp": 11.085888167749934,
+     "temporal": 7.1611836061716705
+    }
+   },
+   "final": {
+    "train": {
+     "mae": 7.42937828810215,
+     "gradient": 2.624646924233437,
+     "edge_ratio": 0.251761256473884,
+     "contrast": 0.3037348352894187,
+     "false_per_million": 294.70397397089005,
+     "vehicle": 4.895818860130564,
+     "lamp": 4.69456307361313,
+     "temporal": 7.299821255304785
+    },
+    "validation": {
+     "mae": 16.549190915107726,
+     "gradient": 2.90339793586731,
+     "edge_ratio": 0.18249574531242252,
+     "contrast": 0.298926770016551,
+     "false_per_million": 349.1019400482178,
+     "vehicle": 10.367731468218903,
+     "lamp": 10.11409505826936,
+     "temporal": 7.527856207839389
+    }
+   }
+  },
+  "m": {
+   "best_epoch": 15,
+   "best_sha": "0845df4325e8b32b8551790fc250e89a010e97e467e6010ad4329f2cd995c619",
+   "final_sha": "b4224b349227005b27167271bf15b2c83a2335f5fab03421d8913ab72707bdb4",
+   "peak": 7005174784,
+   "epoch": 50,
+   "steps": 125000,
+   "reason": "overfit",
+   "train_s": 26415.390225141004,
+   "verified_sources": 55,
+   "gpu": "NVIDIA GeForce RTX 5070 Ti",
+   "params": 21060913,
+   "torch": "2.11.0+cu130",
+   "prefix_delta": 0.0,
+   "run_s": 27334.467525068,
+   "seconds_to_update_37500": 7947.586514428011,
+   "step_seconds_median": 0.20588227701955475,
+   "grad_gt1": 0.010208,
+   "pair_pixels_positive": 0.045,
+   "best": {
+    "train": {
+     "mae": 9.148818108701706,
+     "gradient": 2.656120819914341,
+     "edge_ratio": 0.2120659379100427,
+     "contrast": 0.2717512993454933,
+     "false_per_million": 258.4230260817528,
+     "vehicle": 6.111298368096256,
+     "lamp": 6.345735638694732,
+     "temporal": 7.7450493579092425
+    },
+    "validation": {
+     "mae": 15.240524848937985,
+     "gradient": 2.8554297959804535,
+     "edge_ratio": 0.1818829340785742,
+     "contrast": 0.27138920795917504,
+     "false_per_million": 295.608543384552,
+     "vehicle": 10.261047332038933,
+     "lamp": 9.615326756785109,
+     "temporal": 7.122107350633067
+    }
+   },
+   "final": {
+    "train": {
+     "mae": 7.065548859405517,
+     "gradient": 2.58850278314352,
+     "edge_ratio": 0.2953915676318109,
+     "contrast": 0.31916664724200966,
+     "false_per_million": 350.731251621437,
+     "vehicle": 4.70254771689061,
+     "lamp": 4.576640495952201,
+     "temporal": 7.123287931835718
+    },
+    "validation": {
+     "mae": 16.240612842559816,
+     "gradient": 2.891624463558197,
+     "edge_ratio": 0.20009589927271007,
+     "contrast": 0.3111669972091914,
+     "false_per_million": 430.42089608764644,
+     "vehicle": 9.99506624767962,
+     "lamp": 8.5322096706122,
+     "temporal": 7.629020506351128
+    }
+   }
+  }
+ },
+ "films": {
+  "columns": [
+   "S15",
+   "S55",
+   "M15",
+   "M50",
+   "M15_encoded_target"
+  ],
+  "units": "signed contrast % except false per million background horizontal pairs",
+  "metrics": {
+   "x1": "horizontal, stride 1",
+   "x4": "horizontal, stride 4",
+   "y1": "vertical, stride 1",
+   "other": "complement of background x1",
+   "false": "GT <5, predicted >20"
+  },
+  "by_clip": {
+   "avenue": {
+    "x1": [
+     5.471714,
+     10.313538,
+     5.946118,
+     12.039119,
+     96.697367
+    ],
+    "x4": [
+     11.449822,
+     20.325796,
+     12.605373,
+     23.421997,
+     99.415898
+    ],
+    "y1": [
+     5.571805,
+     12.1317,
+     6.371383,
+     14.311795,
+     98.23124
+    ],
+    "other": [
+     27.246973,
+     36.094897,
+     32.218802,
+     41.491149,
+     98.029496
+    ],
+    "false": [
+     165.703462,
+     517.746909,
+     435.983241,
+     816.463036,
+     0.733526
+    ]
+   },
+   "avenue_left": {
+    "x1": [
+     5.41571,
+     10.309254,
+     5.809229,
+     12.028349,
+     96.681105
+    ],
+    "x4": [
+     11.270228,
+     20.111123,
+     12.335329,
+     23.207693,
+     99.354452
+    ],
+    "y1": [
+     5.554452,
+     12.004492,
+     6.284628,
+     14.116287,
+     98.165405
+    ],
+    "other": [
+     27.395387,
+     36.520285,
+     32.523978,
+     41.937207,
+     97.965699
+    ],
+    "false": [
+     184.163859,
+     528.651992,
+     447.35289,
+     840.204819,
+     0.56237
+    ]
+   },
+   "bend": {
+    "x1": [
+     6.731664,
+     11.887008,
+     6.94089,
+     14.28331,
+     96.039293
+    ],
+    "x4": [
+     14.060775,
+     23.82069,
+     14.602345,
+     27.805144,
+     98.458392
+    ],
+    "y1": [
+     6.435647,
+     15.381414,
+     7.952499,
+     21.978137,
+     96.510538
+    ],
+    "other": [
+     18.688514,
+     24.499763,
+     20.334072,
+     29.11222,
+     95.994338
+    ],
+    "false": [
+     145.110544,
+     197.56724,
+     97.062569,
+     234.534475,
+     0.047152
+    ]
+   },
+   "city": {
+    "x1": [
+     3.585501,
+     8.311495,
+     4.263984,
+     10.403878,
+     97.026407
+    ],
+    "x4": [
+     8.609126,
+     17.878653,
+     9.658507,
+     20.956738,
+     98.967909
+    ],
+    "y1": [
+     4.607152,
+     9.864505,
+     5.365162,
+     12.590475,
+     97.617004
+    ],
+    "other": [
+     14.056201,
+     19.674085,
+     16.985614,
+     25.536008,
+     97.441968
+    ],
+    "false": [
+     265.358539,
+     1004.717273,
+     300.620721,
+     1312.85776,
+     0.594784
+    ]
+   },
+   "cross": {
+    "x1": [
+     4.065639,
+     5.76597,
+     4.332193,
+     6.997386,
+     92.78504
+    ],
+    "x4": [
+     13.061242,
+     17.790601,
+     13.462188,
+     20.311083,
+     96.917822
+    ],
+    "y1": [
+     2.430515,
+     4.35175,
+     2.72308,
+     5.836844,
+     93.73366
+    ],
+    "other": [
+     28.224857,
+     37.941779,
+     32.967606,
+     43.63478,
+     97.347823
+    ],
+    "false": [
+     144.725771,
+     229.661622,
+     163.038569,
+     318.082371,
+     0.204994
+    ]
+   },
+   "cross_right": {
+    "x1": [
+     3.993882,
+     5.692591,
+     4.249142,
+     6.921213,
+     92.786776
+    ],
+    "x4": [
+     12.94124,
+     17.630523,
+     13.315381,
+     20.146756,
+     96.885225
+    ],
+    "y1": [
+     2.414498,
+     4.361576,
+     2.709804,
+     5.868444,
+     93.712214
+    ],
+    "other": [
+     27.932431,
+     37.548623,
+     32.605611,
+     43.200419,
+     97.365586
+    ],
+    "false": [
+     143.700801,
+     235.879773,
+     158.528701,
+     314.119154,
+     0.478319
+    ]
+   },
+   "follow": {
+    "x1": [
+     4.576877,
+     9.317533,
+     5.122343,
+     10.668608,
+     96.466505
+    ],
+    "x4": [
+     9.711366,
+     19.599622,
+     10.831948,
+     23.171152,
+     99.112508
+    ],
+    "y1": [
+     4.88233,
+     13.047634,
+     3.754387,
+     15.372398,
+     97.770957
+    ],
+    "other": [
+     33.941971,
+     43.885755,
+     38.811137,
+     51.009186,
+     98.445694
+    ],
+    "false": [
+     14.850528,
+     83.162959,
+     49.903657,
+     342.885468,
+     0.058814
+    ]
+   },
+   "grove": {
+    "x1": [
+     10.411786,
+     15.854398,
+     11.524134,
+     18.356123,
+     97.905902
+    ],
+    "x4": [
+     26.231859,
+     35.255444,
+     27.294615,
+     38.873841,
+     99.521841
+    ],
+    "y1": [
+     8.107439,
+     15.321851,
+     9.917259,
+     16.925431,
+     97.667101
+    ],
+    "other": [
+     13.162866,
+     16.694459,
+     15.277698,
+     20.375401,
+     96.199273
+    ],
+    "false": [
+     685.532953,
+     1107.729173,
+     1019.744268,
+     1845.404189,
+     0.540733
+    ]
+   },
+   "m1r00": {
+    "x1": [
+     2.303428,
+     5.818594,
+     2.646627,
+     7.425156,
+     95.691003
+    ],
+    "x4": [
+     5.645023,
+     14.097887,
+     6.375544,
+     17.392866,
+     98.339923
+    ],
+    "y1": [
+     1.883426,
+     4.164714,
+     2.077645,
+     5.285832,
+     95.388377
+    ],
+    "other": [
+     20.890975,
+     29.085801,
+     23.048486,
+     34.995742,
+     98.060229
+    ],
+    "false": [
+     15.003491,
+     65.136552,
+     25.316968,
+     249.936759,
+     0.113835
+    ]
+   },
+   "m1r00_right": {
+    "x1": [
+     2.310436,
+     5.82192,
+     2.62165,
+     7.426458,
+     95.732534
+    ],
+    "x4": [
+     5.63369,
+     14.067679,
+     6.325387,
+     17.344988,
+     98.341107
+    ],
+    "y1": [
+     1.894857,
+     4.169438,
+     2.074477,
+     5.303178,
+     95.399746
+    ],
+    "other": [
+     21.39689,
+     29.685125,
+     23.554395,
+     35.56338,
+     98.264995
+    ],
+    "false": [
+     16.210145,
+     67.54986,
+     27.366003,
+     249.640787,
+     0.273205
+    ]
+   },
+   "m1r01": {
+    "x1": [
+     2.81694,
+     6.006502,
+     3.311278,
+     8.292203,
+     97.655667
+    ],
+    "x4": [
+     8.015709,
+     15.326265,
+     9.053011,
+     19.944479,
+     99.722681
+    ],
+    "y1": [
+     5.513406,
+     12.20018,
+     6.193979,
+     14.662941,
+     98.62408
+    ],
+    "other": [
+     16.795062,
+     25.125011,
+     20.152679,
+     29.424469,
+     98.515191
+    ],
+    "false": [
+     182.314609,
+     343.589239,
+     79.441862,
+     402.341788,
+     0.637575
+    ]
+   },
+   "m1r01_brake": {
+    "x1": [
+     2.816912,
+     6.084255,
+     3.292338,
+     8.360822,
+     97.881912
+    ],
+    "x4": [
+     7.871463,
+     15.287505,
+     8.857515,
+     19.820993,
+     99.837746
+    ],
+    "y1": [
+     5.397186,
+     12.397931,
+     6.119572,
+     14.868873,
+     98.865513
+    ],
+    "other": [
+     16.679558,
+     25.073947,
+     20.047606,
+     29.389226,
+     98.619817
+    ],
+    "false": [
+     193.727204,
+     352.260261,
+     84.223675,
+     413.626868,
+     0.478181
+    ]
+   },
+   "m1r02": {
+    "x1": [
+     1.102138,
+     3.385988,
+     1.38033,
+     4.274306,
+     97.344711
+    ],
+    "x4": [
+     4.697655,
+     10.83258,
+     5.714246,
+     13.369665,
+     100.069835
+    ],
+    "y1": [
+     2.731852,
+     7.24174,
+     3.275868,
+     9.114649,
+     99.291141
+    ],
+    "other": [
+     25.590142,
+     31.812845,
+     28.10552,
+     35.645225,
+     97.80309
+    ],
+    "false": [
+     12.872098,
+     75.845508,
+     21.499733,
+     151.4136,
+     0.16645
+    ]
+   },
+   "m1r02_light": {
+    "x1": [
+     1.304515,
+     3.508014,
+     1.350705,
+     4.098315,
+     93.488022
+    ],
+    "x4": [
+     4.889262,
+     10.550068,
+     5.409821,
+     12.558621,
+     97.309351
+    ],
+    "y1": [
+     2.041129,
+     4.848866,
+     1.992503,
+     7.092444,
+     93.761734
+    ],
+    "other": [
+     19.838275,
+     24.616626,
+     21.641345,
+     29.023018,
+     97.524789
+    ],
+    "false": [
+     3.967047,
+     10.403096,
+     1.414821,
+     22.193272,
+     0.0
+    ]
+   },
+   "m1r03": {
+    "x1": [
+     2.597164,
+     5.470158,
+     2.923506,
+     7.40094,
+     98.431017
+    ],
+    "x4": [
+     9.338254,
+     17.186302,
+     10.807861,
+     22.011138,
+     100.179538
+    ],
+    "y1": [
+     3.193937,
+     7.894673,
+     3.608158,
+     10.187438,
+     100.313139
+    ],
+    "other": [
+     38.810096,
+     50.424125,
+     39.663543,
+     58.639355,
+     98.567653
+    ],
+    "false": [
+     3.631222,
+     42.243217,
+     1.065158,
+     102.618336,
+     0.024208
+    ]
+   },
+   "m1r03_empty": {
+    "x1": [
+     2.589196,
+     5.392903,
+     2.939011,
+     7.398802,
+     98.470357
+    ],
+    "x4": [
+     9.158973,
+     16.903842,
+     10.622002,
+     21.699152,
+     100.242411
+    ],
+    "y1": [
+     3.206342,
+     7.870189,
+     3.591565,
+     10.245535,
+     100.34989
+    ],
+    "other": [
+     40.274079,
+     52.019509,
+     40.914281,
+     60.569696,
+     98.479161
+    ],
+    "false": [
+     3.849095,
+     45.462901,
+     1.234616,
+     107.968337,
+     0.048416
+    ]
+   },
+   "m1r04": {
+    "x1": [
+     7.213233,
+     12.370323,
+     7.737983,
+     15.168873,
+     96.772893
+    ],
+    "x4": [
+     11.889707,
+     20.05707,
+     12.505386,
+     24.028975,
+     98.93199
+    ],
+    "y1": [
+     8.466415,
+     20.374003,
+     10.047594,
+     24.406166,
+     97.818893
+    ],
+    "other": [
+     32.012598,
+     37.900978,
+     35.161197,
+     44.292041,
+     97.437625
+    ],
+    "false": [
+     190.654848,
+     277.973027,
+     219.666596,
+     454.132883,
+     0.195878
+    ]
+   },
+   "m1r05": {
+    "x1": [
+     7.483071,
+     12.730522,
+     8.108635,
+     14.402597,
+     94.699667
+    ],
+    "x4": [
+     14.894075,
+     22.574081,
+     14.911934,
+     26.483189,
+     97.901947
+    ],
+    "y1": [
+     6.319004,
+     11.766844,
+     5.997566,
+     14.237786,
+     94.309384
+    ],
+    "other": [
+     19.210732,
+     26.043564,
+     21.149626,
+     31.857578,
+     95.898812
+    ],
+    "false": [
+     77.731278,
+     132.18555,
+     119.926528,
+     234.313795,
+     0.0
+    ]
+   },
+   "m1r06": {
+    "x1": [
+     4.622769,
+     7.834277,
+     5.397488,
+     9.744765,
+     96.599067
+    ],
+    "x4": [
+     11.394234,
+     18.15934,
+     13.062216,
+     22.704168,
+     99.045557
+    ],
+    "y1": [
+     4.209051,
+     7.6565,
+     4.372109,
+     9.453544,
+     97.20044
+    ],
+    "other": [
+     23.34198,
+     32.590748,
+     28.658288,
+     36.428693,
+     97.580867
+    ],
+    "false": [
+     430.668631,
+     483.945388,
+     543.280371,
+     828.878235,
+     0.475155
+    ]
+   },
+   "m1r07": {
+    "x1": [
+     0.821953,
+     2.009282,
+     0.940545,
+     2.862795,
+     97.335688
+    ],
+    "x4": [
+     2.784975,
+     6.434874,
+     3.129459,
+     8.588173,
+     99.0521
+    ],
+    "y1": [
+     1.057471,
+     3.413361,
+     1.184897,
+     4.728631,
+     98.111688
+    ],
+    "other": [
+     17.196441,
+     22.734531,
+     18.386845,
+     26.011462,
+     97.42911
+    ],
+    "false": [
+     29.201702,
+     152.959072,
+     34.006454,
+     409.710135,
+     3.731847
+    ]
+   },
+   "m1r08": {
+    "x1": [
+     1.065672,
+     2.93688,
+     1.287841,
+     4.381326,
+     97.283667
+    ],
+    "x4": [
+     3.309226,
+     7.904565,
+     4.018188,
+     11.023081,
+     99.788138
+    ],
+    "y1": [
+     2.153007,
+     5.593448,
+     2.817756,
+     7.341542,
+     99.109461
+    ],
+    "other": [
+     23.133342,
+     31.372878,
+     25.451531,
+     35.20786,
+     99.137798
+    ],
+    "false": [
+     1.020115,
+     21.720993,
+     3.632606,
+     106.191523,
+     0.074643
+    ]
+   },
+   "m1r09": {
+    "x1": [
+     3.123176,
+     6.186613,
+     3.539308,
+     7.957376,
+     94.304641
+    ],
+    "x4": [
+     9.245453,
+     16.549596,
+     10.229498,
+     20.129868,
+     97.935527
+    ],
+    "y1": [
+     4.2078,
+     8.78422,
+     4.92031,
+     11.264736,
+     95.158774
+    ],
+    "other": [
+     23.914326,
+     30.898203,
+     26.745322,
+     35.759522,
+     96.551453
+    ],
+    "false": [
+     6.539596,
+     36.444279,
+     20.571793,
+     115.116601,
+     0.032862
+    ]
+   },
+   "m1r10": {
+    "x1": [
+     3.444994,
+     6.419768,
+     3.488323,
+     9.000082,
+     95.742982
+    ],
+    "x4": [
+     6.787313,
+     11.65689,
+     6.426614,
+     15.267449,
+     98.567085
+    ],
+    "y1": [
+     5.820927,
+     12.572819,
+     5.426908,
+     15.604625,
+     96.573027
+    ],
+    "other": [
+     29.521214,
+     37.944818,
+     33.34668,
+     45.985961,
+     96.957653
+    ],
+    "false": [
+     18.672616,
+     32.633912,
+     6.955981,
+     77.995789,
+     0.0
+    ]
+   },
+   "m1r11": {
+    "x1": [
+     3.241496,
+     5.605682,
+     3.580922,
+     7.136585,
+     97.578141
+    ],
+    "x4": [
+     7.706139,
+     12.505091,
+     8.275959,
+     15.48153,
+     99.65647
+    ],
+    "y1": [
+     4.412568,
+     9.291904,
+     5.269972,
+     11.735195,
+     97.89918
+    ],
+    "other": [
+     16.758266,
+     22.372123,
+     18.918143,
+     28.802918,
+     97.981659
+    ],
+    "false": [
+     409.241597,
+     571.083363,
+     383.95295,
+     935.51281,
+     2.423031
+    ]
+   },
+   "m1r12": {
+    "x1": [
+     3.70486,
+     7.500326,
+     4.358693,
+     10.089124,
+     95.622688
+    ],
+    "x4": [
+     8.455019,
+     15.852138,
+     9.592681,
+     20.439786,
+     99.609856
+    ],
+    "y1": [
+     3.858801,
+     8.687277,
+     4.430459,
+     11.004514,
+     97.661893
+    ],
+    "other": [
+     12.682522,
+     18.68631,
+     15.738631,
+     24.052219,
+     96.585993
+    ],
+    "false": [
+     9.18246,
+     172.77103,
+     52.247239,
+     353.924654,
+     0.351941
+    ]
+   },
+   "m1r13": {
+    "x1": [
+     5.468579,
+     9.436973,
+     6.395382,
+     11.416648,
+     97.15338
+    ],
+    "x4": [
+     12.698561,
+     21.153944,
+     14.688347,
+     24.612288,
+     99.669318
+    ],
+    "y1": [
+     5.049562,
+     10.782576,
+     5.782191,
+     12.996621,
+     98.183946
+    ],
+    "other": [
+     19.098239,
+     25.703997,
+     22.427541,
+     29.464663,
+     97.963868
+    ],
+    "false": [
+     155.389786,
+     312.652969,
+     278.625263,
+     442.564553,
+     0.068124
+    ]
+   },
+   "m1r14": {
+    "x1": [
+     3.062173,
+     7.135947,
+     2.961371,
+     9.093745,
+     94.153032
+    ],
+    "x4": [
+     8.242816,
+     15.416393,
+     8.405751,
+     18.209789,
+     98.219882
+    ],
+    "y1": [
+     7.874608,
+     13.181803,
+     7.413664,
+     15.399996,
+     95.191412
+    ],
+    "other": [
+     34.813668,
+     43.242557,
+     37.796235,
+     52.301867,
+     96.840431
+    ],
+    "false": [
+     0.421882,
+     18.844049,
+     2.156284,
+     53.86023,
+     0.070314
+    ]
+   },
+   "m1r15": {
+    "x1": [
+     3.588807,
+     6.258573,
+     3.694277,
+     8.02562,
+     95.022756
+    ],
+    "x4": [
+     8.036255,
+     12.866711,
+     6.940188,
+     14.953144,
+     99.12036
+    ],
+    "y1": [
+     4.259278,
+     9.131507,
+     3.937556,
+     10.818366,
+     96.980639
+    ],
+    "other": [
+     18.80368,
+     26.385265,
+     22.180829,
+     33.224104,
+     95.882773
+    ],
+    "false": [
+     28.855285,
+     11.376366,
+     17.70494,
+     25.339411,
+     0.100454
+    ]
+   },
+   "m1r16": {
+    "x1": [
+     1.969142,
+     3.905778,
+     1.965494,
+     4.78044,
+     94.230091
+    ],
+    "x4": [
+     7.366588,
+     12.88198,
+     7.083741,
+     14.693252,
+     98.141384
+    ],
+    "y1": [
+     4.495353,
+     10.559087,
+     5.588266,
+     11.460627,
+     94.279772
+    ],
+    "other": [
+     12.385454,
+     20.392087,
+     14.020293,
+     22.878078,
+     97.404156
+    ],
+    "false": [
+     0.180574,
+     2.0895,
+     0.232167,
+     8.641759,
+     0.025796
+    ]
+   },
+   "m2r00": {
+    "x1": [
+     3.205976,
+     9.312367,
+     4.191842,
+     10.706017,
+     97.830576
+    ],
+    "x4": [
+     7.362841,
+     19.587615,
+     8.856129,
+     21.38084,
+     99.35516
+    ],
+    "y1": [
+     5.539927,
+     13.058019,
+     5.212007,
+     14.654353,
+     97.360629
+    ],
+    "other": [
+     21.30018,
+     28.501551,
+     25.562898,
+     33.617461,
+     97.539097
+    ],
+    "false": [
+     561.226185,
+     1437.753337,
+     159.341744,
+     1239.932571,
+     0.385925
+    ]
+   },
+   "m2r00_left": {
+    "x1": [
+     3.182758,
+     9.27771,
+     4.187929,
+     10.707458,
+     97.81795
+    ],
+    "x4": [
+     7.27028,
+     19.354191,
+     8.808094,
+     21.177698,
+     99.346032
+    ],
+    "y1": [
+     5.526933,
+     12.964466,
+     5.298143,
+     14.510691,
+     97.313919
+    ],
+    "other": [
+     21.502635,
+     28.721211,
+     25.878738,
+     33.90229,
+     97.588712
+    ],
+    "false": [
+     536.027534,
+     1377.730603,
+     169.920637,
+     1235.324169,
+     0.635642
+    ]
+   },
+   "m2r01": {
+    "x1": [
+     7.224396,
+     13.018383,
+     8.403399,
+     14.161022,
+     98.043062
+    ],
+    "x4": [
+     15.491367,
+     26.593392,
+     17.329135,
+     28.042779,
+     99.419904
+    ],
+    "y1": [
+     6.250682,
+     13.11793,
+     6.901586,
+     14.980245,
+     97.829942
+    ],
+    "other": [
+     18.20086,
+     26.047071,
+     21.25905,
+     30.593931,
+     97.508575
+    ],
+    "false": [
+     296.837927,
+     717.623674,
+     419.80297,
+     1147.686834,
+     0.275178
+    ]
+   },
+   "m2r01_right": {
+    "x1": [
+     6.918384,
+     12.531595,
+     7.999828,
+     13.604097,
+     98.015049
+    ],
+    "x4": [
+     14.2098,
+     24.511237,
+     15.87588,
+     25.860476,
+     99.446986
+    ],
+    "y1": [
+     5.640188,
+     11.751842,
+     6.194174,
+     13.379164,
+     98.017692
+    ],
+    "other": [
+     18.293458,
+     26.122845,
+     21.306542,
+     30.686575,
+     97.537207
+    ],
+    "false": [
+     292.828198,
+     706.459329,
+     418.269838,
+     1142.183284,
+     0.275178
+    ]
+   },
+   "m2r02": {
+    "x1": [
+     3.646533,
+     5.72105,
+     4.078525,
+     7.707189,
+     95.162472
+    ],
+    "x4": [
+     9.637536,
+     14.068738,
+     10.011573,
+     17.387293,
+     98.717726
+    ],
+    "y1": [
+     3.668336,
+     7.703117,
+     3.921881,
+     9.686968,
+     97.883841
+    ],
+    "other": [
+     29.186936,
+     40.87273,
+     33.820537,
+     48.930586,
+     97.61331
+    ],
+    "false": [
+     47.058301,
+     48.931151,
+     41.344926,
+     108.648965,
+     0.379311
+    ]
+   },
+   "m2r02_brake": {
+    "x1": [
+     3.613614,
+     5.612312,
+     4.02494,
+     7.597005,
+     95.163171
+    ],
+    "x4": [
+     9.457051,
+     13.809908,
+     9.818105,
+     17.092317,
+     98.717946
+    ],
+    "y1": [
+     3.67769,
+     7.634265,
+     3.932462,
+     9.578836,
+     97.890786
+    ],
+    "other": [
+     29.306783,
+     41.127518,
+     34.070862,
+     49.153393,
+     97.65702
+    ],
+    "false": [
+     60.926869,
+     56.493669,
+     50.614344,
+     116.401139,
+     0.118535
+    ]
+   },
+   "m2r03": {
+    "x1": [
+     4.146633,
+     8.157673,
+     5.153467,
+     10.287249,
+     96.58623
+    ],
+    "x4": [
+     11.042584,
+     20.459988,
+     12.731276,
+     23.892348,
+     98.441781
+    ],
+    "y1": [
+     5.170125,
+     11.025682,
+     6.497698,
+     12.774728,
+     96.431845
+    ],
+    "other": [
+     32.667119,
+     40.180763,
+     37.055255,
+     49.106323,
+     96.996066
+    ],
+    "false": [
+     39.891763,
+     189.275241,
+     132.276542,
+     388.770685,
+     0.036632
+    ]
+   },
+   "m2r03_light": {
+    "x1": [
+     3.336755,
+     6.964138,
+     4.27109,
+     9.091124,
+     96.191234
+    ],
+    "x4": [
+     9.538541,
+     18.071444,
+     11.127512,
+     21.602637,
+     98.190723
+    ],
+    "y1": [
+     4.423782,
+     9.570517,
+     5.668558,
+     12.114443,
+     96.484396
+    ],
+    "other": [
+     33.600277,
+     43.733635,
+     38.785371,
+     51.656224,
+     98.02689
+    ],
+    "false": [
+     19.341461,
+     87.952362,
+     58.354066,
+     252.867619,
+     0.146526
+    ]
+   },
+   "m2r04": {
+    "x1": [
+     4.440271,
+     7.973738,
+     4.618918,
+     9.926385,
+     97.752943
+    ],
+    "x4": [
+     9.767004,
+     16.547944,
+     9.918116,
+     19.619772,
+     99.408757
+    ],
+    "y1": [
+     4.786012,
+     8.959932,
+     5.394178,
+     11.264695,
+     97.908391
+    ],
+    "other": [
+     17.348307,
+     23.988048,
+     19.992037,
+     28.28448,
+     96.890967
+    ],
+    "false": [
+     175.131599,
+     587.770018,
+     479.732117,
+     911.214002,
+     0.487069
+    ]
+   },
+   "m2r04_missing": {
+    "x1": [
+     4.458555,
+     7.980045,
+     4.62806,
+     9.910295,
+     97.75251
+    ],
+    "x4": [
+     9.795777,
+     16.572299,
+     9.939595,
+     19.623023,
+     99.405916
+    ],
+    "y1": [
+     4.80173,
+     8.964761,
+     5.414051,
+     11.288862,
+     97.906596
+    ],
+    "other": [
+     17.123365,
+     23.5006,
+     19.637651,
+     27.977865,
+     96.88874
+    ],
+    "false": [
+     174.948948,
+     597.146089,
+     477.266332,
+     912.614325,
+     0.487069
+    ]
+   },
+   "m2r05": {
+    "x1": [
+     8.766155,
+     13.24778,
+     10.691158,
+     15.446366,
+     97.697466
+    ],
+    "x4": [
+     21.376129,
+     29.460032,
+     23.985936,
+     32.769602,
+     99.444614
+    ],
+    "y1": [
+     9.084966,
+     15.31729,
+     11.769737,
+     17.428392,
+     97.844348
+    ],
+    "other": [
+     13.226164,
+     17.682716,
+     16.17047,
+     23.03148,
+     97.711707
+    ],
+    "false": [
+     666.104797,
+     1402.938463,
+     1210.448502,
+     1834.067142,
+     1.139475
+    ]
+   },
+   "m2r06": {
+    "x1": [
+     1.691011,
+     3.391106,
+     2.240246,
+     4.635004,
+     96.922982
+    ],
+    "x4": [
+     5.545205,
+     9.698739,
+     6.417964,
+     11.987898,
+     99.075516
+    ],
+    "y1": [
+     3.140077,
+     5.757016,
+     3.493712,
+     7.287718,
+     97.980606
+    ],
+    "other": [
+     27.587202,
+     35.491405,
+     32.729207,
+     41.25776,
+     98.220166
+    ],
+    "false": [
+     43.146167,
+     75.904715,
+     62.92019,
+     235.880315,
+     0.15644
+    ]
+   },
+   "m2r07": {
+    "x1": [
+     8.456162,
+     13.815987,
+     8.52178,
+     15.292485,
+     97.756992
+    ],
+    "x4": [
+     14.62008,
+     23.303881,
+     14.617004,
+     25.750371,
+     99.325007
+    ],
+    "y1": [
+     7.093761,
+     14.620337,
+     7.137725,
+     16.918439,
+     98.487038
+    ],
+    "other": [
+     16.864064,
+     26.800301,
+     21.005361,
+     31.773612,
+     97.952668
+    ],
+    "false": [
+     396.471493,
+     565.491385,
+     465.121893,
+     1050.536296,
+     0.102873
+    ]
+   },
+   "m2r08": {
+    "x1": [
+     6.977474,
+     11.773062,
+     7.146808,
+     14.042646,
+     95.562163
+    ],
+    "x4": [
+     16.545749,
+     26.181749,
+     17.085926,
+     29.660056,
+     98.544157
+    ],
+    "y1": [
+     6.027984,
+     11.576747,
+     6.143313,
+     13.747432,
+     95.958544
+    ],
+    "other": [
+     17.199897,
+     27.425994,
+     20.491483,
+     32.540307,
+     96.926105
+    ],
+    "false": [
+     166.777392,
+     520.859647,
+     276.224018,
+     692.087979,
+     0.099648
+    ]
+   },
+   "m2r09": {
+    "x1": [
+     1.362901,
+     3.960938,
+     1.301323,
+     5.103543,
+     94.802671
+    ],
+    "x4": [
+     3.390587,
+     8.9565,
+     3.384006,
+     11.311893,
+     97.838725
+    ],
+    "y1": [
+     1.006854,
+     3.074179,
+     1.06338,
+     3.800345,
+     95.233164
+    ],
+    "other": [
+     25.3722,
+     31.466929,
+     27.854186,
+     36.603064,
+     96.393859
+    ],
+    "false": [
+     0.293794,
+     25.618846,
+     1.557109,
+     38.957099,
+     0.029379
+    ]
+   },
+   "m2r10": {
+    "x1": [
+     1.499489,
+     3.067816,
+     2.206339,
+     4.146794,
+     97.47235
+    ],
+    "x4": [
+     4.446904,
+     8.814064,
+     5.964287,
+     11.003937,
+     99.226492
+    ],
+    "y1": [
+     1.282135,
+     2.811801,
+     1.586967,
+     3.377971,
+     97.308301
+    ],
+    "other": [
+     19.10845,
+     25.316691,
+     21.681506,
+     30.56593,
+     97.255519
+    ],
+    "false": [
+     45.253791,
+     298.336326,
+     292.754084,
+     655.944769,
+     2.728399
+    ]
+   },
+   "m2r11": {
+    "x1": [
+     4.697772,
+     9.502944,
+     5.406119,
+     12.347652,
+     96.51747
+    ],
+    "x4": [
+     10.899713,
+     19.527103,
+     11.965355,
+     24.115624,
+     98.817285
+    ],
+    "y1": [
+     5.089393,
+     11.545902,
+     5.15963,
+     14.225649,
+     97.34173
+    ],
+    "other": [
+     19.235061,
+     27.311696,
+     22.234045,
+     32.792712,
+     97.466908
+    ],
+    "false": [
+     16.484596,
+     109.683415,
+     59.676451,
+     273.312394,
+     0.110635
+    ]
+   },
+   "m2r12": {
+    "x1": [
+     6.31403,
+     12.157527,
+     6.995157,
+     15.114339,
+     97.526033
+    ],
+    "x4": [
+     15.272179,
+     27.411467,
+     16.932862,
+     32.278161,
+     99.164857
+    ],
+    "y1": [
+     8.811684,
+     20.30063,
+     11.126806,
+     25.71425,
+     98.508114
+    ],
+    "other": [
+     18.935673,
+     28.529273,
+     22.212697,
+     33.277966,
+     97.656052
+    ],
+    "false": [
+     79.959269,
+     439.544216,
+     196.247859,
+     619.887133,
+     0.057941
+    ]
+   },
+   "m2r13": {
+    "x1": [
+     3.632409,
+     6.769834,
+     3.484688,
+     7.654198,
+     96.767941
+    ],
+    "x4": [
+     8.105653,
+     14.565854,
+     7.847306,
+     16.720617,
+     99.112524
+    ],
+    "y1": [
+     4.809247,
+     10.51764,
+     5.247092,
+     12.905983,
+     97.167202
+    ],
+    "other": [
+     22.274817,
+     29.278794,
+     25.791496,
+     33.683271,
+     96.780488
+    ],
+    "false": [
+     110.81659,
+     225.096198,
+     81.098238,
+     314.63996,
+     0.176685
+    ]
+   },
+   "m2r14": {
+    "x1": [
+     4.213758,
+     6.729918,
+     3.584388,
+     7.779643,
+     94.574249
+    ],
+    "x4": [
+     9.49295,
+     15.392636,
+     8.648709,
+     17.92915,
+     97.801523
+    ],
+    "y1": [
+     4.702521,
+     9.90589,
+     5.012506,
+     13.03191,
+     95.248152
+    ],
+    "other": [
+     23.066918,
+     29.321039,
+     25.706637,
+     34.362311,
+     95.393758
+    ],
+    "false": [
+     3.376419,
+     9.476994,
+     8.517784,
+     37.792872,
+     0.0
+    ]
+   },
+   "m2r15": {
+    "x1": [
+     2.701919,
+     4.595885,
+     3.079621,
+     5.52171,
+     95.648537
+    ],
+    "x4": [
+     6.528693,
+     10.691116,
+     7.169957,
+     12.389361,
+     98.385385
+    ],
+    "y1": [
+     0.659851,
+     2.320665,
+     0.73926,
+     3.422927,
+     97.732672
+    ],
+    "other": [
+     22.516053,
+     30.915802,
+     26.326465,
+     34.973741,
+     96.314261
+    ],
+    "false": [
+     49.251383,
+     141.523552,
+     48.598654,
+     217.00278,
+     0.395593
+    ]
+   },
+   "m2r16": {
+    "x1": [
+     3.792667,
+     7.911549,
+     4.653931,
+     9.256312,
+     97.052493
+    ],
+    "x4": [
+     7.971334,
+     15.96243,
+     9.507718,
+     18.33503,
+     99.016111
+    ],
+    "y1": [
+     3.785053,
+     10.219329,
+     4.88132,
+     11.763039,
+     97.684158
+    ],
+    "other": [
+     28.685121,
+     36.866156,
+     34.569239,
+     42.362308,
+     97.871211
+    ],
+    "false": [
+     106.227648,
+     455.368783,
+     318.894458,
+     648.740704,
+     0.14101
+    ]
+   },
+   "m3r00": {
+    "x1": [
+     5.026908,
+     9.516579,
+     5.455526,
+     11.440963,
+     95.847221
+    ],
+    "x4": [
+     16.370424,
+     26.937789,
+     17.829537,
+     31.112423,
+     98.573748
+    ],
+    "y1": [
+     13.357149,
+     24.062273,
+     17.438299,
+     28.73612,
+     97.330973
+    ],
+    "other": [
+     25.895399,
+     34.001367,
+     30.363839,
+     39.272983,
+     98.257905
+    ],
+    "false": [
+     80.100204,
+     275.659424,
+     63.834332,
+     501.701791,
+     0.122916
+    ]
+   },
+   "m3r00_left": {
+    "x1": [
+     5.001559,
+     9.462893,
+     5.464012,
+     11.397931,
+     95.76359
+    ],
+    "x4": [
+     16.303635,
+     26.80671,
+     17.782737,
+     31.058771,
+     98.571232
+    ],
+    "y1": [
+     12.789042,
+     23.459453,
+     16.690288,
+     28.101051,
+     97.297081
+    ],
+    "other": [
+     25.752905,
+     33.809831,
+     30.216819,
+     39.13197,
+     98.213848
+    ],
+    "false": [
+     76.043979,
+     262.384506,
+     60.06491,
+     476.831805,
+     0.573608
+    ]
+   },
+   "m3r01": {
+    "x1": [
+     4.407964,
+     7.635371,
+     5.176177,
+     9.695813,
+     94.307985
+    ],
+    "x4": [
+     15.028005,
+     22.904192,
+     16.761787,
+     26.207762,
+     98.111012
+    ],
+    "y1": [
+     22.426848,
+     32.482791,
+     25.198033,
+     36.307955,
+     97.727855
+    ],
+    "other": [
+     22.180152,
+     28.826761,
+     25.989073,
+     34.127589,
+     96.653194
+    ],
+    "false": [
+     24.027926,
+     99.321541,
+     62.362556,
+     185.20762,
+     0.550258
+    ]
+   },
+   "m3r01_brake": {
+    "x1": [
+     4.374845,
+     7.486686,
+     5.097277,
+     9.526463,
+     94.252624
+    ],
+    "x4": [
+     14.893448,
+     22.669552,
+     16.621743,
+     25.974057,
+     98.099558
+    ],
+    "y1": [
+     22.292053,
+     32.384179,
+     25.012297,
+     36.203145,
+     97.767284
+    ],
+    "other": [
+     22.090615,
+     28.67799,
+     25.866936,
+     33.983978,
+     96.736502
+    ],
+    "false": [
+     27.604602,
+     102.714798,
+     59.748831,
+     192.91123,
+     0.320984
+    ]
+   },
+   "m3r02": {
+    "x1": [
+     3.023649,
+     8.238319,
+     4.177733,
+     10.36401,
+     97.213543
+    ],
+    "x4": [
+     9.333015,
+     20.244866,
+     11.193347,
+     23.944388,
+     99.182468
+    ],
+    "y1": [
+     4.251698,
+     10.062213,
+     5.096609,
+     12.729338,
+     97.731436
+    ],
+    "other": [
+     28.193608,
+     37.90216,
+     32.944475,
+     44.050742,
+     97.420333
+    ],
+    "false": [
+     9.538279,
+     80.294968,
+     14.798785,
+     323.376565,
+     0.693693
+    ]
+   },
+   "m3r02_light": {
+    "x1": [
+     3.191813,
+     8.615051,
+     4.437497,
+     10.849754,
+     96.676379
+    ],
+    "x4": [
+     9.60524,
+     20.113264,
+     11.38251,
+     24.380755,
+     99.079379
+    ],
+    "y1": [
+     4.316804,
+     10.532721,
+     5.285817,
+     13.042386,
+     97.414266
+    ],
+    "other": [
+     26.283119,
+     37.310831,
+     30.94991,
+     42.333734,
+     97.258034
+    ],
+    "false": [
+     4.740236,
+     48.789743,
+     9.018009,
+     262.736233,
+     0.115616
+    ]
+   },
+   "m3r03": {
+    "x1": [
+     6.844578,
+     13.891063,
+     8.740479,
+     15.107343,
+     96.250499
+    ],
+    "x4": [
+     20.21136,
+     31.829883,
+     24.649345,
+     35.599543,
+     98.655751
+    ],
+    "y1": [
+     2.718926,
+     7.883096,
+     3.575506,
+     10.881629,
+     96.299133
+    ],
+    "other": [
+     29.565161,
+     37.836888,
+     33.199078,
+     44.516719,
+     98.363089
+    ],
+    "false": [
+     711.647418,
+     742.259143,
+     947.640359,
+     1406.936509,
+     0.601409
+    ]
+   },
+   "m3r03_empty": {
+    "x1": [
+     7.008948,
+     13.785575,
+     8.692407,
+     15.014236,
+     96.178612
+    ],
+    "x4": [
+     20.580192,
+     31.915799,
+     24.753045,
+     35.655355,
+     98.620579
+    ],
+    "y1": [
+     2.70702,
+     8.015772,
+     3.593297,
+     10.997892,
+     96.093667
+    ],
+    "other": [
+     29.540334,
+     37.554388,
+     33.401102,
+     44.770059,
+     98.476773
+    ],
+    "false": [
+     676.525125,
+     824.892757,
+     1017.223395,
+     1432.616678,
+     0.420986
+    ]
+   },
+   "m3r04": {
+    "x1": [
+     3.14579,
+     6.837416,
+     3.658033,
+     8.109885,
+     96.760072
+    ],
+    "x4": [
+     9.058425,
+     17.556361,
+     10.313763,
+     20.134818,
+     98.995219
+    ],
+    "y1": [
+     10.51016,
+     20.824514,
+     13.107374,
+     22.86318,
+     96.214917
+    ],
+    "other": [
+     23.627175,
+     33.155937,
+     28.006708,
+     38.582714,
+     97.339869
+    ],
+    "false": [
+     67.026016,
+     369.349863,
+     78.805632,
+     682.216467,
+     0.117796
+    ]
+   },
+   "m3r05": {
+    "x1": [
+     1.872426,
+     3.446481,
+     2.099775,
+     4.28907,
+     95.481723
+    ],
+    "x4": [
+     6.449362,
+     11.277721,
+     7.138724,
+     13.383279,
+     98.13898
+    ],
+    "y1": [
+     3.526497,
+     8.260085,
+     3.758902,
+     10.647756,
+     96.488425
+    ],
+    "other": [
+     18.000788,
+     25.686402,
+     21.964495,
+     31.047413,
+     97.791002
+    ],
+    "false": [
+     54.230239,
+     132.891231,
+     96.6372,
+     266.204722,
+     0.120646
+    ]
+   },
+   "m3r06": {
+    "x1": [
+     3.267403,
+     6.365891,
+     3.238719,
+     7.645525,
+     94.428564
+    ],
+    "x4": [
+     10.500599,
+     18.455052,
+     10.361536,
+     20.771518,
+     98.40425
+    ],
+    "y1": [
+     14.483161,
+     26.132959,
+     11.786522,
+     26.328258,
+     97.87323
+    ],
+    "other": [
+     26.909448,
+     34.304476,
+     31.190529,
+     40.564071,
+     97.056755
+    ],
+    "false": [
+     15.465835,
+     54.415071,
+     26.092667,
+     121.63927,
+     0.474412
+    ]
+   },
+   "m3r07": {
+    "x1": [
+     2.967938,
+     5.693765,
+     3.805801,
+     8.025818,
+     94.960823
+    ],
+    "x4": [
+     12.414043,
+     21.222902,
+     14.323803,
+     25.918867,
+     98.594183
+    ],
+    "y1": [
+     20.270117,
+     30.423052,
+     23.777168,
+     34.791591,
+     97.481997
+    ],
+    "other": [
+     32.66501,
+     45.957255,
+     38.056944,
+     52.160235,
+     97.398575
+    ],
+    "false": [
+     2.602553,
+     18.143513,
+     6.543562,
+     45.284423,
+     0.0
+    ]
+   },
+   "m3r08": {
+    "x1": [
+     1.731538,
+     3.280743,
+     2.070728,
+     4.417686,
+     95.127148
+    ],
+    "x4": [
+     6.402736,
+     10.880117,
+     7.185463,
+     13.775828,
+     98.235193
+    ],
+    "y1": [
+     4.047188,
+     6.295071,
+     4.348927,
+     7.499169,
+     96.114468
+    ],
+    "other": [
+     19.912515,
+     24.187368,
+     23.205088,
+     29.074842,
+     98.277027
+    ],
+    "false": [
+     22.507369,
+     52.723954,
+     34.957311,
+     126.581796,
+     0.354447
+    ]
+   },
+   "m3r09": {
+    "x1": [
+     6.162156,
+     10.904291,
+     7.42361,
+     11.916601,
+     98.680145
+    ],
+    "x4": [
+     16.614798,
+     26.885204,
+     18.932968,
+     28.194135,
+     99.617658
+    ],
+    "y1": [
+     7.393985,
+     15.396334,
+     9.523748,
+     18.306893,
+     98.299503
+    ],
+    "other": [
+     13.990208,
+     18.476618,
+     16.104923,
+     21.2368,
+     97.568518
+    ],
+    "false": [
+     950.748912,
+     2105.425031,
+     1270.24376,
+     1986.589752,
+     0.266746
+    ]
+   },
+   "m3r10": {
+    "x1": [
+     1.303933,
+     2.534656,
+     1.51959,
+     3.317674,
+     94.540622
+    ],
+    "x4": [
+     4.951453,
+     9.076194,
+     5.55089,
+     11.508714,
+     97.976465
+    ],
+    "y1": [
+     2.041714,
+     4.65976,
+     2.274219,
+     6.077061,
+     95.755964
+    ],
+    "other": [
+     19.655527,
+     25.513139,
+     22.688193,
+     30.013475,
+     97.913123
+    ],
+    "false": [
+     2.469393,
+     9.919424,
+     7.073345,
+     62.739311,
+     0.334833
+    ]
+   },
+   "m3r11": {
+    "x1": [
+     2.844542,
+     4.71011,
+     3.13089,
+     5.908382,
+     93.791606
+    ],
+    "x4": [
+     11.607758,
+     17.356459,
+     12.857089,
+     20.495741,
+     97.897134
+    ],
+    "y1": [
+     18.563273,
+     25.300466,
+     19.98266,
+     27.729062,
+     96.931046
+    ],
+    "other": [
+     22.651564,
+     28.594901,
+     27.167469,
+     33.577258,
+     96.863134
+    ],
+    "false": [
+     7.20253,
+     28.162273,
+     9.793916,
+     77.436723,
+     0.419195
+    ]
+   },
+   "m3r12": {
+    "x1": [
+     3.490868,
+     5.653745,
+     3.794457,
+     6.682284,
+     95.899997
+    ],
+    "x4": [
+     10.432928,
+     16.197027,
+     11.103607,
+     18.242788,
+     98.591689
+    ],
+    "y1": [
+     2.665951,
+     5.568472,
+     2.89865,
+     6.664508,
+     96.075817
+    ],
+    "other": [
+     22.378736,
+     30.766767,
+     25.461782,
+     37.615678,
+     97.715632
+    ],
+    "false": [
+     36.873195,
+     115.139526,
+     67.357302,
+     222.462614,
+     0.135938
+    ]
+   },
+   "m3r13": {
+    "x1": [
+     11.104116,
+     15.631529,
+     10.296041,
+     17.265003,
+     96.035194
+    ],
+    "x4": [
+     18.225672,
+     26.001808,
+     16.488724,
+     27.156804,
+     98.235803
+    ],
+    "y1": [
+     10.515015,
+     17.656226,
+     10.347668,
+     22.618017,
+     96.424204
+    ],
+    "other": [
+     29.316103,
+     34.625599,
+     30.22098,
+     37.643723,
+     96.808174
+    ],
+    "false": [
+     145.806901,
+     211.397317,
+     114.006545,
+     193.87396,
+     0.0
+    ]
+   },
+   "m3r14": {
+    "x1": [
+     4.777391,
+     8.946698,
+     5.812777,
+     11.755713,
+     98.052083
+    ],
+    "x4": [
+     15.815789,
+     26.237346,
+     18.544857,
+     32.259257,
+     99.556025
+    ],
+    "y1": [
+     29.512957,
+     41.175913,
+     33.817733,
+     47.950244,
+     98.011478
+    ],
+    "other": [
+     22.779202,
+     32.060844,
+     27.062232,
+     38.392412,
+     97.307801
+    ],
+    "false": [
+     733.628022,
+     757.884197,
+     571.354209,
+     1432.690993,
+     1.091528
+    ]
+   },
+   "m3r15": {
+    "x1": [
+     2.358079,
+     4.477238,
+     2.516089,
+     5.929181,
+     95.197146
+    ],
+    "x4": [
+     7.073201,
+     13.275386,
+     7.529925,
+     16.598314,
+     98.38538
+    ],
+    "y1": [
+     8.710929,
+     17.982563,
+     8.218441,
+     20.249655,
+     97.562681
+    ],
+    "other": [
+     23.301031,
+     30.899249,
+     26.927163,
+     35.63886,
+     97.553035
+    ],
+    "false": [
+     121.139592,
+     321.749988,
+     76.758293,
+     500.544868,
+     1.211973
+    ]
+   },
+   "m3r16": {
+    "x1": [
+     6.696434,
+     11.14965,
+     8.06816,
+     12.931298,
+     95.206573
+    ],
+    "x4": [
+     16.749145,
+     24.781441,
+     18.745233,
+     28.269449,
+     98.823732
+    ],
+    "y1": [
+     21.046684,
+     31.829781,
+     20.200696,
+     31.2898,
+     98.601695
+    ],
+    "other": [
+     32.756114,
+     42.988418,
+     36.569232,
+     49.277768,
+     97.329474
+    ],
+    "false": [
+     72.355677,
+     177.512114,
+     109.898716,
+     212.288825,
+     0.071853
+    ]
+   },
+   "m4r00": {
+    "x1": [
+     4.570798,
+     8.441318,
+     4.750831,
+     10.948119,
+     97.091317
+    ],
+    "x4": [
+     11.418706,
+     19.857969,
+     11.489233,
+     24.499885,
+     100.054745
+    ],
+    "y1": [
+     8.203673,
+     17.264074,
+     9.243104,
+     22.060519,
+     98.40094
+    ],
+    "other": [
+     33.519177,
+     46.807655,
+     41.617548,
+     54.464137,
+     97.956587
+    ],
+    "false": [
+     0.668844,
+     10.255611,
+     11.073087,
+     31.881572,
+     0.0
+    ]
+   },
+   "m4r00_left": {
+    "x1": [
+     4.455446,
+     8.316967,
+     4.611381,
+     10.657891,
+     96.980159
+    ],
+    "x4": [
+     11.32212,
+     19.781923,
+     11.452231,
+     24.379854,
+     100.114635
+    ],
+    "y1": [
+     8.138805,
+     17.09173,
+     9.173685,
+     21.950953,
+     98.473587
+    ],
+    "other": [
+     33.518048,
+     46.747065,
+     41.587265,
+     54.313205,
+     97.986072
+    ],
+    "false": [
+     0.37158,
+     9.958347,
+     10.775823,
+     35.002845,
+     0.0
+    ]
+   },
+   "m4r01": {
+    "x1": [
+     9.18311,
+     14.66164,
+     10.165143,
+     17.602033,
+     94.07618
+    ],
+    "x4": [
+     19.4916,
+     30.55333,
+     20.874541,
+     36.312505,
+     99.073264
+    ],
+    "y1": [
+     5.544536,
+     11.889022,
+     6.281198,
+     15.116679,
+     95.698011
+    ],
+    "other": [
+     26.665897,
+     38.863762,
+     33.090911,
+     44.852997,
+     96.954361
+    ],
+    "false": [
+     236.646067,
+     761.817042,
+     278.214602,
+     1013.846741,
+     0.245483
+    ]
+   },
+   "m4r01_right": {
+    "x1": [
+     9.104448,
+     14.535815,
+     10.03336,
+     17.484759,
+     94.008217
+    ],
+    "x4": [
+     19.037854,
+     29.968341,
+     20.380643,
+     35.641196,
+     99.111255
+    ],
+    "y1": [
+     5.56959,
+     11.87589,
+     6.275457,
+     15.187885,
+     95.641131
+    ],
+    "other": [
+     26.835819,
+     39.095691,
+     33.214415,
+     45.024678,
+     96.886988
+    ],
+    "false": [
+     257.512162,
+     778.673574,
+     299.489836,
+     1026.530053,
+     0.572795
+    ]
+   },
+   "m4r02": {
+    "x1": [
+     3.890166,
+     6.8255,
+     4.688867,
+     8.475198,
+     90.907821
+    ],
+    "x4": [
+     10.680871,
+     18.994161,
+     13.075397,
+     23.49178,
+     97.497739
+    ],
+    "y1": [
+     4.618097,
+     8.199169,
+     4.748761,
+     11.435179,
+     93.801832
+    ],
+    "other": [
+     28.953782,
+     38.467159,
+     32.856983,
+     44.460406,
+     97.246119
+    ],
+    "false": [
+     2.045379,
+     23.29953,
+     26.412063,
+     77.10188,
+     0.08893
+    ]
+   },
+   "m4r02_brake": {
+    "x1": [
+     3.843086,
+     6.784142,
+     4.624936,
+     8.329875,
+     90.945163
+    ],
+    "x4": [
+     10.703337,
+     19.079229,
+     13.043312,
+     23.470152,
+     97.451358
+    ],
+    "y1": [
+     4.645588,
+     8.230315,
+     4.781988,
+     11.534564,
+     93.81562
+    ],
+    "other": [
+     29.17696,
+     38.747995,
+     33.043053,
+     44.498112,
+     97.157091
+    ],
+    "false": [
+     1.156084,
+     20.631645,
+     27.657076,
+     69.809661,
+     0.0
+    ]
+   },
+   "m4r03": {
+    "x1": [
+     3.546175,
+     11.691669,
+     5.967747,
+     18.123011,
+     98.893915
+    ],
+    "x4": [
+     13.277771,
+     32.015675,
+     16.812862,
+     43.357012,
+     100.943512
+    ],
+    "y1": [
+     8.297554,
+     18.805416,
+     10.638174,
+     24.921909,
+     99.591148
+    ],
+    "other": [
+     38.023751,
+     46.356269,
+     43.617397,
+     52.320213,
+     98.379064
+    ],
+    "false": [
+     0.0,
+     8.51167,
+     3.995274,
+     29.877699,
+     0.0
+    ]
+   },
+   "m4r03_empty": {
+    "x1": [
+     3.602529,
+     11.818799,
+     6.015524,
+     18.455819,
+     98.765983
+    ],
+    "x4": [
+     13.26747,
+     31.768973,
+     16.449019,
+     43.230102,
+     100.968452
+    ],
+    "y1": [
+     8.444423,
+     18.713919,
+     10.652087,
+     25.216756,
+     99.488532
+    ],
+    "other": [
+     39.673389,
+     48.511269,
+     44.903319,
+     53.903315,
+     98.418708
+    ],
+    "false": [
+     1.563368,
+     9.032793,
+     6.948302,
+     25.535011,
+     0.0
+    ]
+   },
+   "m4r04": {
+    "x1": [
+     3.964002,
+     9.369096,
+     4.842825,
+     13.369844,
+     97.205092
+    ],
+    "x4": [
+     10.263682,
+     20.186272,
+     11.66867,
+     26.250203,
+     99.516484
+    ],
+    "y1": [
+     6.866578,
+     14.812819,
+     7.66416,
+     18.949903,
+     98.581709
+    ],
+    "other": [
+     34.058727,
+     46.109031,
+     41.987772,
+     52.555686,
+     98.669542
+    ],
+    "false": [
+     1.08938,
+     24.474736,
+     10.966425,
+     72.697953,
+     0.0
+    ]
+   },
+   "m4r04_missing": {
+    "x1": [
+     3.985987,
+     9.409199,
+     4.834915,
+     13.43809,
+     97.071528
+    ],
+    "x4": [
+     10.270809,
+     20.249383,
+     11.623718,
+     26.279993,
+     99.481545
+    ],
+    "y1": [
+     6.902972,
+     14.847566,
+     7.670147,
+     18.928359,
+     98.52176
+    ],
+    "other": [
+     33.969649,
+     46.235888,
+     42.184266,
+     52.665208,
+     98.607267
+    ],
+    "false": [
+     0.871504,
+     26.072493,
+     10.458047,
+     70.664444,
+     0.072625
+    ]
+   },
+   "m4r05": {
+    "x1": [
+     6.594867,
+     10.273779,
+     6.619976,
+     11.994675,
+     92.384245
+    ],
+    "x4": [
+     14.430495,
+     21.113948,
+     13.704978,
+     24.485068,
+     98.312649
+    ],
+    "y1": [
+     4.914986,
+     10.300091,
+     5.064502,
+     13.420276,
+     95.098281
+    ],
+    "other": [
+     30.014858,
+     41.489134,
+     37.02649,
+     47.60468,
+     98.23126
+    ],
+    "false": [
+     33.668305,
+     145.066865,
+     37.310523,
+     214.535504,
+     0.266504
+    ]
+   },
+   "m4r06": {
+    "x1": [
+     0.997929,
+     3.459467,
+     1.439633,
+     4.926272,
+     95.698203
+    ],
+    "x4": [
+     3.076278,
+     9.529315,
+     3.708763,
+     13.246352,
+     99.489098
+    ],
+    "y1": [
+     7.56484,
+     14.675292,
+     5.87492,
+     11.956931,
+     94.683511
+    ],
+    "other": [
+     38.667345,
+     48.129126,
+     44.281267,
+     55.806036,
+     98.129651
+    ],
+    "false": [
+     0.0,
+     1.675377,
+     9.214575,
+     12.984174,
+     0.0
+    ]
+   },
+   "m4r07": {
+    "x1": [
+     4.765304,
+     8.248833,
+     5.528457,
+     10.27085,
+     94.399154
+    ],
+    "x4": [
+     13.938182,
+     23.088627,
+     15.673659,
+     28.659613,
+     99.230528
+    ],
+    "y1": [
+     4.660568,
+     16.945304,
+     6.664274,
+     21.241362,
+     97.1411
+    ],
+    "other": [
+     26.567492,
+     33.377213,
+     29.591469,
+     38.65894,
+     98.612176
+    ],
+    "false": [
+     5.27462,
+     50.660885,
+     2.453312,
+     111.135017,
+     2.943974
+    ]
+   },
+   "m4r08": {
+    "x1": [
+     2.114541,
+     3.465183,
+     2.189209,
+     4.440552,
+     95.626932
+    ],
+    "x4": [
+     6.3764,
+     10.113935,
+     6.305948,
+     12.217737,
+     98.543932
+    ],
+    "y1": [
+     1.903889,
+     4.48945,
+     1.942345,
+     5.598858,
+     97.33216
+    ],
+    "other": [
+     11.017065,
+     15.841531,
+     12.335837,
+     18.540899,
+     96.160936
+    ],
+    "false": [
+     45.146658,
+     102.97118,
+     58.924018,
+     187.407996,
+     1.21169
+    ]
+   },
+   "m4r09": {
+    "x1": [
+     2.776805,
+     5.325372,
+     3.441862,
+     7.45577,
+     94.619622
+    ],
+    "x4": [
+     9.591838,
+     18.390693,
+     11.222395,
+     23.708608,
+     99.600922
+    ],
+    "y1": [
+     3.932356,
+     9.289664,
+     4.359896,
+     11.954235,
+     96.951426
+    ],
+    "other": [
+     27.324436,
+     40.930156,
+     35.859897,
+     50.938171,
+     98.537862
+    ],
+    "false": [
+     11.905466,
+     30.687364,
+     31.200531,
+     65.069528,
+     0.0
+    ]
+   },
+   "m4r10": {
+    "x1": [
+     0.42907,
+     1.936183,
+     0.884139,
+     3.241032,
+     97.285038
+    ],
+    "x4": [
+     2.945614,
+     10.664173,
+     5.723286,
+     15.347695,
+     100.324593
+    ],
+    "y1": [
+     4.06142,
+     8.607563,
+     5.372176,
+     9.155327,
+     97.644083
+    ],
+    "other": [
+     21.918824,
+     25.950006,
+     24.909119,
+     30.500216,
+     96.509285
+    ],
+    "false": [
+     0.0,
+     0.464436,
+     0.0,
+     20.435186,
+     0.0
+    ]
+   },
+   "m4r11": {
+    "x1": [
+     3.207307,
+     6.030113,
+     3.543291,
+     8.389132,
+     89.732134
+    ],
+    "x4": [
+     9.449031,
+     15.652446,
+     10.238711,
+     19.494733,
+     96.948932
+    ],
+    "y1": [
+     4.660364,
+     8.391566,
+     5.14366,
+     11.09083,
+     92.612149
+    ],
+    "other": [
+     43.370108,
+     54.305432,
+     49.186641,
+     61.175427,
+     97.927783
+    ],
+    "false": [
+     0.794834,
+     5.419322,
+     2.601275,
+     40.175242,
+     0.0
+    ]
+   },
+   "m4r12": {
+    "x1": [
+     7.278869,
+     14.863092,
+     8.111977,
+     19.726359,
+     96.744885
+    ],
+    "x4": [
+     13.389813,
+     25.277168,
+     14.156493,
+     33.344586,
+     100.105682
+    ],
+    "y1": [
+     5.67811,
+     12.156415,
+     6.581492,
+     17.036436,
+     97.242292
+    ],
+    "other": [
+     27.502499,
+     34.942409,
+     30.151192,
+     41.801605,
+     97.535138
+    ],
+    "false": [
+     2.294294,
+     175.425283,
+     16.236545,
+     310.082718,
+     0.0
+    ]
+   },
+   "m4r13": {
+    "x1": [
+     4.72861,
+     8.044588,
+     5.321492,
+     9.846319,
+     93.114843
+    ],
+    "x4": [
+     13.331823,
+     21.047098,
+     14.333697,
+     25.018232,
+     98.274114
+    ],
+    "y1": [
+     2.633243,
+     7.331733,
+     3.170164,
+     9.631611,
+     95.143349
+    ],
+    "other": [
+     36.433349,
+     46.684393,
+     39.858473,
+     50.4768,
+     97.784015
+    ],
+    "false": [
+     78.131433,
+     519.983434,
+     173.098238,
+     539.726734,
+     0.68872
+    ]
+   },
+   "m4r14": {
+    "x1": [
+     1.078522,
+     2.090328,
+     1.230806,
+     2.753235,
+     97.11974
+    ],
+    "x4": [
+     4.298457,
+     8.187096,
+     4.577804,
+     10.206107,
+     100.523242
+    ],
+    "y1": [
+     2.198393,
+     4.762101,
+     2.549944,
+     6.438933,
+     98.633497
+    ],
+    "other": [
+     33.47584,
+     44.49024,
+     40.689642,
+     50.462235,
+     97.804495
+    ],
+    "false": [
+     0.401304,
+     10.835204,
+     12.172884,
+     64.208618,
+     0.0
+    ]
+   },
+   "m4r15": {
+    "x1": [
+     2.483306,
+     4.884666,
+     2.184491,
+     6.230478,
+     94.897888
+    ],
+    "x4": [
+     6.120241,
+     10.665171,
+     6.139968,
+     12.712439,
+     98.730646
+    ],
+    "y1": [
+     1.999188,
+     4.834724,
+     2.223229,
+     6.415458,
+     97.034939
+    ],
+    "other": [
+     38.937707,
+     48.398514,
+     45.901357,
+     56.939781,
+     98.524233
+    ],
+    "false": [
+     2.385192,
+     11.368384,
+     1.548826,
+     35.313236,
+     0.185859
+    ]
+   },
+   "m4r16": {
+    "x1": [
+     3.605007,
+     6.517647,
+     4.93689,
+     9.733989,
+     90.789208
+    ],
+    "x4": [
+     9.068048,
+     16.254775,
+     10.107818,
+     20.878915,
+     97.99227
+    ],
+    "y1": [
+     1.797421,
+     5.042994,
+     2.12988,
+     7.917565,
+     93.803424
+    ],
+    "other": [
+     40.549568,
+     52.209011,
+     46.814546,
+     59.852891,
+     97.622591
+    ],
+    "false": [
+     0.954869,
+     6.138446,
+     11.594843,
+     33.147609,
+     0.0
+    ]
+   },
+   "occlusion": {
+    "x1": [
+     3.601756,
+     8.828121,
+     4.402163,
+     11.192777,
+     96.636944
+    ],
+    "x4": [
+     8.688681,
+     17.706889,
+     8.716685,
+     22.353552,
+     100.345257
+    ],
+    "y1": [
+     4.626094,
+     9.484153,
+     4.83366,
+     13.272329,
+     97.061767
+    ],
+    "other": [
+     28.887951,
+     47.857522,
+     38.573168,
+     56.06032,
+     98.150955
+    ],
+    "false": [
+     0.609406,
+     15.082786,
+     5.027595,
+     46.771872,
+     0.0
+    ]
+   },
+   "open": {
+    "x1": [
+     3.278417,
+     6.052484,
+     3.946266,
+     8.696056,
+     93.445644
+    ],
+    "x4": [
+     4.976709,
+     11.091073,
+     6.156123,
+     15.257405,
+     98.366128
+    ],
+    "y1": [
+     9.827344,
+     14.137495,
+     9.827891,
+     22.083247,
+     94.310527
+    ],
+    "other": [
+     47.453379,
+     58.339308,
+     53.084974,
+     65.693937,
+     98.176889
+    ],
+    "false": [
+     0.206147,
+     1.133808,
+     4.329083,
+     8.864313,
+     0.0
+    ]
+   },
+   "trial01": {
+    "x1": [
+     5.705191,
+     10.043933,
+     6.381068,
+     11.821781,
+     97.431213
+    ],
+    "x4": [
+     14.823596,
+     22.856898,
+     16.064793,
+     26.4664,
+     99.481768
+    ],
+    "y1": [
+     5.747225,
+     12.55987,
+     6.152407,
+     14.712122,
+     97.92398
+    ],
+    "other": [
+     23.956104,
+     31.805065,
+     27.284092,
+     37.132167,
+     97.582973
+    ],
+    "false": [
+     172.223044,
+     348.495672,
+     252.838701,
+     500.036909,
+     0.289256
+    ]
+   },
+   "trial02": {
+    "x1": [
+     3.368554,
+     7.429105,
+     4.015505,
+     9.43609,
+     95.728087
+    ],
+    "x4": [
+     9.443381,
+     18.323966,
+     10.605679,
+     21.747348,
+     98.979183
+    ],
+    "y1": [
+     2.914351,
+     7.645687,
+     3.252144,
+     8.88557,
+     97.58719
+    ],
+    "other": [
+     33.000624,
+     40.724995,
+     36.665688,
+     46.23502,
+     96.903435
+    ],
+    "false": [
+     10.318132,
+     149.244416,
+     89.293302,
+     340.291086,
+     0.207284
+    ]
+   },
+   "trial03": {
+    "x1": [
+     4.423214,
+     9.912712,
+     4.703825,
+     12.201127,
+     96.768303
+    ],
+    "x4": [
+     10.683001,
+     21.65589,
+     10.949683,
+     24.890549,
+     98.938875
+    ],
+    "y1": [
+     5.537092,
+     13.361865,
+     5.47992,
+     16.95037,
+     97.257179
+    ],
+    "other": [
+     17.628728,
+     24.240011,
+     22.211717,
+     30.112784,
+     97.391758
+    ],
+    "false": [
+     231.809073,
+     922.612758,
+     350.045137,
+     1241.241561,
+     0.197587
+    ]
+   },
+   "trial04": {
+    "x1": [
+     2.735731,
+     4.427317,
+     3.015011,
+     6.103286,
+     94.834397
+    ],
+    "x4": [
+     7.677242,
+     11.950859,
+     8.308255,
+     15.168763,
+     98.746695
+    ],
+    "y1": [
+     3.532826,
+     6.634188,
+     4.049347,
+     8.76842,
+     96.969159
+    ],
+    "other": [
+     19.192898,
+     25.304407,
+     22.49061,
+     30.003356,
+     97.171171
+    ],
+    "false": [
+     141.27516,
+     305.27962,
+     141.337177,
+     480.354148,
+     1.674464
+    ]
+   },
+   "m5r00": {
+    "x1": [
+     2.123923,
+     2.341757,
+     2.356542,
+     2.744312,
+     95.082785
+    ],
+    "x4": [
+     6.926463,
+     7.280868,
+     7.541146,
+     8.325788,
+     100.060143
+    ],
+    "y1": [
+     1.911088,
+     1.91423,
+     2.339103,
+     3.050693,
+     98.891269
+    ],
+    "other": [
+     16.74527,
+     19.266232,
+     19.081114,
+     21.00446,
+     97.206494
+    ],
+    "false": [
+     6.907038,
+     58.81946,
+     21.872288,
+     114.45949,
+     0.328907
+    ]
+   },
+   "m5r00_left": {
+    "x1": [
+     2.135016,
+     2.359016,
+     2.368263,
+     2.763977,
+     95.048989
+    ],
+    "x4": [
+     6.937532,
+     7.290086,
+     7.568706,
+     8.334451,
+     100.059637
+    ],
+    "y1": [
+     1.882959,
+     1.939529,
+     2.315506,
+     3.035581,
+     98.840675
+    ],
+    "other": [
+     16.637581,
+     19.230145,
+     18.965697,
+     21.005404,
+     97.117978
+    ],
+    "false": [
+     8.3323,
+     61.669984,
+     22.584918,
+     122.024341,
+     0.383724
+    ]
+   },
+   "m5r01": {
+    "x1": [
+     0.796157,
+     1.191832,
+     1.016444,
+     1.070693,
+     90.784881
+    ],
+    "x4": [
+     4.048206,
+     5.43904,
+     4.515203,
+     5.686889,
+     98.539339
+    ],
+    "y1": [
+     0.563355,
+     0.785513,
+     0.655817,
+     0.890436,
+     95.450526
+    ],
+    "other": [
+     22.898705,
+     23.113327,
+     24.14524,
+     24.792631,
+     97.475863
+    ],
+    "false": [
+     4.103596,
+     3.875619,
+     0.683933,
+     2.279776,
+     0.056994
+    ]
+   },
+   "m5r01_right": {
+    "x1": [
+     0.843982,
+     1.157754,
+     1.027336,
+     1.051183,
+     90.861874
+    ],
+    "x4": [
+     4.087249,
+     5.447133,
+     4.512274,
+     5.580765,
+     98.565034
+    ],
+    "y1": [
+     0.534283,
+     0.778359,
+     0.627034,
+     0.823688,
+     95.609852
+    ],
+    "other": [
+     23.013531,
+     23.299569,
+     24.089155,
+     24.749594,
+     97.311922
+    ],
+    "false": [
+     3.476658,
+     3.476658,
+     0.683933,
+     2.108792,
+     0.0
+    ]
+   },
+   "m5r02": {
+    "x1": [
+     1.651774,
+     2.25012,
+     2.094047,
+     2.520466,
+     94.949264
+    ],
+    "x4": [
+     7.309165,
+     8.573628,
+     8.500741,
+     9.743369,
+     99.713182
+    ],
+    "y1": [
+     1.990291,
+     2.310464,
+     2.468804,
+     3.566327,
+     97.61956
+    ],
+    "other": [
+     29.415756,
+     32.228556,
+     31.156826,
+     31.828671,
+     97.54517
+    ],
+    "false": [
+     0.063047,
+     29.632137,
+     0.882659,
+     44.132969,
+     0.126094
+    ]
+   },
+   "m5r03": {
+    "x1": [
+     3.093163,
+     2.947822,
+     3.440149,
+     3.988954,
+     95.102109
+    ],
+    "x4": [
+     10.926893,
+     10.988471,
+     11.813326,
+     13.279914,
+     99.769737
+    ],
+    "y1": [
+     3.894061,
+     4.288697,
+     5.298821,
+     7.277284,
+     98.163401
+    ],
+    "other": [
+     21.865341,
+     27.196515,
+     26.855109,
+     30.689703,
+     97.851819
+    ],
+    "false": [
+     3.997495,
+     10.296578,
+     10.599418,
+     47.182553,
+     0.0
+    ]
+   },
+   "m5r04": {
+    "x1": [
+     2.099873,
+     2.824896,
+     2.349903,
+     2.198141,
+     96.427835
+    ],
+    "x4": [
+     6.149353,
+     7.548638,
+     6.968028,
+     7.006808,
+     99.168272
+    ],
+    "y1": [
+     2.123232,
+     2.857748,
+     2.364604,
+     2.322621,
+     97.886777
+    ],
+    "other": [
+     24.826215,
+     30.681411,
+     28.830065,
+     35.455037,
+     99.493449
+    ],
+    "false": [
+     46.80035,
+     218.531144,
+     63.330587,
+     231.953132,
+     0.105963
+    ]
+   },
+   "m5r05": {
+    "x1": [
+     2.959136,
+     3.412979,
+     3.660128,
+     4.172417,
+     94.975151
+    ],
+    "x4": [
+     10.301175,
+     11.462918,
+     12.301424,
+     12.158775,
+     100.219978
+    ],
+    "y1": [
+     1.77887,
+     1.897758,
+     2.087152,
+     2.468084,
+     98.449712
+    ],
+    "other": [
+     17.741662,
+     22.273482,
+     23.491246,
+     26.350067,
+     98.065896
+    ],
+    "false": [
+     16.320624,
+     134.112955,
+     29.448083,
+     270.236421,
+     0.236531
+    ]
+   },
+   "valcurve": {
+    "x1": [
+     1.062209,
+     1.400811,
+     1.455366,
+     1.791767,
+     95.110023
+    ],
+    "x4": [
+     3.336053,
+     4.046371,
+     4.109896,
+     4.977787,
+     98.267295
+    ],
+    "y1": [
+     0.942377,
+     1.037137,
+     0.990262,
+     1.330817,
+     96.390627
+    ],
+    "other": [
+     13.444723,
+     15.011989,
+     15.848234,
+     17.685529,
+     96.633308
+    ],
+    "false": [
+     20.643668,
+     147.616051,
+     124.000248,
+     248.276974,
+     0.437756
+    ]
+   },
+   "validation": {
+    "x1": [
+     2.112299,
+     2.221225,
+     1.22359,
+     1.890747,
+     97.861215
+    ],
+    "x4": [
+     5.324181,
+     5.969787,
+     3.697665,
+     5.15524,
+     99.768573
+    ],
+    "y1": [
+     0.94885,
+     1.076803,
+     0.943641,
+     0.898112,
+     98.634283
+    ],
+    "other": [
+     18.239685,
+     20.528417,
+     19.277102,
+     22.244607,
+     97.855749
+    ],
+    "false": [
+     29.664905,
+     178.367807,
+     12.259476,
+     144.919113,
+     1.210812
+    ]
+   }
+  },
+  "train": {
+   "count": 100,
+   "x1": {
+    "pairs": 66791548,
+    "pooled": [
+     4.071621,
+     7.666849,
+     4.638359,
+     9.303153,
+     96.521247
+    ],
+    "mean": [
+     4.131047,
+     7.846952,
+     4.700867,
+     9.774085,
+     95.900529
+    ],
+    "median": [
+     3.623011,
+     7.493506,
+     4.345443,
+     9.611138,
+     96.184923
+    ],
+    "M15_gt_S15": 92,
+    "M50_gt_M15": 100
+   },
+   "x4": {
+    "pairs": 294046340,
+    "pooled": [
+     10.363714,
+     18.054991,
+     11.367708,
+     21.1914,
+     98.983832
+    ],
+    "mean": [
+     10.638283,
+     18.588699,
+     11.680985,
+     22.213412,
+     98.920123
+    ],
+    "median": [
+     9.739185,
+     18.241653,
+     11.026645,
+     21.72325,
+     98.987201
+    ],
+    "M15_gt_S15": 89,
+    "M50_gt_M15": 100
+   },
+   "y1": {
+    "pairs": 101001293,
+    "pooled": [
+     5.937606,
+     11.692052,
+     6.595901,
+     13.897968,
+     97.419746
+    ],
+    "mean": [
+     6.165974,
+     12.145337,
+     6.867309,
+     14.739174,
+     97.013437
+    ],
+    "median": [
+     4.805488,
+     10.545904,
+     5.368669,
+     13.014266,
+     97.336945
+    ],
+    "M15_gt_S15": 86,
+    "M50_gt_M15": 100
+   },
+   "other": {
+    "pairs": 88075847,
+    "pooled": [
+     24.379082,
+     32.724493,
+     28.334273,
+     38.254154,
+     97.587083
+    ],
+    "mean": [
+     25.54137,
+     34.002709,
+     29.555513,
+     39.710133,
+     97.537865
+    ],
+    "median": [
+     25.481171,
+     32.873343,
+     28.381904,
+     38.018067,
+     97.560777
+    ],
+    "M15_gt_S15": 100,
+    "M50_gt_M15": 100
+   },
+   "false": {
+    "pairs": 2636719833,
+    "pooled": [
+     125.283314,
+     293.689148,
+     164.075453,
+     441.894124,
+     0.405428
+    ],
+    "mean": [
+     125.084702,
+     284.775681,
+     166.151701,
+     432.625679,
+     0.375218
+    ],
+    "median": [
+     38.382479,
+     132.538391,
+     59.712641,
+     251.402189,
+     0.161445
+    ],
+    "M15_gt_S15": 77,
+    "M50_gt_M15": 100
+   }
+  },
+  "validation": {
+   "count": 10,
+   "x1": {
+    "pairs": 4954046,
+    "pooled": [
+     1.889876,
+     2.193838,
+     1.983423,
+     2.379163,
+     95.726856
+    ],
+    "mean": [
+     1.887753,
+     2.210821,
+     2.099177,
+     2.419266,
+     94.620412
+    ],
+    "median": [
+     2.106086,
+     2.295939,
+     2.221975,
+     2.359304,
+     95.065887
+    ],
+    "M15_gt_S15": 9,
+    "M50_gt_M15": 9
+   },
+   "x4": {
+    "pairs": 26634397,
+    "pooled": [
+     6.109602,
+     6.853118,
+     6.462683,
+     7.320124,
+     99.431413
+    ],
+    "mean": [
+     6.534627,
+     7.404694,
+     7.152841,
+     8.024979,
+     99.413119
+    ],
+    "median": [
+     6.537908,
+     7.285477,
+     7.254587,
+     7.666298,
+     99.740877
+    ],
+    "M15_gt_S15": 9,
+    "M50_gt_M15": 9
+   },
+   "y1": {
+    "pairs": 9334348,
+    "pooled": [
+     1.610004,
+     1.787299,
+     1.894779,
+     2.370714,
+     97.883087
+    ],
+    "mean": [
+     1.656937,
+     1.888624,
+     2.009074,
+     2.566364,
+     97.593668
+    ],
+    "median": [
+     1.830915,
+     1.905994,
+     2.201329,
+     2.395352,
+     98.025089
+    ],
+    "M15_gt_S15": 9,
+    "M50_gt_M15": 8
+   },
+   "other": {
+    "pairs": 10737341,
+    "pooled": [
+     20.245113,
+     23.084547,
+     22.994009,
+     25.486849,
+     97.694986
+    ],
+    "mean": [
+     20.482847,
+     23.282964,
+     23.173979,
+     25.58057,
+     97.655765
+    ],
+    "median": [
+     20.052513,
+     22.693404,
+     23.790201,
+     24.771112,
+     97.510516
+    ],
+    "M15_gt_S15": 10,
+    "M50_gt_M15": 10
+   },
+   "false": {
+    "pairs": 219001741,
+    "pooled": [
+     17.164247,
+     102.935255,
+     41.191453,
+     144.350451,
+     0.337897
+    ],
+    "mean": [
+     14.030968,
+     84.639839,
+     28.634554,
+     122.757356,
+     0.288678
+    ],
+    "median": [
+     7.619669,
+     60.244722,
+     17.065882,
+     118.241915,
+     0.181312
+    ],
+    "M15_gt_S15": 7,
+    "M50_gt_M15": 10
+   }
+  }
+ },
+ "geometry": {
+  "train": {
+   "bg.n": 1436343,
+   "bg.eligible": 1383590,
+   "bg.center": 310259,
+   "bg.near": 320172,
+   "bg.far": 652220,
+   "bg.bracket": 662133,
+   "bg.center1": 168974,
+   "bg.bracket1": 455729,
+   "bg.farther": 964443,
+   "bg.closer": 108888,
+   "building.n": 1170814,
+   "building.eligible": 1154137,
+   "building.center": 244315,
+   "building.near": 244315,
+   "building.far": 552804,
+   "building.bracket": 552804,
+   "building.center1": 113873,
+   "building.bracket1": 366389,
+   "building.farther": 909822,
+   "building.closer": 0,
+   "vegetation.n": 265529,
+   "vegetation.eligible": 229453,
+   "vegetation.center": 65944,
+   "vegetation.near": 75857,
+   "vegetation.far": 99416,
+   "vegetation.bracket": 109329,
+   "vegetation.center1": 55101,
+   "vegetation.bracket1": 89340,
+   "vegetation.farther": 54621,
+   "vegetation.closer": 108888,
+   "pair.n": 197292,
+   "pair.center1": 15611,
+   "pair.center2": 27196,
+   "pair.near1": 15995,
+   "pair.near2": 27875,
+   "pair.far1": 40714,
+   "pair.far2": 73944,
+   "pair.bracket1": 41131,
+   "pair.bracket2": 74678
+  },
+  "validation": {
+   "bg.n": 2851580,
+   "bg.eligible": 2394837,
+   "bg.center": 813315,
+   "bg.near": 957432,
+   "bg.far": 1366092,
+   "bg.bracket": 1510209,
+   "bg.center1": 635527,
+   "bg.bracket1": 1192421,
+   "bg.farther": 1128111,
+   "bg.closer": 453411,
+   "building.n": 950258,
+   "building.eligible": 930502,
+   "building.center": 453819,
+   "building.near": 453829,
+   "building.far": 641678,
+   "building.bracket": 641688,
+   "building.center1": 430625,
+   "building.bracket1": 573767,
+   "building.farther": 476649,
+   "building.closer": 34,
+   "vegetation.n": 1901322,
+   "vegetation.eligible": 1464335,
+   "vegetation.center": 359496,
+   "vegetation.near": 503603,
+   "vegetation.far": 724414,
+   "vegetation.bracket": 868521,
+   "vegetation.center1": 204902,
+   "vegetation.bracket1": 618654,
+   "vegetation.farther": 651462,
+   "vegetation.closer": 453377,
+   "pair.n": 339946,
+   "pair.center1": 83217,
+   "pair.center2": 97859,
+   "pair.near1": 94229,
+   "pair.near2": 118337,
+   "pair.far1": 119258,
+   "pair.far2": 158925,
+   "pair.bracket1": 131593,
+   "pair.bracket2": 180966
+  }
+ },
+ "observations": {
+  "train": {
+   "s": {
+    "coarse": {
+     "n": 359393.0,
+     "covered": 107920.0,
+     "rank": 88834.0,
+     "prior": 88591.0,
+     "changed": 45463.0,
+     "won": 2770.0,
+     "lost": 2527.0,
+     "empty": 1934.0,
+     "prior_empty": 862.0
+    },
+    "building": {
+     "n": 1170814.0,
+     "single": 282410.0,
+     "white": 1170814.0,
+     "eligible": 1154137.0,
+     "envelope": 817965.0,
+     "available": 355669.0,
+     "any_pick": 330538.0,
+     "post": 300410.0,
+     "pre": 228151.0,
+     "gained": 103694.0,
+     "lost": 31435.0,
+     "available1": 250140.0,
+     "post1": 173176.0,
+     "post05": 11282.0,
+     "mass": 1104814.6346481144,
+     "offwinner": 531021.8923348784,
+     "offfar": 165116.57332739234,
+     "active": 1154137.0,
+     "visible": 1072934.0,
+     "cover_white": 355669.0,
+     "white_slot": 1151479.0,
+     "high": 1123035.0,
+     "high_good": 295842.0,
+     "unshifted": 244315.0,
+     "base0": 244315.0,
+     "unions": 379236.0,
+     "violation": 0.0
+    },
+    "vegetation": {
+     "n": 265529.0,
+     "single": 125553.0,
+     "white": 237336.0,
+     "eligible": 229453.0,
+     "envelope": 143975.0,
+     "available": 67698.0,
+     "any_pick": 60120.0,
+     "post": 47350.0,
+     "pre": 61496.0,
+     "gained": 5227.0,
+     "lost": 19373.0,
+     "available1": 31748.0,
+     "post1": 10523.0,
+     "post05": 470.0,
+     "mass": 222523.05182936788,
+     "offwinner": 99420.46172246337,
+     "offfar": 38290.01783859299,
+     "active": 229453.0,
+     "visible": 191762.0,
+     "cover_white": 67607.0,
+     "white_slot": 229158.0,
+     "high": 225501.0,
+     "high_good": 47045.0,
+     "unshifted": 66063.0,
+     "base0": 65944.0,
+     "unions": 82396.0,
+     "violation": 0.0
+    },
+    "pairs": {
+     "n": 197395.0,
+     "usable": 187905.0,
+     "envelope": 113323.0,
+     "any": 42124.0,
+     "pick": 37444.0,
+     "main": 32299.0,
+     "evidence": 10349.0,
+     "target": 8795946.566179276,
+     "out": 832707.871203959,
+     "source_clear": 113051.0,
+     "same_index": 42004.0,
+     "white_union": 45695.0,
+     "violation": 0.0
+    },
+    "unverified": {
+     "n": 389298.0,
+     "active": 368210.0,
+     "high": 355039.0,
+     "mass": 350563.91270926595
+    },
+    "edge0.5": {
+     "n": 941.0,
+     "target": 37336.33417701721,
+     "oracle": 26717.900738716125,
+     "raw": 26459.987928390503,
+     "mix": 23585.800192832947,
+     "out": 12675.66297340393,
+     "peak": 5329.77387046814,
+     "targetpeak": 19972.333864212036,
+     "right": 461.0
+    },
+    "clear0.5": {
+     "n": 645.0,
+     "target": 28424.333950042725,
+     "oracle": 25048.019956588745,
+     "raw": 25152.03833580017,
+     "mix": 22055.605326652527,
+     "out": 11865.642723083496,
+     "peak": 4447.626411437988,
+     "targetpeak": 14175.000385284424,
+     "right": 415.0
+    },
+    "edge1": {
+     "n": 13701.0,
+     "target": 512927.01436042786,
+     "oracle": 271394.1858859062,
+     "raw": 245665.52383494377,
+     "mix": 232371.81504917145,
+     "out": 145941.7335769534,
+     "peak": 57370.60986548662,
+     "targetpeak": 299347.34205055237,
+     "right": 5796.0
+    },
+    "clear1": {
+     "n": 6125.0,
+     "target": 264347.67312431335,
+     "oracle": 216716.90921783447,
+     "raw": 213116.59399986267,
+     "mix": 198017.7631225586,
+     "out": 118943.83755302429,
+     "peak": 40179.98138999939,
+     "targetpeak": 145115.33722686768,
+     "right": 4545.0
+    },
+    "edge2": {
+     "n": 32299.0,
+     "target": 1248027.7031002045,
+     "oracle": 548236.9923574924,
+     "raw": 426175.2526612729,
+     "mix": 396644.0096195936,
+     "out": 269760.8199624419,
+     "peak": 117671.512522161,
+     "targetpeak": 749863.6893005371,
+     "right": 10591.0
+    },
+    "clear2": {
+     "n": 10349.0,
+     "target": 468322.0121669769,
+     "oracle": 381340.9200077057,
+     "raw": 362932.3975982666,
+     "mix": 328539.1787433624,
+     "out": 195193.10816383362,
+     "peak": 66979.8229598999,
+     "targetpeak": 260026.6744041443,
+     "right": 7147.0
+    },
+    "axis0": {
+     "n": 1727084.0,
+     "target": 60176435.45694351,
+     "out": 2439184.3310272396
+    },
+    "axis1": {
+     "n": 1261030.0,
+     "target": 43853086.94149399,
+     "out": 1629887.260848552
+    },
+    "bg": {
+     "n": 1436343.0,
+     "single": 407963.0,
+     "white": 1408150.0,
+     "eligible": 1383590.0,
+     "envelope": 961940.0,
+     "available": 423367.0,
+     "any_pick": 390658.0,
+     "post": 347760.0,
+     "pre": 289647.0,
+     "gained": 108921.0,
+     "lost": 50808.0,
+     "available1": 281888.0,
+     "post1": 183699.0,
+     "post05": 11752.0,
+     "mass": 1327337.6864774823,
+     "offwinner": 630442.3540573418,
+     "offfar": 203406.59116598533,
+     "active": 1383590.0,
+     "visible": 1264696.0,
+     "cover_white": 423276.0,
+     "white_slot": 1380637.0,
+     "high": 1348536.0,
+     "high_good": 342887.0,
+     "unshifted": 310378.0,
+     "base0": 310259.0,
+     "unions": 461632.0,
+     "violation": 0.0
+    }
+   },
+   "m": {
+    "coarse": {
+     "n": 359393.0,
+     "covered": 112249.0,
+     "rank": 88031.0,
+     "prior": 86224.0,
+     "changed": 60250.0,
+     "won": 4497.0,
+     "lost": 2690.0,
+     "empty": 43.0,
+     "prior_empty": 1208.0
+    },
+    "building": {
+     "n": 1170814.0,
+     "single": 282410.0,
+     "white": 1170814.0,
+     "eligible": 1154137.0,
+     "envelope": 817965.0,
+     "available": 374504.0,
+     "any_pick": 323352.0,
+     "post": 289206.0,
+     "pre": 222787.0,
+     "gained": 101364.0,
+     "lost": 34945.0,
+     "available1": 249704.0,
+     "post1": 133367.0,
+     "post05": 8600.0,
+     "mass": 1120474.415187925,
+     "offwinner": 428850.5709232986,
+     "offfar": 294443.1070147173,
+     "active": 1154137.0,
+     "visible": 1073696.0,
+     "cover_white": 374504.0,
+     "white_slot": 1154031.0,
+     "high": 1126250.0,
+     "high_good": 281669.0,
+     "unshifted": 244315.0,
+     "base0": 244315.0,
+     "unions": 402482.0,
+     "violation": 0.0
+    },
+    "vegetation": {
+     "n": 265529.0,
+     "single": 125553.0,
+     "white": 237336.0,
+     "eligible": 229453.0,
+     "envelope": 143975.0,
+     "available": 68361.0,
+     "any_pick": 60660.0,
+     "post": 51014.0,
+     "pre": 61371.0,
+     "gained": 7402.0,
+     "lost": 17759.0,
+     "available1": 31293.0,
+     "post1": 18515.0,
+     "post05": 708.0,
+     "mass": 225109.33241084218,
+     "offwinner": 86501.50839810818,
+     "offfar": 38649.96367104346,
+     "active": 229453.0,
+     "visible": 191042.0,
+     "cover_white": 68341.0,
+     "white_slot": 229052.0,
+     "high": 227071.0,
+     "high_good": 50843.0,
+     "unshifted": 66063.0,
+     "base0": 65944.0,
+     "unions": 83963.0,
+     "violation": 0.0
+    },
+    "pairs": {
+     "n": 197395.0,
+     "usable": 187905.0,
+     "envelope": 113323.0,
+     "any": 44306.0,
+     "pick": 36291.0,
+     "main": 30182.0,
+     "evidence": 9294.0,
+     "target": 8795946.566179276,
+     "out": 936166.8915604949,
+     "source_clear": 113051.0,
+     "same_index": 43901.0,
+     "white_union": 49542.0,
+     "violation": 0.0
+    },
+    "unverified": {
+     "n": 389298.0,
+     "active": 368210.0,
+     "high": 358239.0,
+     "mass": 356818.28198704123
+    },
+    "edge0.5": {
+     "n": 301.0,
+     "target": 11237.667026519775,
+     "oracle": 6871.75820350647,
+     "raw": 6639.023168563843,
+     "mix": 6209.640231132507,
+     "out": 3796.418557167053,
+     "peak": 1667.1005373001099,
+     "targetpeak": 6020.333539962769,
+     "right": 108.0
+    },
+    "clear0.5": {
+     "n": 151.0,
+     "target": 6947.666862487793,
+     "oracle": 6096.636922836304,
+     "raw": 5949.277862548828,
+     "mix": 5546.253622055054,
+     "out": 3328.3557453155518,
+     "peak": 1369.174919128418,
+     "targetpeak": 3488.666778564453,
+     "right": 94.0
+    },
+    "edge1": {
+     "n": 9665.0,
+     "target": 370222.0099544525,
+     "oracle": 197349.56962776184,
+     "raw": 169474.21291351318,
+     "mix": 168346.09577655792,
+     "out": 131654.2187436819,
+     "peak": 53213.083756804466,
+     "targetpeak": 214153.00636005402,
+     "right": 4816.0
+    },
+    "clear1": {
+     "n": 4165.0,
+     "target": 182105.67096138,
+     "oracle": 152890.89326667786,
+     "raw": 145398.37962055206,
+     "mix": 140007.38227558136,
+     "out": 100768.4727859497,
+     "peak": 36894.521213531494,
+     "targetpeak": 96420.33610534668,
+     "right": 3435.0
+    },
+    "edge2": {
+     "n": 30182.0,
+     "target": 1169218.3668289185,
+     "oracle": 510346.67140591145,
+     "raw": 379014.91809248924,
+     "mix": 365597.4921557307,
+     "out": 292748.9858312607,
+     "peak": 129799.42615252733,
+     "targetpeak": 706579.6872730255,
+     "right": 11050.0
+    },
+    "clear2": {
+     "n": 9294.0,
+     "target": 416187.6775035858,
+     "oracle": 340678.3534412384,
+     "raw": 324185.395567894,
+     "mix": 300476.128991127,
+     "out": 206128.47145557404,
+     "peak": 74881.27839946747,
+     "targetpeak": 227885.67322349548,
+     "right": 7150.0
+    },
+    "axis0": {
+     "n": 1727084.0,
+     "target": 60176435.45694351,
+     "out": 2828932.0370099545
+    },
+    "axis1": {
+     "n": 1261030.0,
+     "target": 43853086.94149399,
+     "out": 1878065.8321522176
+    },
+    "bg": {
+     "n": 1436343.0,
+     "single": 407963.0,
+     "white": 1408150.0,
+     "eligible": 1383590.0,
+     "envelope": 961940.0,
+     "available": 442865.0,
+     "any_pick": 384012.0,
+     "post": 340220.0,
+     "pre": 284158.0,
+     "gained": 108766.0,
+     "lost": 52704.0,
+     "available1": 280997.0,
+     "post1": 151882.0,
+     "post05": 9308.0,
+     "mass": 1345583.7475987673,
+     "offwinner": 515352.0793214068,
+     "offfar": 333093.07068576076,
+     "active": 1383590.0,
+     "visible": 1264738.0,
+     "cover_white": 442845.0,
+     "white_slot": 1383083.0,
+     "high": 1353321.0,
+     "high_good": 332512.0,
+     "unshifted": 310378.0,
+     "base0": 310259.0,
+     "unions": 486445.0,
+     "violation": 0.0
+    }
+   }
+  },
+  "validation": {
+   "s": {
+    "coarse": {
+     "n": 713307.0,
+     "covered": 244129.0,
+     "rank": 181304.0,
+     "prior": 179557.0,
+     "changed": 100705.0,
+     "won": 5664.0,
+     "lost": 3917.0,
+     "empty": 2593.0,
+     "prior_empty": 1616.0
+    },
+    "building": {
+     "n": 950258.0,
+     "single": 314878.0,
+     "white": 950143.0,
+     "eligible": 930502.0,
+     "envelope": 720029.0,
+     "available": 390488.0,
+     "any_pick": 310964.0,
+     "post": 273843.0,
+     "pre": 433048.0,
+     "gained": 30028.0,
+     "lost": 189233.0,
+     "available1": 77383.0,
+     "post1": 43044.0,
+     "post05": 3815.0,
+     "mass": 882511.0875918567,
+     "offwinner": 379885.18872132245,
+     "offfar": 156571.04295090167,
+     "active": 930502.0,
+     "visible": 838886.0,
+     "cover_white": 390488.0,
+     "white_slot": 921094.0,
+     "high": 889883.0,
+     "high_good": 270080.0,
+     "unshifted": 453819.0,
+     "base0": 453819.0,
+     "unions": 504263.0,
+     "violation": 0.0
+    },
+    "vegetation": {
+     "n": 1901322.0,
+     "single": 878730.0,
+     "white": 1536361.0,
+     "eligible": 1464335.0,
+     "envelope": 1069392.0,
+     "available": 536611.0,
+     "any_pick": 479941.0,
+     "post": 411742.0,
+     "pre": 323445.0,
+     "gained": 166594.0,
+     "lost": 78297.0,
+     "available1": 291561.0,
+     "post1": 177731.0,
+     "post05": 34110.0,
+     "mass": 1377200.2282556817,
+     "offwinner": 612982.6305635646,
+     "offfar": 230699.54578168417,
+     "active": 1464316.0,
+     "visible": 1278398.0,
+     "cover_white": 533943.0,
+     "white_slot": 1456715.0,
+     "high": 1393277.0,
+     "high_good": 403045.0,
+     "unshifted": 366944.0,
+     "base0": 359496.0,
+     "unions": 586545.0,
+     "violation": 0.0
+    },
+    "pairs": {
+     "n": 339945.0,
+     "usable": 282455.0,
+     "envelope": 216068.0,
+     "any": 106056.0,
+     "pick": 93974.0,
+     "main": 78421.0,
+     "evidence": 20971.0,
+     "target": 13606975.670352936,
+     "out": 876410.9435894042,
+     "source_clear": 191384.0,
+     "same_index": 104757.0,
+     "white_union": 122666.0,
+     "violation": 0.0
+    },
+    "unverified": {
+     "n": 1826724.0,
+     "active": 1605616.0,
+     "high": 1515998.0,
+     "mass": 1464485.9235243783
+    },
+    "edge0.5": {
+     "n": 1275.0,
+     "target": 39829.667848587036,
+     "oracle": 15063.17860031128,
+     "raw": 13887.743807315826,
+     "mix": 12340.573533535004,
+     "out": 5850.578456878662,
+     "peak": 2919.659599304199,
+     "targetpeak": 23675.66732788086,
+     "right": 242.0
+    },
+    "clear0.5": {
+     "n": 376.0,
+     "target": 12950.66706085205,
+     "oracle": 10092.912591934204,
+     "raw": 9861.046802520752,
+     "mix": 8542.136249542236,
+     "out": 3321.577896118164,
+     "peak": 1227.8519382476807,
+     "targetpeak": 7435.666928291321,
+     "right": 150.0
+    },
+    "edge1": {
+     "n": 10998.0,
+     "target": 362017.6777458191,
+     "oracle": 140139.76004219055,
+     "raw": 115808.1055560112,
+     "mix": 107123.49467033148,
+     "out": 46967.119750499725,
+     "peak": 23251.423693418503,
+     "targetpeak": 210674.3403840065,
+     "right": 1740.0
+    },
+    "clear1": {
+     "n": 2993.0,
+     "target": 111645.66973686218,
+     "oracle": 83351.66715049744,
+     "raw": 81496.2891588211,
+     "mix": 72382.80593109131,
+     "out": 25000.922207832336,
+     "peak": 9034.003392219543,
+     "targetpeak": 60985.33524894714,
+     "right": 1023.0
+    },
+    "edge2": {
+     "n": 78421.0,
+     "target": 2860296.3798732758,
+     "oracle": 1238350.5643975027,
+     "raw": 855382.421552781,
+     "mix": 812651.051336824,
+     "out": 498776.4182614684,
+     "peak": 227620.7570115924,
+     "targetpeak": 1536594.3624567986,
+     "right": 19314.0
+    },
+    "clear2": {
+     "n": 20971.0,
+     "target": 887784.3490600586,
+     "oracle": 619850.0581045151,
+     "raw": 593943.446893692,
+     "mix": 548682.6931753159,
+     "out": 298420.53859090805,
+     "peak": 103052.23727226257,
+     "targetpeak": 449735.00904273987,
+     "right": 11600.0
+    },
+    "axis0": {
+     "n": 3772742.0,
+     "target": 123568433.07844925,
+     "out": 1323895.0135248452
+    },
+    "axis1": {
+     "n": 2613253.0,
+     "target": 81854750.98418427,
+     "out": 1247847.2572801858
+    },
+    "bg": {
+     "n": 2851580.0,
+     "single": 1193608.0,
+     "white": 2486504.0,
+     "eligible": 2394837.0,
+     "envelope": 1789421.0,
+     "available": 927099.0,
+     "any_pick": 790905.0,
+     "post": 685585.0,
+     "pre": 756493.0,
+     "gained": 196622.0,
+     "lost": 267530.0,
+     "available1": 368944.0,
+     "post1": 220775.0,
+     "post05": 37925.0,
+     "mass": 2259711.3158475384,
+     "offwinner": 992867.819284887,
+     "offfar": 387270.58873258583,
+     "active": 2394818.0,
+     "visible": 2117284.0,
+     "cover_white": 924431.0,
+     "white_slot": 2377809.0,
+     "high": 2283160.0,
+     "high_good": 673125.0,
+     "unshifted": 820763.0,
+     "base0": 813315.0,
+     "unions": 1090808.0,
+     "violation": 0.0
+    }
+   },
+   "m": {
+    "coarse": {
+     "n": 713307.0,
+     "covered": 234566.0,
+     "rank": 172847.0,
+     "prior": 171137.0,
+     "changed": 128837.0,
+     "won": 7054.0,
+     "lost": 5344.0,
+     "empty": 4957.0,
+     "prior_empty": 7906.0
+    },
+    "building": {
+     "n": 950258.0,
+     "single": 314878.0,
+     "white": 950143.0,
+     "eligible": 930502.0,
+     "envelope": 720029.0,
+     "available": 378198.0,
+     "any_pick": 303340.0,
+     "post": 278686.0,
+     "pre": 434974.0,
+     "gained": 38358.0,
+     "lost": 194646.0,
+     "available1": 220816.0,
+     "post1": 44079.0,
+     "post05": 5788.0,
+     "mass": 883612.0268380046,
+     "offwinner": 337543.1882657092,
+     "offfar": 186456.01159148198,
+     "active": 930502.0,
+     "visible": 848857.0,
+     "cover_white": 378198.0,
+     "white_slot": 927373.0,
+     "high": 892033.0,
+     "high_good": 273172.0,
+     "unshifted": 453819.0,
+     "base0": 453819.0,
+     "unions": 539316.0,
+     "violation": 0.0
+    },
+    "vegetation": {
+     "n": 1901322.0,
+     "single": 878730.0,
+     "white": 1536361.0,
+     "eligible": 1464335.0,
+     "envelope": 1069392.0,
+     "available": 501004.0,
+     "any_pick": 432073.0,
+     "post": 358636.0,
+     "pre": 324199.0,
+     "gained": 156576.0,
+     "lost": 122139.0,
+     "available1": 217912.0,
+     "post1": 110375.0,
+     "post05": 13186.0,
+     "mass": 1407162.520156011,
+     "offwinner": 509685.8838138841,
+     "offfar": 278013.7515905474,
+     "active": 1464316.0,
+     "visible": 1281332.0,
+     "cover_white": 500187.0,
+     "white_slot": 1460119.0,
+     "high": 1422411.0,
+     "high_good": 352919.0,
+     "unshifted": 366944.0,
+     "base0": 359496.0,
+     "unions": 576060.0,
+     "violation": 0.0
+    },
+    "pairs": {
+     "n": 339945.0,
+     "usable": 282455.0,
+     "envelope": 216068.0,
+     "any": 102884.0,
+     "pick": 90811.0,
+     "main": 77719.0,
+     "evidence": 23119.0,
+     "target": 13606975.670352936,
+     "out": 739314.0853875577,
+     "source_clear": 191384.0,
+     "same_index": 101484.0,
+     "white_union": 125271.0,
+     "violation": 0.0
+    },
+    "unverified": {
+     "n": 1826724.0,
+     "active": 1605629.0,
+     "high": 1550070.0,
+     "mass": 1513236.5899648112
+    },
+    "edge0.5": {
+     "n": 868.0,
+     "target": 32537.334350585938,
+     "oracle": 14458.29613685608,
+     "raw": 13345.016318321228,
+     "mix": 9715.75617980957,
+     "out": 6275.091024875641,
+     "peak": 3187.1529865264893,
+     "targetpeak": 22021.000610351562,
+     "right": 325.0
+    },
+    "clear0.5": {
+     "n": 375.0,
+     "target": 15820.00047492981,
+     "oracle": 10732.624465942383,
+     "raw": 10403.806552886963,
+     "mix": 7610.083787918091,
+     "out": 4244.552869796753,
+     "peak": 1678.389024734497,
+     "targetpeak": 10208.333623886108,
+     "right": 214.0
+    },
+    "edge1": {
+     "n": 8792.0,
+     "target": 303575.34240722656,
+     "oracle": 121475.45030546188,
+     "raw": 96764.04512095451,
+     "mix": 82777.41113734245,
+     "out": 44523.61144447327,
+     "peak": 23842.121326208115,
+     "targetpeak": 183212.3392047882,
+     "right": 1911.0
+    },
+    "clear1": {
+     "n": 2468.0,
+     "target": 98899.3359298706,
+     "oracle": 69806.66592979431,
+     "raw": 67254.0685787201,
+     "mix": 54570.82404708862,
+     "out": 23824.0582447052,
+     "peak": 9595.440082550049,
+     "targetpeak": 57546.668281555176,
+     "right": 1090.0
+    },
+    "edge2": {
+     "n": 77719.0,
+     "target": 2882478.0438308716,
+     "oracle": 1268269.4671010152,
+     "raw": 929736.7418375611,
+     "mix": 845687.482114058,
+     "out": 386468.44162225723,
+     "peak": 195227.31918764114,
+     "targetpeak": 1552670.69368124,
+     "right": 14451.0
+    },
+    "clear2": {
+     "n": 23119.0,
+     "target": 997947.3497276306,
+     "oracle": 679762.7928724289,
+     "raw": 649868.6750030518,
+     "mix": 571169.919013977,
+     "out": 243704.08055114746,
+     "peak": 92512.36246347427,
+     "targetpeak": 514969.00834465027,
+     "right": 9784.0
+    },
+    "axis0": {
+     "n": 3772742.0,
+     "target": 123568433.07844925,
+     "out": 1430018.956058234
+    },
+    "axis1": {
+     "n": 2613253.0,
+     "target": 81854750.98418427,
+     "out": 1152228.1265741289
+    },
+    "bg": {
+     "n": 2851580.0,
+     "single": 1193608.0,
+     "white": 2486504.0,
+     "eligible": 2394837.0,
+     "envelope": 1789421.0,
+     "available": 879202.0,
+     "any_pick": 735413.0,
+     "post": 637322.0,
+     "pre": 759173.0,
+     "gained": 194934.0,
+     "lost": 316785.0,
+     "available1": 438728.0,
+     "post1": 154454.0,
+     "post05": 18974.0,
+     "mass": 2290774.5469940156,
+     "offwinner": 847229.0720795933,
+     "offfar": 464469.76318202936,
+     "active": 2394818.0,
+     "visible": 2130189.0,
+     "cover_white": 878385.0,
+     "white_slot": 2387492.0,
+     "high": 2314444.0,
+     "high_good": 626091.0,
+     "unshifted": 820763.0,
+     "base0": 813315.0,
+     "unions": 1115376.0,
+     "violation": 0.0
+    }
+   }
+  }
+ },
+ "by_clip": {
+  "city": {
+   "geometry": {
+    "bg.n": 1157468,
+    "bg.eligible": 1140020,
+    "bg.center": 237892,
+    "bg.near": 238650,
+    "bg.far": 539039,
+    "bg.bracket": 539797,
+    "bg.center1": 107754,
+    "bg.bracket1": 354615,
+    "bg.farther": 901020,
+    "bg.closer": 1108,
+    "building.n": 1148220,
+    "building.eligible": 1131674,
+    "building.center": 232952,
+    "building.near": 232952,
+    "building.far": 532025,
+    "building.bracket": 532025,
+    "building.center1": 105224,
+    "building.bracket1": 349375,
+    "building.farther": 898722,
+    "building.closer": 0,
+    "vegetation.n": 9248,
+    "vegetation.eligible": 8346,
+    "vegetation.center": 4940,
+    "vegetation.near": 5698,
+    "vegetation.far": 7014,
+    "vegetation.bracket": 7772,
+    "vegetation.center1": 2530,
+    "vegetation.bracket1": 5240,
+    "vegetation.farther": 2298,
+    "vegetation.closer": 1108,
+    "pair.n": 169760,
+    "pair.center1": 9626,
+    "pair.center2": 20394,
+    "pair.near1": 9751,
+    "pair.near2": 20611,
+    "pair.far1": 31994,
+    "pair.far2": 63481,
+    "pair.bracket1": 32119,
+    "pair.bracket2": 63698
+   },
+   "s": {
+    "coarse": {
+     "n": 289315.0,
+     "covered": 87975.0,
+     "rank": 73980.0,
+     "prior": 73831.0,
+     "changed": 37471.0,
+     "won": 2399.0,
+     "lost": 2250.0,
+     "empty": 1916.0,
+     "prior_empty": 637.0
+    },
+    "building": {
+     "n": 1148220.0,
+     "single": 278861.0,
+     "white": 1148220.0,
+     "eligible": 1131674.0,
+     "envelope": 795503.0,
+     "available": 340838.0,
+     "any_pick": 316110.0,
+     "post": 286533.0,
+     "pre": 217232.0,
+     "gained": 100650.0,
+     "lost": 31349.0,
+     "available1": 242809.0,
+     "post1": 170337.0,
+     "post05": 10999.0,
+     "mass": 1083348.5225662887,
+     "offwinner": 519708.75564587116,
+     "offfar": 162739.03027370106,
+     "active": 1131674.0,
+     "visible": 1051442.0,
+     "cover_white": 340838.0,
+     "white_slot": 1129025.0,
+     "high": 1100782.0,
+     "high_good": 282119.0,
+     "unshifted": 232952.0,
+     "base0": 232952.0,
+     "unions": 364402.0,
+     "violation": 0.0
+    },
+    "vegetation": {
+     "n": 9248.0,
+     "single": 5069.0,
+     "white": 8814.0,
+     "eligible": 8346.0,
+     "envelope": 8225.0,
+     "available": 5663.0,
+     "any_pick": 4574.0,
+     "post": 4202.0,
+     "pre": 4914.0,
+     "gained": 698.0,
+     "lost": 1410.0,
+     "available1": 1968.0,
+     "post1": 260.0,
+     "post05": 8.0,
+     "mass": 7987.086192369461,
+     "offwinner": 3742.653046965599,
+     "offfar": 713.4269083651016,
+     "active": 8346.0,
+     "visible": 8180.0,
+     "cover_white": 5659.0,
+     "white_slot": 8345.0,
+     "high": 8334.0,
+     "high_good": 4201.0,
+     "unshifted": 4955.0,
+     "base0": 4940.0,
+     "unions": 6119.0,
+     "violation": 0.0
+    },
+    "pairs": {
+     "n": 169869.0,
+     "usable": 164513.0,
+     "envelope": 100475.0,
+     "any": 35007.0,
+     "pick": 31017.0,
+     "main": 27050.0,
+     "evidence": 9797.0,
+     "target": 7620357.868577957,
+     "out": 709334.3840367794,
+     "source_clear": 102900.0,
+     "same_index": 34935.0,
+     "white_union": 37449.0,
+     "violation": 0.0
+    },
+    "unverified": {
+     "n": 224422.0,
+     "active": 219643.0,
+     "high": 212583.0,
+     "mass": 209164.7654724717
+    },
+    "edge0.5": {
+     "n": 916.0,
+     "target": 36441.66749000549,
+     "oracle": 26477.655520439148,
+     "raw": 26227.922653198242,
+     "mix": 23553.995297431946,
+     "out": 12657.789585113525,
+     "peak": 5271.456695556641,
+     "targetpeak": 19342.33384513855,
+     "right": 457.0
+    },
+    "clear0.5": {
+     "n": 638.0,
+     "target": 28216.000606536865,
+     "oracle": 24909.51420021057,
+     "raw": 24990.307498931885,
+     "mix": 21999.927123069763,
+     "out": 11846.261116027832,
+     "peak": 4434.538875579834,
+     "targetpeak": 14030.667041778564,
+     "right": 413.0
+    },
+    "edge1": {
+     "n": 12749.0,
+     "target": 472577.6800518036,
+     "oracle": 262795.4363999367,
+     "raw": 239511.61940455437,
+     "mix": 229243.02955675125,
+     "out": 142558.07053375244,
+     "peak": 54729.49941825867,
+     "targetpeak": 269406.0079154968,
+     "right": 5615.0
+    },
+    "clear1": {
+     "n": 5956.0,
+     "target": 258124.00632667542,
+     "oracle": 211769.4390411377,
+     "raw": 208112.44359207153,
+     "mix": 195013.41387557983,
+     "out": 117834.91989135742,
+     "peak": 39561.900480270386,
+     "targetpeak": 140853.00380897522,
+     "right": 4494.0
+    },
+    "edge2": {
+     "n": 27050.0,
+     "target": 1030180.697429657,
+     "oracle": 513813.3460178375,
+     "raw": 402996.4157536477,
+     "mix": 378289.78362751007,
+     "out": 245752.589448452,
+     "peak": 103491.10126399994,
+     "targetpeak": 590970.0182628632,
+     "right": 9455.0
+    },
+    "clear2": {
+     "n": 9797.0,
+     "target": 446690.3450202942,
+     "oracle": 364507.1734352112,
+     "raw": 346234.43729400635,
+     "mix": 315627.1208639145,
+     "out": 188195.26942443848,
+     "peak": 64144.881605148315,
+     "targetpeak": 246965.00749015808,
+     "right": 6848.0
+    },
+    "axis0": {
+     "n": 1301696.0,
+     "target": 44932817.333890915,
+     "out": 2068213.2016849518
+    },
+    "axis1": {
+     "n": 927780.0,
+     "target": 32138563.939689636,
+     "out": 1153074.339615345
+    },
+    "bg": {
+     "n": 1157468.0,
+     "single": 283930.0,
+     "white": 1157034.0,
+     "eligible": 1140020.0,
+     "envelope": 803728.0,
+     "available": 346501.0,
+     "any_pick": 320684.0,
+     "post": 290735.0,
+     "pre": 222146.0,
+     "gained": 101348.0,
+     "lost": 32759.0,
+     "available1": 244777.0,
+     "post1": 170597.0,
+     "post05": 11007.0,
+     "mass": 1091335.6087586582,
+     "offwinner": 523451.40869283676,
+     "offfar": 163452.45718206617,
+     "active": 1140020.0,
+     "visible": 1059622.0,
+     "cover_white": 346497.0,
+     "white_slot": 1137370.0,
+     "high": 1109116.0,
+     "high_good": 286320.0,
+     "unshifted": 237907.0,
+     "base0": 237892.0,
+     "unions": 370521.0,
+     "violation": 0.0
+    }
+   },
+   "m": {
+    "coarse": {
+     "n": 289315.0,
+     "covered": 91927.0,
+     "rank": 72354.0,
+     "prior": 70789.0,
+     "changed": 52298.0,
+     "won": 3835.0,
+     "lost": 2270.0,
+     "empty": 4.0,
+     "prior_empty": 33.0
+    },
+    "building": {
+     "n": 1148220.0,
+     "single": 278861.0,
+     "white": 1148220.0,
+     "eligible": 1131674.0,
+     "envelope": 795503.0,
+     "available": 359504.0,
+     "any_pick": 309709.0,
+     "post": 276158.0,
+     "pre": 211864.0,
+     "gained": 98915.0,
+     "lost": 34621.0,
+     "available1": 241020.0,
+     "post1": 128232.0,
+     "post05": 8596.0,
+     "mass": 1099199.4200356305,
+     "offwinner": 419145.56457173824,
+     "offfar": 290943.07140660635,
+     "active": 1131674.0,
+     "visible": 1052152.0,
+     "cover_white": 359504.0,
+     "white_slot": 1131627.0,
+     "high": 1104013.0,
+     "high_good": 268757.0,
+     "unshifted": 232952.0,
+     "base0": 232952.0,
+     "unions": 387360.0,
+     "violation": 0.0
+    },
+    "vegetation": {
+     "n": 9248.0,
+     "single": 5069.0,
+     "white": 8814.0,
+     "eligible": 8346.0,
+     "envelope": 8225.0,
+     "available": 5520.0,
+     "any_pick": 4635.0,
+     "post": 4480.0,
+     "pre": 4913.0,
+     "gained": 811.0,
+     "lost": 1244.0,
+     "available1": 306.0,
+     "post1": 157.0,
+     "post05": 5.0,
+     "mass": 8085.308271467686,
+     "offwinner": 3266.6652894467115,
+     "offfar": 565.7223613471724,
+     "active": 8346.0,
+     "visible": 8173.0,
+     "cover_white": 5519.0,
+     "white_slot": 8339.0,
+     "high": 8315.0,
+     "high_good": 4480.0,
+     "unshifted": 4955.0,
+     "base0": 4940.0,
+     "unions": 6210.0,
+     "violation": 0.0
+    },
+    "pairs": {
+     "n": 169869.0,
+     "usable": 164513.0,
+     "envelope": 100475.0,
+     "any": 37240.0,
+     "pick": 29910.0,
+     "main": 24854.0,
+     "evidence": 8813.0,
+     "target": 7620357.868577957,
+     "out": 809003.751344204,
+     "source_clear": 102900.0,
+     "same_index": 36891.0,
+     "white_union": 40840.0,
+     "violation": 0.0
+    },
+    "unverified": {
+     "n": 224422.0,
+     "active": 219643.0,
+     "high": 212973.0,
+     "mass": 211881.67283460498
+    },
+    "edge0.5": {
+     "n": 288.0,
+     "target": 10803.66701889038,
+     "oracle": 6861.09148979187,
+     "raw": 6634.347063064575,
+     "mix": 6208.326048851013,
+     "out": 3692.499915122986,
+     "peak": 1617.3314790725708,
+     "targetpeak": 5673.000200271606,
+     "right": 102.0
+    },
+    "clear0.5": {
+     "n": 150.0,
+     "target": 6926.666862487793,
+     "oracle": 6076.758455276489,
+     "raw": 5930.535213470459,
+     "mix": 5528.158067703247,
+     "out": 3319.438882827759,
+     "peak": 1366.7116889953613,
+     "targetpeak": 3475.666778564453,
+     "right": 94.0
+    },
+    "edge1": {
+     "n": 8042.0,
+     "target": 304444.67503356934,
+     "oracle": 189295.14908218384,
+     "raw": 163197.59858512878,
+     "mix": 162586.77869033813,
+     "out": 120774.29339694977,
+     "peak": 48411.907009124756,
+     "targetpeak": 169039.33859157562,
+     "right": 4308.0
+    },
+    "clear1": {
+     "n": 4029.0,
+     "target": 177427.67093467712,
+     "oracle": 149626.42075920105,
+     "raw": 142203.51681613922,
+     "mix": 137270.25396442413,
+     "out": 97996.31328582764,
+     "peak": 35977.465576171875,
+     "targetpeak": 94020.3360862732,
+     "right": 3322.0
+    },
+    "edge2": {
+     "n": 24854.0,
+     "target": 947750.3611946106,
+     "oracle": 479248.1133918762,
+     "raw": 359284.32434123755,
+     "mix": 349222.6061010361,
+     "out": 264052.83514404297,
+     "peak": 114319.99923324585,
+     "targetpeak": 543424.0162849426,
+     "right": 9720.0
+    },
+    "clear2": {
+     "n": 8813.0,
+     "target": 398274.3437137604,
+     "oracle": 327103.3736000061,
+     "raw": 310381.43648052216,
+     "mix": 288681.6116666794,
+     "out": 196941.8856191635,
+     "peak": 71542.19092655182,
+     "targetpeak": 217367.00637054443,
+     "right": 6795.0
+    },
+    "axis0": {
+     "n": 1301696.0,
+     "target": 44932817.333890915,
+     "out": 2412489.3140752316
+    },
+    "axis1": {
+     "n": 927780.0,
+     "target": 32138563.939689636,
+     "out": 1370420.9550206661
+    },
+    "bg": {
+     "n": 1157468.0,
+     "single": 283930.0,
+     "white": 1157034.0,
+     "eligible": 1140020.0,
+     "envelope": 803728.0,
+     "available": 365024.0,
+     "any_pick": 314344.0,
+     "post": 280638.0,
+     "pre": 216777.0,
+     "gained": 99726.0,
+     "lost": 35865.0,
+     "available1": 241326.0,
+     "post1": 128389.0,
+     "post05": 8601.0,
+     "mass": 1107284.7283070982,
+     "offwinner": 422412.22986118495,
+     "offfar": 291508.7937679535,
+     "active": 1140020.0,
+     "visible": 1060325.0,
+     "cover_white": 365023.0,
+     "white_slot": 1139966.0,
+     "high": 1112328.0,
+     "high_good": 273237.0,
+     "unshifted": 237907.0,
+     "base0": 237892.0,
+     "unions": 393570.0,
+     "violation": 0.0
+    }
+   },
+   "contrast": {
+    "x1.n": 656362,
+    "x1.target": 22870856.658498764,
+    "x1.source": 8913567.566448966,
+    "x1_inside.n": 520004,
+    "x1_inside.target": 17832025.327299118,
+    "x1_inside.source": 7679757.040676305,
+    "x1_inside.source_grid": 4429140.126778074,
+    "x1_inside.target_grid": 6304499.911502719,
+    "x4.n": 169760,
+    "x4.target": 7618177.6621418,
+    "x4.source": 4451813.845055714,
+    "x4_fixed.n": 162661,
+    "x4_fixed.target": 7289780.995498657,
+    "x4_fixed.source": 4269261.999324694,
+    "x4_fixed.white": 311742.6728494158,
+    "x4_fixed.nearest7": 1592181.6845579585
+   }
+  },
+  "cross": {
+   "geometry": {
+    "bg.n": 278875,
+    "bg.eligible": 243570,
+    "bg.center": 72367,
+    "bg.near": 81522,
+    "bg.far": 113181,
+    "bg.bracket": 122336,
+    "bg.center1": 61220,
+    "bg.bracket1": 101114,
+    "bg.farther": 63423,
+    "bg.closer": 107780,
+    "building.n": 22594,
+    "building.eligible": 22463,
+    "building.center": 11363,
+    "building.near": 11363,
+    "building.far": 20779,
+    "building.bracket": 20779,
+    "building.center1": 8649,
+    "building.bracket1": 17014,
+    "building.farther": 11100,
+    "building.closer": 0,
+    "vegetation.n": 256281,
+    "vegetation.eligible": 221107,
+    "vegetation.center": 61004,
+    "vegetation.near": 70159,
+    "vegetation.far": 92402,
+    "vegetation.bracket": 101557,
+    "vegetation.center1": 52571,
+    "vegetation.bracket1": 84100,
+    "vegetation.farther": 52323,
+    "vegetation.closer": 107780,
+    "pair.n": 27532,
+    "pair.center1": 5985,
+    "pair.center2": 6802,
+    "pair.near1": 6244,
+    "pair.near2": 7264,
+    "pair.far1": 8720,
+    "pair.far2": 10463,
+    "pair.bracket1": 9012,
+    "pair.bracket2": 10980
+   },
+   "s": {
+    "coarse": {
+     "n": 70078.0,
+     "covered": 19945.0,
+     "rank": 14854.0,
+     "prior": 14760.0,
+     "changed": 7992.0,
+     "won": 371.0,
+     "lost": 277.0,
+     "empty": 18.0,
+     "prior_empty": 225.0
+    },
+    "building": {
+     "n": 22594.0,
+     "single": 3549.0,
+     "white": 22594.0,
+     "eligible": 22463.0,
+     "envelope": 22462.0,
+     "available": 14831.0,
+     "any_pick": 14428.0,
+     "post": 13877.0,
+     "pre": 10919.0,
+     "gained": 3044.0,
+     "lost": 86.0,
+     "available1": 7331.0,
+     "post1": 2839.0,
+     "post05": 283.0,
+     "mass": 21466.112081825733,
+     "offwinner": 11313.136689007282,
+     "offfar": 2377.5430536912754,
+     "active": 22463.0,
+     "visible": 21492.0,
+     "cover_white": 14831.0,
+     "white_slot": 22454.0,
+     "high": 22253.0,
+     "high_good": 13723.0,
+     "unshifted": 11363.0,
+     "base0": 11363.0,
+     "unions": 14834.0,
+     "violation": 0.0
+    },
+    "vegetation": {
+     "n": 256281.0,
+     "single": 120484.0,
+     "white": 228522.0,
+     "eligible": 221107.0,
+     "envelope": 135750.0,
+     "available": 62035.0,
+     "any_pick": 55546.0,
+     "post": 43148.0,
+     "pre": 56582.0,
+     "gained": 4529.0,
+     "lost": 17963.0,
+     "available1": 29780.0,
+     "post1": 10263.0,
+     "post05": 462.0,
+     "mass": 214535.96563699841,
+     "offwinner": 95677.80867549777,
+     "offfar": 37576.59093022789,
+     "active": 221107.0,
+     "visible": 183582.0,
+     "cover_white": 61948.0,
+     "white_slot": 220813.0,
+     "high": 217167.0,
+     "high_good": 42844.0,
+     "unshifted": 61108.0,
+     "base0": 61004.0,
+     "unions": 76277.0,
+     "violation": 0.0
+    },
+    "pairs": {
+     "n": 27526.0,
+     "usable": 23392.0,
+     "envelope": 12848.0,
+     "any": 7117.0,
+     "pick": 6427.0,
+     "main": 5249.0,
+     "evidence": 552.0,
+     "target": 1175588.6976013184,
+     "out": 123373.48716717958,
+     "source_clear": 10151.0,
+     "same_index": 7069.0,
+     "white_union": 8246.0,
+     "violation": 0.0
+    },
+    "unverified": {
+     "n": 164876.0,
+     "active": 148567.0,
+     "high": 142456.0,
+     "mass": 141399.14723679423
+    },
+    "edge0.5": {
+     "n": 25.0,
+     "target": 894.6666870117188,
+     "oracle": 240.24521827697754,
+     "raw": 232.06527519226074,
+     "mix": 31.804895401000977,
+     "out": 17.873388290405273,
+     "peak": 58.31717491149902,
+     "targetpeak": 630.0000190734863,
+     "right": 4.0
+    },
+    "clear0.5": {
+     "n": 7.0,
+     "target": 208.33334350585938,
+     "oracle": 138.50575637817383,
+     "raw": 161.73083686828613,
+     "mix": 55.67820358276367,
+     "out": 19.381607055664062,
+     "peak": 13.087535858154297,
+     "targetpeak": 144.33334350585938,
+     "right": 2.0
+    },
+    "edge1": {
+     "n": 952.0,
+     "target": 40349.33430862427,
+     "oracle": 8598.749485969543,
+     "raw": 6153.904430389404,
+     "mix": 3128.7854924201965,
+     "out": 3383.6630432009697,
+     "peak": 2641.110447227955,
+     "targetpeak": 29941.334135055542,
+     "right": 181.0
+    },
+    "clear1": {
+     "n": 169.0,
+     "target": 6223.666797637939,
+     "oracle": 4947.470176696777,
+     "raw": 5004.150407791138,
+     "mix": 3004.3492469787598,
+     "out": 1108.9176616668701,
+     "peak": 618.0809097290039,
+     "targetpeak": 4262.333417892456,
+     "right": 51.0
+    },
+    "edge2": {
+     "n": 5249.0,
+     "target": 217847.00567054749,
+     "oracle": 34423.64633965492,
+     "raw": 23178.8369076252,
+     "mix": 18354.22599208355,
+     "out": 24008.230513989925,
+     "peak": 14180.411258161068,
+     "targetpeak": 158893.67103767395,
+     "right": 1136.0
+    },
+    "clear2": {
+     "n": 552.0,
+     "target": 21631.66714668274,
+     "oracle": 16833.746572494507,
+     "raw": 16697.960304260254,
+     "mix": 12912.057879447937,
+     "out": 6997.838739395142,
+     "peak": 2834.941354751587,
+     "targetpeak": 13061.666913986206,
+     "right": 299.0
+    },
+    "axis0": {
+     "n": 425388.0,
+     "target": 15243618.123052597,
+     "out": 370971.1293422878
+    },
+    "axis1": {
+     "n": 333250.0,
+     "target": 11714523.001804352,
+     "out": 476812.921233207
+    },
+    "bg": {
+     "n": 278875.0,
+     "single": 124033.0,
+     "white": 251116.0,
+     "eligible": 243570.0,
+     "envelope": 158212.0,
+     "available": 76866.0,
+     "any_pick": 69974.0,
+     "post": 57025.0,
+     "pre": 67501.0,
+     "gained": 7573.0,
+     "lost": 18049.0,
+     "available1": 37111.0,
+     "post1": 13102.0,
+     "post05": 745.0,
+     "mass": 236002.07771882415,
+     "offwinner": 106990.94536450505,
+     "offfar": 39954.133983919164,
+     "active": 243570.0,
+     "visible": 205074.0,
+     "cover_white": 76779.0,
+     "white_slot": 243267.0,
+     "high": 239420.0,
+     "high_good": 56567.0,
+     "unshifted": 72471.0,
+     "base0": 72367.0,
+     "unions": 91111.0,
+     "violation": 0.0
+    }
+   },
+   "m": {
+    "coarse": {
+     "n": 70078.0,
+     "covered": 20322.0,
+     "rank": 15677.0,
+     "prior": 15435.0,
+     "changed": 7952.0,
+     "won": 662.0,
+     "lost": 420.0,
+     "empty": 39.0,
+     "prior_empty": 1175.0
+    },
+    "building": {
+     "n": 22594.0,
+     "single": 3549.0,
+     "white": 22594.0,
+     "eligible": 22463.0,
+     "envelope": 22462.0,
+     "available": 15000.0,
+     "any_pick": 13643.0,
+     "post": 13048.0,
+     "pre": 10923.0,
+     "gained": 2449.0,
+     "lost": 324.0,
+     "available1": 8684.0,
+     "post1": 5135.0,
+     "post05": 4.0,
+     "mass": 21274.995152294636,
+     "offwinner": 9705.006351560354,
+     "offfar": 3500.0356081109494,
+     "active": 22463.0,
+     "visible": 21544.0,
+     "cover_white": 15000.0,
+     "white_slot": 22404.0,
+     "high": 22237.0,
+     "high_good": 12912.0,
+     "unshifted": 11363.0,
+     "base0": 11363.0,
+     "unions": 15122.0,
+     "violation": 0.0
+    },
+    "vegetation": {
+     "n": 256281.0,
+     "single": 120484.0,
+     "white": 228522.0,
+     "eligible": 221107.0,
+     "envelope": 135750.0,
+     "available": 62841.0,
+     "any_pick": 56025.0,
+     "post": 46534.0,
+     "pre": 56458.0,
+     "gained": 6591.0,
+     "lost": 16515.0,
+     "available1": 30987.0,
+     "post1": 18358.0,
+     "post05": 703.0,
+     "mass": 217024.0241393745,
+     "offwinner": 83234.84310866147,
+     "offfar": 38084.241309696285,
+     "active": 221107.0,
+     "visible": 182869.0,
+     "cover_white": 62822.0,
+     "white_slot": 220713.0,
+     "high": 218756.0,
+     "high_good": 46363.0,
+     "unshifted": 61108.0,
+     "base0": 61004.0,
+     "unions": 77753.0,
+     "violation": 0.0
+    },
+    "pairs": {
+     "n": 27526.0,
+     "usable": 23392.0,
+     "envelope": 12848.0,
+     "any": 7066.0,
+     "pick": 6381.0,
+     "main": 5328.0,
+     "evidence": 481.0,
+     "target": 1175588.6976013184,
+     "out": 127163.14021629095,
+     "source_clear": 10151.0,
+     "same_index": 7010.0,
+     "white_union": 8702.0,
+     "violation": 0.0
+    },
+    "unverified": {
+     "n": 164876.0,
+     "active": 148567.0,
+     "high": 145266.0,
+     "mass": 144936.60915243626
+    },
+    "edge0.5": {
+     "n": 13.0,
+     "target": 434.00000762939453,
+     "oracle": 10.66671371459961,
+     "raw": 4.676105499267578,
+     "mix": 1.3141822814941406,
+     "out": 103.91864204406738,
+     "peak": 49.76905822753906,
+     "targetpeak": 347.3333396911621,
+     "right": 6.0
+    },
+    "clear0.5": {
+     "n": 1.0,
+     "target": 21.0,
+     "oracle": 19.878467559814453,
+     "raw": 18.74264907836914,
+     "mix": 18.09555435180664,
+     "out": 8.916862487792969,
+     "peak": 2.4632301330566406,
+     "targetpeak": 13.0,
+     "right": 0.0
+    },
+    "edge1": {
+     "n": 1623.0,
+     "target": 65777.33492088318,
+     "oracle": 8054.420545578003,
+     "raw": 6276.614328384399,
+     "mix": 5759.317086219788,
+     "out": 10879.92534673214,
+     "peak": 4801.17674767971,
+     "targetpeak": 45113.66776847839,
+     "right": 508.0
+    },
+    "clear1": {
+     "n": 136.0,
+     "target": 4678.000026702881,
+     "oracle": 3264.4725074768066,
+     "raw": 3194.862804412842,
+     "mix": 2737.1283111572266,
+     "out": 2772.1595001220703,
+     "peak": 917.0556373596191,
+     "targetpeak": 2400.0000190734863,
+     "right": 113.0
+    },
+    "edge2": {
+     "n": 5328.0,
+     "target": 221468.00563430786,
+     "oracle": 31098.558014035225,
+     "raw": 19730.593751251698,
+     "mix": 16374.886054694653,
+     "out": 28696.150687217712,
+     "peak": 15479.426919281483,
+     "targetpeak": 163155.6709880829,
+     "right": 1330.0
+    },
+    "clear2": {
+     "n": 481.0,
+     "target": 17913.33378982544,
+     "oracle": 13574.9798412323,
+     "raw": 13803.959087371826,
+     "mix": 11794.517324447632,
+     "out": 9186.585836410522,
+     "peak": 3339.0874729156494,
+     "targetpeak": 10518.66685295105,
+     "right": 355.0
+    },
+    "axis0": {
+     "n": 425388.0,
+     "target": 15243618.123052597,
+     "out": 416442.7229347229
+    },
+    "axis1": {
+     "n": 333250.0,
+     "target": 11714523.001804352,
+     "out": 507644.8771315515
+    },
+    "bg": {
+     "n": 278875.0,
+     "single": 124033.0,
+     "white": 251116.0,
+     "eligible": 243570.0,
+     "envelope": 158212.0,
+     "available": 77841.0,
+     "any_pick": 69668.0,
+     "post": 59582.0,
+     "pre": 67381.0,
+     "gained": 9040.0,
+     "lost": 16839.0,
+     "available1": 39671.0,
+     "post1": 23493.0,
+     "post05": 707.0,
+     "mass": 238299.01929166913,
+     "offwinner": 92939.84946022183,
+     "offfar": 41584.276917807234,
+     "active": 243570.0,
+     "visible": 204413.0,
+     "cover_white": 77822.0,
+     "white_slot": 243117.0,
+     "high": 240993.0,
+     "high_good": 59275.0,
+     "unshifted": 72471.0,
+     "base0": 72367.0,
+     "unions": 92875.0,
+     "violation": 0.0
+    }
+   },
+   "contrast": {
+    "x1.n": 155981,
+    "x1.target": 5604444.657564163,
+    "x1.source": 1411057.5794052242,
+    "x1_inside.n": 73396,
+    "x1_inside.target": 2587255.996694565,
+    "x1_inside.source": 731955.2504130132,
+    "x1_inside.source_grid": 282399.24500941986,
+    "x1_inside.target_grid": 425919.41637036204,
+    "x4.n": 27532,
+    "x4.target": 1175708.6640663147,
+    "x4.source": 629617.86002832,
+    "x4_fixed.n": 21602,
+    "x4_fixed.target": 926049.3314590454,
+    "x4_fixed.source": 536875.0733392201,
+    "x4_fixed.white": 33236.520926941186,
+    "x4_fixed.nearest7": 113425.15137336403
+   }
+  },
+  "validation": {
+   "geometry": {
+    "bg.n": 875885,
+    "bg.eligible": 853761,
+    "bg.center": 397694,
+    "bg.near": 439466,
+    "bg.far": 488177,
+    "bg.bracket": 529949,
+    "bg.center1": 370092,
+    "bg.bracket1": 470657,
+    "bg.farther": 383559,
+    "bg.closer": 72508,
+    "building.n": 547911,
+    "building.eligible": 542600,
+    "building.center": 339384,
+    "building.near": 339384,
+    "building.far": 342773,
+    "building.bracket": 342773,
+    "building.center1": 338015,
+    "building.bracket1": 340968,
+    "building.farther": 203216,
+    "building.closer": 0,
+    "vegetation.n": 327974,
+    "vegetation.eligible": 311161,
+    "vegetation.center": 58310,
+    "vegetation.near": 100082,
+    "vegetation.far": 145404,
+    "vegetation.bracket": 187176,
+    "vegetation.center1": 32077,
+    "vegetation.bracket1": 129689,
+    "vegetation.farther": 180343,
+    "vegetation.closer": 72508,
+    "pair.n": 160210,
+    "pair.center1": 71323,
+    "pair.center2": 76012,
+    "pair.near1": 77811,
+    "pair.near2": 87302,
+    "pair.far1": 79596,
+    "pair.far2": 91085,
+    "pair.bracket1": 87200,
+    "pair.bracket2": 103509
+   },
+   "s": {
+    "coarse": {
+     "n": 219437.0,
+     "covered": 84815.0,
+     "rank": 56031.0,
+     "prior": 53751.0,
+     "changed": 47248.0,
+     "won": 3017.0,
+     "lost": 737.0,
+     "empty": 472.0,
+     "prior_empty": 209.0
+    },
+    "building": {
+     "n": 547911.0,
+     "single": 213551.0,
+     "white": 547911.0,
+     "eligible": 542600.0,
+     "envelope": 362239.0,
+     "available": 226681.0,
+     "any_pick": 169666.0,
+     "post": 150433.0,
+     "pre": 328723.0,
+     "gained": 584.0,
+     "lost": 178874.0,
+     "available1": 14753.0,
+     "post1": 5910.0,
+     "post05": 277.0,
+     "mass": 513190.80488714576,
+     "offwinner": 192918.6496261442,
+     "offfar": 111514.50415840745,
+     "active": 542600.0,
+     "visible": 480359.0,
+     "cover_white": 226681.0,
+     "white_slot": 539347.0,
+     "high": 518017.0,
+     "high_good": 149419.0,
+     "unshifted": 339384.0,
+     "base0": 339384.0,
+     "unions": 340304.0,
+     "violation": 0.0
+    },
+    "vegetation": {
+     "n": 327974.0,
+     "single": 146488.0,
+     "white": 323135.0,
+     "eligible": 311161.0,
+     "envelope": 246782.0,
+     "available": 88353.0,
+     "any_pick": 72833.0,
+     "post": 57868.0,
+     "pre": 52511.0,
+     "gained": 26078.0,
+     "lost": 20721.0,
+     "available1": 36444.0,
+     "post1": 18708.0,
+     "post05": 4617.0,
+     "mass": 290831.43212115765,
+     "offwinner": 104852.4145352915,
+     "offfar": 57138.239833015774,
+     "active": 311161.0,
+     "visible": 282560.0,
+     "cover_white": 87975.0,
+     "white_slot": 310872.0,
+     "high": 292716.0,
+     "high_good": 56161.0,
+     "unshifted": 59345.0,
+     "base0": 58310.0,
+     "unions": 101338.0,
+     "violation": 0.0
+    },
+    "pairs": {
+     "n": 160147.0,
+     "usable": 152259.0,
+     "envelope": 116574.0,
+     "any": 69308.0,
+     "pick": 62270.0,
+     "main": 52166.0,
+     "evidence": 15264.0,
+     "target": 6620785.126163483,
+     "out": 579587.1622313708,
+     "source_clear": 98255.0,
+     "same_index": 68381.0,
+     "white_union": 83854.0,
+     "violation": 0.0
+    },
+    "unverified": {
+     "n": 554367.0,
+     "active": 534985.0,
+     "high": 503391.0,
+     "mass": 490325.7010807693
+    },
+    "edge0.5": {
+     "n": 192.0,
+     "target": 6090.333505630493,
+     "oracle": 2018.3210887908936,
+     "raw": 1996.1985621452332,
+     "mix": 1775.6158726215363,
+     "out": 314.11790561676025,
+     "peak": 235.800199508667,
+     "targetpeak": 3356.000065803528,
+     "right": 14.0
+    },
+    "clear0.5": {
+     "n": 59.0,
+     "target": 1823.3333721160889,
+     "oracle": 1706.5768451690674,
+     "raw": 1695.648847579956,
+     "mix": 1458.3391246795654,
+     "out": 277.46244621276855,
+     "peak": 126.83903121948242,
+     "targetpeak": 937.33336353302,
+     "right": 13.0
+    },
+    "edge1": {
+     "n": 2230.0,
+     "target": 82296.00280761719,
+     "oracle": 28139.2360227108,
+     "raw": 25570.472284078598,
+     "mix": 24466.545573055744,
+     "out": 6554.325915813446,
+     "peak": 3341.523349761963,
+     "targetpeak": 43319.33531713486,
+     "right": 199.0
+    },
+    "clear1": {
+     "n": 666.0,
+     "target": 26054.667428970337,
+     "oracle": 20038.556814193726,
+     "raw": 20017.706518173218,
+     "mix": 17778.127678871155,
+     "out": 3989.331404685974,
+     "peak": 1506.3953485488892,
+     "targetpeak": 11270.333820343018,
+     "right": 133.0
+    },
+    "edge2": {
+     "n": 52166.0,
+     "target": 1981215.3538246155,
+     "oracle": 867927.2977474928,
+     "raw": 624144.5301030725,
+     "mix": 603264.1926624328,
+     "out": 389457.0273438096,
+     "peak": 169533.40842074156,
+     "targetpeak": 1017055.6801028252,
+     "right": 15131.0
+    },
+    "clear2": {
+     "n": 15264.0,
+     "target": 661192.676273346,
+     "oracle": 443822.77620887756,
+     "raw": 428741.1328601837,
+     "mix": 404738.8197994232,
+     "out": 242292.5900259018,
+     "peak": 82855.83643722534,
+     "targetpeak": 319878.0052213669,
+     "right": 9350.0
+    },
+    "axis0": {
+     "n": 1073784.0,
+     "target": 34138432.34484863,
+     "out": 323722.65405650437
+    },
+    "axis1": {
+     "n": 1106593.0,
+     "target": 32892807.155332565,
+     "out": 697096.0037768632
+    },
+    "bg": {
+     "n": 875885.0,
+     "single": 360039.0,
+     "white": 871046.0,
+     "eligible": 853761.0,
+     "envelope": 609021.0,
+     "available": 315034.0,
+     "any_pick": 242499.0,
+     "post": 208301.0,
+     "pre": 381234.0,
+     "gained": 26662.0,
+     "lost": 199595.0,
+     "available1": 51197.0,
+     "post1": 24618.0,
+     "post05": 4894.0,
+     "mass": 804022.2370083034,
+     "offwinner": 297771.0641614357,
+     "offfar": 168652.74399142322,
+     "active": 853761.0,
+     "visible": 762919.0,
+     "cover_white": 314656.0,
+     "white_slot": 850219.0,
+     "high": 810733.0,
+     "high_good": 205580.0,
+     "unshifted": 398729.0,
+     "base0": 397694.0,
+     "unions": 441642.0,
+     "violation": 0.0
+    }
+   },
+   "m": {
+    "coarse": {
+     "n": 219437.0,
+     "covered": 72019.0,
+     "rank": 51944.0,
+     "prior": 50602.0,
+     "changed": 49469.0,
+     "won": 2711.0,
+     "lost": 1369.0,
+     "empty": 124.0,
+     "prior_empty": 277.0
+    },
+    "building": {
+     "n": 547911.0,
+     "single": 213551.0,
+     "white": 547911.0,
+     "eligible": 542600.0,
+     "envelope": 362239.0,
+     "available": 195028.0,
+     "any_pick": 164363.0,
+     "post": 151819.0,
+     "pre": 329755.0,
+     "gained": 496.0,
+     "lost": 178432.0,
+     "available1": 111400.0,
+     "post1": 5283.0,
+     "post05": 173.0,
+     "mass": 513823.6364415288,
+     "offwinner": 171927.27565109544,
+     "offfar": 120574.29386900738,
+     "active": 542600.0,
+     "visible": 490547.0,
+     "cover_white": 195028.0,
+     "white_slot": 541610.0,
+     "high": 526853.0,
+     "high_good": 150089.0,
+     "unshifted": 339384.0,
+     "base0": 339384.0,
+     "unions": 340554.0,
+     "violation": 0.0
+    },
+    "vegetation": {
+     "n": 327974.0,
+     "single": 146488.0,
+     "white": 323135.0,
+     "eligible": 311161.0,
+     "envelope": 246782.0,
+     "available": 76586.0,
+     "any_pick": 56833.0,
+     "post": 39235.0,
+     "pre": 52232.0,
+     "gained": 17740.0,
+     "lost": 30737.0,
+     "available1": 24622.0,
+     "post1": 8083.0,
+     "post05": 994.0,
+     "mass": 298789.4389924705,
+     "offwinner": 98759.2641970329,
+     "offfar": 62816.41798041454,
+     "active": 311161.0,
+     "visible": 284932.0,
+     "cover_white": 76483.0,
+     "white_slot": 311109.0,
+     "high": 299576.0,
+     "high_good": 37538.0,
+     "unshifted": 59345.0,
+     "base0": 58310.0,
+     "unions": 93066.0,
+     "violation": 0.0
+    },
+    "pairs": {
+     "n": 160147.0,
+     "usable": 152259.0,
+     "envelope": 116574.0,
+     "any": 63408.0,
+     "pick": 59380.0,
+     "main": 51870.0,
+     "evidence": 17454.0,
+     "target": 6620785.126163483,
+     "out": 368647.9785499275,
+     "source_clear": 98255.0,
+     "same_index": 62507.0,
+     "white_union": 82446.0,
+     "violation": 0.0
+    },
+    "unverified": {
+     "n": 554367.0,
+     "active": 534985.0,
+     "high": 514425.0,
+     "mass": 499227.80994057655
+    },
+    "edge0.5": {
+     "n": 26.0,
+     "target": 913.0000801086426,
+     "oracle": 175.33325004577637,
+     "raw": 143.14476585388184,
+     "mix": 123.97789192199707,
+     "out": 58.028602600097656,
+     "peak": 38.34528350830078,
+     "targetpeak": 495.6666793823242,
+     "right": 1.0
+    },
+    "clear0.5": {
+     "n": 3.0,
+     "target": 76.00000762939453,
+     "oracle": 77.80137252807617,
+     "raw": 90.54496383666992,
+     "mix": 66.58042526245117,
+     "out": 4.390869140625,
+     "peak": 3.2954330444335938,
+     "targetpeak": 58.0,
+     "right": 0.0
+    },
+    "edge1": {
+     "n": 1424.0,
+     "target": 54922.00173187256,
+     "oracle": 18698.13921570778,
+     "raw": 15248.730224847794,
+     "mix": 15819.788768529892,
+     "out": 3246.340416908264,
+     "peak": 2092.262063026428,
+     "targetpeak": 28633.668004989624,
+     "right": 67.0
+    },
+    "clear1": {
+     "n": 357.0,
+     "target": 14997.000370025635,
+     "oracle": 9436.806100845337,
+     "raw": 9633.679479598999,
+     "mix": 8534.306224822998,
+     "out": 1357.9320468902588,
+     "peak": 636.3820953369141,
+     "targetpeak": 6786.666883468628,
+     "right": 34.0
+    },
+    "edge2": {
+     "n": 51870.0,
+     "target": 2005135.6849803925,
+     "oracle": 892921.8584333062,
+     "raw": 703577.7775659561,
+     "mix": 645803.7688698769,
+     "out": 263494.9077324867,
+     "peak": 127791.22245168686,
+     "targetpeak": 1030798.0117592812,
+     "right": 9309.0
+    },
+    "clear2": {
+     "n": 17454.0,
+     "target": 770042.3437137604,
+     "oracle": 503311.0069770813,
+     "raw": 484668.8998374939,
+     "mix": 433231.897026062,
+     "out": 181460.33849287033,
+     "peak": 68007.36471366882,
+     "targetpeak": 381901.0048789978,
+     "right": 7059.0
+    },
+    "axis0": {
+     "n": 1073784.0,
+     "target": 34138432.34484863,
+     "out": 320928.16206741333
+    },
+    "axis1": {
+     "n": 1106593.0,
+     "target": 32892807.155332565,
+     "out": 405639.47875618935
+    },
+    "bg": {
+     "n": 875885.0,
+     "single": 360039.0,
+     "white": 871046.0,
+     "eligible": 853761.0,
+     "envelope": 609021.0,
+     "available": 271614.0,
+     "any_pick": 221196.0,
+     "post": 191054.0,
+     "pre": 381987.0,
+     "gained": 18236.0,
+     "lost": 209169.0,
+     "available1": 136022.0,
+     "post1": 13366.0,
+     "post05": 1167.0,
+     "mass": 812613.0754339993,
+     "offwinner": 270686.53984812833,
+     "offfar": 183390.7118494219,
+     "active": 853761.0,
+     "visible": 775479.0,
+     "cover_white": 271511.0,
+     "white_slot": 852719.0,
+     "high": 826429.0,
+     "high_good": 187627.0,
+     "unshifted": 398729.0,
+     "base0": 397694.0,
+     "unions": 433620.0,
+     "violation": 0.0
+    }
+   },
+   "contrast": {
+    "x1.n": 540852,
+    "x1.target": 15653634.650051117,
+    "x1.source": 6233005.105952781,
+    "x1_inside.n": 417546,
+    "x1_inside.target": 11827110.319225311,
+    "x1_inside.source": 5327115.788000273,
+    "x1_inside.source_grid": 3129878.332141864,
+    "x1_inside.target_grid": 4887761.686393708,
+    "x4.n": 160210,
+    "x4.target": 6622044.991445541,
+    "x4.source": 3540287.696552262,
+    "x4_fixed.n": 145758,
+    "x4_fixed.target": 6010552.992105484,
+    "x4_fixed.source": 3128325.8190335934,
+    "x4_fixed.white": 1760121.281665486,
+    "x4_fixed.nearest7": 2041205.983899206
+   }
+  },
+  "valcurve": {
+   "geometry": {
+    "bg.n": 1485295,
+    "bg.eligible": 1123689,
+    "bg.center": 199045,
+    "bg.near": 276404,
+    "bg.far": 534242,
+    "bg.bracket": 611601,
+    "bg.center1": 120307,
+    "bg.bracket1": 422387,
+    "bg.farther": 573509,
+    "bg.closer": 351135,
+    "building.n": 330575,
+    "building.eligible": 318864,
+    "building.center": 53136,
+    "building.near": 53140,
+    "building.far": 232400,
+    "building.bracket": 232404,
+    "building.center1": 33796,
+    "building.bracket1": 168087,
+    "building.farther": 265701,
+    "building.closer": 27,
+    "vegetation.n": 1154720,
+    "vegetation.eligible": 804825,
+    "vegetation.center": 145909,
+    "vegetation.near": 223264,
+    "vegetation.far": 301842,
+    "vegetation.bracket": 379197,
+    "vegetation.center1": 86511,
+    "vegetation.bracket1": 254300,
+    "vegetation.farther": 307808,
+    "vegetation.closer": 351108,
+    "pair.n": 153804,
+    "pair.center1": 4946,
+    "pair.center2": 11354,
+    "pair.near1": 8544,
+    "pair.near2": 19378,
+    "pair.far1": 26802,
+    "pair.far2": 50056,
+    "pair.bracket1": 30575,
+    "pair.bracket2": 58486
+   },
+   "s": {
+    "coarse": {
+     "n": 371139.0,
+     "covered": 79814.0,
+     "rank": 57436.0,
+     "prior": 57947.0,
+     "changed": 44731.0,
+     "won": 2193.0,
+     "lost": 2704.0,
+     "empty": 1773.0,
+     "prior_empty": 1287.0
+    },
+    "building": {
+     "n": 330575.0,
+     "single": 90314.0,
+     "white": 330575.0,
+     "eligible": 318864.0,
+     "envelope": 288770.0,
+     "available": 100601.0,
+     "any_pick": 78394.0,
+     "post": 66617.0,
+     "pre": 48930.0,
+     "gained": 28015.0,
+     "lost": 10328.0,
+     "available1": 37981.0,
+     "post1": 22922.0,
+     "post05": 3536.0,
+     "mass": 302417.3664406538,
+     "offwinner": 152616.73125834763,
+     "offfar": 39658.54546404397,
+     "active": 318864.0,
+     "visible": 296405.0,
+     "cover_white": 100601.0,
+     "white_slot": 312709.0,
+     "high": 303062.0,
+     "high_good": 64020.0,
+     "unshifted": 53136.0,
+     "base0": 53136.0,
+     "unions": 100743.0,
+     "violation": 0.0
+    },
+    "vegetation": {
+     "n": 1154720.0,
+     "single": 588149.0,
+     "white": 850852.0,
+     "eligible": 804825.0,
+     "envelope": 493419.0,
+     "available": 206378.0,
+     "any_pick": 176941.0,
+     "post": 150915.0,
+     "pre": 134065.0,
+     "gained": 61879.0,
+     "lost": 45029.0,
+     "available1": 94327.0,
+     "post1": 49804.0,
+     "post05": 12201.0,
+     "mass": 747869.9790542647,
+     "offwinner": 343564.06877559423,
+     "offfar": 149999.22209921246,
+     "active": 804806.0,
+     "visible": 698586.0,
+     "cover_white": 204095.0,
+     "white_slot": 797576.0,
+     "high": 754080.0,
+     "high_good": 144543.0,
+     "unshifted": 151999.0,
+     "base0": 145909.0,
+     "unions": 235387.0,
+     "violation": 0.0
+    },
+    "pairs": {
+     "n": 153863.0,
+     "usable": 108120.0,
+     "envelope": 78703.0,
+     "any": 21368.0,
+     "pick": 17217.0,
+     "main": 14285.0,
+     "evidence": 3736.0,
+     "target": 6220171.1892261505,
+     "out": 228742.41469028592,
+     "source_clear": 81804.0,
+     "same_index": 21045.0,
+     "white_union": 23023.0,
+     "violation": 0.0
+    },
+    "unverified": {
+     "n": 1002570.0,
+     "active": 869229.0,
+     "high": 815129.0,
+     "mass": 778507.2610397623
+    },
+    "edge0.5": {
+     "n": 580.0,
+     "target": 19966.333950042725,
+     "oracle": 8612.634456634521,
+     "raw": 7777.495976448059,
+     "mix": 7002.99307847023,
+     "out": 3261.1568841934204,
+     "peak": 1575.713005065918,
+     "targetpeak": 13090.667035102844,
+     "right": 155.0
+    },
+    "clear0.5": {
+     "n": 234.0,
+     "target": 8752.6669216156,
+     "oracle": 6594.632774353027,
+     "raw": 6389.792772293091,
+     "mix": 5617.828260421753,
+     "out": 2319.5730876922607,
+     "peak": 847.1173114776611,
+     "targetpeak": 5264.000183105469,
+     "right": 106.0
+    },
+    "edge1": {
+     "n": 4172.0,
+     "target": 149637.6715888977,
+     "oracle": 61329.699947595596,
+     "raw": 49589.17643523216,
+     "mix": 45233.151844620705,
+     "out": 22761.036573410034,
+     "peak": 11398.23541712761,
+     "targetpeak": 97996.00306415558,
+     "right": 1078.0
+    },
+    "clear1": {
+     "n": 1396.0,
+     "target": 54667.335063934326,
+     "oracle": 39096.18612098694,
+     "raw": 38239.16440677643,
+     "mix": 34199.15725803375,
+     "out": 14756.395360946655,
+     "peak": 5269.017395019531,
+     "targetpeak": 33187.33444404602,
+     "right": 685.0
+    },
+    "edge2": {
+     "n": 14285.0,
+     "target": 528450.016576767,
+     "oracle": 235060.867600251,
+     "raw": 140829.67680050805,
+     "mix": 122127.04568610992,
+     "out": 71835.20567405224,
+     "peak": 38739.56658935547,
+     "targetpeak": 332927.3438472748,
+     "right": 3331.0
+    },
+    "clear2": {
+     "n": 3736.0,
+     "target": 157023.6713294983,
+     "oracle": 122491.19987010956,
+     "raw": 115257.9430141449,
+     "mix": 99529.55571079254,
+     "out": 44649.63790369034,
+     "peak": 15998.090417861938,
+     "targetpeak": 93535.66974925995,
+     "right": 1932.0
+    },
+    "axis0": {
+     "n": 2190359.0,
+     "target": 74250643.6414814,
+     "out": 698919.2454541922
+    },
+    "axis1": {
+     "n": 1318479.0,
+     "target": 43462247.34887123,
+     "out": 459666.9161391258
+    },
+    "bg": {
+     "n": 1485295.0,
+     "single": 678463.0,
+     "white": 1181427.0,
+     "eligible": 1123689.0,
+     "envelope": 782189.0,
+     "available": 306979.0,
+     "any_pick": 255335.0,
+     "post": 217532.0,
+     "pre": 182995.0,
+     "gained": 89894.0,
+     "lost": 55357.0,
+     "available1": 132308.0,
+     "post1": 72726.0,
+     "post05": 15737.0,
+     "mass": 1050287.3454949185,
+     "offwinner": 496180.80003394186,
+     "offfar": 189657.76756325644,
+     "active": 1123670.0,
+     "visible": 994991.0,
+     "cover_white": 304696.0,
+     "white_slot": 1110285.0,
+     "high": 1057142.0,
+     "high_good": 208563.0,
+     "unshifted": 205135.0,
+     "base0": 199045.0,
+     "unions": 336130.0,
+     "violation": 0.0
+    }
+   },
+   "m": {
+    "coarse": {
+     "n": 371139.0,
+     "covered": 83162.0,
+     "rank": 53884.0,
+     "prior": 53811.0,
+     "changed": 63922.0,
+     "won": 3065.0,
+     "lost": 2992.0,
+     "empty": 3609.0,
+     "prior_empty": 6690.0
+    },
+    "building": {
+     "n": 330575.0,
+     "single": 90314.0,
+     "white": 330575.0,
+     "eligible": 318864.0,
+     "envelope": 288770.0,
+     "available": 119127.0,
+     "any_pick": 75835.0,
+     "post": 69498.0,
+     "pre": 49500.0,
+     "gained": 36191.0,
+     "lost": 16193.0,
+     "available1": 64345.0,
+     "post1": 27233.0,
+     "post05": 5298.0,
+     "mass": 303196.20680207014,
+     "offwinner": 132166.3877557814,
+     "offfar": 58270.67526578903,
+     "active": 318864.0,
+     "visible": 295845.0,
+     "cover_white": 119127.0,
+     "white_slot": 316725.0,
+     "high": 298217.0,
+     "high_good": 67423.0,
+     "unshifted": 53136.0,
+     "base0": 53136.0,
+     "unions": 134681.0,
+     "violation": 0.0
+    },
+    "vegetation": {
+     "n": 1154720.0,
+     "single": 588149.0,
+     "white": 850852.0,
+     "eligible": 804825.0,
+     "envelope": 493419.0,
+     "available": 187836.0,
+     "any_pick": 149573.0,
+     "post": 124727.0,
+     "pre": 134965.0,
+     "gained": 58984.0,
+     "lost": 69222.0,
+     "available1": 67372.0,
+     "post1": 30392.0,
+     "post05": 5713.0,
+     "mass": 765886.5812981278,
+     "offwinner": 293813.0679592639,
+     "offfar": 180462.62038268152,
+     "active": 804806.0,
+     "visible": 698791.0,
+     "cover_white": 187202.0,
+     "white_slot": 800703.0,
+     "high": 776513.0,
+     "high_good": 121349.0,
+     "unshifted": 151999.0,
+     "base0": 145909.0,
+     "unions": 231961.0,
+     "violation": 0.0
+    },
+    "pairs": {
+     "n": 153863.0,
+     "usable": 108120.0,
+     "envelope": 78703.0,
+     "any": 24159.0,
+     "pick": 17012.0,
+     "main": 14314.0,
+     "evidence": 3829.0,
+     "target": 6220171.1892261505,
+     "out": 290083.05695950985,
+     "source_clear": 81804.0,
+     "same_index": 23782.0,
+     "white_union": 26678.0,
+     "violation": 0.0
+    },
+    "unverified": {
+     "n": 1002570.0,
+     "active": 869242.0,
+     "high": 839437.0,
+     "mass": 816915.744482581
+    },
+    "edge0.5": {
+     "n": 736.0,
+     "target": 28656.334127426147,
+     "oracle": 13221.36640548706,
+     "raw": 12253.322506904602,
+     "mix": 8830.364542007446,
+     "out": 5717.542902469635,
+     "peak": 2896.205961227417,
+     "targetpeak": 19987.0004863739,
+     "right": 303.0
+    },
+    "clear0.5": {
+     "n": 351.0,
+     "target": 15079.667097091675,
+     "oracle": 10111.957538604736,
+     "raw": 9769.779727935791,
+     "mix": 7116.498624801636,
+     "out": 4075.144021987915,
+     "peak": 1616.2512493133545,
+     "targetpeak": 9822.000253677368,
+     "right": 207.0
+    },
+    "edge1": {
+     "n": 4357.0,
+     "target": 162747.33850479126,
+     "oracle": 71302.07959675789,
+     "raw": 57174.83336496353,
+     "mix": 43523.03586292267,
+     "out": 28128.371520996094,
+     "peak": 15401.077766180038,
+     "targetpeak": 108281.00332450867,
+     "right": 1367.0
+    },
+    "clear1": {
+     "n": 1603.0,
+     "target": 67282.00201034546,
+     "oracle": 47393.05075645447,
+     "raw": 45316.55404663086,
+     "mix": 34863.491718292236,
+     "out": 19064.678955078125,
+     "peak": 7702.689880371094,
+     "targetpeak": 42232.66796684265,
+     "right": 912.0
+    },
+    "edge2": {
+     "n": 14314.0,
+     "target": 538271.6833305359,
+     "oracle": 241767.8234160915,
+     "raw": 143388.67016988993,
+     "mix": 114503.9772250466,
+     "out": 80052.18678379059,
+     "peak": 45927.889026641846,
+     "targetpeak": 340919.67721652985,
+     "right": 3747.0
+    },
+    "clear2": {
+     "n": 3829.0,
+     "target": 162836.67140197754,
+     "oracle": 125916.80556201935,
+     "raw": 118766.05836296082,
+     "mix": 94868.74390411377,
+     "out": 50782.60097360611,
+     "peak": 20175.868694782257,
+     "targetpeak": 99567.002866745,
+     "right": 2286.0
+    },
+    "axis0": {
+     "n": 2190359.0,
+     "target": 74250643.6414814,
+     "out": 733924.6338479221
+    },
+    "axis1": {
+     "n": 1318479.0,
+     "target": 43462247.34887123,
+     "out": 631232.174395889
+    },
+    "bg": {
+     "n": 1485295.0,
+     "single": 678463.0,
+     "white": 1181427.0,
+     "eligible": 1123689.0,
+     "envelope": 782189.0,
+     "available": 306963.0,
+     "any_pick": 225408.0,
+     "post": 194225.0,
+     "pre": 184465.0,
+     "gained": 95175.0,
+     "lost": 85415.0,
+     "available1": 131717.0,
+     "post1": 57625.0,
+     "post05": 11011.0,
+     "mass": 1069082.788100198,
+     "offwinner": 425979.45571504533,
+     "offfar": 238733.29564847055,
+     "active": 1123670.0,
+     "visible": 994636.0,
+     "cover_white": 306329.0,
+     "white_slot": 1117428.0,
+     "high": 1074730.0,
+     "high_good": 188772.0,
+     "unshifted": 205135.0,
+     "base0": 199045.0,
+     "unions": 366642.0,
+     "violation": 0.0
+    }
+   },
+   "contrast": {
+    "x1.n": 618916,
+    "x1.target": 20534755.648275375,
+    "x1.source": 6422362.936873857,
+    "x1_inside.n": 360826,
+    "x1_inside.target": 11786972.995605469,
+    "x1_inside.source": 4611154.843943429,
+    "x1_inside.source_grid": 2112628.0832406003,
+    "x1_inside.target_grid": 3209978.978587121,
+    "x4.n": 153804,
+    "x4.target": 6218990.995788574,
+    "x4.source": 3266876.046393886,
+    "x4_fixed.n": 104932,
+    "x4_fixed.target": 4188844.6640701294,
+    "x4_fixed.source": 2161895.0375706665,
+    "x4_fixed.white": 215678.99046563604,
+    "x4_fixed.nearest7": 983972.7644221112
+   }
+  },
+  "m5r02": {
+   "geometry": {
+    "bg.n": 490400,
+    "bg.eligible": 417387,
+    "bg.center": 216576,
+    "bg.near": 241562,
+    "bg.far": 343673,
+    "bg.bracket": 368659,
+    "bg.center1": 145128,
+    "bg.bracket1": 299377,
+    "bg.farther": 171043,
+    "bg.closer": 29768,
+    "building.n": 71772,
+    "building.eligible": 69038,
+    "building.center": 61299,
+    "building.near": 61305,
+    "building.far": 66505,
+    "building.bracket": 66511,
+    "building.center1": 58814,
+    "building.bracket1": 64712,
+    "building.farther": 7732,
+    "building.closer": 7,
+    "vegetation.n": 418628,
+    "vegetation.eligible": 348349,
+    "vegetation.center": 155277,
+    "vegetation.near": 180257,
+    "vegetation.far": 277168,
+    "vegetation.bracket": 302148,
+    "vegetation.center1": 86314,
+    "vegetation.bracket1": 234665,
+    "vegetation.farther": 163311,
+    "vegetation.closer": 29761,
+    "pair.n": 25932,
+    "pair.center1": 6948,
+    "pair.center2": 10493,
+    "pair.near1": 7874,
+    "pair.near2": 11657,
+    "pair.far1": 12860,
+    "pair.far2": 17784,
+    "pair.bracket1": 13818,
+    "pair.bracket2": 18971
+   },
+   "s": {
+    "coarse": {
+     "n": 122731.0,
+     "covered": 79500.0,
+     "rank": 67837.0,
+     "prior": 67859.0,
+     "changed": 8726.0,
+     "won": 454.0,
+     "lost": 476.0,
+     "empty": 348.0,
+     "prior_empty": 120.0
+    },
+    "building": {
+     "n": 71772.0,
+     "single": 11013.0,
+     "white": 71657.0,
+     "eligible": 69038.0,
+     "envelope": 69020.0,
+     "available": 63206.0,
+     "any_pick": 62904.0,
+     "post": 56793.0,
+     "pre": 55395.0,
+     "gained": 1429.0,
+     "lost": 31.0,
+     "available1": 24649.0,
+     "post1": 14212.0,
+     "post05": 2.0,
+     "mass": 66902.91626405716,
+     "offwinner": 34349.807836830616,
+     "offfar": 5397.993328450248,
+     "active": 69038.0,
+     "visible": 62122.0,
+     "cover_white": 63206.0,
+     "white_slot": 69038.0,
+     "high": 68804.0,
+     "high_good": 56641.0,
+     "unshifted": 61299.0,
+     "base0": 61299.0,
+     "unions": 63216.0,
+     "violation": 0.0
+    },
+    "vegetation": {
+     "n": 418628.0,
+     "single": 144093.0,
+     "white": 362374.0,
+     "eligible": 348349.0,
+     "envelope": 329191.0,
+     "available": 241880.0,
+     "any_pick": 230167.0,
+     "post": 202959.0,
+     "pre": 136869.0,
+     "gained": 78637.0,
+     "lost": 12547.0,
+     "available1": 160790.0,
+     "post1": 109219.0,
+     "post05": 17292.0,
+     "mass": 338498.8170802593,
+     "offwinner": 164566.14725267887,
+     "offfar": 23562.08384945593,
+     "active": 348349.0,
+     "visible": 297252.0,
+     "cover_white": 241873.0,
+     "white_slot": 348267.0,
+     "high": 346481.0,
+     "high_good": 202341.0,
+     "unshifted": 155600.0,
+     "base0": 155277.0,
+     "unions": 249820.0,
+     "violation": 0.0
+    },
+    "pairs": {
+     "n": 25935.0,
+     "usable": 22076.0,
+     "envelope": 20791.0,
+     "any": 15380.0,
+     "pick": 14487.0,
+     "main": 11970.0,
+     "evidence": 1971.0,
+     "target": 766019.3549633026,
+     "out": 68081.3666677475,
+     "source_clear": 11325.0,
+     "same_index": 15331.0,
+     "white_union": 15789.0,
+     "violation": 0.0
+    },
+    "unverified": {
+     "n": 269787.0,
+     "active": 201402.0,
+     "high": 197478.0,
+     "mass": 195652.96140384674
+    },
+    "edge0.5": {
+     "n": 503.0,
+     "target": 13773.000392913818,
+     "oracle": 4432.223054885864,
+     "raw": 4114.049268722534,
+     "mix": 3561.9645824432373,
+     "out": 2275.3036670684814,
+     "peak": 1108.1463947296143,
+     "targetpeak": 7229.000226974487,
+     "right": 73.0
+    },
+    "clear0.5": {
+     "n": 83.0,
+     "target": 2374.6667671203613,
+     "oracle": 1791.7029724121094,
+     "raw": 1775.605182647705,
+     "mix": 1465.968864440918,
+     "out": 724.5423622131348,
+     "peak": 253.8955955505371,
+     "targetpeak": 1234.333381652832,
+     "right": 31.0
+    },
+    "edge1": {
+     "n": 4596.0,
+     "target": 130084.0033493042,
+     "oracle": 50670.824071884155,
+     "raw": 40648.45683670044,
+     "mix": 37423.79725265503,
+     "out": 17651.757261276245,
+     "peak": 8511.66492652893,
+     "targetpeak": 69359.00200271606,
+     "right": 463.0
+    },
+    "clear1": {
+     "n": 931.0,
+     "target": 30923.66724395752,
+     "oracle": 24216.924215316772,
+     "raw": 23239.41823387146,
+     "mix": 20405.5209941864,
+     "out": 6255.195442199707,
+     "peak": 2258.590648651123,
+     "targetpeak": 16527.666984558105,
+     "right": 205.0
+    },
+    "edge2": {
+     "n": 11970.0,
+     "target": 350631.0094718933,
+     "oracle": 135362.3990497589,
+     "raw": 90408.21464920044,
+     "mix": 87259.81298828125,
+     "out": 37484.18524360657,
+     "peak": 19347.78200149536,
+     "targetpeak": 186611.3385066986,
+     "right": 852.0
+    },
+    "clear2": {
+     "n": 1971.0,
+     "target": 69568.00145721436,
+     "oracle": 53536.082025527954,
+     "raw": 49944.3710193634,
+     "mix": 44414.3176651001,
+     "out": 11478.310661315918,
+     "peak": 4198.310417175293,
+     "targetpeak": 36321.33407211304,
+     "right": 318.0
+    },
+    "axis0": {
+     "n": 508599.0,
+     "target": 15179357.092119217,
+     "out": 301253.1140141487
+    },
+    "axis1": {
+     "n": 188181.0,
+     "target": 5499696.479980469,
+     "out": 91084.33736419678
+    },
+    "bg": {
+     "n": 490400.0,
+     "single": 155106.0,
+     "white": 434031.0,
+     "eligible": 417387.0,
+     "envelope": 398211.0,
+     "available": 305086.0,
+     "any_pick": 293071.0,
+     "post": 259752.0,
+     "pre": 192264.0,
+     "gained": 80066.0,
+     "lost": 12578.0,
+     "available1": 185439.0,
+     "post1": 123431.0,
+     "post05": 17294.0,
+     "mass": 405401.7333443165,
+     "offwinner": 198915.9550895095,
+     "offfar": 28960.077177906176,
+     "active": 417387.0,
+     "visible": 359374.0,
+     "cover_white": 305079.0,
+     "white_slot": 417305.0,
+     "high": 415285.0,
+     "high_good": 258982.0,
+     "unshifted": 216899.0,
+     "base0": 216576.0,
+     "unions": 313036.0,
+     "violation": 0.0
+    }
+   },
+   "m": {
+    "coarse": {
+     "n": 122731.0,
+     "covered": 79385.0,
+     "rank": 67019.0,
+     "prior": 66724.0,
+     "changed": 15446.0,
+     "won": 1278.0,
+     "lost": 983.0,
+     "empty": 1224.0,
+     "prior_empty": 939.0
+    },
+    "building": {
+     "n": 71772.0,
+     "single": 11013.0,
+     "white": 71657.0,
+     "eligible": 69038.0,
+     "envelope": 69020.0,
+     "available": 64043.0,
+     "any_pick": 63142.0,
+     "post": 57369.0,
+     "pre": 55719.0,
+     "gained": 1671.0,
+     "lost": 21.0,
+     "available1": 45071.0,
+     "post1": 11563.0,
+     "post05": 317.0,
+     "mass": 66592.18359440565,
+     "offwinner": 33449.52485883236,
+     "offfar": 7611.042456685565,
+     "active": 69038.0,
+     "visible": 62465.0,
+     "cover_white": 64043.0,
+     "white_slot": 69038.0,
+     "high": 66963.0,
+     "high_good": 55660.0,
+     "unshifted": 61299.0,
+     "base0": 61299.0,
+     "unions": 64081.0,
+     "violation": 0.0
+    },
+    "vegetation": {
+     "n": 418628.0,
+     "single": 144093.0,
+     "white": 362374.0,
+     "eligible": 348349.0,
+     "envelope": 329191.0,
+     "available": 236582.0,
+     "any_pick": 225667.0,
+     "post": 194674.0,
+     "pre": 137002.0,
+     "gained": 79852.0,
+     "lost": 22180.0,
+     "available1": 125918.0,
+     "post1": 71900.0,
+     "post05": 6479.0,
+     "mass": 342486.4998654127,
+     "offwinner": 117113.55165758729,
+     "offfar": 34734.71322745131,
+     "active": 348349.0,
+     "visible": 297609.0,
+     "cover_white": 236502.0,
+     "white_slot": 348307.0,
+     "high": 346322.0,
+     "high_good": 194032.0,
+     "unshifted": 155600.0,
+     "base0": 155277.0,
+     "unions": 251033.0,
+     "violation": 0.0
+    },
+    "pairs": {
+     "n": 25935.0,
+     "usable": 22076.0,
+     "envelope": 20791.0,
+     "any": 15317.0,
+     "pick": 14419.0,
+     "main": 11535.0,
+     "evidence": 1836.0,
+     "target": 766019.3549633026,
+     "out": 80583.04987812042,
+     "source_clear": 11325.0,
+     "same_index": 15195.0,
+     "white_union": 16147.0,
+     "violation": 0.0
+    },
+    "unverified": {
+     "n": 269787.0,
+     "active": 201402.0,
+     "high": 196208.0,
+     "mass": 197093.03554165363
+    },
+    "edge0.5": {
+     "n": 106.0,
+     "target": 2968.0001430511475,
+     "oracle": 1061.5964813232422,
+     "raw": 948.5490455627441,
+     "mix": 761.413745880127,
+     "out": 499.5195198059082,
+     "peak": 252.60174179077148,
+     "targetpeak": 1538.333444595337,
+     "right": 21.0
+    },
+    "clear0.5": {
+     "n": 21.0,
+     "target": 664.3333702087402,
+     "oracle": 542.8655548095703,
+     "raw": 543.481861114502,
+     "mix": 427.0047378540039,
+     "out": 165.0179786682129,
+     "peak": 58.842342376708984,
+     "targetpeak": 328.33337020874023,
+     "right": 7.0
+    },
+    "edge1": {
+     "n": 3011.0,
+     "target": 85906.00217056274,
+     "oracle": 31475.231492996216,
+     "raw": 24340.48153114319,
+     "mix": 23434.586505889893,
+     "out": 13148.899506568909,
+     "peak": 6348.781497001648,
+     "targetpeak": 46297.66787528992,
+     "right": 477.0
+    },
+    "clear1": {
+     "n": 508.0,
+     "target": 16620.33354949951,
+     "oracle": 12976.809072494507,
+     "raw": 12303.835052490234,
+     "mix": 11173.026103973389,
+     "out": 3401.4472427368164,
+     "peak": 1256.368106842041,
+     "targetpeak": 8527.333431243896,
+     "right": 144.0
+    },
+    "edge2": {
+     "n": 11535.0,
+     "target": 339070.67551994324,
+     "oracle": 133579.78525161743,
+     "raw": 82770.29410171509,
+     "mix": 85379.73601913452,
+     "out": 42921.34710597992,
+     "peak": 21508.20770931244,
+     "targetpeak": 180953.00470542908,
+     "right": 1395.0
+    },
+    "clear2": {
+     "n": 1836.0,
+     "target": 65068.3346118927,
+     "oracle": 50534.98033332825,
+     "raw": 46433.716802597046,
+     "mix": 43069.27808380127,
+     "out": 11461.14108467102,
+     "peak": 4329.129055023193,
+     "targetpeak": 33501.00059890747,
+     "right": 439.0
+    },
+    "axis0": {
+     "n": 508599.0,
+     "target": 15179357.092119217,
+     "out": 375166.16014289856
+    },
+    "axis1": {
+     "n": 188181.0,
+     "target": 5499696.479980469,
+     "out": 115356.47342205048
+    },
+    "bg": {
+     "n": 490400.0,
+     "single": 155106.0,
+     "white": 434031.0,
+     "eligible": 417387.0,
+     "envelope": 398211.0,
+     "available": 300625.0,
+     "any_pick": 288809.0,
+     "post": 252043.0,
+     "pre": 192721.0,
+     "gained": 81523.0,
+     "lost": 22201.0,
+     "available1": 170989.0,
+     "post1": 83463.0,
+     "post05": 6796.0,
+     "mass": 409078.68345981836,
+     "offwinner": 150563.07651641965,
+     "offfar": 42345.75568413688,
+     "active": 417387.0,
+     "visible": 360074.0,
+     "cover_white": 300545.0,
+     "white_slot": 417345.0,
+     "high": 413285.0,
+     "high_good": 249692.0,
+     "unshifted": 216899.0,
+     "base0": 216576.0,
+     "unions": 315114.0,
+     "violation": 0.0
+    }
+   },
+   "contrast": {
+    "x1.n": 41757,
+    "x1.target": 1122721.9998874664,
+    "x1.source": 212292.42530536652,
+    "x1_inside.n": 14872,
+    "x1_inside.target": 382760.66659355164,
+    "x1_inside.source": 98545.27861595154,
+    "x1_inside.source_grid": 49551.97632277012,
+    "x1_inside.target_grid": 99607.1250359416,
+    "x4.n": 25932,
+    "x4.target": 765959.3333244324,
+    "x4.source": 331249.76679039,
+    "x4_fixed.n": 22066,
+    "x4_fixed.target": 653680.3333492279,
+    "x4_fixed.source": 281993.5786342621,
+    "x4_fixed.white": 112438.7677783966,
+    "x4_fixed.nearest7": 201302.59313583374
+   }
+  }
+ },
+ "contrast": {
+  "train": {
+   "x1.n": 812343,
+   "x1.target": 28475301.316062927,
+   "x1.source": 10324625.14585419,
+   "x1_inside.n": 593400,
+   "x1_inside.target": 20419281.323993683,
+   "x1_inside.source": 8411712.291089319,
+   "x1_inside.source_grid": 4711539.371787493,
+   "x1_inside.target_grid": 6730419.327873081,
+   "x4.n": 197292,
+   "x4.target": 8793886.326208115,
+   "x4.source": 5081431.705084034,
+   "x4_fixed.n": 184263,
+   "x4_fixed.target": 8215830.326957703,
+   "x4_fixed.source": 4806137.072663914,
+   "x4_fixed.white": 344979.193776357,
+   "x4_fixed.nearest7": 1705606.8359313225
+  },
+  "validation": {
+   "x1.n": 1201525,
+   "x1.target": 37311112.29821396,
+   "x1.source": 12867660.468132004,
+   "x1_inside.n": 793244,
+   "x1_inside.target": 23996843.98142433,
+   "x1_inside.source": 10036815.910559654,
+   "x1_inside.source_grid": 5292058.391705235,
+   "x1_inside.target_grid": 8197347.79001677,
+   "x4.n": 339946,
+   "x4.target": 13606995.320558548,
+   "x4.source": 7138413.509736538,
+   "x4_fixed.n": 272756,
+   "x4_fixed.target": 10853077.989524841,
+   "x4_fixed.source": 5572214.435238522,
+   "x4_fixed.white": 2088239.0399095188,
+   "x4_fixed.nearest7": 3226481.341457151
+  }
+ }
+}
