@@ -44,14 +44,14 @@ def labels(src,dst,rig):
     save(dst/'supervision.json',meta)
 
 
-def process(src,dst,omit_traffic=False):
+def process(src,dst,omit_traffic=False,compressed=False):
     assert not dst.exists()
     assert int(subprocess.check_output(['du','-sB1','.']).split()[0])+4*10**9<load(Path('work/configs/resource_limits.json'))['project_disk_bytes']
     dst.mkdir()
     rig=load(src.parent/'rig.json')
     if not (src/'099_optical2.json').exists():signals.run(src)
     labels(src,dst,rig)
-    build(src,dst,rig,src.parent/'inventory.json',omit_traffic)
+    build(src,dst,rig,src.parent/'inventory.json',omit_traffic,compressed=compressed)
     review(src,dst,rig)
     save(dst/'audit.json',audit(dst))
     print('PASS',src,flush=True)

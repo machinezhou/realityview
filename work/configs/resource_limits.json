@@ -1,8 +1,8 @@
 {
-  "project_disk_bytes": 800000000000,
-  "fivefold_conditional_disk_ceiling_bytes": 800000000000,
+  "project_disk_bytes": 1300000000000,
+  "fivefold_conditional_disk_ceiling_bytes": 1300000000000,
   "model_experiment_seconds": 64800,
-  "updated": "2026-12-22",
-  "authorization": "User approved the current project disk and model experiment limits. Resource limits only. No experiment authorization.",
+  "updated": "2026-12-25",
+  "authorization": "User approved 1.3 TB total project storage. Other limits unchanged. Resource limits only. No experiment authorization.",
   "max_resource_downgrades": 2
 }

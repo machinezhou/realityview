@@ -7,10 +7,13 @@ from fit_data import read,sha,model_input,supervision
 PAIRS={'avenue':'avenue_left','cross':'cross_right'}
 
 
-def index(root,expanded=False):
+def index(root,expanded=False,base_root=None):
     clips=[]
     rig=None
-    for path in sorted(root.glob('*/audit.json')):
+    folders=[root] if base_root is None else [base_root,root]
+    if base_root is not None:
+        assert expanded
+    for path in (p for folder in folders for p in sorted(folder.glob('*/audit.json'))):
         dst=path.parent
         audit=read(path)
         assert sha(dst/'manifest.json')==audit['manifest']
@@ -19,6 +22,10 @@ def index(root,expanded=False):
         masks=read(dst/'supervision.json')
         src=Path(frames['source'])
         info=read(src.parent/'rig.json')
+        if base_root is not None:
+            assert len(frames['frames'])==len(masks)==100
+            assert info['map'] in ('Town01','Town02','Town03','Town04','Town05')
+            if dst.parent==root:assert info['split']=='train'
         if not rig:rig=info['rig']
         assert rig==info['rig']
         assert info['split']==('validation' if info['map']=='Town05' else 'train')
@@ -32,13 +39,15 @@ def index(root,expanded=False):
         clips.append(dict(name=dst.name,map=info['map'],split=info['split'],src=str(src),
                           dst=str(dst),audit=sha(path),labels=sha(dst/'supervision.json'),
                           times=[[r['frame'],r['ns']] for r in frames['frames']],signals=signals))
-    assert (len(clips),sum(c['split']=='train' for c in clips))==((110,100) if expanded else (12,10))
+    expected=(410,400) if base_root is not None else ((110,100) if expanded else (12,10))
+    assert (len(clips),sum(c['split']=='train' for c in clips))==expected
     if expanded:
         for clip in clips:
             base,_,factor=clip['name'].partition('_')
             if factor in ('left','right','brake') and clip['split']=='train':
                 clip['paired_with']=base
     names={c['name']:c for c in clips}
+    assert len(names)==len(clips)
     compare=dict(PAIRS)
     compare.update({c['paired_with']:c['name'] for c in clips if 'paired_with' in c})
     for base,lit in compare.items():

@@ -2,7 +2,7 @@
 
 [项目首页](README.md) · [设计总目录](docs/design/README.md) · [实验报告](reports/README.md) · [长期规则](AGENTS.md)
 
-**阶段 2.3 等待审核。** [当前网络](docs/design/network.md#当前网络架构)已修正目标投影和历史回采坐标。[冻结 S/M 回放](reports/white/coordinates.md)工程通过，背景清晰度未通过。
+**阶段 2.4 已暂停，等待恢复指令。** 采集、配对和队列均已停止。原训练集 10,000 帧，新增 157 段通过配对核验，共 25,700 帧，还差 14,300 帧。四万帧 M 训练未启动。实景仅核查了公开数据入口，未完成验包，未推理或微调。
 
-- **阻碍**　建筑窗格和植被仍模糊，验证集灯区平均误差略升。局部取样和后续细节传递的影响尚未分清，车色和灯态仍未验收。
-- **下一步**　审核[坐标验证](reports/white/coordinates.md)与[架构复审](reports/white/architecture_review.md)。高清取样方案仍待决定。未启动新训练或采集，Town10HD 继续封存，实车迁移未启动。
+- **[仿真](docs/design/network.md#四万帧扩量)**　保留合格片段与[失败证据](reports/white/stage24.md#恢复前核查)。替换 Town01 遮挡段，解决 Town02 新路线不足。现有计划和验收代码仍按每图 100 段检查，调整分配时须同步更新计划、验收和测试。核验全量通过后，按计划从随机权重训练 M。Town05 固定验证，Town10HD 继续封存。
+- **[实景](docs/design/sim2real.md)**　恢复后并行验包和准备输入。先用万帧 M 第 15 轮权重做冻结推理，再用四万帧最佳权重复测同一段。GPU 任务错峰。[Fixer](reports/white/fixer01.md)仅作备选，主线不接入修复器。

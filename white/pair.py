@@ -1,5 +1,5 @@
 """Produce geometry first, then review RGB in a separate pass. Run from repo root."""
-import hashlib, subprocess, sys, os
+import hashlib, subprocess, sys, os, zipfile
 from scenery import compile_map,BASE,PALETTE
 from PIL import Image, ImageDraw
 from geometry import (np, json, Path, ASSET, W, H, F, FLIP, OPT, Renderer, snapshot)
@@ -26,7 +26,23 @@ def project(points,rig):
         result.append(np.column_stack((320+right*scale,320-h*scale,forward)))
     return result
 
-def build(src,dst,rig,inventory,omit_traffic=False):
+def save_geometry(path,compressed,**arrays):
+    if not compressed:
+        np.savez(path,**arrays)
+        return
+    # Standard NPZ, level 1 DEFLATE. Retain native dtype, shape and every bit.
+    with zipfile.ZipFile(path,'x',compression=zipfile.ZIP_DEFLATED,compresslevel=1) as archive:
+        for key,array in arrays.items():
+            with archive.open(key+'.npy','w') as stream:
+                np.lib.format.write_array(stream,array,allow_pickle=False)
+    with np.load(path,allow_pickle=False) as restored:
+        assert set(restored.files)==set(arrays)
+        for key,original in arrays.items():
+            value=restored[key]
+            assert (original.shape==value.shape and original.dtype==value.dtype and
+                    original.tobytes()==value.tobytes()),(path,key)
+
+def build(src,dst,rig,inventory,omit_traffic=False,compressed=False):
     roads=src.parent/'roads.json'
     marks=src.parent/'markings.json'
     layer=compile_map(load(inventory))
@@ -78,7 +94,7 @@ def build(src,dst,rig,inventory,omit_traffic=False):
             p=view@sr['ego']@np.r_[actor['bottom'],1]
             anchors.append((p[:2]*F/p[2]+[W/2,H/2]).tolist())
         path_g=out/(name+'.npz')
-        np.savez(path_g,z=z,normal=n,semantic=c,instance=k,backward=m,attributes=a)
+        save_geometry(path_g,compressed,z=z,normal=n,semantic=c,instance=k,backward=m,attributes=a)
         save(out/(name+'.json'),sr)
         frames.append(dict(frame=sr['frame'],ns=sr['ns'],source=sha(path),geometry=sha(path_g),
                            anchors=anchors,history=int(np.count_nonzero(a[:,:,3]&2)),

@@ -20,22 +20,59 @@ PLAN={
 COLORS=['200,30,20','40,105,180','210,185,120','215,220,225','100,155,80']
 
 
-def choose(m,w,plan,avoid=()):
+def geometry_screen():
+    """Reject routes occluding the ego lamp anchors before capturing any RGB."""
+    from capture import out
+    from pair import Renderer,load,compile_map,snapshot,Path
+    # Ego and target calibration are shared by all towns. No image or label reads.
+    source=Path(load(Path('runs/s23train/config.json'))['clips'][0]['src'])
+    rig=load(source.parent/'rig.json')
+    renderer=Renderer(rig,load(out/'roads.json'),None,compile_map(load(out/'inventory.json')))
+    def visible(track,heights,stop):
+        for i in range(80 if stop else 100):
+            pose=track[i].transform
+            tr=c.Transform(pose.location,pose.rotation)
+            if abs(tr.rotation.pitch)<.1:tr.rotation.pitch=0.
+            tilt=np.hypot(tr.get_forward_vector().z,tr.get_right_vector().z)
+            # Near-vertical sky/ground cameras are sensitive to Euler quantisation.
+            if .00015<tilt<.007: return False
+            tr.location.z=heights[i]-rig['base'][2]
+            sr,_,view=snapshot(dict(frame=i,ns=i*10**8,ids=[1],poses=[tr.get_matrix()]),rig)
+            _,_,_,k,_,a=renderer.draw(sr,view)
+            if not ((k==1).any() and (a[:,:,0]==5).any() and (a[:,:,0]==6).any()):
+                return False
+        return True
+    return visible
+
+
+def choose(m,w,plan,avoid=(),dense=False):
     # Reject paths that drive the elevated virtual camera through signal heads.
     heads=np.array([xyz(o.bounding_box.location) for o in
                     w.get_environment_objects(c.CityObjectLabel.TrafficLight)])
     paths={}
     import json
     used=[]
+    if dense:
+        from coverage23 import overlap
+        visible=geometry_screen()
+        def trace_segment(kind, points):
+            p=points[:80 if kind.startswith('stop_') else 100,:2]
+            s=np.r_[0,np.cumsum(np.linalg.norm(np.diff(p,axis=0),axis=1))]
+            return np.stack([np.interp(np.arange(0,s[-1],1.),s,x) for x in p.T],axis=1)
+        # Include intermediate road points when the original spawn list is exhausted.
+        starts=m.get_spawn_points()+[a.transform for a in m.generate_waypoints(12.)]
     for file in avoid:
         with open(file) as f:
-            used.extend(np.array(v)[:,3:6] for v in json.load(f).values())
+            for name,v in json.load(f).items():
+                points=np.array(v)[:,3:6]
+                used.append(trace_segment(name,points) if dense else points)
     for event,kind,step,gap,*_ in plan:
         family=kind.split('_')[0]
         if kind in paths:continue
         candidates=[]
         # Order candidates independently per route, then apply geometric tests.
-        for st in sorted(m.get_spawn_points()+([a.transform for a in m.generate_waypoints(8.)] if family in ('merge','slope') else []),key=lambda t:(t.location.x,t.location.y)):
+        pool=starts if dense else m.get_spawn_points()+([a.transform for a in m.generate_waypoints(8.)] if family in ('merge','slope') else [])
+        for st in sorted(pool,key=lambda t:(t.location.x,t.location.y)):
             for selector in [0,-1]:
                 p=[m.get_waypoint(st.location)]
                 for _ in range(135):
@@ -46,7 +83,7 @@ def choose(m,w,plan,avoid=()):
                 yaw=np.unwrap(np.radians([a.transform.rotation.yaw for a in p]))
                 if np.max(abs(np.diff(yaw)))>.135:continue
                 xyzs=np.array([xyz(a.transform.location) for a in p])
-                if any((np.linalg.norm(xyzs[:100:2,None,:2]-q[None,:100:2,:2],axis=-1).min(1)<3).mean()>=.25 for q in used):continue
+                if not dense and any((np.linalg.norm(xyzs[:100:2,None,:2]-q[None,:100:2,:2],axis=-1).min(1)<3).mean()>=.25 for q in used):continue
                 if family=='merge':
                     if np.ptp(yaw)>.06:continue
                     def good(a):
@@ -59,26 +96,42 @@ def choose(m,w,plan,avoid=()):
                 if family=='slope':cost=-np.ptp(xyzs[:100,2])
                 else:cost+=min(2,np.ptp(xyzs[:,2])*10)
                 if avoid:
-                    if any(0.1<=abs(a.transform.rotation.pitch)<.16 for a in p):continue
+                    if any(0.1<=abs(a.transform.rotation.pitch)<(.40 if dense else .16) for a in p):continue
                     cost+=np.random.default_rng(int(p[0].id)).random()*.04
                 cost+=2*max(0,abs(yaw[20]-yaw[0])-.05)
                 candidates.append((cost,p,xyzs))
         for cost,p,xyzs in sorted(candidates,key=lambda r:r[0]):
+            if dense:
+                segment=trace_segment(kind,xyzs)
+                if any(overlap(segment,q)>=.25 for q in used
+                       if np.linalg.norm(segment[0]-q[0])<=len(segment)+len(q)+4):continue
             if len(heads):
                 camera=xyzs[:100]-np.array([xyz(a.transform.get_forward_vector()) for a in p[:100]])*8
                 camera[:,2]+=6
                 if np.linalg.norm(camera[:,None,:]-heads[None,:,:],axis=2).min()<1.8:continue
-            if any(ground(w,pos) is None for pos in xyzs):continue
+            heights=[ground(w,pos) for pos in xyzs]
+            if any(h is None for h in heights):continue
             if family=='merge':
                 ok=True
                 for i in range(100):
-                    for off in (16,32):
+                    for off in ((gap,) if dense else (16,32)):
                         a=p[i+off].transform
                         dist=3.5*(1+np.cos(np.pi*np.clip((i-15)/60,0,1)))/2
-                        if ground(w,xyz(a.location)-dist*xyz(a.get_right_vector())) is None:ok=False
+                        if dense:
+                            tr=c.Transform(a.location,a.rotation)
+                            if abs(tr.rotation.pitch)<.1:tr.rotation.pitch=0.
+                            tr.location-=tr.get_right_vector()*float(dist)
+                            point=xyz(tr.location)
+                        else:
+                            point=xyz(a.location)-dist*xyz(a.get_right_vector())
+                        if ground(w,point) is None:
+                            ok=False
+                            break
+                    if not ok:break
                 if not ok:continue
+            if dense and not visible(p,heights,family=='stop'):continue
             paths[kind]=p
-            used.append(xyzs)
+            used.append(segment if dense else xyzs)
             break
         else:raise ValueError(('no valid route',event))
     return paths

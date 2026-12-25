@@ -107,13 +107,16 @@ def run():
     cfg.fixed_delta_seconds=.1
     w.apply_settings(cfg)
     m=w.get_map()
+    dense=bool(batch.get('dense'))
     if town:
         inventory(w,client,out)
-        tracks=choose(m,w,plan,batch.get('avoid',[]))
+        if dense:
+            save(out/'roads.json',list(roads(m,w)))
+        tracks=choose(m,w,plan,batch.get('avoid',[]),dense=dense)
         save(out/'tracks.json',{k:[[a.road_id,a.lane_id,a.s,*xyz(a.transform.location)] for a in v]
                                 for k,v in tracks.items()})
     else:tracks=routes(m)
-    save(out/'roads.json',list(roads(m,w)))
+    if not dense:save(out/'roads.json',list(roads(m,w)))
     from markings import extract
     objects=[[o.name,o.transform.get_matrix(),str(o.bounding_box)]
              for o in w.get_environment_objects(c.CityObjectLabel.RoadLines)]

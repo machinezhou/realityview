@@ -93,9 +93,10 @@ def supervised(pred,target,sem):
     return loss((rgb,torch.cat([logits,aux[:,4:]],1),h,grid,valid),target)
 
 
-def verify_control(clips,rig):
+def verify_control(clips,rig,stage24=False):
     base=read(Path('runs/s23train/config.json'))
-    assert base['clips']==clips and base['rig']==rig and base['seed']==SEED
+    reference=clips[:110] if stage24 else clips
+    assert base['clips']==reference and base['rig']==rig and base['seed']==SEED
     assert base['torch']==torch.__version__ and base['device_cuda']==torch.version.cuda
     for clip in clips:
         dst,src=Path(clip['dst']),Path(clip['src'])
@@ -111,13 +112,25 @@ def verify_control(clips,rig):
                 assert sha(src/f'{t:03}_{suffix}')==digest,(src,t,suffix)
 
 
-def train(out,root,expanded=False,width=32):
+def train(out,root,expanded=False,width=32,stage24=False):
+    if stage24:
+        assert expanded and width==48
+        execution=read(out/'execution.json')
+        deadline=execution['started_unix']+execution['timeout_s']
+        prepared=read(root.parent/'prepared.json')
+        assert sha(root.parent/'plan.json')==prepared['plan']
+        assert sha(root.parent/'coverage.json')==prepared['coverage']
+        assert sha(root.parent/'collected.json')==prepared['collected']
+        assert len(prepared['clips'])==300
+        for name,row in prepared['clips'].items():
+            assert sha(root/name/'audit.json')==row['audit']
+            assert sha(root/name/'supervision.json')==row['supervision']
     torch.manual_seed(SEED)
     torch.set_num_threads(2)
     np.random.seed(SEED)
     random.seed(SEED)
-    clips,rig=index(root,expanded)
-    if width==48:verify_control(clips,rig)
+    clips,rig=index(root,expanded,Path('runs/s23/pairs') if stage24 else None)
+    if width==48:verify_control(clips,rig,stage24)
     train_clips=[c for c in clips if c['split']=='train']
     plan=Schedule(25*len(train_clips))
     train_batches=loader(train_clips,3,plan)
@@ -131,6 +144,9 @@ def train(out,root,expanded=False,width=32):
     cfg=dict(width=width,seed=SEED,clips=clips,rig=rig,torch=torch.__version__,gpu=torch.cuda.get_device_name(),
         device_cuda=torch.version.cuda,parameters=sum(p.numel() for p in net.parameters()),
         source={str(p):sha(p) for p in Path('white').glob('*.py')})
+    if stage24:
+        cfg.update(stage='2.4',init='random',max_epochs=25,train_frames=len(train_clips)*100,
+                   prepared=sha(root.parent/'prepared.json'),validation_frames=1000)
     save(out/'config.json',cfg)
     best=float('inf')
     best_epoch=0
@@ -139,7 +155,7 @@ def train(out,root,expanded=False,width=32):
     reason='budget'
     with (out/'curve.csv').open('x') as log:
         print('epoch,step,lr,total,mae,structure,pair,pixels,grad,time',file=log)
-        for epoch in range(1,101 if expanded else 301):
+        for epoch in range(1,26 if stage24 else (101 if expanded else 301)):
             plan.epoch=epoch
             for j,(is_pair,inp,target) in enumerate(train_batches):
                 step=(epoch-1)*len(plan)+j+1
@@ -187,7 +203,14 @@ def train(out,root,expanded=False,width=32):
                 torch.save(dict(net=net.state_dict(),opt=opt.state_dict(),epoch=epoch),out/f'best{epoch}.pt')
             history.append(dict(epoch=epoch,train=tr,validation=va,score=metric,best=best,clips=scores))
             save(out/f'eval{epoch}.json',history[-1])
-            if epoch>=(30 if expanded else 100):
+            if stage24:
+                # Reserve time for both full causal rollouts. All stops here have a validation score.
+                elapsed=time.monotonic()-start
+                next_block=5*elapsed/epoch
+                if epoch<25 and time.time()+1.15*next_block+5400>deadline:
+                    reason='time_reserve'
+                    break
+            if epoch>=(15 if stage24 else (30 if expanded else 100)):
                 before=history[-4]
                 stable=best>=.99*before['best']
                 training=tr['mae']+tr['gradient']
@@ -212,4 +235,5 @@ def train(out,root,expanded=False,width=32):
 
 
 if __name__=='__main__':
-    train(Path(sys.argv[1]),Path(sys.argv[2]),'--expanded' in sys.argv[3:],48 if '--medium' in sys.argv[3:] else 32)
+    train(Path(sys.argv[1]),Path(sys.argv[2]),'--expanded' in sys.argv[3:],
+          48 if '--medium' in sys.argv[3:] else 32,'--stage24' in sys.argv[3:])
