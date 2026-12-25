@@ -1,8 +1,8 @@
 # RealityView
 
-**[设计总目录](docs/design/README.md) · [V1.1 原稿 PDF](docs/design/RealityView-V1.1.pdf) · [当前进度](STATUS.md) · [实验报告](reports/README.md)**
+**[设计总目录](docs/design/README.md) · [V1.1 技术原稿 PDF](docs/design/RealityView-V1.1.pdf) · [当前网络架构](docs/design/network.md#当前网络架构)**
 
-[数据与白模](docs/design/pairs.md) · [网络与训练计划](docs/design/network.md) · [独立验证](docs/design/network.md#独立验证) · [实车迁移](docs/design/sim2real.md)
+[数据与白模](docs/design/pairs.md) · [训练计划](docs/design/network.md#分级训练计划) · [独立验证](docs/design/network.md#独立验证) · [实车迁移](docs/design/sim2real.md) · [当前状态](STATUS.md) · [实验报告](reports/README.md)
 
 为座舱生成稳定、空间关系可信的第三人称跟车视频（Follow）。以《纯白模驱动的第三人称神经渲染》V1.1（2026-12-23）为最高技术依据。Tesla FSD V15 Reality View 公开画面仅作构图与体验参考，以下机位是项目约定，未取得官方标定或内部实现。
 
@@ -28,6 +28,7 @@
 |当前进度、阻碍与下一步|[STATUS](STATUS.md)|
 |分阶段实验结论、失败例、复现依据|[reports](reports/README.md)|
 |主线实现|[white](white/) 下的[采集](white/capture.py)、[几何](white/geometry.py)、[生成网络](white/generator.py)和[训练](white/multi_train.py)|
+|专项分析与回归检查|[实验诊断脚本](white/diagnostics/) · [自动化测试](white/tests/)|
 |本地实验及审片|按报告定位 runs/ 中的实验编号。实车资料按[隐私规则](AGENTS.md#实车数据隐私)隔离。|
 |技术三原则、权限与资源|[长期规则](AGENTS.md)、[唯一配置](work/configs/resource_limits.json)及[有界执行器](work/scripts/bounded_run.py)|
 |旧设计与历史依据|[历史归档](docs/archive/README.md)。main 开发 V1.1，driverender_backup 保存旧路线。|

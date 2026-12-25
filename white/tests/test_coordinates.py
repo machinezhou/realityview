@@ -1,4 +1,4 @@
-"""CPU regression checks. Run white/test_coordinates.py via bounded_run.py."""
+"""CPU regression checks. Source white/env.sh and run via bounded_run.py."""
 import math
 import unittest
 

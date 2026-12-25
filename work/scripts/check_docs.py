@@ -1,10 +1,14 @@
 """Check owned documentation links and the single active documentation entry tree."""
 from pathlib import Path
-import re,json,urllib.parse
+import argparse,json,re,urllib.parse
 ROOT=Path(__file__).resolve().parents[2]
+parser=argparse.ArgumentParser(description=__doc__)
+parser.add_argument('--check-only',action='store_true',help='Leave the saved check report unchanged')
+args=parser.parse_args()
 files=[ROOT/'README.md',ROOT/'AGENTS.md',ROOT/'STATUS.md']
 for folder in ['docs','reports','milestones']:files.extend((ROOT/folder).rglob('*.md'))
 broken=[];checked=0
+links={p:set() for p in files}
 for p in files:
  text=p.read_text();text=re.sub(r'```.*?```','',text,flags=re.S)
  for m in re.finditer(r'!?\[[^\]]*\]\(([^\s)]+)\)',text):
@@ -12,6 +16,7 @@ for p in files:
   if re.match(r'^[a-zA-Z][\w+.-]*:|^#',value):continue
   value=urllib.parse.unquote(value.split('#')[0])
   target=(p.parent/value).resolve() if not value.startswith('/') else Path(value)
+  links[p].add(target)
   checked+=1
   if not target.exists():broken.append({'file':str(p.relative_to(ROOT)),'link':value})
 active=[ROOT/'README.md',ROOT/'AGENTS.md',ROOT/'STATUS.md',*list((ROOT/'docs/design').rglob('*.md'))]
@@ -36,18 +41,24 @@ assert not (ROOT/'docs/CODEX_HANDOFF.md').exists()
 assert len(list((ROOT/'docs/design').rglob('STATUS.md')))==0
 leaves=set((ROOT/'docs/design').rglob('*.md'))
 entry=ROOT/'docs/design/README.md'
+reports=ROOT/'reports/README.md'
+for index in (entry,reports):
+    if index not in links[ROOT/'README.md']:
+        conflicts.append(str(index.relative_to(ROOT))+': missing from project homepage')
+for p in sorted((ROOT/'reports/white').rglob('*.md')):
+    if p not in links.get(reports,set()):
+        conflicts.append(str(p.relative_to(ROOT))+': missing from report index')
 visited=set()
 def visit(page):
     if page in visited:
         return
     visited.add(page)
-    for rel in re.findall(r'\]\(([^)#\s]+)',page.read_text()):
-        next_page=(page.parent / rel).resolve()
-        if next_page in leaves:
-            visit(next_page)
+    for next_page in links.get(page,set()) & leaves:
+        visit(next_page)
 visit(entry)
 for p in leaves-visited:
     conflicts.append(str(p.relative_to(ROOT))+': detached from design index')
 result={'status':'PASS' if not broken and not conflicts else 'FAIL','markdown_files':len(files),'local_links_checked':checked,'broken_links':broken,'active_conflicts':conflicts,'active_files':[str(p.relative_to(ROOT)) for p in active]}
-(ROOT/'reports/documentation/check.json').write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n')
+if not args.check_only:
+    (ROOT/'reports/documentation/check.json').write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n')
 print(json.dumps(result,ensure_ascii=False));raise SystemExit(bool(broken or conflicts))

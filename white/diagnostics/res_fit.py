@@ -42,7 +42,8 @@ def dataset(out,large):
                 new.append(np.load(path))
         if large:x=(torch.from_numpy(np.stack(new)),*x[1:])
         data.append((x,y,torch.from_numpy(np.stack(sem))))
-    save(out/'config.json',dict(seed=SEED,source={str(p):sha(p) for p in Path('white').glob('*.py')},
+    sources = [p for folder in (Path('white'), Path('white/diagnostics')) for p in folder.glob('*.py')]
+    save(out/'config.json',dict(seed=SEED,source={str(p):sha(p) for p in sources},
         archive=sha(old/'config.json'),records=sha(capture/'records.json'),rig=cfg['rig'],gpu=torch.cuda.get_device_name(),torch=torch.__version__))
     return data,cfg['rig']
 
