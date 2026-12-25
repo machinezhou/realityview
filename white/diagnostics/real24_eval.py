@@ -9,16 +9,44 @@ import numpy as np
 from diagnostics.real24_camera import ORDER,avm_cameras,local,read,save,sha
 
 
-def errors_camera(a,b,uv,ref):
-    # Flow is measured from original image patches; projection provides no initial guesses.
-    g,h=[cv2.cvtColor(x,cv2.COLOR_BGR2GRAY) for x in (a,b)]
+def errors_camera(frames,uv,ref):
+    # Track in adjacent raw images without initializing the search from a projected label.
+    grays=[cv2.cvtColor(x,cv2.COLOR_BGR2GRAY) for x in frames]
     xy=uv.reshape(-1,1,2).astype('f4')
-    flow,ok,loss=cv2.calcOpticalFlowPyrLK(g,h,xy,None,winSize=(21,21),maxLevel=4,
-                                          flags=cv2.OPTFLOW_LK_GET_MIN_EIGENVALS,minEigThreshold=.00015)
-    back,good,_=cv2.calcOpticalFlowPyrLK(h,g,flow,None,winSize=(21,21),maxLevel=4)
-    fb=np.linalg.norm((back-xy)[:,0],axis=1)
-    mask=(ok&good).astype(bool).ravel()&(fb<.65)&(loss.ravel()>.00015)
-    return mask,np.linalg.norm(flow[:,0]-ref,axis=1)
+    valid=np.ones(len(xy),bool)
+    flow=xy
+    for a,b in zip(grays,grays[1:]):
+        pos,ok,loss=cv2.calcOpticalFlowPyrLK(a,b,flow,None,winSize=(21,21),maxLevel=3,
+                                            flags=cv2.OPTFLOW_LK_GET_MIN_EIGENVALS,minEigThreshold=.00015)
+        back,good,_=cv2.calcOpticalFlowPyrLK(b,a,pos,None,winSize=(21,21),maxLevel=3)
+        fb=np.linalg.norm((back-flow)[:,0],axis=1)
+        valid &= (ok&good).astype(bool).ravel()&(fb<.65)&(loss.ravel()>.00015)
+        flow=pos
+    return valid,np.linalg.norm(flow[:,0]-ref,axis=1)
+
+
+def clear_ray(cam,xyz,sr,body):
+    # Conservative veto from known vehicle volumes. Unknown occluders can remain.
+    origin=cam.center
+    d=xyz-origin
+    good=np.ones(len(xyz),bool)
+    for actor in sr['actors'][1:]:
+        R=np.asarray(actor['rotation'])
+        p=(origin-actor['bottom'])@R
+        ray=d@R
+        size=np.asarray(actor['size'])
+        p=p-[0,0,size[2]/2]
+        ray=np.where(np.abs(ray)<1e-8,1e-8,ray)
+        a,b=(-size/2-p)/ray,(size/2-p)/ray
+        near=np.maximum(0,np.minimum(a,b).max(1))
+        far=np.minimum(1,np.maximum(a,b).min(1))
+        good &= near>=far
+    uv,ok=cam.project(d)
+    if body is not None:
+        valid=np.ones((cam.height,cam.width),'u1')
+        cv2.fillPoly(valid,[np.array(body['masks'][cam.name]['polygon'],dtype='i4')],0)
+        good &= cv2.remap(valid,uv[:,None,:],None,cv2.INTER_NEAREST).astype(bool).ravel()
+    return uv,ok&good
 
 
 def ground_points(z,rows,cols):
@@ -45,7 +73,12 @@ def evaluate(base,obs,root,runs,out,lag):
     cfg=read(root/'sealed.json')
     assert sha(obs/'observations.json')==cfg['observations']
     assert sha(base/'access/stitch')==cfg['calibration']
-    records=read(obs/'observations.json')['records']
+    observations=read(obs/'observations.json')
+    records=observations['records']
+    body=None
+    if observations.get('body'):
+        assert sha(base/'body.json')==observations['body']
+        body=read(base/'body.json')
     cams,_=avm_cameras(read(base/'access/stitch'))
     predictions=[]
     for run in runs:
@@ -80,12 +113,13 @@ def evaluate(base,obs,root,runs,out,lag):
         xyz=ground_points(z[row,col],row,col)
         xyz2=xyz@T[:3,:3].T+T[:3,3]
         valid=np.abs(xyz[:,2])<.02
+        sr,sr2=[read(root/f'{t:03}.json') for t in (i,j)]
         choice=[]
         for cam in cams:
             d=xyz-cam.center
             e=xyz2-cam.center
-            u,ok=cam.project(d)
-            v,ok2=cam.project(e)
+            u,ok=clear_ray(cam,xyz,sr,body)
+            v,ok2=clear_ray(cam,xyz2,sr2,body)
             go=ok&ok2&valid&(d[:,:2]@cam.center[:2]>.25)&(e[:,:2]@cam.center[:2]>.25)
             dist=np.maximum(np.linalg.norm(d,axis=-1),np.linalg.norm(e,axis=-1))
             choice.append((u,v,np.where(go&(dist<5.),dist,np.inf)))
@@ -95,8 +129,9 @@ def evaluate(base,obs,root,runs,out,lag):
             ids=np.flatnonzero((best==k)&np.isfinite(dist))
             if not len(ids):
                 continue
-            first,held=raw(a,k),raw(b,k)
-            support,residual=errors_camera(first,held,u[ids],v[ids])
+            frames=[raw(row,k) for row in records[i:j+1]]
+            first,held=frames[0],frames[-1]
+            support,residual=errors_camera(frames,u[ids],v[ids])
             name=ORDER[k]
             stats[name].extend(residual[support].tolist())
             for label,m in [('near',dist[ids]<3.),('far',dist[ids]>=3.)]:
