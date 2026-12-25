@@ -4,6 +4,7 @@ import numpy as np
 import torch
 
 from diagnostics.real24_prepare import motion
+from diagnostics.real24_pose import integrate
 from diagnostics.real24_eval import ground_points
 from diagnostics.compare24 import measures, ratios
 
@@ -20,6 +21,16 @@ class DirectTransfer(unittest.TestCase):
         np.testing.assert_allclose(pose[:2,:2],rot,atol=1e-6)
         self.assertIsNone(motion(matches[:1])[0])
         self.assertIsNone(motion([])[0])
+
+    def test_external_coverage(self):
+        T = np.array([[0,2],[100000000,4],[200000000,8]],dtype='f8')
+        row=integrate(T,10000000,300000000)
+        self.assertEqual(row['samples'],2)
+        self.assertAlmostEqual(row['value'],.6)
+        self.assertAlmostEqual(row['span_s'],.1)
+        self.assertIsNone(integrate(T,0,50000000))
+        with self.assertRaises(ValueError):
+            integrate(T[::-1],0,300000000)
 
     def test_target_pixel_center(self):
         x,y=np.array([100,543,855]),np.array([201,370,617])
