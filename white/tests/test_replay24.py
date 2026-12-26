@@ -7,9 +7,19 @@ from diagnostics.real24_prepare import motion
 from diagnostics.real24_pose import integrate
 from diagnostics.real24_eval import ground_points
 from diagnostics.compare24 import measures, ratios
+from diagnostics.paired_signal import response
 
 
 class DirectTransfer(unittest.TestCase):
+    def test_lamp_response_mask_and_direction(self):
+        base=np.full((1,6,3),50,dtype='u1')
+        lit=base.copy()
+        lit[0,:,0]=[60,0,45,255,55,255]
+        mask=np.array([[True,False]])
+        self.assertEqual(response(base,lit,mask),[3,10,5,5,100,-50,50])
+        with self.assertRaises(AssertionError):
+            response(base,lit,~np.ones_like(mask))
+
     def test_vehicle_direction_and_odometry_failure(self):
         a=np.linspace(-2,2,20)
         points=np.stack([a,np.sin(a)],1)
