@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>一滴蓝，去了哪里？ · RealityView</title>
+<link rel="stylesheet" href="flow.css">
+<style>
+body{background:#050b16}
+main{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:calc(100dvh - 64px);gap:10px}
+#film{position:relative;width:min(100%,calc((100dvh - 232px)*16/9));min-width:min(98vw,650px);max-width:1920px}
+#movie{cursor:pointer;outline-offset:-3px;touch-action:pan-y}
+#controls{width:min(94%,1540px);margin:0 auto;padding-bottom:20px}
+#bar{display:flex;align-items:center;gap:12px}
+#bar button{background:none;border-color:transparent;min-width:44px;padding:6px 8px}
+#play{color:var(--sky);font-size:24px;line-height:1.1}
+#clock{min-width:120px;color:#bcd2ea;font:14px/1.5 monospace}
+#track{flex:1;position:relative;display:flex;align-items:center}
+#track i{position:absolute;background:#0a1020;width:3px;height:7px;pointer-events:none}
+input{width:100%;appearance:none;height:6px;border-radius:20px;cursor:pointer;margin:12px 0;background:linear-gradient(to right,var(--sky) var(--pct),#31445a var(--pct))}
+input::-moz-range-thumb{background:var(--sky);border:none;border-radius:50%;width:15px;height:15px}
+input::-webkit-slider-thumb{-webkit-appearance:none;background:var(--sky);border-radius:50%;width:15px;height:15px}
+#rate{color:#d6e7f9;background:#0b182a;border:1px solid var(--line);border-radius:5px;padding:4px;font-size:14px}
+#chapters{display:flex;gap:6px;padding:8px 0;justify-content:space-between}
+#chapters button{border:0;border-top:2px solid #26364b;border-radius:0;background:none;color:#b0c1d7;padding:8px 3px;flex:1;white-space:nowrap;font-size:clamp(12px,1.01vw,17px)}
+#chapters button.current,#chapters button:hover{color:var(--sky);border-color:var(--sky)}
+#chapters small{margin-right:9px;color:inherit;font-size:12px}
+#extras{display:flex;align-items:center;justify-content:space-between;gap:12px;color:var(--dim);font-size:13px}
+#extras a{color:var(--sky)}#compare{color:var(--gold);font-size:13px;background:none;padding:4px 10px}
+#loadingFilm{position:absolute;inset:0;text-align:center;padding-top:22%;color:var(--sky)}
+:fullscreen main{height:100dvh}:fullscreen header,:fullscreen #chapters,:fullscreen #extras{display:none}
+:fullscreen #film{width:min(100vw,calc((100dvh - 68px)*16/9));min-width:0}
+:fullscreen #controls{padding-bottom:5px}
+@media(max-width:850px){
+  #bar{gap:4px}#clock{font-size:12px;min-width:90px}#chapters{display:grid;grid-template-columns:repeat(4,1fr)}
+  #extras span{display:none}#bar button{min-width:32px;padding:3px}#chapters small{margin-right:5px}
+  #film{min-width:100%}#extras{font-size:12px}main{min-height:calc(100dvh - 55px)}
+}
+</style>
+</head>
+<body>
+<header><a class="logo" href="flow.html"><i></i>RealityView</a><span class="slash">/</span><strong>像素短片</strong>
+  <nav><a href="flow.html">数据全景 ↗</a><a href="index.html">工程图册 ↗</a></nav>
+</header>
+<main>
+  <div id="film"><canvas id="movie" tabindex="0" role="button" width="1600" height="900" aria-label="一滴蓝，去了哪里？点击播放或暂停"></canvas><div id="loadingFilm">正在读取仿真画面…</div></div>
+  <div id="controls">
+    <div id="bar">
+      <button id="play" title="播放或暂停 · 空格">▶</button>
+      <span id="clock">00:00 / 02:24</span>
+      <div id="track"><input id="seek" aria-label="时间轴" type="range" step=".01" min="0" max="144" value="0"></div>
+      <select id="rate" aria-label="播放速度"><option value=".5">0.5×</option><option value=".75">0.75×</option><option selected value="1">1×</option><option value="1.25">1.25×</option><option value="1.5">1.5×</option><option value="2">2×</option></select>
+      <button id="full" title="全屏 · F" aria-label="切换全屏">⛶</button>
+    </div>
+    <div id="chapters"></div>
+    <div id="extras">
+      <a id="open" href="flow.html">拆开这一段 ↗</a>
+      <span>空格暂停　·　← → 跳 5 秒　·　字幕版　·　补训 M 的一帧冻结回放</span>
+      <button id="compare">拖动对照前轮 ↔</button>
+    </div>
+  </div>
+</main>
+<script src="tensors/sample.js"></script>
+<script src="optics.js"></script>
+<script src="story.js"></script>
+<script>
+'use strict';
+const el=id=>document.getElementById(id),movie=el('movie'),{end,chapters}=Story;
+let images,t=0,running=false,frame=0,last=0,wipe,drag=false;
+const format=x=>[Math.floor(x/60),Math.floor(x%60)].map(d=>('0'+d).slice(-2)).join(':');
+function render(){
+  if(!images)return;
+  Story.draw(movie,images,t,{wipe});
+  const index=Story.indexAt(t);
+  el('clock').textContent=format(t)+' / '+format(end);
+  el('seek').style.setProperty('--pct',(100*t/end)+'%');el('seek').value=t;
+  Array.from(el('chapters').children).forEach((e,i)=>e.classList.toggle('current',i===index));
+  el('open').href='flow.html#'+chapters[index][2];
+  el('open').textContent='拆开「'+chapters[index][1]+'」 ↗';
+  el('play').textContent=running?'Ⅱ':t>=end?'↺':'▶';
+  el('play').setAttribute('aria-label',running?'暂停':'播放');
+  movie.style.cursor=wipe===undefined?'pointer':'ew-resize';
+  el('compare').textContent=wipe===undefined?'拖动对照前轮 ↔':'在画面上左右拖动 · 退出';
+}
+function seek(n){
+  t=Math.max(0,Math.min(n,end));wipe=undefined;
+  if(t===end)running=false;
+  render();
+}
+function tick(now){
+  if(!running)return;
+  const delta=(now-last)*Number(el('rate').value)/1000;
+  last=now;seek(t+Math.min(.25,delta));
+  if(running)frame=requestAnimationFrame(tick);
+}
+function play(on){
+  cancelAnimationFrame(frame);running=on;
+  if(on){if(t>=end)t=0;wipe=undefined;last=performance.now();frame=requestAnimationFrame(tick)}
+  render();
+}
+function reveal(e){
+  const b=movie.getBoundingClientRect();
+  wipe=1-Math.max(0,Math.min(1,((e.clientX-b.x)/b.width*1600-288)/1024));render();
+}
+function fullscreen(){
+  if(document.fullscreenElement)document.exitFullscreen();
+  else document.documentElement.requestFullscreen();
+}
+function start(ims){
+  images=ims;el('loadingFilm').hidden=true;
+  chapters.forEach(([at,title],i)=>{
+    const btn=document.createElement('button');
+    btn.innerHTML='<small>0'+(i+1)+'</small>'+title;btn.title=format(at);
+    btn.onclick=()=>seek(at+(i ? .52 : 0));el('chapters').append(btn);
+    if(i){const mark=document.createElement('i');mark.style.left=at/end*100+'%';el('track').append(mark)}
+  });
+  el('play').onclick=()=>play(!running);
+  el('seek').oninput=e=>seek(Number(e.target.value));
+  el('full').onclick=fullscreen;
+  el('compare').onclick=()=>{
+    if(wipe!==undefined){seek(139);return}
+    play(false);t=132;wipe=.64;render();
+  };
+  movie.onpointerdown=e=>{
+    if(wipe===undefined){play(!running);return}
+    movie.setPointerCapture(e.pointerId);drag=true;reveal(e);
+  };
+  movie.onpointermove=e=>{if(drag)reveal(e)};
+  movie.onpointerup=movie.onpointercancel=()=>{drag=false};
+  document.onkeydown=e=>{
+    if(e.target.tagName==='SELECT'||e.ctrlKey||e.altKey||e.metaKey)return;
+    if(e.key===' '||e.key==='Enter'&&e.target===movie){e.preventDefault();play(!running)}
+    if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();seek(t+(e.key==='ArrowLeft'?-5:5))}
+    if(e.key==='f'||e.key==='F')fullscreen();
+    if(e.key==='Escape'&&wipe!==undefined)seek(139);
+  };
+  document.onvisibilitychange=()=>{if(document.hidden)play(false)};
+  play(!matchMedia('(prefers-reduced-motion: reduce)').matches);
+}
+Optics.load().then(start).catch(e=>{el('loadingFilm').textContent='无法打开本地数据 · '+e.message});
+</script>
+</body></html>

@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>沿数据流进模型 · RealityView</title>
+<link rel="stylesheet" href="flow.css">
+</head>
+<body>
+<header>
+  <a class="logo" href="flow.html"><i></i>RealityView</a><span class="slash">/</span>
+  <strong>数据全景</strong>
+  <nav><button id="other">独立修复器</button><a href="story.html">像素短片 ↗</a><a href="index.html#p28">工程图册 ↗</a></nav>
+</header>
+<main id="overview">
+  <div class="intro">
+    <div><small>CARLA &nbsp; / &nbsp; TOWN 04 &nbsp; / &nbsp; 056</small><h1>四个方向，<em>一幅画面。</em></h1></div>
+    <div class="hints">悬停看画面　·　点击拆开模块　·　滚轮放大，拖动平移</div>
+    <div class="tools">
+      <button id="motion" aria-label="暂停流动" title="暂停流动">Ⅱ</button>
+      <button id="out" aria-label="缩小">−</button><button id="home">全图</button><button id="in" aria-label="放大">＋</button>
+    </div>
+  </div>
+  <div id="stage">
+    <div id="world">
+      <svg viewBox="0 0 1710 700" id="pipes" aria-hidden="true"></svg>
+      <div id="nodes"></div>
+    </div>
+    <div id="loading">正在读取本地张量…</div>
+  </div>
+  <div class="foot">
+    <div class="key"><span>外观</span><span>白模</span><span>取样与细节</span><span>历史</span><span>解码</span></div>
+    <span>补训 M · 48 个模块 · 同帧实测，流速示意</span>
+    <button id="probeOpen">在车上选一点 ↗</button>
+    <button id="notes">如何读图　ⓘ</button>
+  </div>
+</main>
+<aside id="peek" hidden>
+  <div class="peekHead"><strong></strong><small></small></div>
+  <canvas width="560" height="315"></canvas><div class="legend"></div><p></p>
+</aside>
+<main id="inspect" hidden>
+  <div class="breadcrumb"><button id="back">←　返回全景</button><span>/</span><strong id="section"></strong>
+    <span id="instruction">悬停预览 · 点击锁定 · 点击大图继续放大</span>
+    <button id="prev" title="上一个模块">←</button><button id="next" title="下一个模块">→</button></div>
+  <div id="strip"></div>
+  <div id="detail">
+    <div id="view">
+      <button id="enlarge" aria-label="放大当前层"><canvas width="960" height="540"></canvas><span>⤢</span></button>
+      <div class="legend" id="description"></div>
+    </div>
+    <div id="info">
+      <small id="id"></small><h2 id="title"></h2><p id="explain"></p>
+      <div id="operation"></div>
+      <div id="fields"></div>
+      <div id="ports"></div>
+      <a id="ref" target="_blank" rel="noopener">对应工程详图 ↗</a>
+    </div>
+  </div>
+</main>
+<dialog id="probe">
+  <button class="close" aria-label="关闭">×</button>
+  <small>CARLA &nbsp; / &nbsp; 056 &nbsp; / &nbsp; M</small>
+  <h2>换个位置，它又会去哪里找？</h2>
+  <p>在蓝车上选一个金点。左边显示权重最大的粗层候选落点，中间是补训 M 的原始输出，右边是同一时刻的对照。</p>
+  <div id="pickers"></div>
+  <div id="triptych">
+    <div><b>右鱼眼 · 取样附近</b><canvas id="source" width="640" height="360"></canvas><div class="value"></div></div>
+    <div><b>第三人称 · 选点</b><canvas id="target" width="640" height="360"></canvas><div class="value"></div></div>
+    <div><select id="compare" aria-label="选择对照画面"><option value="reference">仿真参考 · 仅对照</option><option value="parent">四万帧 M · 补训前</option></select><canvas id="compareView" width="640" height="360"></canvas><div class="value"></div></div>
+  </div>
+  <div id="numbers"></div>
+  <div id="measure"></div>
+  <div id="key"></div>
+  <p>镜头坐标标出连续取样位置，色值取最近的原图像素。模型实际读取邻域特征，经过混合后再生成颜色。候选权重和细节门值分别来自粗格与细格，都不能当作还原正确率。</p>
+  <a id="traceLink" href="#C6">去看这一层如何分配权重 →</a>
+</dialog>
+<dialog id="repair">
+  <button class="close" aria-label="关闭">×</button>
+  <small>独立试验　/　CARLA　/　TOWN 05　/　VALCURVE 058</small>
+  <h2>画完以后，还能做什么？</h2>
+  <p>这两条支路只读万帧 M 保存的一张图。这里用的是早期仿真试验，和全景里的蓝车分开。拖动分界线看窗户，悬停看内部运算。</p>
+  <div id="branches"></div>
+  <div id="rview">
+    <div id="window">
+      <img src="restore/valcurve_058_m.png" alt="早期万帧 M">
+      <img id="newpic" src="restore/valcurve_058_difix.png" alt="预训练修复输出">
+      <span>原始 M</span><span id="choice">Difix</span>
+      <input type="range" min="0" max="100" value="50" id="divider" aria-label="对照分界线">
+    </div>
+    <div><small id="which"></small><h2 id="rtitle"></h2><p id="rdesc"></p>
+      <div id="rshape"></div><a id="rsrc" target="_blank" rel="noopener">展开工程详图 ↗</a>
+    </div>
+  </div>
+  <p>两端图片来自已封存的输入和输出。中间仅展示代码里的运算与尺寸，没有记录这两个模型的内部激活，也没有把它们接入主线。</p>
+</dialog>
+<dialog id="closeup"><button class="close">×</button><canvas width="1280" height="720"></canvas><div class="legend"></div></dialog>
+<dialog id="help"><button class="close">×</button>
+  <h2>这条光点走的是什么路？</h2>
+  <p>从左边的四路鱼眼和白模出发。沿线走的是张量，光点表示流向，速度和亮度没有数值含义。紫色回路每走一次就隔了一帧。金色的细节支路绕过时序主干，在右侧汇入。</p>
+  <p>点击一组画面，展开内部模块。选中模块后，下方每个缩略图都能单独看。点输入或去向可跨组追踪，方向键换模块，Esc 返回。全图滚轮缩放，放到三倍后在节点上继续滚动可展开。</p>
+  <p>鱼眼和输出保留原始 RGB。内部特征取一个通道做伪彩，紫、藏蓝、青分别表示负、零、正，每层按绝对值的第 99.5 百分位单独缩放。深度近亮远暗，权重和门值由暗到亮对应 0 到 1。编号颜色只用来分区。网络内部的色块不等于照片。</p>
+  <p>同一个 CARLA 开发片 side4p059，从第 0 帧顺序回放。此处取第 56 帧。尺寸按实际四帧批次给出，时序门逐帧执行。俯视车位按记录绘制，张量缩略图经过缩放。仿真参考图只在输出后用于对照。Difix 与 Fixer 均在主线之外。</p>
+  <a href="index.html#p15">查看独立修复器的工程图 ↗</a>
+</dialog>
+<script src="tensors/sample.js"></script><script src="optics.js"></script><script src="flow.js"></script><script src="restore.js"></script>
+</body></html>

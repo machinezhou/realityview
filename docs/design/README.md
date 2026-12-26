@@ -15,6 +15,16 @@
 
 ## 架构与数据流图册
 
+**[像素短片《一滴蓝，去了哪里？》](architecture/story.html) · [从左到右的数据全景](architecture/flow.html)**
+
+用本地浏览器打开，整个目录可离线使用。短片从右鱼眼的一个像素出发，依次看邻域编码、第三人称几何查询、取样权重、历史记忆和像素重排。可按空格暂停，按方向键快进或后退，点「拆开这一段」跳到对应内部模块。
+
+全景里的光点表示流向。悬停看预览，点击展开模块，再选缩略图看内部运算和张量尺寸。沿输入和去向可跨组跟踪。右下方「在车上选一点」可对照五处的取样落点、补训结果、四万帧基线和仿真参考。「独立修复器」使用[历史同帧对照](../../reports/white/fixer01.md)的三份仿真 PNG，内部只列代码路径与尺寸。
+
+[示例数据](architecture/tensors/sample.js)来自 CARLA 开发片 `side4p059`。以补训 M 最佳权重从第 0 帧开始冻结回放，取第 56 帧，按同一窗口的四帧逐像素核对存档。48 个模块沿用第 28 页依赖图。88 个不同的底层模块各取一次代表性输出，另记录函数计算和中间结果，共 130 张标量图。方向、正负值和取样门值按图例显示。单通道图不能表示整个特征，粗格权重不能解释单个 RGB 的全部来源，五个选点不能用来估计泛化能力。
+
+[逐点核验](../../white/diagnostics/pixel_trace.py)和[张量导出](../../white/diagnostics/feature_tour.py)只读取冻结模型，复核时从根目录加载环境并使用有界执行器。将新运行的 tensors 目录与发布版本核对，保留已有运行。短片播放器和[视频导出脚本](../../white/diagnostics/export_story.cjs)共用[动画源码](architecture/story.js)，后者需 Node、独立目录中的 `@napi-rs/canvas 0.1.80`、Noto CJK 和 FFmpeg。
+
 **[离线交互图册](architecture/index.html) · [矢量 PDF](architecture/RealityView.pdf) · [M 前向全图 SVG](architecture/Network.svg) · [可编辑 draw.io 图源](architecture/RealityView.drawio)**
 
 图册对应代码版本 `c096f7f` 的训练与推理实现。用本地浏览器打开 HTML，可搜索模块名和张量尺寸、放大、导出单页 SVG。第 28 页可点击模块追踪直接输入和去向，沿编号切换模块，或跳到对应详图。PDF 附章节书签，页脚给出源文件和行号。draw.io 文件分 28 页，功能块、文字和连线可编辑。

@@ -4,7 +4,7 @@
 
 ## 当前网络架构
 
-[架构与数据流图册](README.md#架构与数据流图册) · [前向路径](architecture/index.html#p05) · [逐层调用](architecture/index.html#p19) · [可追踪的张量依赖全图](architecture/index.html#p28)
+[像素短片](architecture/story.html) · [实测数据全景](architecture/flow.html) · [架构与数据流图册](README.md#架构与数据流图册) · [前向路径](architecture/index.html#p05) · [逐层调用](architecture/index.html#p19) · [可追踪的张量依赖全图](architecture/index.html#p28)
 
 CARLA 主线从随机权重训练。S、M 共用 [Generator 的 full 模式](../../white/generator.py)，基宽分别为 32、48。输入为当前四路 640×640 鱼眼、标定、白模 G-Buffer、自车信号以及有效历史。目标机位无 RGB 输入。CARLA 原始 1280×720 第三人称画面只用于监督和评估。
 

@@ -49,6 +49,7 @@ footer code{display:block;overflow-wrap:anywhere;font-size:10px;margin-top:4px}
 @media(max-width:1000px){main{grid-template-columns:minmax(0,1fr)}aside{display:none;position:absolute;z-index:2;width:min(340px,94vw);height:calc(100dvh - 64px);box-shadow:6px 5px 15px #102b4233}
 body.open aside{display:flex}#menu{display:inline-block}#tools span,header span{display:none}
 header{padding:0 10px;gap:5px}header strong{font-size:15px}#tools{padding:8px}#viewport{padding:0 8px 8px}}
+@media(max-width:690px){header a[download],header span{display:none}header strong{display:none}}
 @media(max-width:540px){header a{font-size:12px;padding:4px}#tools{gap:4px}#tools button{padding:6px 9px}
 #tools output{min-width:55px}header strong{font-size:13px}#tools button,#tools select{font-size:12px}}
 @media print{header,aside,#tools,.sources{display:none}main,#workspace,#viewport{display:block;height:auto;overflow:visible;padding:0}
@@ -60,6 +61,7 @@ article[hidden]{display:block}article{break-after:page}.picture{width:100%!impor
 <button id="menu" aria-controls="catalog" aria-expanded="false">目录</button>
 <strong>RealityView</strong><span>V1.1　架构与数据流</span>
 <div class="grow"></div>
+<a href="story.html">像素短片</a><a href="flow.html">数据全景</a>
 <a id="master" href="#p28">网络全图</a><a href="RealityView.pdf">PDF 图册</a><a href="RealityView.drawio" download>可编辑图源</a>
 </header>
 <main>
