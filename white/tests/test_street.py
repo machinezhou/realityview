@@ -2,8 +2,9 @@
 import unittest
 import numpy as np
 
-from diagnostics.street_scene import FIRST,fit,vertices,residual
+from diagnostics.street_scene import FIRST,fit,vertices,residual,active
 from diagnostics.street_check import hits
+from diagnostics.street_paint import stripe,ground
 from scenery import shape
 
 
@@ -28,10 +29,36 @@ class Street(unittest.TestCase):
         self.assertAlmostEqual(d[0],4.92)
         self.assertTrue(np.isinf(d[1:]).all())
 
+    def test_activation_and_crown(self):
+        tree=fit(dict(self.review,semantic=7,radius=1.6),self.cloud,FIRST)
+        tree.update(since=2,ns=20)
+        layer=dict(elements=[tree])
+        self.assertEqual(active(layer,1,30),[])
+        self.assertEqual(active(layer,2,19),[])
+        self.assertEqual(active(layer,2,20),[tree])
+        boxes=np.array([[5,0,0,4,8,1024],[5,1,3,4,7,1025],[5,1,0,1,8,1025]],float)
+        rr=residual(boxes,[tree])
+        np.testing.assert_array_equal(rr[:,5],[FIRST,FIRST,1025+FIRST//2])
+        self.assertEqual(rr[0,2],2.5)
+        self.assertLess(vertices([tree])[:,1].max(),.2)
+
+    def test_road_evidence(self):
+        profile=np.full((30,23,3),120,'u1')
+        profile[:,8:15,:]=185
+        self.assertTrue(stripe(profile))
+        profile[:,:5,:]=178
+        self.assertFalse(stripe(profile))
+        p=np.column_stack([np.zeros(12),np.linspace(-.4,.4,12),np.zeros(12)])
+        self.assertTrue(ground(p,np.zeros(2),np.array([1.,0.])))
+        p[p[:,1]>0,2]=.15
+        self.assertFalse(ground(p,np.zeros(2),np.array([1.,0.])))
+
     def test_bands(self):
         element=fit(self.review,self.cloud,FIRST)
         boxes=np.array([[5,0,0,3,8,1024],[5,0,6,7,7,1024],[5,1,0,2,8,1025]])
-        np.testing.assert_array_equal(residual(boxes,[element]),boxes[1:])
+        expected=boxes[1:].copy()
+        expected[1,-1]+=FIRST//2
+        np.testing.assert_array_equal(residual(boxes,[element]),expected)
         with self.assertRaises(ValueError):
             residual(np.array([[1,2,0,4,7,FIRST]]),[element])
 

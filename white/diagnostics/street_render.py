@@ -8,7 +8,7 @@ from PIL import Image
 from diagnostics.outdoor24_render import environment
 from diagnostics.real24_camera import local,read,save,sha
 from diagnostics.real24_render import follow
-from diagnostics.street_scene import FIRST,residual,vertices
+from diagnostics.street_scene import FIRST,active,residual,vertices
 from geometry import ASSET,Renderer,OPT
 from pair import save_geometry
 from scenery import PALETTE
@@ -20,11 +20,12 @@ class Paint:
         self.old=[]
         self.confirmed=[]
 
-    def update(self,lines,ego):
+    def update(self,lines,ego,filtered):
         origin=ego[:2,3]
         rotation=ego[:2,:2]
         current=[]
-        for a,b in np.asarray(lines)@rotation.T+origin if len(lines) else []:
+        for line in lines:
+            a,b=np.asarray(line)@rotation.T+origin
             length=np.linalg.norm(b-a)
             if length<.8:
                 continue
@@ -32,6 +33,8 @@ class Paint:
             v=np.array([-u[1],u[0]])
             samples=a+np.arange(.05,length,.10)[:,None]*u
             current.append((samples,u))
+            if line not in filtered:
+                continue
             # One vote per distinct frame, never two edges of a stripe in one view.
             support=np.zeros(len(samples),int)
             for frame in self.old:
@@ -45,7 +48,7 @@ class Paint:
                         along=(samples-a)@u
                         match |= (along>=span.min()-.05)&(along<=span.max()+.05)
                 support+=match
-            seen=np.flatnonzero(support>=2)
+            seen=np.flatnonzero(support>=1)
             for ids in np.split(seen,np.where(np.diff(seen)>1)[0]+1):
                 if len(ids)<7:
                     continue
@@ -59,10 +62,13 @@ class Paint:
         return [((np.array(pair)-origin)@rotation).tolist() for pair in self.confirmed]
 
 
-def render(base,scene,static,out):
+def render(base,scene,static,stripes,out):
     original=read(base/'sealed.json')
     manifest=read(scene/'scene.json')
     layer=read(static/'static.json')
+    profiles=read(stripes/'paint.json')
+    assert profiles['observations']==original['observations']
+    assert sha(Path(__file__).with_name('street_paint.py'))==profiles['source']
     assert sha(scene/'scene.json')==original['scene']
     assert original['observations']==manifest['observations']==layer['observations']
     assert original['causal'] and original['lights']=='unknown'
@@ -78,7 +84,7 @@ def render(base,scene,static,out):
         (out/name).hardlink_to(base/name)
         return name
     (out/'static.json').hardlink_to(static/'static.json')
-    fixed=vertices(layer['elements'])
+    sources[str(Path(__file__).with_name('street_paint.py'))]=profiles['source']
     files=[link('domain.npy'),'static.json']
     counts=[]
     paint=Paint()
@@ -95,14 +101,21 @@ def render(base,scene,static,out):
         ego=np.asarray(sr['ego'])
         if original['reset'][t]:
             paint=Paint()
-        sr['lines']=paint.update(sr['lines'],ego)
-        sr['static_layer']='static.json'
+        profile=profiles['rows'][t]
+        assert profile['ns']==sr['ns']
+        sr['lines']=paint.update(sr['lines'],ego,profile['lines'])
+        elements=active(layer,t,sr['ns'])
+        fixed=vertices(elements)
+        sr['static_layer']=f"active{max(o['since'] for o in elements):03}.json"
+        if sr['static_layer'] not in files:
+            save(out/sr['static_layer'],dict(elements=elements,coordinates=layer['coordinates']))
+            files.append(sr['static_layer'])
         save(out/srfile,sr)
         name=stem+'.npz'
         assert sha(scene/name)==record['file']==sr['surface']
         with np.load(scene/name) as data:
             terrain=dict(data)
-        terrain['boxes']=residual(terrain['boxes'],layer['elements'])
+        terrain['boxes']=residual(terrain['boxes'],elements)
         v=np.vstack([environment(terrain,ego,sr['lines']),fixed])
         if renderer is None:
             rig=dict(size=sr['actors'][0]['size'])
@@ -136,14 +149,14 @@ def render(base,scene,static,out):
     assert len(counts)==len(original['times'])
     save(out/'sealed.json',dict(original,counts=counts,files={f:sha(out/f) for f in files},
          renderer=renderer.ctx.info['GL_RENDERER'],sources=sources,prior=sha(base/'sealed.json'),
-         static=sha(static/'static.json'),shape_control=None,
+         static=sha(static/'static.json'),paint=sha(stripes/'paint.json'),shape_control=None,
          limits='Surveyed objects plus coarse residuals. Paint has repeated support, type and width estimated.'))
     print(len(counts),'frames',np.sum([r['surveyed'] for r in counts],axis=0),counts[-1]['strips'])
 
 
 if __name__=='__main__':
     parser=argparse.ArgumentParser()
-    for key in ('base','scene','static','out'):
+    for key in ('base','scene','static','stripes','out'):
         parser.add_argument(key)
     args=parser.parse_args()
     render(*(local(v) for v in vars(args).values()))

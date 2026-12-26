@@ -8,8 +8,7 @@ from numba import njit
 from diagnostics.park24 import cameras,points
 from diagnostics.real24_camera import local,read,save,sha
 from diagnostics.road24_check import first_intersection
-from diagnostics.street_scene import residual
-from scenery import shape
+from diagnostics.street_scene import active,residual,structure
 
 
 @njit
@@ -65,8 +64,9 @@ def audit(base,obs,scene,root,out):
     assert sha(obs/'observations.json')==meta['observations']==layers['observations']
     assert sha(base/'calibration.json')==meta['calibration']
     assert sha(scene/'scene.json')==meta['scene'] and sha(root/'static.json')==meta['static']
-    elements=read(root/'static.json')['elements']
-    triangles=[shape(e).reshape(-1,3,3).astype('f8') for e in elements]
+    layer=read(root/'static.json')
+    elements=layer['elements']
+    triangles=[structure(e).reshape(-1,3,3).astype('f8') for e in elements]
     _,B,_=cameras(base/'calibration.json')
     center=-B[:3,3]@B[:3,:3]
     seen={layers['prefix']['scan_sha']}
@@ -91,9 +91,11 @@ def audit(base,obs,scene,root,out):
         source=center@ego[:3,:3].T+ego[:3,3]
         length=norm[mask]
         directions=(world-source)/length[:,None]
+        subset=active(layer,t,r['ns'])
+        assert subset==elements[:len(subset)] and subset
         with np.load(path) as data:
-            delta=first_intersection(source,world,residual(data['boxes'],elements),float(data['cell']))
-        measured=np.array([hits(source,directions,obj) for obj in triangles])-length
+            delta=first_intersection(source,world,residual(data['boxes'],subset),float(data['cell']))
+        measured=np.array([hits(source,directions,obj) for obj in triangles[:len(subset)]])-length
         best=measured.min(0)
         hit=best<delta
         ids=measured[:,hit].argmin(0)
