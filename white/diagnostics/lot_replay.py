@@ -37,14 +37,20 @@ def frames(src, pair, key, clip):
 
 
 @torch.inference_mode()
-def replay(src, pair, out):
+def replay(src, pair, out, supplement=None):
     assert read(out/'execution.json')['kind']=='model'
     inputs = read(pair/'inputs.json')
     assert all(sha(Path(f))==h for f,h in inputs['sources'].items())
-    stage = Path('runs/m24train01')
-    choice = selection(stage)
+    if supplement is None:
+        stage = Path('runs/m24train01')
+        choice = selection(stage)
+        assert choice['best_epoch']==10
+    else:
+        from diagnostics.side_replay import selected
+        stage = supplement
+        choice = selected(stage)
     cfg = read(stage/'config.json')
-    assert choice['best_epoch']==10 and cfg['seed']==4127 and cfg['rig']==inputs['rig']
+    assert cfg['seed']==4127 and cfg['rig']==inputs['rig']
     assert all(sha(Path(f))==h for f,h in cfg['source'].items())
     torch.manual_seed(cfg['seed'])
     torch.set_num_threads(2)

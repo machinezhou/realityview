@@ -74,7 +74,7 @@ def read_video(path):
         'v:0','-show_streams','-of','json',str(path)]))['streams'][0]
 
 
-def review(src,pair,run,out,keyframe):
+def review(src,pair,run,out,keyframe,model='四万帧'):
     assert read(run/'execution.json')['exit_code']==0
     config = read(run/'config.json')
     result = read(run/'result.json')
@@ -100,9 +100,9 @@ def review(src,pair,run,out,keyframe):
     sizes = dict(comparison=(2560,720),raw=(1280,720),truth=(1280,720),sr=(1280,720),
                  close=(1920,500),control=(1920,500))
     handles = {k:writer(out,k,size) for k,size in sizes.items()}
-    close_header = title(640,['SR  ·  白模语义与标线','CARLA  ·  同帧真值','四万帧 M  ·  原始输出'])
-    control_header = title(640,['CARLA  ·  同帧真值','四万帧 M  ·  有车','四万帧 M  ·  同一车位移走车辆'])
-    sheet = [title(420,['白模输入','CARLA 真值','四万帧原始输出'])]
+    close_header = title(640,['SR  ·  白模语义与标线','CARLA  ·  同帧真值',model+' M  ·  原始输出'])
+    control_header = title(640,['CARLA  ·  同帧真值',model+' M  ·  有车',model+' M  ·  同一车位移走车辆'])
+    sheet = [title(420,['白模输入','CARLA 真值',model+'原始输出'])]
     rows = []
     prev = None
     try:
