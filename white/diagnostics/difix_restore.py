@@ -33,7 +33,7 @@ def save(path, obj):
         json.dump(obj, f, indent=1, allow_nan=False)
 
 
-def build(dtype):
+def build(dtype,device='cuda'):
     os.environ.update(HF_HUB_OFFLINE='1', TRANSFORMERS_OFFLINE='1', TOKENIZERS_PARALLELISM='false')
     # Load the audited, local upstream code. Do not resolve any dependencies online.
     assert sha(SRC/'pipeline_difix.py') == '2f73e2708b3f9ce560800163554f869e5e43e3a42049f67da3609f7736cbab3a'
@@ -53,7 +53,7 @@ def build(dtype):
                            ('unet', unet, 'diffusion_pytorch_model.safetensors'),
                            ('text_encoder', text, 'model.safetensors')]:
         net.load_state_dict(load_file(str(ROOT/key/file)), strict=True)
-        net.eval().requires_grad_(False).to(device='cuda', dtype=dtype)
+        net.eval().requires_grad_(False).to(device=device, dtype=dtype)
         print('strict load', key, flush=True)
     index = read(ROOT/'model_index.json')
     assert index['safety_checker'] == index['feature_extractor'] == [None, None]
