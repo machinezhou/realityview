@@ -58,12 +58,13 @@ def select(xyz):
     return valid[idx]
 
 
-def predict(location,velocities,dt,previous,fit):
+def predict(location,velocities,dt,previous,fit,scan_age=None):
     """Follow current image motion, with slow correction towards completed sweeps."""
     # Laser sweep boundaries can alternate between one and two revolutions per image.
     # A single scan increment must not be extrapolated as the next image velocity.
-    v=np.mean(velocities[-4:],axis=0)*dt
-    anchor=location@planar(*v)
+    speed=np.mean(velocities[-4:],axis=0)
+    v=speed*dt
+    anchor=location@planar(*(speed*(dt if scan_age is None else scan_age)))
     if previous is None:
         return anchor,'initial'
     step=v
@@ -103,6 +104,8 @@ def prepare(base,input_dir,out):
     data=[]
     velocities=[]
     pose=None
+    seen={prefix['scan_sha']}
+    latest=prefix['ns']
     for t,r in enumerate(obs['records']):
         assert r['ns']==rows[t+2]['ns']
         a,b,c=[v['ns'] for v in rows[t:t+3]]
@@ -110,12 +113,24 @@ def prepare(base,input_dir,out):
             raise ValueError('Gap in SR stream')
         cloud=scan(rows[t+1])
         current=select(cloud)
-        step,quality=register(current,prev,initial)
-        if t:
-            location=location@step
-        velocity=np.r_[step[:2,3],np.arctan2(step[1,0],step[0,0])]/((b-a)*1e-9)
-        velocities.append(velocity)
-        pose,quality['motion']=predict(location,velocities,(c-b)*1e-9,pose,r['fit'])
+        digest=rows[t+1]['scan_sha']
+        if digest in seen:
+            if not t or rows[t]['scan_sha']!=digest or c-latest>500000000:
+                raise ValueError('Stale or non-consecutive scan')
+            # No additional time or confidence from a repeated scan. The visual
+            # step still spans one interval; the laser anchor is now older.
+            quality=dict(step=np.eye(4).tolist(),duplicate=True)
+        else:
+            step,quality=register(current,prev,initial)
+            if t:
+                location=location@step
+            velocity=np.r_[step[:2,3],np.arctan2(step[1,0],step[0,0])]/((b-latest)*1e-9)
+            velocities.append(velocity)
+            seen.add(digest)
+            latest=b
+            initial,prev=step,current
+        quality['scan_age_ns']=c-latest
+        pose,quality['motion']=predict(location,velocities,(c-b)*1e-9,pose,r['fit'],(c-latest)*1e-9)
         targets=[]
         for i,(x,y,yaw,length,width,height) in enumerate(manual['cars']):
             box=planar(x,y,np.deg2rad(yaw))
@@ -134,7 +149,6 @@ def prepare(base,input_dir,out):
         data.append(dict(ns=c,files=r['files'],hashes=r['hashes'],reset=t==0,pose=pose.tolist(),
                     fish=r['fish'],lines=r['lines'],parked=targets,previous_scan=rows[t+1]['scan_sha']))
         fits.append(quality)
-        initial,prev=step,current
     obs.update(records=data,odometry=fits,anchors=sha(base/'anchors.json'),
                prior=sha(base/'prefix.json'),visual=sha(input_dir/'observations.json'))
     obs['sources'][Path(__file__).name]=sha(Path(__file__))
