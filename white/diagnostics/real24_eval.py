@@ -30,7 +30,12 @@ def clear_ray(cam,xyz,sr,body):
     origin=cam.center
     d=xyz-origin
     good=np.ones(len(xyz),bool)
-    for actor in sr['actors'][1:]:
+    obstacles=sr['actors'][1:]
+    for wall in sr.get('walls',[]):
+        x,y=wall['axis']
+        obstacles.append(dict(bottom=[*wall['xy'],0.],rotation=[[x,-y,0],[y,x,0],[0,0,1]],
+                              size=wall['size']))
+    for actor in obstacles:
         R=np.asarray(actor['rotation'])
         p=(origin-actor['bottom'])@R
         ray=d@R
@@ -72,14 +77,21 @@ def evaluate(base,obs,root,runs,out,lag):
     cv2.setNumThreads(2)
     cfg=read(root/'sealed.json')
     assert sha(obs/'observations.json')==cfg['observations']
-    assert sha(base/'access/stitch')==cfg['calibration']
     observations=read(obs/'observations.json')
+    is_ocam=observations.get('format')=='ocam'
+    calibration=base/('calibration.json' if is_ocam else 'access/stitch')
+    assert sha(calibration)==cfg['calibration']
     records=observations['records']
     body=None
     if observations.get('body'):
         assert sha(base/'body.json')==observations['body']
         body=read(base/'body.json')
-    cams,_=avm_cameras(read(base/'access/stitch'))
+    if is_ocam:
+        from diagnostics.park24 import cameras
+        cams,_,_=cameras(calibration)
+        assert sha(Path(__file__).with_name('park24.py'))==observations['sources']['park24.py']
+    else:
+        cams,_=avm_cameras(read(calibration))
     predictions=[]
     for run in runs:
         assert read(run/'config.json')['input_sha']==sha(root/'sealed.json')

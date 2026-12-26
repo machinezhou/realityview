@@ -55,10 +55,28 @@ def add_anchor(item,camera,ego):
     return ego@np.array([[c,-s,0,x],[s,c,0,y],[0,0,1,0],[0,0,0,1.]])
 
 
+def wall_vertices(ego,walls,t):
+    """Untracked wall proposals must not inherit another observation's history."""
+    if len(walls)>128 or BASE+128*t+len(walls)>=65536:
+        raise ValueError('Wall instance range')
+    for j,wall in enumerate(walls):
+        x,y=wall['axis']
+        R=np.array([[x,-y,0],[y,x,0],[0,0,1.]])
+        size=np.asarray(wall['size'])
+        vertices=(BOX*(size/2))@R.T+[*wall['xy'],size[2]/2]
+        vertices=vertices@ego[:3,:3].T+ego[:3,3]
+        tag=-(8*65536+BASE+128*t+j)
+        yield np.column_stack([vertices,np.full(len(vertices),tag)])
+
+
 def render(source,out,annotation,calibration):
     from diagnostics.real24_camera import avm_cameras
     data=read(source/'observations.json')
-    cameras,_=avm_cameras(read(calibration))
+    if data.get('format')=='ocam':
+        if annotation:
+            raise ValueError('OCam uses scan proposals only')
+    else:
+        cameras,_=avm_cameras(read(calibration))
     assert sha(calibration)==data['calibration']
     assert sha(source/'domain.npy')==data['domain']
     domain=np.load(source/'domain.npy',allow_pickle=False)
@@ -108,6 +126,10 @@ def render(source,out,annotation,calibration):
                 ego_valid=[False]*3,lines=r['lines'],static_ids=list(objects))
         view=OPT@np.linalg.inv(ego@follow())
         v=surfaces(ego,r['lines'],statics)
+        if r.get('walls'):
+            assert data['format']=='ocam' and r['previous_scan'] and not r['reset']
+            sr['walls']=r['walls']
+            v=np.vstack([v,*wall_vertices(ego,r['walls'],t)]).astype('f4')
         assert len(v)*16<=buffer.size
         # Degenerate vertices do not cover any pixels. Keep the same FBO for motion.
         buffer.write(v.tobytes()+bytes(buffer.size-v.nbytes))
