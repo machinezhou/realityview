@@ -5,9 +5,21 @@ import numpy as np
 from diagnostics.outdoor24 import predict
 from diagnostics.road24 import Scene,body_mask,indices,CELL,HALF
 from diagnostics.road24_check import first_intersection,surface_error
+from diagnostics.surface_visibility import directions,possible
 
 
 class SceneTests(unittest.TestCase):
+    def test_optical_normal_and_surface_facing(self):
+        # A low, forward-facing camera sees the front of a box but not its roof.
+        class Lens:
+            center=np.array([0.,0.,.8])
+            def project(self,d):
+                return None,d[:,0]>0
+        normals=directions(np.array([[0.,0.,-1.],[0.,-1.,0.],[0.,0.,-1.]]),np.eye(4))
+        np.testing.assert_allclose(normals,[[-1.,0.,0.],[0.,0.,1.],[-1.,0.,0.]])
+        points=np.array([[3.,0.,.5],[4.,0.,1.6],[-3.,0.,.5]])
+        self.assertEqual(possible([Lens()],points,normals).tolist(),[[True,False,False]])
+
     def test_unknown_far_from_ground(self):
         scene=Scene()
         with self.assertRaises(ValueError):
