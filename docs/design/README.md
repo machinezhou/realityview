@@ -13,6 +13,29 @@
 
 原稿 SHA-256 为 `d65ad58c75da953342bf924a77bb4fe9b3948240ad2585587a3de57cfd46345a`。
 
+## 架构与数据流图册
+
+**[离线交互图册](architecture/index.html) · [矢量 PDF](architecture/RealityView.pdf) · [M 前向全图 SVG](architecture/Network.svg) · [可编辑 draw.io 图源](architecture/RealityView.drawio)**
+
+图册对应代码版本 `c096f7f` 的训练与推理实现。用本地浏览器打开 HTML，可搜索模块名和张量尺寸、放大、导出单页 SVG。第 28 页可点击模块追踪直接输入和去向，沿编号切换模块，或跳到对应详图。PDF 附章节书签，页脚给出源文件和行号。draw.io 文件分 28 页，功能块、文字和连线可编辑。
+
+|复盘问题|从哪页看|
+|---|---|
+|哪些输入进入训练、冻结推理或独立评估|[01–04 系统与数据流](architecture/index.html#p01) · [13–14 损失和权重](architecture/index.html#p13) · [17 验收](architecture/index.html#p17)|
+|一个目标像素如何从四个光心取得外观、融合几何、延续历史并解码|[05–12 M 内部](architecture/index.html#p05) · [18–20 参数与逐层尺寸](architecture/index.html#p18) · [28 网络全图](architecture/index.html#p28)|
+|侧方车辆和树木的几何来自哪里，哪些信息仍未知|[23–24 时间轴和遮挡](architecture/index.html#p23) · [25–26 仿真与实景输入、路侧几何和停车拟合](architecture/index.html#p25)|
+|独立预训练模型怎样读原始结果|[15–16 Difix 与 Fixer](architecture/index.html#p15) · [21–22 跳接、分词器与 DiT](architecture/index.html#p21) · [27 文本条件与保护分支](architecture/index.html#p27)|
+
+[形状记录](architecture/trace.json)由[核查脚本](../../white/diagnostics/architecture_trace.py)经有界执行器读取补训 `best15.pt`，校验摘要、参数名与形状，并用 PyTorch meta 张量走过四帧前向和携带历史的单帧前向。它不包含权重或图像，不测数值精度。开源分支按本地固定版本源码、模型配置与[Difix](../../reports/white/difix01.md)、[Fixer](../../reports/white/fixer01.md)的加载记录绘制，均未接入主线。
+
+在仓库根目录运行下列命令，可用系统 Python 的 Cairo、Pango、PyGObject 和 Noto Sans CJK 字体，从[绘图脚本](../../white/diagnostics/architecture_atlas.py)、[阅读器](../../white/diagnostics/architecture_reader.html)和上述记录重建图册。实现有变动时需重新核查手绘的数据依赖、模型形状和对应源码位置。
+
+```bash
+HOME="$PWD/work/tmp/v11" XDG_CACHE_HOME="$PWD/work/tmp/v11/cache" \
+  /usr/bin/python3 -B white/diagnostics/architecture_atlas.py docs/design/architecture/trace.json docs/design/architecture
+python3 -B -m unittest discover -s white/tests -p test_architecture.py
+```
+
 ## 本机环境与目录
 
 2026-12-23 核对的开发机为 Ubuntu 24.04.4 LTS、Ryzen 7 9800X3D、系统可见内存约 46 GiB、RTX 5070 Ti（16303 MiB）、驱动 595.112.07。硬件信息用于复现。执行预算以[资源配置](../../work/configs/resource_limits.json)为准，运行前复测可用量。

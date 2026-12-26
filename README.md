@@ -1,6 +1,6 @@
 # RealityView
 
-**[设计总目录](docs/design/README.md) · [V1.1 技术原稿 PDF](docs/design/RealityView-V1.1.pdf) · [当前网络架构](docs/design/network.md#当前网络架构)**
+**[设计总目录](docs/design/README.md) · [V1.1 技术原稿 PDF](docs/design/RealityView-V1.1.pdf) · [当前网络架构](docs/design/network.md#当前网络架构) · [架构与数据流图册](docs/design/README.md#架构与数据流图册)**
 
 [数据与白模](docs/design/pairs.md) · [训练计划](docs/design/network.md#分级训练计划) · [独立验证](docs/design/network.md#独立验证) · [实车迁移](docs/design/sim2real.md) · [当前状态](STATUS.md) · [实验报告](reports/README.md)
 

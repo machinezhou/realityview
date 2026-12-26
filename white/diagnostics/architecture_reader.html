@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>RealityView V1.1 · 架构与数据流</title>
+<style>
+*{box-sizing:border-box}
+:root{font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;color:#14344a;background:#e6edf1;font-size:14px}
+body{margin:0}a{color:inherit;text-decoration:none}
+button,input,select{font:inherit;color:inherit;border:1px solid #c7d3dc;background:white;border-radius:5px;padding:7px 10px;cursor:pointer}
+button:hover,button:focus-visible,header a:hover{background:#e6f4f3}button:disabled{opacity:.4;cursor:default}
+header{height:64px;display:flex;align-items:center;padding:0 22px;gap:10px;border-bottom:1px solid #cedbe3;background:#fff}
+header strong{font-size:18px;letter-spacing:.03em}
+header span{font-size:14px;color:#496379}header a{padding:8px 10px;color:#006c67;border-radius:4px}
+.grow{flex:1}
+#menu{display:none}
+main{display:grid;grid-template-rows:minmax(0,1fr);grid-template-columns:290px minmax(0,1fr);height:calc(100dvh - 64px)}
+aside{background:#f6f9fb;display:flex;flex-direction:column;overflow:hidden;border-right:1px solid #cbd8e0;padding:14px 10px 8px}
+input{margin:0 3px 10px;padding:9px;cursor:text;min-width:0}
+nav{overflow:auto;scrollbar-width:thin}
+nav a{display:grid;grid-template-columns:34px auto;gap:3px;align-items:start;line-height:1.5;padding:9px 8px;border-radius:5px;font-size:13px}
+nav a b{font:600 13px/1.7 monospace;color:#54748b}nav a:hover{background:#e4eef4}
+nav a[aria-current]{color:#005751;background:#d9eee9;font-weight:600}
+nav a[aria-current] b{color:#00635c}nav a[hidden]{display:none}
+#workspace{min-height:0;min-width:0;display:flex;flex-direction:column}
+#tools{display:flex;align-items:center;gap:7px;min-height:59px;flex-wrap:wrap;padding:8px 19px}
+#tools output{font-variant-numeric:tabular-nums;font-weight:600;min-width:70px;text-align:center}
+#tools span{color:#475f71;font-size:13px}
+#viewport{flex:1;overflow:auto;min-height:0;padding:0 18px 14px;overscroll-behavior:contain}
+.picture{width:100%;background:#f7f9fa;border:1px solid #cfdae2;box-shadow:0 2px 8px #16364d0d}
+.picture svg{display:block;width:100%;height:auto}
+[data-key]{cursor:pointer;outline:none}
+[data-key]:hover>rect:first-child,[data-key]:focus-visible>rect:first-child{stroke:#142f50;stroke-width:6}
+.active [data-key]:not([data-relation]){opacity:.29}
+[data-relation]>rect:first-child{stroke-width:7}
+[data-relation="up"]>rect:first-child{stroke:#147baf}
+[data-relation="here"]>rect:first-child{stroke:#c06a05}
+[data-relation="down"]>rect:first-child{stroke:#04886d}
+#trace{background:#f6fafc;color:#1a435c;padding:9px 14px;margin:0 18px 8px;line-height:1.9;font-size:13px;border-left:3px solid #ce750e}
+#trace button{padding:0 7px;font-size:13px;margin:0 3px}
+#trace a{color:#006c67;border-bottom:1px solid #a5c7c1}
+#trace .up{color:#15599c}#trace .down{color:#006c67}
+.sources{display:flex;align-items:baseline;gap:6px 18px;flex-wrap:wrap;padding:14px 4px 4px;color:#425c70;font-size:12px}
+.sources a{color:#16588b;border-bottom:1px solid #abc4d5;overflow-wrap:anywhere;font-family:monospace}
+footer{border-top:1px solid #cedbe2;margin:10px 4px 4px;padding-top:10px;font-size:12px;color:#496376}
+footer code{display:block;overflow-wrap:anywhere;font-size:10px;margin-top:4px}
+@media(max-width:1000px){main{grid-template-columns:minmax(0,1fr)}aside{display:none;position:absolute;z-index:2;width:min(340px,94vw);height:calc(100dvh - 64px);box-shadow:6px 5px 15px #102b4233}
+body.open aside{display:flex}#menu{display:inline-block}#tools span,header span{display:none}
+header{padding:0 10px;gap:5px}header strong{font-size:15px}#tools{padding:8px}#viewport{padding:0 8px 8px}}
+@media(max-width:540px){header a{font-size:12px;padding:4px}#tools{gap:4px}#tools button{padding:6px 9px}
+#tools output{min-width:55px}header strong{font-size:13px}#tools button,#tools select{font-size:12px}}
+@media print{header,aside,#tools,.sources{display:none}main,#workspace,#viewport{display:block;height:auto;overflow:visible;padding:0}
+article[hidden]{display:block}article{break-after:page}.picture{width:100%!important;box-shadow:none;border:0}@page{size:450mm 280mm;margin:0}}
+</style>
+</head>
+<body>
+<header>
+<button id="menu" aria-controls="catalog" aria-expanded="false">目录</button>
+<strong>RealityView</strong><span>V1.1　架构与数据流</span>
+<div class="grow"></div>
+<a id="master" href="#p28">网络全图</a><a href="RealityView.pdf">PDF 图册</a><a href="RealityView.drawio" download>可编辑图源</a>
+</header>
+<main>
+<aside id="catalog">
+<input type="search" placeholder="搜索模块、张量或文件名" aria-label="在全部图页中搜索">
+<nav aria-label="图册目录"><!--menu--></nav>
+<footer>补训最佳权重 · SHA-256<code><!--checkpoint--></code></footer>
+</aside>
+<section id="workspace" aria-label="架构图">
+<div id="tools">
+<button id="prev" title="上一页" aria-label="上一页">←</button>
+<output id="count" aria-live="polite"></output>
+<button id="next" title="下一页" aria-label="下一页">→</button>
+<div class="grow"></div>
+<span>← → 翻页</span>
+<select id="scale" aria-label="缩放">
+<option value="fit">适合窗口</option><option value="width">适合宽度</option><option value="100">100%</option>
+<option value="125">125%</option><option value="150">150%</option><option value="200">200%</option>
+</select>
+<button id="export">导出 SVG</button>
+</div>
+<div id="trace" aria-live="polite" hidden></div>
+<div id="viewport" tabindex="0"><!--panels--></div>
+</section>
+</main>
+<script>
+'use strict';
+const el=id=>document.getElementById(id);
+const items=[...document.querySelectorAll('article')],menu=[...document.querySelectorAll('nav a')];
+let current=0,selected=null;
+const stages=[...el('p28').querySelectorAll('[data-key]')];
+const inputs=g=>g.dataset.from.split(' ').filter(Boolean);
+const stage=key=>stages.find(g=>g.dataset.key===key);
+const title=g=>g.querySelectorAll('text')[1].textContent;
+function highlight(key){
+ selected=key===selected?null:key;
+ const bar=el('trace'),focus=stage(selected);
+ const upstream=focus?inputs(focus):[],downstream=stages.filter(g=>inputs(g).includes(selected)).map(g=>g.dataset.key);
+ el('p28').classList.toggle('active',!!focus);
+ for(const node of stages){
+   const id=node.dataset.key;
+   node.setAttribute('aria-pressed',String(id===selected));
+   delete node.dataset.relation;
+   if(id===selected)node.dataset.relation='here';
+   if(upstream.includes(id))node.dataset.relation='up';
+   if(downstream.includes(id))node.dataset.relation='down';
+ }
+ bar.textContent='点击模块可追踪直接输入和去向。蓝框为输入，绿框为去向。H6 → E5 跨越一帧。再次点击或按 Esc 取消。';
+ if(!focus)return;
+ bar.textContent=selected+'  '+title(focus);
+ function option(id,group){
+   const btn=document.createElement('button');
+   btn.textContent=id||'清除';btn.className=group;btn.title=id?title(stage(id)):'Esc';
+   btn.onclick=()=>{highlight(id);if(id)stage(id).scrollIntoView({block:'center',inline:'center'})};
+   bar.append(btn);
+ }
+ for(const [label,ids,type] of [['直接输入',upstream,'up'],['直接去向',downstream,'down']]){
+   bar.append('　'+label+' '+(ids.length?'':'无'));
+   ids.forEach(id=>option(id,type));
+ }
+ const link=document.createElement('a');
+ link.href='#p'+focus.dataset.page;link.textContent='详图 '+focus.dataset.page;
+ bar.append('　',link,'　');option(null,'');
+}
+for(const g of stages){
+ g.setAttribute('role','button');g.setAttribute('tabindex','0');
+ g.setAttribute('aria-label',g.dataset.key+' '+title(g));
+ g.onclick=()=>highlight(g.dataset.key);
+ g.onkeydown=e=>{if(['Enter',' '].includes(e.key)){e.preventDefault();highlight(g.dataset.key)}};
+}
+function fit(){
+ const view=el('viewport'), zoom=el('scale').value, style=getComputedStyle(view);
+ const available=view.clientWidth-parseFloat(style.paddingLeft)-parseFloat(style.paddingRight);
+ const fig=items[current].querySelector('.picture');
+ const box=fig.querySelector('svg').viewBox.baseVal;
+ const fitWidth=zoom==='width'||(zoom==='fit'&&box.width>2000);
+ const width=fitWidth?available:zoom==='fit'?Math.min(available,Math.max(320,view.clientHeight-74)*box.width/box.height):box.width*Number(zoom)/100;
+ fig.style.width=width+'px';
+ fig.style.margin=width<available?'0 auto':'0';
+}
+function show(){
+ const found=items.findIndex(x=>'#'+x.id===location.hash);
+ current=Math.max(found,0);
+ items.forEach((x,i)=>{x.hidden=i!==current;menu[i].toggleAttribute('aria-current',i===current)});
+ el('prev').disabled=current===0;el('next').disabled=current===items.length-1;
+ el('count').textContent=String(current+1).padStart(2,'0')+' / '+items.length;
+ document.title=items[current].dataset.title+' · RealityView';
+ el('trace').hidden=items[current].id!=='p28';
+ if(!el('trace').hidden&&!selected)highlight(null);
+ el('viewport').scrollTo(0,0);menu[current].scrollIntoView({block:'nearest'});
+ fit();
+}
+function move(step){const dest=items[current+step];if(dest)location.hash=dest.id}
+el('prev').onclick=()=>move(-1);el('next').onclick=()=>move(1);
+el('scale').onchange=fit;
+el('menu').onclick=()=>{let open=document.body.classList.toggle('open');el('menu').setAttribute('aria-expanded',String(open))};
+[...menu,el('master')].forEach(a=>a.onclick=()=>{document.body.classList.remove('open');el('menu').setAttribute('aria-expanded','false')});
+document.querySelector('input').oninput=e=>{
+ const term=e.target.value.toLowerCase().trim();
+ items.forEach((item,i)=>menu[i].hidden=!item.dataset.index.toLowerCase().includes(term)&&!item.textContent.toLowerCase().includes(term));
+};
+el('export').onclick=()=>{
+ const copy=items[current].querySelector('svg').cloneNode(true);
+ copy.querySelectorAll('[data-key]').forEach(g=>['aria-pressed','data-relation','role','tabindex'].forEach(name=>g.removeAttribute(name)));
+ const xml=new XMLSerializer().serializeToString(copy);
+ const link=document.createElement('a');
+ link.href=URL.createObjectURL(new Blob([xml],{type:'image/svg+xml;charset=utf-8'}));
+ link.download='RealityView-'+items[current].id+'.svg';link.click();setTimeout(()=>URL.revokeObjectURL(link.href),1000);
+};
+window.addEventListener('hashchange',show);window.addEventListener('resize',fit);
+window.addEventListener('keydown',e=>{
+ if(e.target.matches?.('input,select')||e.altKey||e.ctrlKey||e.metaKey)return;
+ if(e.key==='Escape'&&selected&&!el('trace').hidden)highlight(null);
+ if(['ArrowRight','ArrowLeft'].includes(e.key)){e.preventDefault();move(e.key==='ArrowRight'?1:-1)}
+});
+show();
+</script>
+</body>
+</html>
