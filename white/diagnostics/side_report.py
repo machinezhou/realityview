@@ -7,7 +7,7 @@ import subprocess
 
 import numpy as np
 
-from collect24 import digest, read, write
+from collect24 import digest, guard, read, write
 
 
 def video(path):
@@ -34,6 +34,7 @@ def curves(stage,out):
     assert np.isfinite(loss).all()
     fig,panels = plt.subplots(1,3,figsize=(13,3.5),layout='constrained')
     panels[0].plot(np.arange(100100,115001,100),loss.reshape(-1,100).mean(1),lw=1,c='#21599a')
+    panels[0].set_xticks([100000,105000,110000,115000])
     panels[0].set_xlabel('Cumulative AdamW updates')
     panels[0].set_title('Training loss · 100-update mean')
     for ax,key,label in zip(panels[1:],['side','validation'],['Parked cars · side views','Town05 · full RGB']):
@@ -87,9 +88,57 @@ def report(stage,out):
           ram_available_kib=min(int(s['system_available_kib']) for s in usage)))
 
 
+def compare_streams(a,b):
+    """Compare non-identical MP4s after decoding. Panels are GT, then prediction."""
+    def decode(path):
+        return subprocess.Popen(['ffmpeg','-nostdin','-v','error','-threads','2','-i',str(path),
+                '-f','rawvideo','-pix_fmt','rgb24','-'],stdout=subprocess.PIPE)
+    size = 720*2560*3
+    totals = np.zeros(2,dtype='i8')
+    peak = np.zeros(2,dtype='i8')
+    changed = []
+    with decode(a) as first,decode(b) as second:
+        for t in range(100):
+            x,y = [np.frombuffer(v.stdout.read(size),'u1').reshape(720,2,1280,3) for v in [first,second]]
+            difference = np.abs(x.astype('i2')-y)
+            totals += difference.sum((0,2,3))
+            peak = np.maximum(peak,difference.max((0,2,3)))
+            if difference.any():
+                changed.append(t)
+        assert all(v.stdout.read(1)==b'' and v.wait()==0 for v in [first,second])
+    return dict(frames=changed,mean=(totals/(100*720*1280*3)).tolist(),maximum=peak.tolist())
+
+
+def audit_same_weights(stage,verified,out):
+    guard(100_000_000)
+    result = read(stage/'result.json')
+    assert read(verified/'execution.json')['exit_code']==0
+    check = read(verified/'report.json')
+    assert check['result']==digest(stage/'result.json')
+    assert result['best_sha']==result['final_sha'] and result['best']==result['final']
+    assert digest(stage/'final.pt')==digest(stage/f"best{result['best_epoch']}.pt")==result['best_sha']
+    assert len(check['videos'])==2*len(result['best'])
+    different = {}
+    for name in result['best']:
+        a,b = [stage/f/(name+'.mp4') for f in ['best','final']]
+        ha,hb = [check['videos'][str(p)] for p in (a,b)]
+        if ha!=hb:
+            assert digest(a)==ha and digest(b)==hb
+            different[name] = compare_streams(a,b)
+    raw = sorted((stage/'best').glob('*.npy'))
+    assert raw and all(digest(p)==digest(stage/'final'/p.name) for p in raw)
+    assert curves(stage,out)==(check['first'],check['last'])
+    write(out/'audit.json',dict(source=digest(Path(__file__)),verified=digest(verified/'report.json'),
+          pairs=len(result['best']),different=different,equal_raw=len(raw),curve=digest(out/'curve.png')))
+
+
 if __name__=='__main__':
     parser = argparse.ArgumentParser()
     parser.add_argument('stage',type=Path)
     parser.add_argument('out',type=Path)
+    parser.add_argument('--audit-same-weights',type=Path)
     args = parser.parse_args()
-    report(args.stage,args.out)
+    if args.audit_same_weights:
+        audit_same_weights(args.stage,args.audit_same_weights,args.out)
+    else:
+        report(args.stage,args.out)

@@ -5,9 +5,20 @@ import torch
 from side.dataset import replay_blocks, check_route
 from side.train_side import scores, rate, selection
 from diagnostics.appearance import neighbors, compare, project
+from diagnostics.side_motion import regions
 
 
 class SideTest(unittest.TestCase):
+    def test_motion_drops_unknown_history_ego_and_static_instances(self):
+        attrs = np.zeros((1,6,4),dtype='u1')
+        attrs[0,:,3] = [3,3,3,3,1,0]
+        data = dict(attributes=attrs,semantic=np.array([[1,2,2,7,2,0]]),
+                    instance=np.array([[0,1,3,60000,4,0]]))
+        masks = regions(data)
+        np.testing.assert_equal(masks['valid'], [[True,True,True,True,False,False]])
+        np.testing.assert_equal(masks['parked'], [[False,False,True,False,False,False]])
+        np.testing.assert_equal(masks['road'], [[True,False,False,False,False,False]])
+
     def test_partial_overlap_and_blind_sites(self):
         p = np.column_stack([np.arange(20),np.zeros(20)])
         with self.assertRaises(ValueError):
