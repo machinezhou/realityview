@@ -6,6 +6,7 @@ import numpy as np
 import torch
 
 from collect24 import read,write,digest,guard
+from diagnostics import detail27
 from diagnostics.report27 import verify
 from expand.objective import PARENT,SEED
 from expand.selection import lookup
@@ -72,6 +73,7 @@ def compare(stage,out):
         net.eval()
     streams=loader(clips,catalog,2)
     totals={}
+    blind_records={}
     with FrameReader('legacy') as legacy:
         for j,(pair,batch,target) in enumerate(streams):
             assert not pair
@@ -86,6 +88,7 @@ def compare(stage,out):
                 history=dict.fromkeys(roles)
                 last=dict.fromkeys(roles)
                 rows={k:{} for k in roles}
+                interior=[]
                 video=write_video(out,name,str(1280*(len(roles)+1))+'x720')
             x=to_device(batch)
             views={'parent':x,'continued':x}
@@ -111,6 +114,11 @@ def compare(stage,out):
                     value=measure(pred,truth,mask,delta,common)
                     rows[key][region]=rows[key].get(region,0)+value
                 visual.append(pixels(outputs[key]))
+            if clip['split']=='blind':
+                for i,(mask,ids) in enumerate(zip(target[1].numpy(),batch[4].numpy(),strict=True)):
+                    rgb=[f[i] for f in visual]
+                    interior.append({str(k):detail27.detail(rgb,(mask==k)&(ids==k))
+                                     for k in np.unique(mask) if k>1})
             strip=np.concatenate(visual,axis=2)
             video.stdin.write(strip.tobytes())
             if t==48:
@@ -125,11 +133,15 @@ def compare(stage,out):
                         v=values.cpu().numpy()
                         q[region]=q.get(region,0)+v
                         rows[key][region]=fields(v.tolist())
-                write(out/(name+'.json'),dict(split=clip['split'],order=['reference',*roles],
+                write(out/(name+'.json'),dict(split=clip['split'],order=['reference',*roles],interior=interior,
                       metrics=rows,sha=digest(out/(name+'.mp4')),middle=digest(out/(name+'.npy'))))
+                if clip['split']=='blind':
+                    assert len(interior)==100
+                    blind_records[name]=digest(out/(name+'.json'))
     groups={k:{r:fields(x.tolist()) for r,x in values.items()} for k,values in totals.items()}
     write(out/'result.json',dict(baseline=cfg['checkpoint'],selected=result['best_sha'],
-          catalog=cfg['catalog_sha'],groups=groups,code=digest(Path(__file__)),updates=0))
+          catalog=cfg['catalog_sha'],groups=groups,code=digest(Path(__file__)),updates=0,
+          blind_records=blind_records,detail_code=digest(Path(detail27.__file__))))
 
 
 if __name__=='__main__':

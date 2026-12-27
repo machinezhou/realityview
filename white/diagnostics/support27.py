@@ -4,6 +4,7 @@ Projected pixels are candidates: a target-facing surface can still be hidden fro
 fisheye. No camera label, target pixel or metric enters the network or static map.
 """
 from collections import defaultdict
+import hashlib
 import json
 from pathlib import Path
 import sys
@@ -21,7 +22,10 @@ from rebuild.scene import survey_reader,SurveyClip
 
 CLASSES=dict(MATCH,Pedestrian=(12,17),Rider=(13,20),Bicycle=(19,20),Motorcycle=(18,20),
              Bus=(16,2),Truck=(15,2))
-DISTANCES=(0,8,20,40)
+
+
+def sample_index(name):
+    return int(hashlib.sha256(name.encode()).hexdigest()[:10],16)%100
 
 
 def optics(clip,t,arrays,mask,sem,fish,gt):
@@ -94,7 +98,7 @@ def audit(out,folder):
         if s['split']!='train':
             continue
         name=s['name']
-        t=int(digest(name.encode())[:10],16)%100
+        t=sample_index(name)
         dst,src=Path(s['dst']),Path(s['src'])
         if j>=452:
             clip=ExpandedClip(s)
