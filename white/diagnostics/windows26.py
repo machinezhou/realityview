@@ -20,7 +20,9 @@ def hashes(batch):
     return [paired, [signature(x) for x in inputs], [signature(x) for x in targets]]
 
 
-def audit(out, assets, reference):
+def audit(out, assets, reference, upgrade=False):
+    if upgrade and not reference:
+        raise ValueError('A map upgrade needs a previous window baseline')
     config = json.loads(Path('runs/m25train01/config.json').read_bytes())
     train = [c for c in config['clips'] if c['split'] == 'train']
     lookup = {c['name']: c for c in config['clips']}
@@ -53,7 +55,7 @@ def audit(out, assets, reference):
                 if version == 'legacy':
                     assert new == old
             results[version] = rows
-    if reference:
+    if reference and not upgrade:
         assert results == expected
     with (out / 'windows.json').open('x') as f:
         json.dump(dict(status='PASS', windows=results, indices=ids, names=names,
@@ -66,6 +68,7 @@ if __name__ == '__main__':
     parser.add_argument('out', type=Path)
     parser.add_argument('assets', type=Path)
     parser.add_argument('--reference', type=Path)
+    parser.add_argument('--upgrade', action='store_true', help='Only the new map version changes')
     args = parser.parse_args()
     torch.set_num_threads(1)
-    audit(args.out, args.assets, args.reference)
+    audit(args.out, args.assets, args.reference, args.upgrade)

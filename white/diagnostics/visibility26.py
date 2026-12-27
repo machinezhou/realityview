@@ -25,9 +25,13 @@ def compare(ids, mask, count):
 
 
 def evaluate(clip, t, ids, label):
-    actors = clip.snapshot(t)[0]['actors']
     with np.load(io.BytesIO(checked(clip.root/f'{t:03}.npz', label['mask']))) as f:
-        metrics = compare(ids, f['target'], len(actors))
+        return observations(clip, t, ids, f['target'], label)
+
+
+def observations(clip, t, ids, mask, label):
+    actors = json.loads(checked(clip.path(t).with_suffix('.json'), clip.inputs[t]['sr_sha']))['actors']
+    metrics = compare(ids, mask, len(actors))
     require(list(metrics[:, 0]) == label['pixels'][:len(actors)], 'target alignment')
     rows = []
     for k, (actor, (gt, drawn, both)) in enumerate(zip(actors, metrics, strict=True)):
@@ -68,6 +72,10 @@ def main(out, reference):
             while queue:
                 records.extend([[index, *row] for row in queue.popleft().result()])
     reader.close()
+    publish(out, meta, cfg, records)
+
+
+def publish(out, meta, cfg, records):
     data = np.array(records)
     car = data[:, 1:]
     ego = car[:, 1] == 1

@@ -12,6 +12,7 @@ from PIL import Image
 
 from rebuild.replay import CONFIG_SHA, checked, clips, digest, require
 from rebuild.scene import SurveyClip, survey_reader, sources
+from diagnostics.visibility26 import observations, publish
 from scenery import PALETTE
 
 PALETTE3 = np.vstack([PALETTE,[[224,175,152],[165,155,91],[140,125,91],[97,114,163],
@@ -69,7 +70,8 @@ def score(clip,t,arrays,labels,old,example):
     compare = np.array([((k==1)&(instance==1)).sum(),((k==1)|(instance==1)).sum(),
                         ((k==instance)&(instance>1)).sum(),(instance>1).sum(),
                         (k==1).sum(),(instance==1).sum()])
-    return matrix(c),base,compare,digest(c.tobytes())
+    objects = observations(clip,t,k,instance,labels[t]) if clip.spec['split']=='train' else []
+    return matrix(c),base,compare,digest(c.tobytes()),objects
 
 
 def audit(out,assets,sample):
@@ -89,8 +91,10 @@ def audit(out,assets,sample):
     frames = {}
     examples = set()
     rows = []
+    records = []
     def finish(index,job):
-        result,ref,counts,sha = job.result()
+        result,ref,counts,sha,objects = job.result()
+        records.extend([[index,*row] for row in objects])
         matrix[index] += result
         if ref is not None:
             previous[index] += ref
@@ -137,6 +141,8 @@ def audit(out,assets,sample):
         info[group] = dict(frames=int(matrix[ids].sum()//921600),ego_iou=float(a/b),
                            other_instance_recall=float(c/max(1,d)),
                            old=report(previous[ids].sum(0)[:,:12]),new=report(matrix[ids].sum(0)))
+    if not sample:
+        publish(out,info,cfg,records)
     with (out/'metrics.json').open('x') as f:
         json.dump(info,f,indent=2)
     print('PASS',len(frames),info['elapsed'])

@@ -74,6 +74,18 @@ def roadside(o, sections):
     return np.vstack(pieces) if pieces else None
 
 
+def conifer(half):
+    """Use a tapered evergreen profile. Box corners contain mostly empty air."""
+    angle = np.arange(13) * np.pi / 6
+    unit = np.column_stack([np.cos(angle), np.sin(angle)])
+    # Heights and radii are approximate fractions of the measured half extents.
+    rings = [half * np.column_stack([unit * radius, np.full(len(angle), height)])
+             for height, radius in ((-.62, .05), (-.54, .81), (-.2, .72), (.2, .55),
+                                    (.60, .33), (1., .01))]
+    return np.vstack([np.stack([a[:-1], a[1:], b[1:], a[:-1], b[1:], b[:-1]], 1).reshape(-1, 3)
+                      for a, b in zip(rings, rings[1:])])
+
+
 def vegetation(o, name):
     c,h,r,base = (np.asarray(o[k]) for k in ('center','half','rotation','anchor'))
     # Terrain and distant backdrop cards also have Vegetation labels.
@@ -91,7 +103,10 @@ def vegetation(o, name):
     bot = c-r[:,2]*h[2]
     if np.linalg.norm(base-bot)>.45*h[2]:
         base = bot
-    canopy = crown(np.array([0.,0.,h[2]*.20]),h*[.92,.92,.80])
+    if re.search('pine|spruce|conifer',name,re.I):
+        canopy = conifer(h)
+    else:
+        canopy = crown(np.array([0.,0.,h[2]*.20]),h*[.92,.92,.80])
     return np.vstack([bar(base,c+.1*h[2]*r[:,2],trunk),c+canopy@r.T])
 
 

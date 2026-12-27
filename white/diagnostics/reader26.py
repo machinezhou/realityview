@@ -19,7 +19,9 @@ def fingerprint(frame):
     return h.hexdigest()
 
 
-def test(assets,reference):
+def test(assets,reference,upgrade=False):
+    if upgrade and not reference:
+        raise ValueError('A map upgrade needs a previous reader baseline')
     cfg = json.loads(Path('runs/m25train01/config.json').read_bytes())
     specs = {c['name']:c for c in cfg['clips']}
     values = {}
@@ -53,7 +55,13 @@ def test(assets,reference):
             assert window[0].shape==(4,4,640,640,3) and window[1].shape==(4,720,1280)
         samples[version] = float(np.median(times))
     if reference:
-        assert json.loads(json.dumps(values))==json.loads(reference.read_bytes())['values']
+        baseline = json.loads(reference.read_bytes())['values']
+        result = json.loads(json.dumps(values))
+        if upgrade:
+            for name in NAMES:
+                assert result['legacy/'+name]==baseline['legacy/'+name]
+        else:
+            assert result==baseline
     return dict(status='PASS',values=values,median_contiguous_s=samples,
                 reader=hashlib.sha256(Path('white/rebuild/reader.py').read_bytes()).hexdigest())
 
@@ -63,8 +71,9 @@ if __name__=='__main__':
     p.add_argument('out',type=Path)
     p.add_argument('assets',type=Path)
     p.add_argument('--reference',type=Path)
+    p.add_argument('--upgrade',action='store_true',help='Only the new map version changes')
     a = p.parse_args()
-    result = test(a.assets,a.reference)
+    result = test(a.assets,a.reference,a.upgrade)
     with (a.out/'comparison.json').open('x') as f:
         json.dump(result,f,indent=2)
     print('PASS',result['median_contiguous_s'])

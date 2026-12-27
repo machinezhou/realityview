@@ -129,6 +129,16 @@ class RebuildTests(unittest.TestCase):
         self.assertTrue(np.any(v[:,2]<.05))
         self.assertFalse(np.any((v[:,2]<.23)&(np.abs(v[:,0]-.65)<.2)))
 
+    def test_conifer_has_tapered_top_and_open_base(self):
+        from rebuild.objects import conifer
+        p = conifer(np.array([3.,4.,6.]))
+        radius = np.linalg.norm(p[:,:2]/[3.,4.],axis=1)
+        self.assertTrue(np.isfinite(p).all())
+        self.assertGreater(p[:,2].min(),-4.)
+        self.assertLess(radius[p[:,2]>3.].max(),.4)
+        self.assertGreater(radius.max(),.7)
+        self.assertLess(radius.max(),1.)
+
     def test_actor_intersection_counts(self):
         from diagnostics.visibility26 import compare
         ids = np.array([0,1,1,2,2,1024,0],dtype='u4')
