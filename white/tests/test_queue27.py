@@ -42,3 +42,19 @@ class Batches(unittest.TestCase):
                     counts.update([a,b])
         self.assertEqual(len(counts),24)
         self.assertGreaterEqual(min(counts.values()),5)
+
+
+@unittest.skipUnless(importlib.util.find_spec('moderngl'),'white11')
+class Balance(unittest.TestCase):
+    def test_missing_bins_first(self):
+        from expand.adjust import allocate
+        b=np.full((3,4,8,2),500,dtype=int)
+        for cell in [(2,2,6),(0,2,3),(1,0,4),(1,1,0),(2,1,2)]:
+            b[cell]=0
+        tasks=[dict(kind=kind,split='train',layout={'type':layout}) for kind,layout in
+               [('far','distant'),('traffic','none'),('parking','park'),('change','cross')]]
+        allocate(b,tasks)
+        self.assertEqual(tasks[0]['layout']['cells'],[[-1,225],[1,90]])
+        self.assertEqual(tasks[1]['layout']['type'],'follow')
+        self.assertEqual(tasks[2]['preferred_sign'],1)
+        self.assertEqual(tasks[3]['layout']['yaw'],-180)

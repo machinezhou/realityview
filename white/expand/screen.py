@@ -78,7 +78,7 @@ class Screen:
         for index in rng.sample(range(len(rows)),min(limit,len(rows))):
             road=rows[index]
             x,y,z,yaw,length=road
-            if (town,*road) in self.used or (kind=='change' and j%4<2 and length<11):
+            if (town,*road) in self.used or (kind=='change' and not task.get('layout') and j%4<2 and length<11):
                 continue
             pts=track(*road)
             if not registry.free(pts,.27,5.5 if held else 0) or not reserved.free(pts,margin=9.):
@@ -197,6 +197,8 @@ def pilot(previous):
 
 def start(request):
     guard(4*10**9)
+    from expand.adjust import rebalance
+    rebalance(request,out)
     write(out/'request.json',request)
     os.environ['SCREEN27_CHILD']='1'
     launch(out,Path(__file__).resolve(),4*10**9)

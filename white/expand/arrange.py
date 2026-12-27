@@ -10,11 +10,13 @@ def arrange(layout,length,sign,paths):
         # its longitudinal axis. End clearance is checked with oriented footprints.
         angle=layout['yaw']
         d=np.array([np.cos(np.deg2rad(angle)),np.sin(np.deg2rad(angle))])
-        paths[:,1,:2]=[length+6.2,0.]+(u[:,None]-1.)*4.5*d
+        paths[:,1,:2]=[length+layout.get('end_gap',6.2),0.]+(u[:,None]-1.)*4.5*d
         paths[:,1,2]=angle
         paths[:,2,0]=length*u+.35
         paths[:,2,1]=3.45*sign
         paths[:,2,2]=0.
+    elif kind=='follow':
+        paths[:,1,0]=length*u+8.15+1.95*np.cos(np.pi*u)
     elif kind=='distant':
         # Separate the two projected silhouettes. Measure the actual distance in
         # every frame, so entering a closer band is recorded without duplicating it.
