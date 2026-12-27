@@ -82,6 +82,9 @@ class FrameReader:
             if rc:
                 raise RuntimeError(f'Geometry worker exit {rc}')
 
+    def command(self,root):
+        return [str(root/'.conda/envs/white11/bin/python'),'-B','-m','rebuild.reader',self.version]
+
     def read(self,name,t):
         if not isinstance(t,int) or not 0<=t<100:
             raise IndexError(t)
@@ -92,9 +95,8 @@ class FrameReader:
             env = dict(os.environ,HOME=str(root/'work/tmp/v11'),TMPDIR=str(root/'work/tmp/v11'),
                        XDG_CACHE_HOME=str(root/'work/tmp/v11/cache'),PYTHONPATH=str(root/'white'),
                        PYTHONNOUSERSITE='1',OPENBLAS_NUM_THREADS='1',__GL_SHADER_DISK_CACHE='0')
-            cmd = [str(root/'.conda/envs/white11/bin/python'),'-B','-m','rebuild.reader',self.version]
             self.owner = os.getpid()
-            self.child = subprocess.Popen(cmd,env=env,stdin=subprocess.PIPE,stdout=subprocess.PIPE)
+            self.child = subprocess.Popen(self.command(root),env=env,stdin=subprocess.PIPE,stdout=subprocess.PIPE)
         if self.owner!=os.getpid():
             raise RuntimeError('Open a separate reader per worker')
         self.child.stdin.write((json.dumps([name,t])+'\n').encode())
