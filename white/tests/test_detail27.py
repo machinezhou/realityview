@@ -31,3 +31,22 @@ class Details(unittest.TestCase):
     def test_sampling_does_not_open_clip_name_as_file(self):
         from diagnostics.support27 import sample_index
         self.assertEqual(sample_index('avenue'),98)
+
+
+class Surface(unittest.TestCase):
+    @unittest.skipUnless(importlib.util.find_spec('cv2'),'white_fit')
+    def test_held_and_observed_only(self):
+        from diagnostics.surface27 import evaluate,triples
+        keys=np.array([[0,3,k,6,x] for k in (0,1) for x in (0,6,12)]+[[1,4,0,12,6]])
+        self.assertEqual(triples(keys).tolist(),[[0,1,2],[3,4,5]])
+        def rgb(seq):
+            return np.repeat(np.array(seq,dtype='u1')[:,None],3,axis=1)
+        target=rgb([200,150,200,30,55,20,0])
+        current=rgb([200,155,200,30,45,20,0])
+        child=rgb([220,210,200,30,55,20,0])
+        stats=evaluate(keys,dict(current=current,fish=target,held=target,continued=child))
+        self.assertEqual(stats['strong'],2)
+        self.assertEqual(stats['stable']['count'],1)
+        self.assertEqual(stats['front']['samples']['continued']['hits'],0)
+        self.assertEqual(stats['passed_fish']['samples']['fish']['signed'],1)
+        self.assertEqual(stats['stable']['samples']['continued']['signed'],0)

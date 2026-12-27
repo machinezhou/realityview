@@ -12,4 +12,6 @@ export HOME=$base TMPDIR=$base/tmp XDG_CACHE_HOME=$base/cache CUDA_CACHE_PATH=$b
 export __GL_SHADER_DISK_CACHE_PATH=$base/gl PYTHONNOUSERSITE=1 PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1
 export PYTHONPATH=$PWD/white
 mkdir "$TMPDIR" "$XDG_CACHE_HOME" "$CUDA_CACHE_PATH" "$__GL_SHADER_DISK_CACHE_PATH"
-exec .conda/envs/white_fit/bin/python -B work/scripts/bounded_run.py --private --kind model --seconds 3600 --name "$name" -- .conda/envs/white_fit/bin/python -Bu white/diagnostics/real27.py "$stage" "private/$name" >"$base/launcher.log" 2>&1
+fit=.conda/envs/white_fit/bin/python
+"$fit" -B work/scripts/bounded_run.py --private --kind model --seconds 3600 --name "$name" -- "$fit" -Bu white/diagnostics/real27.py "$stage" "private/$name" >"$base/launcher.log" 2>&1
+exec "$fit" -B work/scripts/bounded_run.py --private --kind setup --seconds 900 --name "${name}Check" -- "$fit" -Bu white/diagnostics/surface27.py "private/$name" "private/${name}Check" >"$base/check.log" 2>&1
