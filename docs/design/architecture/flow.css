@@ -140,3 +140,14 @@ dialog::backdrop{background:#010610dc}
 @media(max-width:460px){header .logo{font-size:0;gap:0}}
 
 .branch:first-child button:nth-of-type(3):before{content:"＋"}
+#readFilm{color:var(--sky)}
+#viewModes{display:flex;align-items:center;gap:9px;justify-content:center;margin:12px 0}
+#viewModes button,#viewModes a,#mode{font-size:13px}
+#viewModes button.active{color:var(--tint);border-color:var(--tint)}
+#viewModes a{color:var(--sky);margin-left:10px}
+.readoutTip{font-size:15px;color:var(--tint);line-height:1.7}
+@media(max-width:780px){
+  #mode{font-size:12px}header .logo{font-size:0;gap:0}
+  nav{gap:11px}header strong,.slash{display:none}
+}
+@media(max-width:470px){#overview .tools{width:100%;justify-content:end}header nav a:last-child{display:none}}

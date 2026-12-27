@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>还能看见车轮吗？ · RealityView 逐层回放</title>
+<link href="flow.css" rel="stylesheet">
+<link href="layers.css" rel="stylesheet">
+</head>
+<body>
+<header>
+  <a class="logo" href="flow.html"><i></i>RealityView</a><span class="slash">/</span><strong>逐层回放</strong>
+  <nav><button id="guide">画面从哪里来</button><a id="jump" href="flow.html">回到全景 ↗</a></nav>
+</header>
+<main id="lab">
+  <div id="lead">
+    <div><small>CARLA　/　TOWN 04　/　056</small><h1>还能看见<em>车轮</em>吗？</h1></div>
+    <div class="presets"><span>直接对照</span><button data-pair="A3,A4">细格与粗格</button><button data-pair="C2,C3">投影修正</button><button data-pair="G3,G4">细节融合</button><button data-pair="ref,H2">最终画面</button></div>
+  </div>
+  <section id="desk">
+    <div id="toolbar">
+      <div id="roi"><button data-zoom="all">全图</button><button data-zoom="car">整车</button><button data-zoom="wheel">前轮</button><button data-zoom="window">车窗</button></div>
+      <div id="modes">
+        <button id="near" title="切换当前层和对照层的线性读出范围">只读本格</button>
+        <button id="wipe" title="并排或滑动对照">滑动对照</button>
+        <button id="fit" aria-label="放大观看" title="放大观看">⤢</button>
+      </div>
+    </div>
+    <div id="titles">
+      <div><select id="left" aria-label="左侧对照图"></select><span id="leftType"></span></div>
+      <div><b id="right"></b><span id="rightType"></span></div>
+    </div>
+    <div id="screens">
+      <canvas width="1920" height="540" id="image" aria-label="左侧为对照，右侧为本层的可读图"></canvas>
+      <input type="range" id="cut" aria-label="左右拖动对照图" min="0" max="1000" value="500" hidden>
+      <div id="fault" hidden></div>
+    </div>
+    <div id="below">
+      <div id="narrative"><small id="space"></small><p id="words"></p></div>
+      <div id="actions"><button id="pin" title="把当前画面固定在左边">固定到左边</button><a id="original" href="flow.html">看原始通道 ↗</a></div>
+    </div>
+  </section>
+  <div id="transport">
+    <button id="prev" title="上一环节">←</button><button id="play">▶ 播放</button><button id="next" title="下一环节">→</button>
+    <div id="progress" aria-label="模块进度"></div>
+    <output id="counter"></output>
+  </div>
+  <div id="groups"></div>
+  <div id="frames"></div>
+  <div id="fine">
+    <span id="links"></span><span>← → 换层　·　空格播放　·　按模块编号浏览，实际分支见全景图</span>
+  </div>
+</main>
+<dialog id="how">
+  <button id="dismiss" aria-label="关闭">×</button><h2>什么时候能相信这张图？</h2>
+  <p><b>原样可见</b>　A1 和 H2 是原图。A2 把像素排回原位，H1 按网络最后的规则换成 RGB。它们分别与 A1 和 H2 逐像素相同。</p>
+  <p><b>线性估计</b>　把每个位置的数字乘上固定系数再相加，读成一小块颜色。系数由另 16 段 CARLA 训练片、共 1,600 帧计算。估计时看不到这段的参考图，也不会更新 M。</p>
+  <p>鱼眼层还原右镜头，几何层还原灰色白模，融合与解码层尝试还原第三人称画面。C4 和 D6 借用鱼眼层的换算。读不出来可能是这个简单的方法能力有限。彩色网格也可能由逐格估计引入。</p>
+  <p><b>只读本格 / 邻域 3 × 3</b>　九个模块可额外读取周围八格。左侧下拉框可选「同一层 · 单格与邻域」。两种方法使用同一批片段、同一批位置。结果变化大，说明判断依赖读图方法。两种都读不出也不能证明信息已经丢失。</p>
+  <p><b>示意画面</b>　深度、坐标、候选分数和门值本来没有照片。我们用深浅、取到的鱼眼颜色或被门保留的部分解释它们。视角切换时请对照右侧说明。全局均值没有空间布局。</p>
+  <p><b>推荐起点</b>　先比较 A3 与 A4，再看 D1 保留了什么。用「细节融合」盯住 G3 和 G4 的前轮，切换邻域读法，最后看真实输出。</p>
+</dialog>
+<script src="tensors/sample.js"></script><script src="optics.js"></script><script src="readout.js"></script><script src="layers.js"></script>
+</body></html>

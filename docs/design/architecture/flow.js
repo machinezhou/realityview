@@ -17,7 +17,7 @@ const groups=[
  ['历史对齐','E5 H4 H5',3,848,553,'warp','从当前位置回找上一帧的记忆。白模没有有效对应时，该位置清零。'],
  ['更新记忆','E6 F1 F2 F3 H6',3,1043,342,'state','有些通道保留旧信息，有些接受新信息。更新后的记忆还会传给下一帧。'],
  ['多尺度解码','F4 F5 F6 G1',4,1213,342,'up8.2','先缩小看大范围关系，再逐层放大，把早先保留的特征接回来。'],
- ['加入细节','G2 G3 G4',2,1372,232,'detailGate','一张门值图控制每个位置加入多少细节。亮处的乘数大，暗处的乘数小。'],
+ ['加入细节','G2 G3 G4',2,1372,232,'detailGate','细节门控制每个位置加入多少细节。可读画面显示门控后的估计颜色，原始门值图越亮表示乘数越大。'],
  ['像素展开','G5 G6 H1',4,1530,232,'rgb.out.3','两轮重排把通道铺回像素格，最后为每个位置算出红、绿、蓝三个数。'],
  ['第三人称画面','H2',4,1630,445,'result','整帧输出已经生成。参考图没有进入网络，也没有经过生成式修复。'],
  ['辅助分数','H3',4,1372,520,'aux.1','另一条支路预测类别、灯区等训练信号。它不会把结果送回 RGB。']
@@ -56,9 +56,24 @@ const nextOf=id=>Object.keys(graph).filter(k=>graph[k][0].includes(id));
 const all=groups.flatMap(g=>g.ids);
 let images,selected,chosen,scale=1,dx=0,dy=0,panned=false,drag=null,fit;
 const small=matchMedia('(max-width:650px)');
+let human=true;
+const readId=g=>g.ids.find(id=>steps[id].includes(g.key))||g.ids[0];
+const asPicture=(id,key)=>human&&Readout.rows[id]?'@'+id:key;
 function picture(canvas,key,fill=false){
   const c=canvas.getContext('2d'),w=canvas.width,h=canvas.height;
   c.fillStyle='#080f20';c.fillRect(0,0,w,h);
+  canvas.dataset.current=key;
+  if(key.startsWith('@')){
+    const id=key.slice(1);
+    Readout.load(id).then(img=>{
+      if(canvas.dataset.current!==key)return;
+      const ratio=id==='A5'?w/h:img.width/img.height;
+      const a=Math.min(w,h*ratio),b=a/ratio;
+      c.imageSmoothingEnabled=!['A5','A6'].includes(id);
+      c.drawImage(img,(w-a)/2,(h-b)/2,a,b);c.imageSmoothingEnabled=true;
+    }).catch(()=>{if(canvas.dataset.current===key){c.fillStyle='#fff';c.fillText('本地画面缺失',8,20)}});
+    return;
+  }
   const r=aspect(key),sx=fill?w:Math.min(w,h*r),sy=fill?h:Math.min(h,w/r);
   paint(c,images,key,(w-sx)/2,(h-sy)/2,sx,sy);
 }
@@ -127,7 +142,7 @@ function buildGraph(){
     const b=g.el=node('button','node');
     b.style.cssText='left:'+g.x+'px;top:'+g.y+'px;--tint:'+g.col;
     const t=node('span','tiles');
-    t.append(thumb(g.key,240,g.i?160:240,!!g.i&&g.key!=='bins'));
+    t.append(thumb(asPicture(readId(g),g.key),240,g.i?160:240,!!g.i&&g.key!=='bins'));
     b.append(t,node('b','',g.title),node('span','sub',g.ids.length>1?g.ids.length+' 个模块':g.ids[0]));
     b.onpointerenter=e=>{if(!drag && e.pointerType!=='touch')peek(g)};
     b.onpointerleave=clearPeek;
@@ -159,8 +174,9 @@ function peek(g){
   peek.style.setProperty('--tint',g.col);
   peek.querySelector('strong').textContent=g.title;
   peek.querySelector('small').textContent=g.ids.length+' 个模块 ↗';
-  picture(peek.querySelector('canvas'),g.key);
-  peek.querySelector('.legend').textContent=label(g.key);
+  const id=readId(g);
+  picture(peek.querySelector('canvas'),asPicture(id,g.key));
+  peek.querySelector('.legend').textContent=human&&Readout.rows[id]?id+' · '+Readout.rows[id][1]+' · '+Readout.rows[id][0]:label(g.key);
   peek.querySelector('p').textContent=g.tip;
   peek.hidden=false;
   peek.style.left=Math.max(8,Math.min(innerWidth-peek.offsetWidth-8,box.x>innerWidth*.5?box.left-peek.offsetWidth-15:box.right+15))+'px';
@@ -193,6 +209,13 @@ function toggleMotion(){
   btn.title=paused?'播放流动':'暂停流动';btn.setAttribute('aria-label',btn.title);
 }
 function enable(){
+  human=!new URLSearchParams(location.search).has('channels');
+  function changeMode(){
+    $('mode').textContent=human?'可读画面 ⇄':'原始通道 ⇄';
+    for(const g of groups)picture(g.el.querySelector('canvas'),asPicture(readId(g),g.key),!!g.i&&g.key!=='bins');
+  }
+  $('mode').onclick=()=>{human=!human;changeMode()};
+  changeMode();
   $('motion').onclick=toggleMotion;
   if(matchMedia('(prefers-reduced-motion: reduce)').matches)toggleMotion();
   const stage=$('stage');
@@ -240,20 +263,21 @@ function step(d){go(all[(all.indexOf(selected)+d+all.length)%all.length])}
 function restore(){const id=location.hash.slice(1);if(all.includes(id))go(id);else overview()}
 function url(id){history.replaceState(null,'',location.href.split('#')[0]+(id?'#'+id:''))}
 function overview(){
-  selected=null;$('overview').hidden=false;$('inspect').hidden=true;
+  $('readFilm').href='layers.html';selected=null;$('overview').hidden=false;$('inspect').hidden=true;
   if(location.hash)url('');arrange(!fit);window.scrollTo(0,0);
 }
 function go(id,key){
   clearPeek();selected=id;url(id);$('overview').hidden=true;$('inspect').hidden=false;
   const g=owner[id];
   $('inspect').style.setProperty('--tint',g.col);$('section').textContent=g.title;
+  $('readFilm').href=Readout.rows[id]?'layers.html#'+id:'layers.html';
   $('strip').replaceChildren();
   for(const k of g.ids){
     const b=node('button','mini'+(k===id?' active':''));
     const prev=g.ids[g.ids.indexOf(k)-1];
     if(prev&&graph[k][0].includes(prev))b.classList.add('connected');
     const t=node('span');t.append(node('small','',k),titles[k]);
-    b.append(thumb(preferred[k]||steps[k].at(-1)),t);
+    b.append(thumb(asPicture(k,preferred[k]||steps[k].at(-1))),t);
     b.onclick=()=>go(k);
     b.onpointerenter=e=>{if(e.pointerType==='mouse')describe(k)};
     b.onpointerleave=()=>{if(k!==selected&&b.isConnected)describe(selected,key)};
@@ -277,7 +301,12 @@ function describe(id,key){
     }
     $('ports').append(row);
   }
-  let kept=key||preferred[id]||steps[id].at(-1);
+  const sourceKey=key||preferred[id]||steps[id].at(-1);
+  let kept=asPicture(id,sourceKey);
+  $('viewModes').hidden=!Readout.rows[id];
+  $('compareLayers').href='layers.html#'+id;
+  $('photo').onclick=()=>{kept='@'+id;show(kept)};
+  $('channel').onclick=()=>{kept=sourceKey;show(kept)};
   const explain=op=>{
     if(op.startsWith('逐通道'))return '每个通道分别看邻域，暂时不混合其他通道。';
     if(op.startsWith('卷积 1'))return '在同一位置重新组合各通道的值。';
@@ -290,6 +319,16 @@ function describe(id,key){
   const show=k=>{
     chosen=k;
     picture($('enlarge').querySelector('canvas'),k);
+    const readable=k.startsWith('@');
+    $('photo').classList.toggle('active',readable);
+    $('channel').classList.toggle('active',!readable);
+    for(const button of $('fields').children)button.classList.toggle('active',button.dataset.key===k);
+    if(readable){
+      const [title,type,space,note]=Readout.rows[id];
+      $('description').textContent=type+'　·　'+space+'　·　'+title;
+      $('operation').replaceChildren(node('span','readoutTip',note));
+      return;
+    }
     const mode=maps[k]?.mode;
     $('description').textContent=label(k)+(mode==='signed'?'　·　紫 负值　深蓝 零　青 正值':mode==='unit'?'　·　暗 0 → 亮 1':'');
     const op=layers[k];
@@ -299,7 +338,6 @@ function describe(id,key){
     }else{
       $('operation').append(label(k),node('span','code',g.tip));
     }
-    for(const button of $('fields').children)button.classList.toggle('active',button.dataset.key===k);
   };
   for(const [i,k] of steps[id].entries()){
     const b=node('button','field');

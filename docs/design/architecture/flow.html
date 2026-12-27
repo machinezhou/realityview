@@ -11,13 +11,14 @@
 <header>
   <a class="logo" href="flow.html"><i></i>RealityView</a><span class="slash">/</span>
   <strong>数据全景</strong>
-  <nav><button id="other">独立修复器</button><a href="story.html">像素短片 ↗</a><a href="index.html#p28">工程图册 ↗</a></nav>
+  <nav><a id="readFilm" href="layers.html">逐层回放 ↗</a><button id="other">独立修复器</button><a href="story.html">像素短片 ↗</a><a href="index.html#p28">工程图册 ↗</a></nav>
 </header>
 <main id="overview">
   <div class="intro">
     <div><small>CARLA &nbsp; / &nbsp; TOWN 04 &nbsp; / &nbsp; 056</small><h1>四个方向，<em>一幅画面。</em></h1></div>
     <div class="hints">悬停看画面　·　点击拆开模块　·　滚轮放大，拖动平移</div>
     <div class="tools">
+      <button id="mode" title="切换可读画面和原始通道">可读画面 ⇄</button>
       <button id="motion" aria-label="暂停流动" title="暂停流动">Ⅱ</button>
       <button id="out" aria-label="缩小">−</button><button id="home">全图</button><button id="in" aria-label="放大">＋</button>
     </div>
@@ -31,7 +32,7 @@
   </div>
   <div class="foot">
     <div class="key"><span>外观</span><span>白模</span><span>取样与细节</span><span>历史</span><span>解码</span></div>
-    <span>补训 M · 48 个模块 · 同帧实测，流速示意</span>
+    <span>补训 M · 48 个模块 · 可读图含线性估计与示意</span>
     <button id="probeOpen">在车上选一点 ↗</button>
     <button id="notes">如何读图　ⓘ</button>
   </div>
@@ -49,6 +50,7 @@
     <div id="view">
       <button id="enlarge" aria-label="放大当前层"><canvas width="960" height="540"></canvas><span>⤢</span></button>
       <div class="legend" id="description"></div>
+      <div id="viewModes"><button id="photo">可读画面</button><button id="channel">原始通道</button><a id="compareLayers" href="layers.html">左右对照 ↗</a></div>
     </div>
     <div id="info">
       <small id="id"></small><h2 id="title"></h2><p id="explain"></p>
@@ -98,11 +100,12 @@
 <dialog id="closeup"><button class="close">×</button><canvas width="1280" height="720"></canvas><div class="legend"></div></dialog>
 <dialog id="help"><button class="close">×</button>
   <h2>这条光点走的是什么路？</h2>
+  <p>「可读画面」显示原图、线性估计或该模块对取样的作用。点击「逐层回放」可看同位置的参考，估计图中的模糊可能来自换算方法。切换到「原始通道」可继续看内部数值。</p>
   <p>从左边的四路鱼眼和白模出发。沿线走的是张量，光点表示流向，速度和亮度没有数值含义。紫色回路每走一次就隔了一帧。金色的细节支路绕过时序主干，在右侧汇入。</p>
   <p>点击一组画面，展开内部模块。选中模块后，下方每个缩略图都能单独看。点输入或去向可跨组追踪，方向键换模块，Esc 返回。全图滚轮缩放，放到三倍后在节点上继续滚动可展开。</p>
   <p>鱼眼和输出保留原始 RGB。内部特征取一个通道做伪彩，紫、藏蓝、青分别表示负、零、正，每层按绝对值的第 99.5 百分位单独缩放。深度近亮远暗，权重和门值由暗到亮对应 0 到 1。编号颜色只用来分区。网络内部的色块不等于照片。</p>
   <p>同一个 CARLA 开发片 side4p059，从第 0 帧顺序回放。此处取第 56 帧。尺寸按实际四帧批次给出，时序门逐帧执行。俯视车位按记录绘制，张量缩略图经过缩放。仿真参考图只在输出后用于对照。Difix 与 Fixer 均在主线之外。</p>
   <a href="index.html#p15">查看独立修复器的工程图 ↗</a>
 </dialog>
-<script src="tensors/sample.js"></script><script src="optics.js"></script><script src="flow.js"></script><script src="restore.js"></script>
+<script src="tensors/sample.js"></script><script src="optics.js"></script><script src="readout.js"></script><script src="flow.js"></script><script src="restore.js"></script>
 </body></html>
