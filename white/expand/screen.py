@@ -67,7 +67,7 @@ class Screen:
             if not ((lamps==5).any() and (lamps==6).any()):
                 raise Unsuitable(('hidden anchor',t))
 
-    def options(self,task,town,limit):
+    def options(self,task,town,limit,short=False):
         kind,j=task['kind'],task['index']
         rows=self.plan.rows[town]
         registry=self.plan.registry[town]
@@ -77,6 +77,12 @@ class Screen:
         attempts=0
         for index in rng.sample(range(len(rows)),min(limit,len(rows))):
             road=rows[index]
+            if short:
+                # Independent unused stretches only. All prior traces, including longer
+                # passes through these points, are still registered below.
+                if road[4]<9.35:
+                    continue
+                road=[*road[:4],9.35 if task.get('layout',{}).get('type')=='merge' else 7.65]
             x,y,z,yaw,length=road
             if (town,*road) in self.used or (kind=='change' and not task.get('layout') and j%4<2 and length<11):
                 continue
@@ -104,6 +110,20 @@ class Screen:
                 if attempts>=(32 if town=='Town04' else 9):
                     return
 
+    def alternatives(self,base,town):
+        yield from self.options(base,town,3400 if town=='Town04' else 360)
+        if base['split']!='train':
+            return
+        # A transverse crossing or two staggered vehicles can require three open lanes.
+        # A cut-in and a two-lane convoy keep the same quota on narrower roads.
+        layout={'change':'merge','far':'convoy'}.get(base['kind'])
+        if layout:
+            fallback=dict(base,layout=dict(type=layout))
+            yield from self.options(fallback,town,3800 if town=='Town04' else 650)
+        else:
+            fallback=base
+        yield from self.options(fallback,town,4500 if town=='Town04' else 700,short=True)
+
     def find(self,client,tasks,towns):
         pending=tasks.copy()
         for town in towns:
@@ -118,7 +138,7 @@ class Screen:
                     if 'fixed' in base:
                         options=[base['fixed']]
                     else:
-                        options=self.options(base,town,3400 if town=='Town04' else 360)
+                        options=self.alternatives(base,town)
                     for job in options:
                         try:
                             self.test(w,renderer,job)

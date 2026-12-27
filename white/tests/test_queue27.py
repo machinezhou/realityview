@@ -58,3 +58,17 @@ class Balance(unittest.TestCase):
         self.assertEqual(tasks[1]['layout']['type'],'follow')
         self.assertEqual(tasks[2]['preferred_sign'],1)
         self.assertEqual(tasks[3]['layout']['yaw'],-180)
+
+    def test_narrow_road_fallback(self):
+        from expand.plan import pattern,separated,footprint
+        for side in (-1,1):
+            for mode,kind in [('merge','change'),('convoy','far')]:
+                _,p=pattern(kind,16,side,11.45,dict(type=mode))
+                self.assertTrue(separated(*footprint(p,[[4.8,2.2],[5.05,2.2],[5.6,2.2]])))
+                if mode=='merge':
+                    self.assertAlmostEqual(p[0,1,1],side*3.3)
+                    self.assertAlmostEqual(p[-1,1,1],0.)
+                    self.assertGreater(np.ptp(p[:,1,2]),20.)
+                else:
+                    self.assertTrue((p[:,2,0]-p[:,0,0]>20).all())
+                    self.assertTrue((p[:,1,0]-p[:,0,0]<20).all())

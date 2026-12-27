@@ -17,6 +17,22 @@ def arrange(layout,length,sign,paths):
         paths[:,2,2]=0.
     elif kind=='follow':
         paths[:,1,0]=length*u+8.15+1.95*np.cos(np.pi*u)
+    elif kind=='merge':
+        # Move into the lane ahead of ego. Leave a second, parallel car in view.
+        lateral=sign*3.30*(.5+.5*np.cos(np.pi*u))
+        paths[:,1,0]=length*u+6.85
+        paths[:,1,1]=lateral
+        paths[:,1,2]=np.degrees(np.arctan2(np.gradient(lateral),np.gradient(length*u)))
+        paths[:,2,0]=length*u+.12
+        paths[:,2,1]=3.30*sign
+        paths[:,2,2]=0.
+    elif kind=='convoy':
+        # Both travel with the traffic. One stays in the middle range, one beyond 20 m.
+        paths[:,1,0]=length*u+11.4
+        paths[:,1,1]=3.35*sign
+        paths[:,1,2]=0.
+        paths[:,2,0]=length*u+22.5
+        paths[:,2,1:]=0.
     elif kind=='distant':
         # Separate the two projected silhouettes. Measure the actual distance in
         # every frame, so entering a closer band is recorded without duplicating it.
