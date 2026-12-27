@@ -1,0 +1,5396 @@
+{
+ "source": "493fc239e1aa0c21e894214e0c45a40ad723eb6042bbc8f6920fa0cbaf8b2b59",
+ "config": "29538f251473f1b512a131d65ead46e6cb9ab387c198f72b9b072378ee1076d0",
+ "order": "f12edc914703d51a47ffda1ee905f34dbb63a77c88ad8bee36668f637f1c5d98",
+ "stage": {
+  "updates": 120000,
+  "best_sha": "45b0295c3623bf3e69abadab7026ba040946e573c286ab8e12a251ecb143d97a",
+  "best_epoch": 16,
+  "final_sha": "b9ca0cd201f7293796407d39bff264d3c867f7292201a0d57debe41911257fbf",
+  "train_s": 26482.038131008994,
+  "peak_allocated": 7025614848,
+  "peak_reserved": 7417626624
+ },
+ "audit": {
+  "roles": [
+   "best",
+   "final"
+  ],
+  "clips": {
+   "original": 440,
+   "validation": 10,
+   "development": 2,
+   "added": 520,
+   "blind": 10,
+   "dev": 10
+  },
+  "totals": {
+   "best": {
+    "original": {
+     "mae": 9.947320090174674,
+     "gradient": 2.6253912581828507,
+     "edge_ratio": 0.2495981877646409,
+     "contrast": 0.2928513981720263,
+     "false_per_million": 363.58398708365723,
+     "vehicle": 7.808576984270386,
+     "lamp": 6.388076843917208,
+     "temporal": 7.3284084489179735
+    },
+    "validation": {
+     "mae": 11.661573750972748,
+     "gradient": 2.779032098770142,
+     "edge_ratio": 0.2455869084224105,
+     "contrast": 0.2896791388988495,
+     "false_per_million": 296.37628771209717,
+     "vehicle": 9.408887824258013,
+     "lamp": 8.03796271744769,
+     "temporal": 6.658720254483493
+    },
+    "development": {
+     "mae": 8.195490810871124,
+     "gradient": 2.102573267817497,
+     "edge_ratio": 0.3903868442773819,
+     "contrast": 0.34355026304721836,
+     "false_per_million": 118.6039426612854,
+     "vehicle": 22.53111549811739,
+     "lamp": 10.323875316114346,
+     "temporal": 4.277834910154789
+    },
+    "added": {
+     "mae": 10.351857418197852,
+     "gradient": 2.5940833384073696,
+     "edge_ratio": 0.2906867508294348,
+     "contrast": 0.3001458029785695,
+     "false_per_million": 330.1568513470796,
+     "vehicle": 16.886579042295978,
+     "lamp": 7.025133026149358,
+     "temporal": 4.253669226809472
+    },
+    "blind": {
+     "mae": 11.176196206569672,
+     "gradient": 2.5838160133361816,
+     "edge_ratio": 0.28242254422605034,
+     "contrast": 0.28924348114430903,
+     "false_per_million": 381.54916455078126,
+     "vehicle": 21.029189375815832,
+     "lamp": 7.452643806752386,
+     "temporal": 3.859231487326973
+    },
+    "dev": {
+     "mae": 12.47219034099579,
+     "gradient": 2.8230321543216705,
+     "edge_ratio": 0.21485968710482123,
+     "contrast": 0.2929234454184771,
+     "false_per_million": 488.38610107278816,
+     "vehicle": 19.73319545359782,
+     "lamp": 8.452855894604811,
+     "temporal": 4.485176754524412
+    }
+   },
+   "final": {
+    "original": {
+     "mae": 8.840289916114372,
+     "gradient": 2.5901260452324695,
+     "edge_ratio": 0.2672614212517034,
+     "contrast": 0.29393652437457984,
+     "false_per_million": 307.7001396360397,
+     "vehicle": 6.701156764145108,
+     "lamp": 6.025836380090623,
+     "temporal": 7.120938742578053
+    },
+    "validation": {
+     "mae": 11.46895345211029,
+     "gradient": 2.7613603578805925,
+     "edge_ratio": 0.25168886020779613,
+     "contrast": 0.28867918698489664,
+     "false_per_million": 265.4851827392578,
+     "vehicle": 8.106662523807902,
+     "lamp": 7.788779669845856,
+     "temporal": 6.673271067153012
+    },
+    "development": {
+     "mae": 8.026551520824432,
+     "gradient": 2.0863383561372757,
+     "edge_ratio": 0.3954876637458801,
+     "contrast": 0.34481690332293513,
+     "false_per_million": 100.27364999771117,
+     "vehicle": 21.346574094953716,
+     "lamp": 10.186003137228486,
+     "temporal": 4.259189595608866
+    },
+    "added": {
+     "mae": 9.152315313082475,
+     "gradient": 2.563493733486304,
+     "edge_ratio": 0.3127869854476303,
+     "contrast": 0.30542091374844316,
+     "false_per_million": 312.13539801867194,
+     "vehicle": 13.699176397875629,
+     "lamp": 6.471702313034564,
+     "temporal": 4.199350740646313
+    },
+    "blind": {
+     "mae": 10.736090786457064,
+     "gradient": 2.5645306415557863,
+     "edge_ratio": 0.29658369117975236,
+     "contrast": 0.2916664061695337,
+     "false_per_million": 337.2100549888611,
+     "vehicle": 20.590684345936303,
+     "lamp": 7.2781679849977134,
+     "temporal": 3.8517492810044893
+    },
+    "dev": {
+     "mae": 12.172289843559266,
+     "gradient": 2.796862340211868,
+     "edge_ratio": 0.22891325509548185,
+     "contrast": 0.29578236551582815,
+     "false_per_million": 457.03348236656194,
+     "vehicle": 19.954702843300538,
+     "lamp": 8.178578077059765,
+     "temporal": 4.467687841230593
+    }
+   }
+  },
+  "videos": 1984,
+  "evidence": "79ad426b94ff0c2267e5d0fa429d38816b34550bd55cdd7dabd97bcc9e785e29",
+  "curve": {
+   "first": 0.10980887553095818,
+   "last": 0.08749955186247825,
+   "median_step": 0.21711710799718276,
+   "lr": [
+    1.9999999999999998e-05,
+    4e-06
+   ],
+   "grad_peak": 5.8609232902526855
+  },
+  "resources": {
+   "gpu_used_mib": 13206,
+   "gpu_temp_c": 63,
+   "min_available_kib": 29780032,
+   "bytes": 31948861440
+  },
+  "source": "4fe7031311b49f541b410b3b6f869122199dd821c2d6b0a32e12ac85c77e55df",
+  "result": "bb0634b53229f71dd8ac96045c914e3592f0be7db4c67b1e7cc3d416af162c08"
+ },
+ "selection": [
+  {
+   "epoch": 15,
+   "validation": {
+    "mae": 12.631266813755035,
+    "gradient": 2.8044722855091093,
+    "edge_ratio": 0.22526507679373026,
+    "contrast": 0.269340539932251,
+    "false_per_million": 323.3222521133423,
+    "vehicle": 9.257048051024872,
+    "lamp": 8.597636846704958,
+    "temporal": 6.96358306845948
+   },
+   "guard": 15.435739099264143,
+   "dev": {
+    "near_side": {
+     "mae": 38.97325353865978,
+     "gradient": 6.365292281551099,
+     "edge_ratio": 0.05078296866860754,
+     "pixels": 11152598
+    },
+    "lead": {
+     "mae": 17.893543506336506,
+     "gradient": 6.999340821030697,
+     "edge_ratio": 0.2306616525782379,
+     "pixels": 1833266
+    },
+    "far": {
+     "mae": 36.115829901821996,
+     "gradient": 12.03059071821511,
+     "edge_ratio": 0.22288064554997272,
+     "pixels": 60044
+    },
+    "rare": {
+     "mae": 55.78912193541664,
+     "gradient": 7.816735099844028,
+     "edge_ratio": 0.017600700927258232,
+     "pixels": 4740571
+    }
+   },
+   "score": 45.49592695071897
+  },
+  {
+   "epoch": 16,
+   "validation": {
+    "mae": 11.661573750972748,
+    "gradient": 2.779032098770142,
+    "edge_ratio": 0.2455869084224105,
+    "contrast": 0.2896791388988495,
+    "false_per_million": 296.37628771209717,
+    "vehicle": 9.408887824258013,
+    "lamp": 8.03796271744769,
+    "temporal": 6.658720254483493
+   },
+   "guard": 14.440605849742889,
+   "dev": {
+    "near_side": {
+     "mae": 34.548124442618665,
+     "gradient": 6.105404169125971,
+     "edge_ratio": 0.05549578071701813,
+     "pixels": 11152598
+    },
+    "lead": {
+     "mae": 16.663635078051957,
+     "gradient": 6.682863383865988,
+     "edge_ratio": 0.23980902612586202,
+     "pixels": 1833266
+    },
+    "far": {
+     "mae": 19.654978991968388,
+     "gradient": 10.502155800910973,
+     "edge_ratio": 0.30826883830780694,
+     "pixels": 60044
+    },
+    "rare": {
+     "mae": 35.081579716346404,
+     "gradient": 7.759759830935423,
+     "edge_ratio": 0.029615824228070443,
+     "pixels": 4740571
+    }
+   },
+   "score": 34.24962535345594
+  },
+  {
+   "epoch": 17,
+   "validation": {
+    "mae": 11.733962610721587,
+    "gradient": 2.781175842523575,
+    "edge_ratio": 0.24453942358493802,
+    "contrast": 0.29625117863714695,
+    "false_per_million": 319.5465156669617,
+    "vehicle": 8.823534258407964,
+    "lamp": 7.942828264847419,
+    "temporal": 6.751191260478045
+   },
+   "guard": 14.515138453245163,
+   "dev": {
+    "near_side": {
+     "mae": 33.8276220090153,
+     "gradient": 6.1951488214779715,
+     "edge_ratio": 0.06981497916960439,
+     "pixels": 11152598
+    },
+    "lead": {
+     "mae": 15.658965023010845,
+     "gradient": 6.6865858772863636,
+     "edge_ratio": 0.26619107250420326,
+     "pixels": 1833266
+    },
+    "far": {
+     "mae": 24.118360077609754,
+     "gradient": 11.015140884013523,
+     "edge_ratio": 0.2748257991072085,
+     "pixels": 60044
+    },
+    "rare": {
+     "mae": 37.43449958925702,
+     "gradient": 7.724671333263237,
+     "edge_ratio": 0.03713420782656262,
+     "pixels": 4740571
+    }
+   },
+   "score": 35.6652484037335
+  },
+  {
+   "epoch": 18,
+   "validation": {
+    "mae": 11.489069942951202,
+    "gradient": 2.763386788249016,
+    "edge_ratio": 0.2456122190654278,
+    "contrast": 0.2839945980459452,
+    "false_per_million": 253.03730729675294,
+    "vehicle": 7.964896042276443,
+    "lamp": 7.762733097888654,
+    "temporal": 6.653462075544215
+   },
+   "guard": 14.252456731200219,
+   "dev": {
+    "near_side": {
+     "mae": 34.67910321209462,
+     "gradient": 6.328613321770288,
+     "edge_ratio": 0.07464638973868476,
+     "pixels": 11152598
+    },
+    "lead": {
+     "mae": 16.338327198562567,
+     "gradient": 6.6902942726301315,
+     "edge_ratio": 0.28797104747041813,
+     "pixels": 1833266
+    },
+    "far": {
+     "mae": 23.78947333153604,
+     "gradient": 11.218747380727311,
+     "edge_ratio": 0.29588946998739446,
+     "pixels": 60044
+    },
+    "rare": {
+     "mae": 35.265074773725836,
+     "gradient": 7.801664244931451,
+     "edge_ratio": 0.06279847077407615,
+     "pixels": 4740571
+    }
+   },
+   "score": 35.52782443399457
+  },
+  {
+   "epoch": 19,
+   "validation": {
+    "mae": 11.441729793071747,
+    "gradient": 2.767993339061737,
+    "edge_ratio": 0.2532935524508356,
+    "contrast": 0.29502351984381675,
+    "false_per_million": 324.69050817489625,
+    "vehicle": 8.409578176551557,
+    "lamp": 8.030046201100019,
+    "temporal": 6.684504156875468
+   },
+   "guard": 14.209723132133485,
+   "dev": {
+    "near_side": {
+     "mae": 33.992597843009314,
+     "gradient": 6.201830306884182,
+     "edge_ratio": 0.07703320508187872,
+     "pixels": 11152598
+    },
+    "lead": {
+     "mae": 15.709674666687759,
+     "gradient": 6.71149088672248,
+     "edge_ratio": 0.2778777682420125,
+     "pixels": 1833266
+    },
+    "far": {
+     "mae": 23.50158165262141,
+     "gradient": 11.298864298860687,
+     "edge_ratio": 0.2841556679253671,
+     "pixels": 60044
+    },
+    "rare": {
+     "mae": 38.896351257547614,
+     "gradient": 7.861868931097857,
+     "edge_ratio": 0.04534125047932832,
+     "pixels": 4740571
+    }
+   },
+   "score": 36.04356496085783
+  },
+  {
+   "epoch": 20,
+   "validation": {
+    "mae": 11.46895345211029,
+    "gradient": 2.7613603578805925,
+    "edge_ratio": 0.25168886020779613,
+    "contrast": 0.28867918698489664,
+    "false_per_million": 265.4851827392578,
+    "vehicle": 8.106662523807902,
+    "lamp": 7.788779669845856,
+    "temporal": 6.673271067153012
+   },
+   "guard": 14.230313809990882,
+   "dev": {
+    "near_side": {
+     "mae": 33.98999066742117,
+     "gradient": 6.267691511920138,
+     "edge_ratio": 0.08105238428839942,
+     "pixels": 11152598
+    },
+    "lead": {
+     "mae": 15.889479810213029,
+     "gradient": 6.6397611980859,
+     "edge_ratio": 0.29578064461425707,
+     "pixels": 1833266
+    },
+    "far": {
+     "mae": 25.434627171844813,
+     "gradient": 11.479742343540458,
+     "edge_ratio": 0.2900536084680864,
+     "pixels": 60044
+    },
+    "rare": {
+     "mae": 36.188248410387295,
+     "gradient": 7.800743156906452,
+     "edge_ratio": 0.072700643521725,
+     "pixels": 4740571
+    }
+   },
+   "score": 35.92257106757982
+  }
+ ],
+ "elapsed_s": {
+  "m27train01": 34443.439688930994,
+  "s27supportA": 60.805860978987766,
+  "s27verifyA": 409.6338648600067,
+  "s27compareA": 204.77215741398686,
+  "s27detailA": 3.232273913003155
+ },
+ "comparison": {
+  "baseline": "dbb389328bfce8938667a26a40317ebf0b1812cb2fedb77ed176abe44562fe9a",
+  "selected": "45b0295c3623bf3e69abadab7026ba040946e573c286ab8e12a251ecb143d97a",
+  "catalog": "f8628e3296b5c14b9467ef8c7163bda31cb7e162fc15d2646c65cfb3303e621c",
+  "groups": {
+   "blind/parent": {
+    "ego": {
+     "mae": 8.63300849476712,
+     "pixels": 14428000,
+     "gradient": 3.6001188760806917,
+     "signed_strong_ratio": 0.7673742235903337,
+     "motion_residual": 1.830034001601642,
+     "motion_support": 14079300
+    },
+    "scripted": {
+     "mae": 45.213655724001065,
+     "pixels": 18943004,
+     "gradient": 6.911200028915676,
+     "signed_strong_ratio": 0.04846332351711338,
+     "motion_residual": 4.541394307216904,
+     "motion_support": 18459239
+    },
+    "near_side": {
+     "mae": 42.00015697633774,
+     "pixels": 9626849,
+     "gradient": 6.551780774328633,
+     "signed_strong_ratio": 0.02757506594611434,
+     "motion_residual": 5.4621182924724865,
+     "motion_support": 9397413
+    },
+    "lead": {
+     "mae": 21.624049002319232,
+     "pixels": 2155023,
+     "gradient": 7.033693112366299,
+     "signed_strong_ratio": 0.25899009910416354,
+     "motion_residual": 4.3652946448643695,
+     "motion_support": 2087324
+    },
+    "far": {
+     "mae": 31.23345102588897,
+     "pixels": 82989,
+     "gradient": 10.711544729002453,
+     "signed_strong_ratio": 0.13793794617966024,
+     "motion_residual": 3.1215608425031665,
+     "motion_support": 78950
+    },
+    "rare": {
+     "mae": 57.73255793838523,
+     "pixels": 6879965,
+     "gradient": 7.296159013121611,
+     "signed_strong_ratio": 0.012287296231878415,
+     "motion_residual": 3.3042167761399575,
+     "motion_support": 6713141
+    },
+    "background": {
+     "mae": 11.789243824935566,
+     "pixels": 769854558,
+     "gradient": 2.906998170413256,
+     "signed_strong_ratio": 0.15062056468544302,
+     "motion_residual": 2.0305911527823777,
+     "motion_support": 673862886
+    },
+    "markings": {
+     "mae": 22.435537030604564,
+     "pixels": 895136,
+     "gradient": 8.169069448574882,
+     "signed_strong_ratio": 0.25416346996318595,
+     "motion_residual": 4.282617561944908,
+     "motion_support": 882426
+    },
+    "sidewalk": {
+     "mae": 17.482717975186986,
+     "pixels": 49006461,
+     "gradient": 2.8038595749884823,
+     "signed_strong_ratio": 0.0652817314229372,
+     "motion_residual": 1.7059695156687456,
+     "motion_support": 47911589
+    },
+    "building": {
+     "mae": 23.184155389176983,
+     "pixels": 59424692,
+     "gradient": 3.879361081012292,
+     "signed_strong_ratio": 0.07041934659239842,
+     "motion_residual": 2.5644182564373863,
+     "motion_support": 54759679
+    },
+    "vegetation": {
+     "mae": 16.401862729464593,
+     "pixels": 119746252,
+     "gradient": 4.337493745938741,
+     "signed_strong_ratio": 0.025473941596797025,
+     "motion_residual": 3.2269802262804657,
+     "motion_support": 84639451
+    },
+    "guardrail": {
+     "mae": 19.45678041750303,
+     "pixels": 30342678,
+     "gradient": 5.047881989556317,
+     "signed_strong_ratio": 0.04723926253092037,
+     "motion_residual": 2.8088701718733944,
+     "motion_support": 27948392
+    },
+    "wall": {
+     "mae": 10.287126988661143,
+     "pixels": 82689362,
+     "gradient": 3.2587772234765535,
+     "signed_strong_ratio": 0.04916326439791692,
+     "motion_residual": 2.487258395370223,
+     "motion_support": 80401057
+    }
+   },
+   "blind/continued": {
+    "ego": {
+     "mae": 8.406336085866025,
+     "pixels": 14428000,
+     "gradient": 3.545057136746089,
+     "signed_strong_ratio": 0.7629995825609761,
+     "motion_residual": 1.818523183747594,
+     "motion_support": 14079300
+    },
+    "scripted": {
+     "mae": 34.61603910357222,
+     "pixels": 18943004,
+     "gradient": 6.628699602223263,
+     "signed_strong_ratio": 0.0641077683476221,
+     "motion_residual": 4.245586350269674,
+     "motion_support": 18459239
+    },
+    "near_side": {
+     "mae": 38.740396133901136,
+     "pixels": 9626849,
+     "gradient": 6.196729123990271,
+     "signed_strong_ratio": 0.036014644575027316,
+     "motion_residual": 5.0010296284466795,
+     "motion_support": 9397413
+    },
+    "lead": {
+     "mae": 19.351611248754654,
+     "pixels": 2155023,
+     "gradient": 6.793094904263875,
+     "signed_strong_ratio": 0.27919683859809474,
+     "motion_residual": 4.2970904027043115,
+     "motion_support": 2087324
+    },
+    "far": {
+     "mae": 30.94243796617624,
+     "pixels": 82989,
+     "gradient": 10.658348539102183,
+     "signed_strong_ratio": 0.1637446459795307,
+     "motion_residual": 3.3325848910505065,
+     "motion_support": 78950
+    },
+    "rare": {
+     "mae": 33.95428025319715,
+     "pixels": 6879965,
+     "gradient": 7.094738520816757,
+     "signed_strong_ratio": 0.03388735669832536,
+     "motion_residual": 3.1577534610905778,
+     "motion_support": 6713141
+    },
+    "background": {
+     "mae": 10.967894699403729,
+     "pixels": 769854558,
+     "gradient": 2.849228422226545,
+     "signed_strong_ratio": 0.21114194391099295,
+     "motion_residual": 1.9862659623459364,
+     "motion_support": 673862886
+    },
+    "markings": {
+     "mae": 22.78282069201908,
+     "pixels": 895136,
+     "gradient": 7.578280963776206,
+     "signed_strong_ratio": 0.3897666152990227,
+     "motion_residual": 3.519147479383629,
+     "motion_support": 882426
+    },
+    "sidewalk": {
+     "mae": 11.654820481221854,
+     "pixels": 49006461,
+     "gradient": 2.7418247753405,
+     "signed_strong_ratio": 0.1376203375271303,
+     "motion_residual": 1.6448276774174615,
+     "motion_support": 47911589
+    },
+    "building": {
+     "mae": 22.389431348176483,
+     "pixels": 59424692,
+     "gradient": 3.835285231524041,
+     "signed_strong_ratio": 0.07630990130952425,
+     "motion_residual": 2.3996524698796495,
+     "motion_support": 54759679
+    },
+    "vegetation": {
+     "mae": 15.141309791918372,
+     "pixels": 119746252,
+     "gradient": 4.316815615209513,
+     "signed_strong_ratio": 0.03436166845391195,
+     "motion_residual": 3.148456461461545,
+     "motion_support": 84639451
+    },
+    "guardrail": {
+     "mae": 11.651603539245942,
+     "pixels": 30342678,
+     "gradient": 4.2627881874918145,
+     "signed_strong_ratio": 0.2683784738887373,
+     "motion_residual": 2.85621313875589,
+     "motion_support": 27948392
+    },
+    "wall": {
+     "mae": 9.341391267702033,
+     "pixels": 82689362,
+     "gradient": 3.243573533239125,
+     "signed_strong_ratio": 0.08497977789503063,
+     "motion_residual": 2.543264199761298,
+     "motion_support": 80401057
+    }
+   },
+   "development/legacy": {
+    "ego": {
+     "mae": 5.088962509963266,
+     "pixels": 2885600,
+     "gradient": 2.8967956608300742,
+     "signed_strong_ratio": 0.8875586903736927,
+     "motion_residual": 1.7120470257088791,
+     "motion_support": 2809224
+    },
+    "scripted": {
+     "mae": 27.871715098538786,
+     "pixels": 5902346,
+     "gradient": 5.69426415889999,
+     "signed_strong_ratio": 0.08034880937957972,
+     "motion_residual": 6.65957507956542,
+     "motion_support": 5743387
+    },
+    "near_side": {
+     "mae": 28.27275873565514,
+     "pixels": 5367428,
+     "gradient": 5.595434078238979,
+     "signed_strong_ratio": 0.06355086488116622,
+     "motion_residual": 6.571987872506774,
+     "motion_support": 5238294
+    },
+    "lead": null,
+    "far": null,
+    "rare": null,
+    "background": {
+     "mae": 8.128859517650833,
+     "pixels": 141914042,
+     "gradient": 2.5215948340829595,
+     "signed_strong_ratio": 0.29552745817353865,
+     "motion_residual": 1.9483102370281138,
+     "motion_support": 128465858
+    },
+    "markings": {
+     "mae": 11.764042664044133,
+     "pixels": 133133,
+     "gradient": 3.988372624632535,
+     "signed_strong_ratio": 0.841315811791132,
+     "motion_residual": 3.529598074735433,
+     "motion_support": 131571
+    },
+    "sidewalk": {
+     "mae": 104.89219985061959,
+     "pixels": 1509,
+     "gradient": 13.583712425422117,
+     "signed_strong_ratio": 0.006167153608349854,
+     "motion_residual": 6.925362073035337,
+     "motion_support": 1388
+    },
+    "building": {
+     "mae": 13.438215522363558,
+     "pixels": 43022,
+     "gradient": 5.3579687059027945,
+     "signed_strong_ratio": 0.07714608340855003,
+     "motion_residual": 2.682870478379099,
+     "motion_support": 3040
+    },
+    "vegetation": {
+     "mae": 14.03106140247066,
+     "pixels": 26008758,
+     "gradient": 3.9300117758852275,
+     "signed_strong_ratio": 0.04063600961570636,
+     "motion_residual": 3.350295388067056,
+     "motion_support": 19076600
+    },
+    "guardrail": {
+     "mae": 12.379528368312616,
+     "pixels": 12889963,
+     "gradient": 4.198566696834659,
+     "signed_strong_ratio": 0.1719652806215758,
+     "motion_residual": 2.9279663101394,
+     "motion_support": 12423033
+    },
+    "wall": {
+     "mae": 9.550915036571292,
+     "pixels": 9346539,
+     "gradient": 3.3296804516870764,
+     "signed_strong_ratio": 0.26804251979681964,
+     "motion_residual": 2.2862096639986036,
+     "motion_support": 9097611
+    }
+   },
+   "development/parent": {
+    "ego": {
+     "mae": 5.308175211611103,
+     "pixels": 2885600,
+     "gradient": 2.9585948542781666,
+     "signed_strong_ratio": 0.8819606640645716,
+     "motion_residual": 1.7295796226778284,
+     "motion_support": 2809224
+    },
+    "scripted": {
+     "mae": 28.090667856899614,
+     "pixels": 5902346,
+     "gradient": 5.694021991808934,
+     "signed_strong_ratio": 0.07927597961734555,
+     "motion_residual": 6.759571257778729,
+     "motion_support": 5743387
+    },
+    "near_side": {
+     "mae": 28.5032185457355,
+     "pixels": 5367428,
+     "gradient": 5.593719785452276,
+     "signed_strong_ratio": 0.06321289799101842,
+     "motion_residual": 6.69203990841293,
+     "motion_support": 5238294
+    },
+    "lead": null,
+    "far": null,
+    "rare": null,
+    "background": {
+     "mae": 9.356216603287221,
+     "pixels": 141914042,
+     "gradient": 2.6053747276249846,
+     "signed_strong_ratio": 0.21967957031932234,
+     "motion_residual": 1.922467055410162,
+     "motion_support": 128465858
+    },
+    "markings": {
+     "mae": 12.994091786972426,
+     "pixels": 133133,
+     "gradient": 5.484006726719129,
+     "signed_strong_ratio": 0.592408648287156,
+     "motion_residual": 3.786744287616691,
+     "motion_support": 131571
+    },
+    "sidewalk": {
+     "mae": 112.37728857567485,
+     "pixels": 1509,
+     "gradient": 13.495096397349855,
+     "signed_strong_ratio": 0.009672354166600793,
+     "motion_residual": 5.643715696307355,
+     "motion_support": 1388
+    },
+    "building": {
+     "mae": 12.82757313064959,
+     "pixels": 43022,
+     "gradient": 5.742503887130677,
+     "signed_strong_ratio": 0.005359298705946313,
+     "motion_residual": 2.520270975012528,
+     "motion_support": 3040
+    },
+    "vegetation": {
+     "mae": 14.279037065130138,
+     "pixels": 26008758,
+     "gradient": 3.950861294228347,
+     "signed_strong_ratio": 0.030855112712410565,
+     "motion_residual": 3.35649790187979,
+     "motion_support": 19076600
+    },
+    "guardrail": {
+     "mae": 18.182101841564634,
+     "pixels": 12889963,
+     "gradient": 4.630655565380937,
+     "signed_strong_ratio": 0.018928513746154143,
+     "motion_residual": 2.698259471187511,
+     "motion_support": 12423033
+    },
+    "wall": {
+     "mae": 13.373656320804953,
+     "pixels": 9346539,
+     "gradient": 3.5197173935444876,
+     "signed_strong_ratio": 0.09846866955012445,
+     "motion_residual": 2.3507227611732353,
+     "motion_support": 9097611
+    }
+   },
+   "development/continued": {
+    "ego": {
+     "mae": 4.752393295588439,
+     "pixels": 2885600,
+     "gradient": 2.880016979616955,
+     "signed_strong_ratio": 0.8649586206414486,
+     "motion_residual": 1.7060820777374819,
+     "motion_support": 2809224
+    },
+    "scripted": {
+     "mae": 31.25521953474093,
+     "pixels": 5902346,
+     "gradient": 5.591282105605504,
+     "signed_strong_ratio": 0.06231243729282729,
+     "motion_residual": 6.844750362460339,
+     "motion_support": 5743387
+    },
+    "near_side": {
+     "mae": 31.876819027660922,
+     "pixels": 5367428,
+     "gradient": 5.481083587923828,
+     "signed_strong_ratio": 0.046301321574557415,
+     "motion_residual": 6.767197261646635,
+     "motion_support": 5238294
+    },
+    "lead": null,
+    "far": null,
+    "rare": null,
+    "background": {
+     "mae": 7.782459483466759,
+     "pixels": 141914042,
+     "gradient": 2.534730488356447,
+     "signed_strong_ratio": 0.2783676285074879,
+     "motion_residual": 1.8490371309394906,
+     "motion_support": 128465858
+    },
+    "markings": {
+     "mae": 11.047435515025388,
+     "pixels": 133133,
+     "gradient": 4.256240232849169,
+     "signed_strong_ratio": 0.7818407976347945,
+     "motion_residual": 3.390235482967312,
+     "motion_support": 131571
+    },
+    "sidewalk": {
+     "mae": 100.4777097303872,
+     "pixels": 1509,
+     "gradient": 13.482003075092429,
+     "signed_strong_ratio": 0.010152060770283968,
+     "motion_residual": 5.250756843632855,
+     "motion_support": 1388
+    },
+    "building": {
+     "mae": 12.202310783095752,
+     "pixels": 43022,
+     "gradient": 5.413438870805583,
+     "signed_strong_ratio": 0.07067125375312586,
+     "motion_residual": 2.6118972602643464,
+     "motion_support": 3040
+    },
+    "vegetation": {
+     "mae": 13.531365261655324,
+     "pixels": 26008758,
+     "gradient": 3.932250326528583,
+     "signed_strong_ratio": 0.038591284492136065,
+     "motion_residual": 3.245863911808184,
+     "motion_support": 19076600
+    },
+    "guardrail": {
+     "mae": 13.161947419864587,
+     "pixels": 12889963,
+     "gradient": 4.344733838869177,
+     "signed_strong_ratio": 0.12475603184128467,
+     "motion_residual": 2.7306372943507435,
+     "motion_support": 12423033
+    },
+    "wall": {
+     "mae": 9.024134775984994,
+     "pixels": 9346539,
+     "gradient": 3.3362716617620167,
+     "signed_strong_ratio": 0.19788441652585986,
+     "motion_residual": 2.121789373468485,
+     "motion_support": 9097611
+    }
+   },
+   "validation/legacy": {
+    "ego": {
+     "mae": 7.578678943904309,
+     "pixels": 14422320,
+     "gradient": 3.5261431520021755,
+     "signed_strong_ratio": 0.8001087899079896,
+     "motion_residual": 1.7946733548296074,
+     "motion_support": 14025105
+    },
+    "scripted": {
+     "mae": 14.091068761125515,
+     "pixels": 1880812,
+     "gradient": 7.173800100465176,
+     "signed_strong_ratio": 0.3527852347898348,
+     "motion_residual": 2.529107171396534,
+     "motion_support": 1804367
+    },
+    "near_side": null,
+    "lead": {
+     "mae": 14.151326345938003,
+     "pixels": 1801072,
+     "gradient": 7.145735413693736,
+     "signed_strong_ratio": 0.3573677788749721,
+     "motion_residual": 2.502175423775195,
+     "motion_support": 1728367
+    },
+    "far": null,
+    "rare": null,
+    "background": {
+     "mae": 14.754498413568713,
+     "pixels": 790749660,
+     "gradient": 3.3985287272112092,
+     "signed_strong_ratio": 0.1315600599809806,
+     "motion_residual": 4.362037985033993,
+     "motion_support": 737759245
+    },
+    "markings": {
+     "mae": 8.123826057235725,
+     "pixels": 746414,
+     "gradient": 4.831481168874233,
+     "signed_strong_ratio": 0.5479973835982744,
+     "motion_residual": 3.8915031124477797,
+     "motion_support": 736618
+    },
+    "sidewalk": {
+     "mae": 21.354829378498973,
+     "pixels": 63466122,
+     "gradient": 4.008586937663793,
+     "signed_strong_ratio": 0.02784739415845064,
+     "motion_residual": 4.430540325615379,
+     "motion_support": 60280568
+    },
+    "building": {
+     "mae": 25.76790844654291,
+     "pixels": 48761779,
+     "gradient": 4.212785178397872,
+     "signed_strong_ratio": 0.058106293379170934,
+     "motion_residual": 8.694433803315452,
+     "motion_support": 46300701
+    },
+    "vegetation": {
+     "mae": 17.02270422170576,
+     "pixels": 173076534,
+     "gradient": 5.229647427279591,
+     "signed_strong_ratio": 0.02822974087792575,
+     "motion_residual": 6.737985399812279,
+     "motion_support": 155125163
+    },
+    "guardrail": {
+     "mae": 13.467941175930084,
+     "pixels": 41812462,
+     "gradient": 3.781289850599578,
+     "signed_strong_ratio": 0.1491697064039249,
+     "motion_residual": 4.853643483621318,
+     "motion_support": 38468965
+    },
+    "wall": {
+     "mae": 15.46431063744421,
+     "pixels": 22625538,
+     "gradient": 3.6418382352191343,
+     "signed_strong_ratio": 0.15148439750525852,
+     "motion_residual": 2.8786218879723657,
+     "motion_support": 21857702
+    }
+   },
+   "validation/parent": {
+    "ego": {
+     "mae": 8.581127618077396,
+     "pixels": 14422320,
+     "gradient": 3.6567835191477434,
+     "signed_strong_ratio": 0.7726882911529722,
+     "motion_residual": 1.8047496742225815,
+     "motion_support": 14025105
+    },
+    "scripted": {
+     "mae": 14.585272228829888,
+     "pixels": 1880812,
+     "gradient": 7.210892270362815,
+     "signed_strong_ratio": 0.3562226761062157,
+     "motion_residual": 2.522150444046825,
+     "motion_support": 1804367
+    },
+    "near_side": null,
+    "lead": {
+     "mae": 14.667924034876867,
+     "pixels": 1801072,
+     "gradient": 7.1834738889428875,
+     "signed_strong_ratio": 0.3608638632221055,
+     "motion_residual": 2.4969488235227963,
+     "motion_support": 1728367
+    },
+    "far": null,
+    "rare": null,
+    "background": {
+     "mae": 13.829067611613011,
+     "pixels": 790749660,
+     "gradient": 3.4117390114462873,
+     "signed_strong_ratio": 0.11086751458202625,
+     "motion_residual": 4.121073135789711,
+     "motion_support": 737759245
+    },
+    "markings": {
+     "mae": 9.030328023690082,
+     "pixels": 746414,
+     "gradient": 5.642102370974685,
+     "signed_strong_ratio": 0.44376626762581256,
+     "motion_residual": 4.472957672451155,
+     "motion_support": 736618
+    },
+    "sidewalk": {
+     "mae": 19.755396958081036,
+     "pixels": 63466122,
+     "gradient": 3.9695545606558915,
+     "signed_strong_ratio": 0.023793045038296625,
+     "motion_residual": 3.321482497166417,
+     "motion_support": 60280568
+    },
+    "building": {
+     "mae": 26.143466144352313,
+     "pixels": 48761779,
+     "gradient": 4.214843197921353,
+     "signed_strong_ratio": 0.050854224236312105,
+     "motion_residual": 8.745769371442755,
+     "motion_support": 46300701
+    },
+    "vegetation": {
+     "mae": 18.42042833201178,
+     "pixels": 173076534,
+     "gradient": 5.244233504860787,
+     "signed_strong_ratio": 0.02149476624800811,
+     "motion_residual": 6.863461766354438,
+     "motion_support": 155125163
+    },
+    "guardrail": {
+     "mae": 15.38031703296124,
+     "pixels": 41812462,
+     "gradient": 3.7898759812263223,
+     "signed_strong_ratio": 0.04545093085251213,
+     "motion_residual": 4.989322490026159,
+     "motion_support": 38468965
+    },
+    "wall": {
+     "mae": 16.135388144163684,
+     "pixels": 22625538,
+     "gradient": 3.71849760149068,
+     "signed_strong_ratio": 0.09872617878050094,
+     "motion_residual": 3.0179288323103197,
+     "motion_support": 21857702
+    }
+   },
+   "validation/continued": {
+    "ego": {
+     "mae": 8.863955831568708,
+     "pixels": 14422320,
+     "gradient": 3.5927725815611913,
+     "signed_strong_ratio": 0.7778853351001161,
+     "motion_residual": 1.8030434787743121,
+     "motion_support": 14025105
+    },
+    "scripted": {
+     "mae": 13.64633324762124,
+     "pixels": 1880812,
+     "gradient": 7.128287891824867,
+     "signed_strong_ratio": 0.3341081082067665,
+     "motion_residual": 2.4971443873434906,
+     "motion_support": 1804367
+    },
+    "near_side": null,
+    "lead": {
+     "mae": 13.651963722421286,
+     "pixels": 1801072,
+     "gradient": 7.098780601021832,
+     "signed_strong_ratio": 0.3383052663042407,
+     "motion_residual": 2.4693875712052185,
+     "motion_support": 1728367
+    },
+    "far": null,
+    "rare": null,
+    "background": {
+     "mae": 12.73244087642099,
+     "pixels": 790749660,
+     "gradient": 3.3774915746794765,
+     "signed_strong_ratio": 0.12875429029022903,
+     "motion_residual": 3.831601933365132,
+     "motion_support": 737759245
+    },
+    "markings": {
+     "mae": 12.487459791571716,
+     "pixels": 746414,
+     "gradient": 6.0390226366205155,
+     "signed_strong_ratio": 0.44842671970926584,
+     "motion_residual": 4.254116000731791,
+     "motion_support": 736618
+    },
+    "sidewalk": {
+     "mae": 17.446261952164022,
+     "pixels": 63466122,
+     "gradient": 4.010424640204064,
+     "signed_strong_ratio": 0.0576041480520152,
+     "motion_residual": 3.2081466991153764,
+     "motion_support": 60280568
+    },
+    "building": {
+     "mae": 26.21901241164186,
+     "pixels": 48761779,
+     "gradient": 4.1893631900241886,
+     "signed_strong_ratio": 0.055523851056350215,
+     "motion_residual": 8.355553335151457,
+     "motion_support": 46300701
+    },
+    "vegetation": {
+     "mae": 16.793967471061098,
+     "pixels": 173076534,
+     "gradient": 5.224514588025989,
+     "signed_strong_ratio": 0.028368446280638858,
+     "motion_residual": 6.487771974170303,
+     "motion_support": 155125163
+    },
+    "guardrail": {
+     "mae": 8.266369996111413,
+     "pixels": 41812462,
+     "gradient": 3.471785570032561,
+     "signed_strong_ratio": 0.15352228253714054,
+     "motion_residual": 3.8664367593446225,
+     "motion_support": 38468965
+    },
+    "wall": {
+     "mae": 13.30817977151402,
+     "pixels": 22625538,
+     "gradient": 3.579894467046457,
+     "signed_strong_ratio": 0.12724758122167767,
+     "motion_residual": 2.8094844526354894,
+     "motion_support": 21857702
+    }
+   }
+  },
+  "code": "ca7f0141d7101a48041fbbdcca945766c4651383812486219e8eb922dcc37246",
+  "updates": 0,
+  "blind_records": {
+   "e27blind19b0a1": "5d7b35d06d4e028e284a5a6bbe2811b567da0c53ea4e4faf181ae401377be9b7",
+   "e27blind18b0a0": "91c8228c058e1b7979b85cd2e7c7bffac044a876fa6d269944b52e0f1435e9ae",
+   "e27blind10b0a1": "492d713c53f080fee167b9df601dae5c090c14da554c440d191902dce688102a",
+   "e27blind11b0a1": "798ef3e7006cd7c34091d8c7300025663ae35da7d8c0a3a7c40a42181a222c81",
+   "e27blind13b0a1": "af12065e6955904512e56a7afb8507da11ab4f8e0ad6ec299f4632167947a6db",
+   "e27blind15b0a0": "89a8363d9ec3aee03c649ad0c6a5a75f68a96c5fa2a7878e4e5af628bc66edcf",
+   "e27blind17b0a0": "f43e6e824d5c9921ca9eafc815682240ee994e5f09e70e8568dec5be872f90eb",
+   "e27blind12b0a0": "6102be22868697e134cfd7e3caf837746791d214acc9cb5c624c31c597b63dbf",
+   "e27blind14b0a1": "36a72047e293a3e46df79648aea5770a5fc1ee75e2a1c21e1c67f3a6fbdeda6c",
+   "e27blind16b0a1": "3e127b1d43b1476070c7cbfd2349f43d17e671aea9f0981b0cad86e7c95e81eb"
+  },
+  "detail_code": "b97c2f2ff3c8c6ac3a62d1b4eab0ef31ecc0a29c1e865965b241e2fdf4e7106a"
+ },
+ "interior": {
+  "observations": 1291,
+  "clips": 9,
+  "common": 16198234,
+  "strong": 2065942,
+  "parent": 50009,
+  "continued": 51300,
+  "per_frame_better": 551,
+  "per_frame_worse": 569
+ },
+ "stratified": {
+  "met_center": {
+   "summary": {
+    "observations": 337,
+    "clips": 4,
+    "common": 1058122,
+    "strong": 124180,
+    "parent": 24412,
+    "continued": 27443,
+    "per_frame_better": 288,
+    "per_frame_worse": 39
+   },
+   "cells": [
+    [
+     1,
+     0,
+     0
+    ]
+   ]
+  },
+  "met_side": {
+   "summary": {
+    "observations": 237,
+    "clips": 2,
+    "common": 3012055,
+    "strong": 382717,
+    "parent": 3652,
+    "continued": 9257,
+    "per_frame_better": 127,
+    "per_frame_worse": 28
+   },
+   "cells": [
+    [
+     0,
+     0,
+     0
+    ]
+   ]
+  },
+  "below_center": {
+   "summary": {
+    "observations": 65,
+    "clips": 4,
+    "common": 324839,
+    "strong": 63261,
+    "parent": 7859,
+    "continued": 9204,
+    "per_frame_better": 57,
+    "per_frame_worse": 7
+   },
+   "cells": [
+    [
+     1,
+     0,
+     3
+    ],
+    [
+     1,
+     0,
+     6
+    ],
+    [
+     1,
+     0,
+     7
+    ]
+   ]
+  },
+  "below_side": {
+   "summary": {
+    "observations": 652,
+    "clips": 6,
+    "common": 11803218,
+    "strong": 1495784,
+    "parent": 14086,
+    "continued": 5396,
+    "per_frame_better": 79,
+    "per_frame_worse": 495
+   },
+   "cells": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     3
+    ],
+    [
+     0,
+     0,
+     4
+    ],
+    [
+     0,
+     0,
+     7
+    ],
+    [
+     2,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     4
+    ]
+   ]
+  }
+ },
+ "combined": {
+  "source": "ecef4d276a5cbebac1dfeeb46b4f75ec486fde42d9ff999572003bfae7c98ea1",
+  "columns": [
+   "position",
+   "band",
+   "yaw",
+   "model",
+   "old_frames",
+   "old_groups",
+   "added_frames",
+   "added_groups"
+  ],
+  "exposure": [
+   [
+    0,
+    0,
+    0,
+    "audi.a2",
+    0,
+    0,
+    794,
+    6
+   ],
+   [
+    0,
+    0,
+    0,
+    "audi.etron",
+    0,
+    0,
+    700,
+    5
+   ],
+   [
+    0,
+    0,
+    0,
+    "audi.tt",
+    0,
+    0,
+    956,
+    9
+   ],
+   [
+    0,
+    0,
+    0,
+    "carlamotors.european_hgv",
+    0,
+    0,
+    300,
+    3
+   ],
+   [
+    0,
+    0,
+    0,
+    "carlamotors.firetruck",
+    0,
+    0,
+    200,
+    2
+   ],
+   [
+    0,
+    0,
+    0,
+    "chevrolet.impala",
+    0,
+    0,
+    744,
+    5
+   ],
+   [
+    0,
+    0,
+    0,
+    "citroen.c3",
+    0,
+    0,
+    700,
+    5
+   ],
+   [
+    0,
+    0,
+    0,
+    "dodge.charger_2020",
+    70,
+    1,
+    813,
+    5
+   ],
+   [
+    0,
+    0,
+    0,
+    "dodge.charger_police",
+    0,
+    0,
+    400,
+    3
+   ],
+   [
+    0,
+    0,
+    0,
+    "dodge.charger_police_2020",
+    0,
+    0,
+    700,
+    4
+   ],
+   [
+    0,
+    0,
+    0,
+    "ford.ambulance",
+    0,
+    0,
+    200,
+    2
+   ],
+   [
+    0,
+    0,
+    0,
+    "ford.crown",
+    0,
+    0,
+    700,
+    4
+   ],
+   [
+    0,
+    0,
+    0,
+    "ford.mustang",
+    0,
+    0,
+    700,
+    5
+   ],
+   [
+    0,
+    0,
+    0,
+    "jeep.wrangler_rubicon",
+    0,
+    0,
+    500,
+    4
+   ],
+   [
+    0,
+    0,
+    0,
+    "lincoln.mkz_2017",
+    0,
+    0,
+    500,
+    4
+   ],
+   [
+    0,
+    0,
+    0,
+    "lincoln.mkz_2020",
+    0,
+    0,
+    542,
+    5
+   ],
+   [
+    0,
+    0,
+    0,
+    "mercedes.coupe_2020",
+    0,
+    0,
+    792,
+    5
+   ],
+   [
+    0,
+    0,
+    0,
+    "mercedes.sprinter",
+    0,
+    0,
+    200,
+    2
+   ],
+   [
+    0,
+    0,
+    0,
+    "mini.cooper_s",
+    0,
+    0,
+    400,
+    3
+   ],
+   [
+    0,
+    0,
+    0,
+    "mini.cooper_s_2021",
+    0,
+    0,
+    500,
+    4
+   ],
+   [
+    0,
+    0,
+    0,
+    "mitsubishi.fusorosa",
+    0,
+    0,
+    300,
+    3
+   ],
+   [
+    0,
+    0,
+    0,
+    "nissan.micra",
+    0,
+    0,
+    900,
+    6
+   ],
+   [
+    0,
+    0,
+    0,
+    "nissan.patrol",
+    0,
+    0,
+    456,
+    3
+   ],
+   [
+    0,
+    0,
+    0,
+    "nissan.patrol_2021",
+    0,
+    0,
+    300,
+    2
+   ],
+   [
+    0,
+    0,
+    0,
+    "seat.leon",
+    0,
+    0,
+    553,
+    5
+   ],
+   [
+    0,
+    0,
+    0,
+    "tesla.model3",
+    73,
+    2,
+    932,
+    9
+   ],
+   [
+    0,
+    0,
+    0,
+    "toyota.prius",
+    0,
+    0,
+    400,
+    3
+   ],
+   [
+    0,
+    0,
+    0,
+    "volkswagen.t2",
+    0,
+    0,
+    700,
+    5
+   ],
+   [
+    0,
+    0,
+    0,
+    "volkswagen.t2_2021",
+    0,
+    0,
+    600,
+    4
+   ],
+   [
+    0,
+    0,
+    1,
+    "audi.tt",
+    0,
+    0,
+    22,
+    2
+   ],
+   [
+    0,
+    0,
+    1,
+    "citroen.c3",
+    0,
+    0,
+    273,
+    2
+   ],
+   [
+    0,
+    0,
+    1,
+    "dodge.charger_2020",
+    0,
+    0,
+    164,
+    1
+   ],
+   [
+    0,
+    0,
+    1,
+    "dodge.charger_police",
+    0,
+    0,
+    246,
+    3
+   ],
+   [
+    0,
+    0,
+    1,
+    "ford.mustang",
+    0,
+    0,
+    200,
+    1
+   ],
+   [
+    0,
+    0,
+    1,
+    "jeep.wrangler_rubicon",
+    0,
+    0,
+    190,
+    1
+   ],
+   [
+    0,
+    0,
+    1,
+    "lincoln.mkz_2017",
+    0,
+    0,
+    82,
+    1
+   ],
+   [
+    0,
+    0,
+    1,
+    "nissan.patrol_2021",
+    0,
+    0,
+    346,
+    3
+   ],
+   [
+    0,
+    0,
+    1,
+    "toyota.prius",
+    0,
+    0,
+    75,
+    1
+   ],
+   [
+    0,
+    0,
+    1,
+    "volkswagen.t2_2021",
+    0,
+    0,
+    82,
+    1
+   ],
+   [
+    0,
+    0,
+    2,
+    "audi.etron",
+    0,
+    0,
+    332,
+    2
+   ],
+   [
+    0,
+    0,
+    2,
+    "chevrolet.impala",
+    0,
+    0,
+    200,
+    1
+   ],
+   [
+    0,
+    0,
+    2,
+    "citroen.c3",
+    0,
+    0,
+    150,
+    2
+   ],
+   [
+    0,
+    0,
+    2,
+    "dodge.charger_2020",
+    313,
+    6,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    2,
+    "dodge.charger_police",
+    0,
+    0,
+    100,
+    1
+   ],
+   [
+    0,
+    0,
+    2,
+    "dodge.charger_police_2020",
+    0,
+    0,
+    73,
+    1
+   ],
+   [
+    0,
+    0,
+    2,
+    "ford.crown",
+    0,
+    0,
+    262,
+    2
+   ],
+   [
+    0,
+    0,
+    2,
+    "lincoln.mkz_2020",
+    138,
+    3,
+    96,
+    2
+   ],
+   [
+    0,
+    0,
+    2,
+    "mercedes.coupe_2020",
+    0,
+    0,
+    86,
+    1
+   ],
+   [
+    0,
+    0,
+    2,
+    "nissan.patrol_2021",
+    0,
+    0,
+    151,
+    2
+   ],
+   [
+    0,
+    0,
+    2,
+    "seat.leon",
+    0,
+    0,
+    136,
+    2
+   ],
+   [
+    0,
+    0,
+    2,
+    "tesla.model3",
+    158,
+    3,
+    146,
+    2
+   ],
+   [
+    0,
+    0,
+    2,
+    "volkswagen.t2",
+    0,
+    0,
+    352,
+    2
+   ],
+   [
+    0,
+    0,
+    2,
+    "volkswagen.t2_2021",
+    0,
+    0,
+    73,
+    1
+   ],
+   [
+    0,
+    0,
+    3,
+    "audi.tt",
+    0,
+    0,
+    73,
+    1
+   ],
+   [
+    0,
+    0,
+    3,
+    "dodge.charger_2020",
+    56,
+    1,
+    42,
+    1
+   ],
+   [
+    0,
+    0,
+    3,
+    "dodge.charger_police_2020",
+    0,
+    0,
+    290,
+    2
+   ],
+   [
+    0,
+    0,
+    3,
+    "lincoln.mkz_2017",
+    0,
+    0,
+    82,
+    1
+   ],
+   [
+    0,
+    0,
+    3,
+    "lincoln.mkz_2020",
+    98,
+    2,
+    73,
+    1
+   ],
+   [
+    0,
+    0,
+    3,
+    "mercedes.coupe_2020",
+    0,
+    0,
+    145,
+    2
+   ],
+   [
+    0,
+    0,
+    3,
+    "mini.cooper_s",
+    0,
+    0,
+    146,
+    1
+   ],
+   [
+    0,
+    0,
+    3,
+    "mini.cooper_s_2021",
+    0,
+    0,
+    136,
+    1
+   ],
+   [
+    0,
+    0,
+    3,
+    "nissan.micra",
+    0,
+    0,
+    146,
+    2
+   ],
+   [
+    0,
+    0,
+    3,
+    "nissan.patrol",
+    0,
+    0,
+    73,
+    1
+   ],
+   [
+    0,
+    0,
+    3,
+    "tesla.model3",
+    225,
+    4,
+    82,
+    1
+   ],
+   [
+    0,
+    0,
+    4,
+    "audi.a2",
+    0,
+    0,
+    128,
+    1
+   ],
+   [
+    0,
+    0,
+    4,
+    "audi.etron",
+    0,
+    0,
+    90,
+    1
+   ],
+   [
+    0,
+    0,
+    4,
+    "audi.tt",
+    0,
+    0,
+    55,
+    1
+   ],
+   [
+    0,
+    0,
+    4,
+    "chevrolet.impala",
+    0,
+    0,
+    150,
+    1
+   ],
+   [
+    0,
+    0,
+    4,
+    "dodge.charger_2020",
+    59,
+    1,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    4,
+    "dodge.charger_police",
+    0,
+    0,
+    114,
+    1
+   ],
+   [
+    0,
+    0,
+    4,
+    "ford.crown",
+    0,
+    0,
+    177,
+    2
+   ],
+   [
+    0,
+    0,
+    4,
+    "ford.mustang",
+    0,
+    0,
+    180,
+    1
+   ],
+   [
+    0,
+    0,
+    4,
+    "jeep.wrangler_rubicon",
+    0,
+    0,
+    162,
+    1
+   ],
+   [
+    0,
+    0,
+    4,
+    "lincoln.mkz_2017",
+    0,
+    0,
+    346,
+    3
+   ],
+   [
+    0,
+    0,
+    4,
+    "lincoln.mkz_2020",
+    55,
+    1,
+    421,
+    4
+   ],
+   [
+    0,
+    0,
+    4,
+    "mini.cooper_s",
+    0,
+    0,
+    288,
+    2
+   ],
+   [
+    0,
+    0,
+    4,
+    "nissan.patrol",
+    0,
+    0,
+    480,
+    4
+   ],
+   [
+    0,
+    0,
+    4,
+    "nissan.patrol_2021",
+    0,
+    0,
+    182,
+    1
+   ],
+   [
+    0,
+    0,
+    4,
+    "seat.leon",
+    0,
+    0,
+    362,
+    2
+   ],
+   [
+    0,
+    0,
+    4,
+    "tesla.model3",
+    0,
+    0,
+    402,
+    3
+   ],
+   [
+    0,
+    0,
+    4,
+    "toyota.prius",
+    0,
+    0,
+    110,
+    1
+   ],
+   [
+    0,
+    0,
+    4,
+    "volkswagen.t2",
+    0,
+    0,
+    177,
+    2
+   ],
+   [
+    0,
+    0,
+    4,
+    "volkswagen.t2_2021",
+    0,
+    0,
+    91,
+    1
+   ],
+   [
+    0,
+    0,
+    5,
+    "audi.tt",
+    0,
+    0,
+    148,
+    2
+   ],
+   [
+    0,
+    0,
+    5,
+    "dodge.charger_2020",
+    0,
+    0,
+    273,
+    3
+   ],
+   [
+    0,
+    0,
+    5,
+    "ford.mustang",
+    0,
+    0,
+    155,
+    2
+   ],
+   [
+    0,
+    0,
+    5,
+    "lincoln.mkz_2017",
+    0,
+    0,
+    146,
+    2
+   ],
+   [
+    0,
+    0,
+    5,
+    "nissan.micra",
+    0,
+    0,
+    192,
+    2
+   ],
+   [
+    0,
+    0,
+    5,
+    "nissan.patrol",
+    0,
+    0,
+    146,
+    1
+   ],
+   [
+    0,
+    0,
+    5,
+    "tesla.model3",
+    0,
+    0,
+    346,
+    2
+   ],
+   [
+    0,
+    0,
+    5,
+    "volkswagen.t2_2021",
+    0,
+    0,
+    198,
+    2
+   ],
+   [
+    0,
+    0,
+    6,
+    "audi.a2",
+    0,
+    0,
+    419,
+    3
+   ],
+   [
+    0,
+    0,
+    6,
+    "dodge.charger_2020",
+    135,
+    3,
+    73,
+    1
+   ],
+   [
+    0,
+    0,
+    6,
+    "lincoln.mkz_2020",
+    265,
+    5,
+    69,
+    1
+   ],
+   [
+    0,
+    0,
+    6,
+    "mercedes.coupe_2020",
+    0,
+    0,
+    146,
+    1
+   ],
+   [
+    0,
+    0,
+    6,
+    "mini.cooper_s_2021",
+    0,
+    0,
+    271,
+    3
+   ],
+   [
+    0,
+    0,
+    6,
+    "nissan.micra",
+    0,
+    0,
+    73,
+    1
+   ],
+   [
+    0,
+    0,
+    6,
+    "nissan.patrol",
+    0,
+    0,
+    142,
+    1
+   ],
+   [
+    0,
+    0,
+    6,
+    "tesla.model3",
+    187,
+    4,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    6,
+    "volkswagen.t2",
+    0,
+    0,
+    73,
+    1
+   ],
+   [
+    0,
+    0,
+    7,
+    "audi.etron",
+    0,
+    0,
+    73,
+    1
+   ],
+   [
+    0,
+    0,
+    7,
+    "audi.tt",
+    0,
+    0,
+    275,
+    5
+   ],
+   [
+    0,
+    0,
+    7,
+    "dodge.charger_2020",
+    48,
+    1,
+    16,
+    1
+   ],
+   [
+    0,
+    0,
+    7,
+    "dodge.charger_police",
+    0,
+    0,
+    68,
+    1
+   ],
+   [
+    0,
+    0,
+    7,
+    "dodge.charger_police_2020",
+    0,
+    0,
+    146,
+    2
+   ],
+   [
+    0,
+    0,
+    7,
+    "ford.crown",
+    0,
+    0,
+    73,
+    1
+   ],
+   [
+    0,
+    0,
+    7,
+    "ford.mustang",
+    0,
+    0,
+    82,
+    1
+   ],
+   [
+    0,
+    0,
+    7,
+    "jeep.wrangler_rubicon",
+    0,
+    0,
+    73,
+    1
+   ],
+   [
+    0,
+    0,
+    7,
+    "lincoln.mkz_2020",
+    168,
+    3,
+    44,
+    1
+   ],
+   [
+    0,
+    0,
+    7,
+    "mercedes.coupe_2020",
+    0,
+    0,
+    190,
+    1
+   ],
+   [
+    0,
+    0,
+    7,
+    "mini.cooper_s_2021",
+    0,
+    0,
+    223,
+    2
+   ],
+   [
+    0,
+    0,
+    7,
+    "nissan.patrol_2021",
+    0,
+    0,
+    146,
+    2
+   ],
+   [
+    0,
+    0,
+    7,
+    "tesla.model3",
+    45,
+    1,
+    40,
+    3
+   ],
+   [
+    0,
+    0,
+    7,
+    "toyota.prius",
+    0,
+    0,
+    190,
+    1
+   ],
+   [
+    0,
+    0,
+    7,
+    "volkswagen.t2",
+    0,
+    0,
+    246,
+    2
+   ],
+   [
+    1,
+    0,
+    0,
+    "audi.tt",
+    7,
+    3,
+    4772,
+    38
+   ],
+   [
+    1,
+    0,
+    0,
+    "dodge.charger_2020",
+    184,
+    1,
+    4604,
+    33
+   ],
+   [
+    1,
+    0,
+    0,
+    "lincoln.mkz_2020",
+    0,
+    0,
+    4600,
+    33
+   ],
+   [
+    1,
+    0,
+    0,
+    "tesla.model3",
+    109,
+    4,
+    4948,
+    40
+   ],
+   [
+    1,
+    0,
+    1,
+    "audi.tt",
+    0,
+    0,
+    83,
+    3
+   ],
+   [
+    1,
+    0,
+    1,
+    "dodge.charger_2020",
+    0,
+    0,
+    59,
+    2
+   ],
+   [
+    1,
+    0,
+    1,
+    "lincoln.mkz_2020",
+    0,
+    0,
+    60,
+    2
+   ],
+   [
+    1,
+    0,
+    1,
+    "tesla.model3",
+    0,
+    0,
+    151,
+    4
+   ],
+   [
+    1,
+    0,
+    2,
+    "audi.tt",
+    0,
+    0,
+    75,
+    3
+   ],
+   [
+    1,
+    0,
+    2,
+    "dodge.charger_2020",
+    0,
+    0,
+    36,
+    2
+   ],
+   [
+    1,
+    0,
+    2,
+    "lincoln.mkz_2020",
+    0,
+    0,
+    4,
+    1
+   ],
+   [
+    1,
+    0,
+    2,
+    "tesla.model3",
+    0,
+    0,
+    24,
+    1
+   ],
+   [
+    1,
+    0,
+    3,
+    "audi.tt",
+    0,
+    0,
+    49,
+    2
+   ],
+   [
+    1,
+    0,
+    3,
+    "dodge.charger_2020",
+    0,
+    0,
+    40,
+    1
+   ],
+   [
+    1,
+    0,
+    3,
+    "lincoln.mkz_2020",
+    0,
+    0,
+    92,
+    3
+   ],
+   [
+    1,
+    0,
+    3,
+    "tesla.model3",
+    0,
+    0,
+    32,
+    1
+   ],
+   [
+    1,
+    0,
+    4,
+    "audi.tt",
+    0,
+    0,
+    24,
+    1
+   ],
+   [
+    1,
+    0,
+    4,
+    "dodge.charger_2020",
+    0,
+    0,
+    29,
+    2
+   ],
+   [
+    1,
+    0,
+    4,
+    "lincoln.mkz_2020",
+    0,
+    0,
+    68,
+    4
+   ],
+   [
+    1,
+    0,
+    4,
+    "tesla.model3",
+    0,
+    0,
+    58,
+    3
+   ],
+   [
+    1,
+    0,
+    5,
+    "audi.tt",
+    0,
+    0,
+    57,
+    3
+   ],
+   [
+    1,
+    0,
+    5,
+    "dodge.charger_2020",
+    0,
+    0,
+    11,
+    1
+   ],
+   [
+    1,
+    0,
+    5,
+    "lincoln.mkz_2020",
+    0,
+    0,
+    74,
+    5
+   ],
+   [
+    1,
+    0,
+    5,
+    "tesla.model3",
+    0,
+    0,
+    24,
+    2
+   ],
+   [
+    1,
+    0,
+    6,
+    "audi.tt",
+    0,
+    0,
+    21,
+    1
+   ],
+   [
+    1,
+    0,
+    6,
+    "dodge.charger_2020",
+    0,
+    0,
+    70,
+    3
+   ],
+   [
+    1,
+    0,
+    6,
+    "lincoln.mkz_2020",
+    0,
+    0,
+    23,
+    1
+   ],
+   [
+    1,
+    0,
+    6,
+    "tesla.model3",
+    0,
+    0,
+    46,
+    2
+   ],
+   [
+    1,
+    0,
+    7,
+    "audi.tt",
+    28,
+    4,
+    163,
+    4
+   ],
+   [
+    1,
+    0,
+    7,
+    "dodge.charger_2020",
+    8,
+    3,
+    100,
+    4
+   ],
+   [
+    1,
+    0,
+    7,
+    "lincoln.mkz_2020",
+    26,
+    3,
+    58,
+    1
+   ],
+   [
+    1,
+    0,
+    7,
+    "tesla.model3",
+    14,
+    3,
+    118,
+    4
+   ],
+   [
+    2,
+    0,
+    0,
+    "audi.a2",
+    0,
+    0,
+    300,
+    3
+   ],
+   [
+    2,
+    0,
+    0,
+    "audi.etron",
+    0,
+    0,
+    200,
+    1
+   ],
+   [
+    2,
+    0,
+    0,
+    "audi.tt",
+    2,
+    2,
+    511,
+    6
+   ],
+   [
+    2,
+    0,
+    0,
+    "carlamotors.european_hgv",
+    0,
+    0,
+    100,
+    1
+   ],
+   [
+    2,
+    0,
+    0,
+    "carlamotors.firetruck",
+    0,
+    0,
+    100,
+    1
+   ],
+   [
+    2,
+    0,
+    0,
+    "chevrolet.impala",
+    0,
+    0,
+    500,
+    4
+   ],
+   [
+    2,
+    0,
+    0,
+    "citroen.c3",
+    0,
+    0,
+    400,
+    2
+   ],
+   [
+    2,
+    0,
+    0,
+    "dodge.charger_2020",
+    0,
+    0,
+    400,
+    3
+   ],
+   [
+    2,
+    0,
+    0,
+    "dodge.charger_police",
+    0,
+    0,
+    500,
+    4
+   ],
+   [
+    2,
+    0,
+    0,
+    "dodge.charger_police_2020",
+    0,
+    0,
+    400,
+    3
+   ],
+   [
+    2,
+    0,
+    0,
+    "ford.ambulance",
+    0,
+    0,
+    100,
+    1
+   ],
+   [
+    2,
+    0,
+    0,
+    "ford.crown",
+    0,
+    0,
+    200,
+    2
+   ],
+   [
+    2,
+    0,
+    0,
+    "ford.mustang",
+    0,
+    0,
+    242,
+    2
+   ],
+   [
+    2,
+    0,
+    0,
+    "jeep.wrangler_rubicon",
+    0,
+    0,
+    600,
+    4
+   ],
+   [
+    2,
+    0,
+    0,
+    "lincoln.mkz_2017",
+    0,
+    0,
+    600,
+    4
+   ],
+   [
+    2,
+    0,
+    0,
+    "lincoln.mkz_2020",
+    0,
+    0,
+    343,
+    3
+   ],
+   [
+    2,
+    0,
+    0,
+    "mercedes.coupe_2020",
+    0,
+    0,
+    374,
+    3
+   ],
+   [
+    2,
+    0,
+    0,
+    "mercedes.sprinter",
+    0,
+    0,
+    100,
+    1
+   ],
+   [
+    2,
+    0,
+    0,
+    "mini.cooper_s",
+    0,
+    0,
+    558,
+    5
+   ],
+   [
+    2,
+    0,
+    0,
+    "mini.cooper_s_2021",
+    0,
+    0,
+    500,
+    3
+   ],
+   [
+    2,
+    0,
+    0,
+    "mitsubishi.fusorosa",
+    0,
+    0,
+    100,
+    1
+   ],
+   [
+    2,
+    0,
+    0,
+    "nissan.micra",
+    0,
+    0,
+    400,
+    3
+   ],
+   [
+    2,
+    0,
+    0,
+    "nissan.patrol",
+    0,
+    0,
+    700,
+    4
+   ],
+   [
+    2,
+    0,
+    0,
+    "nissan.patrol_2021",
+    0,
+    0,
+    500,
+    4
+   ],
+   [
+    2,
+    0,
+    0,
+    "seat.leon",
+    0,
+    0,
+    600,
+    3
+   ],
+   [
+    2,
+    0,
+    0,
+    "tesla.cybertruck",
+    0,
+    0,
+    300,
+    3
+   ],
+   [
+    2,
+    0,
+    0,
+    "tesla.model3",
+    0,
+    0,
+    347,
+    7
+   ],
+   [
+    2,
+    0,
+    0,
+    "toyota.prius",
+    0,
+    0,
+    500,
+    4
+   ],
+   [
+    2,
+    0,
+    0,
+    "volkswagen.t2",
+    0,
+    0,
+    300,
+    2
+   ],
+   [
+    2,
+    0,
+    0,
+    "volkswagen.t2_2021",
+    0,
+    0,
+    300,
+    2
+   ],
+   [
+    2,
+    0,
+    1,
+    "chevrolet.impala",
+    0,
+    0,
+    200,
+    2
+   ],
+   [
+    2,
+    0,
+    1,
+    "citroen.c3",
+    0,
+    0,
+    68,
+    1
+   ],
+   [
+    2,
+    0,
+    1,
+    "dodge.charger_2020",
+    105,
+    2,
+    73,
+    1
+   ],
+   [
+    2,
+    0,
+    1,
+    "ford.mustang",
+    0,
+    0,
+    71,
+    1
+   ],
+   [
+    2,
+    0,
+    1,
+    "lincoln.mkz_2020",
+    40,
+    1,
+    146,
+    1
+   ],
+   [
+    2,
+    0,
+    1,
+    "mercedes.coupe_2020",
+    0,
+    0,
+    146,
+    1
+   ],
+   [
+    2,
+    0,
+    1,
+    "mini.cooper_s_2021",
+    0,
+    0,
+    73,
+    1
+   ],
+   [
+    2,
+    0,
+    1,
+    "nissan.micra",
+    0,
+    0,
+    146,
+    1
+   ],
+   [
+    2,
+    0,
+    1,
+    "tesla.model3",
+    141,
+    3,
+    54,
+    3
+   ],
+   [
+    2,
+    0,
+    2,
+    "audi.etron",
+    0,
+    0,
+    146,
+    2
+   ],
+   [
+    2,
+    0,
+    2,
+    "chevrolet.impala",
+    0,
+    0,
+    73,
+    1
+   ],
+   [
+    2,
+    0,
+    2,
+    "dodge.charger_2020",
+    337,
+    6,
+    0,
+    0
+   ],
+   [
+    2,
+    0,
+    2,
+    "dodge.charger_police",
+    0,
+    0,
+    73,
+    1
+   ],
+   [
+    2,
+    0,
+    2,
+    "ford.crown",
+    0,
+    0,
+    146,
+    1
+   ],
+   [
+    2,
+    0,
+    2,
+    "ford.mustang",
+    0,
+    0,
+    73,
+    1
+   ],
+   [
+    2,
+    0,
+    2,
+    "jeep.wrangler_rubicon",
+    0,
+    0,
+    64,
+    1
+   ],
+   [
+    2,
+    0,
+    2,
+    "lincoln.mkz_2020",
+    209,
+    4,
+    86,
+    1
+   ],
+   [
+    2,
+    0,
+    2,
+    "nissan.patrol_2021",
+    0,
+    0,
+    154,
+    1
+   ],
+   [
+    2,
+    0,
+    2,
+    "tesla.model3",
+    251,
+    5,
+    146,
+    1
+   ],
+   [
+    2,
+    0,
+    2,
+    "toyota.prius",
+    0,
+    0,
+    73,
+    1
+   ],
+   [
+    2,
+    0,
+    3,
+    "audi.etron",
+    0,
+    0,
+    157,
+    2
+   ],
+   [
+    2,
+    0,
+    3,
+    "citroen.c3",
+    0,
+    0,
+    73,
+    1
+   ],
+   [
+    2,
+    0,
+    3,
+    "dodge.charger_police_2020",
+    0,
+    0,
+    182,
+    2
+   ],
+   [
+    2,
+    0,
+    3,
+    "ford.mustang",
+    0,
+    0,
+    73,
+    1
+   ],
+   [
+    2,
+    0,
+    3,
+    "jeep.wrangler_rubicon",
+    0,
+    0,
+    263,
+    2
+   ],
+   [
+    2,
+    0,
+    3,
+    "lincoln.mkz_2017",
+    0,
+    0,
+    73,
+    1
+   ],
+   [
+    2,
+    0,
+    3,
+    "toyota.prius",
+    0,
+    0,
+    146,
+    2
+   ],
+   [
+    2,
+    0,
+    4,
+    "citroen.c3",
+    0,
+    0,
+    275,
+    2
+   ],
+   [
+    2,
+    0,
+    4,
+    "dodge.charger_2020",
+    0,
+    0,
+    298,
+    2
+   ],
+   [
+    2,
+    0,
+    4,
+    "dodge.charger_police",
+    0,
+    0,
+    218,
+    2
+   ],
+   [
+    2,
+    0,
+    4,
+    "ford.crown",
+    0,
+    0,
+    79,
+    1
+   ],
+   [
+    2,
+    0,
+    4,
+    "jeep.wrangler_rubicon",
+    0,
+    0,
+    264,
+    2
+   ],
+   [
+    2,
+    0,
+    4,
+    "lincoln.mkz_2020",
+    72,
+    1,
+    0,
+    0
+   ],
+   [
+    2,
+    0,
+    4,
+    "mercedes.coupe_2020",
+    0,
+    0,
+    100,
+    1
+   ],
+   [
+    2,
+    0,
+    4,
+    "mini.cooper_s",
+    0,
+    0,
+    200,
+    1
+   ],
+   [
+    2,
+    0,
+    4,
+    "mini.cooper_s_2021",
+    0,
+    0,
+    128,
+    1
+   ],
+   [
+    2,
+    0,
+    4,
+    "nissan.micra",
+    0,
+    0,
+    178,
+    1
+   ],
+   [
+    2,
+    0,
+    4,
+    "nissan.patrol",
+    0,
+    0,
+    88,
+    1
+   ],
+   [
+    2,
+    0,
+    4,
+    "seat.leon",
+    0,
+    0,
+    99,
+    1
+   ],
+   [
+    2,
+    0,
+    4,
+    "tesla.model3",
+    72,
+    1,
+    0,
+    0
+   ],
+   [
+    2,
+    0,
+    5,
+    "audi.a2",
+    0,
+    0,
+    146,
+    1
+   ],
+   [
+    2,
+    0,
+    5,
+    "audi.tt",
+    0,
+    0,
+    73,
+    1
+   ],
+   [
+    2,
+    0,
+    5,
+    "dodge.charger_2020",
+    153,
+    3,
+    73,
+    1
+   ],
+   [
+    2,
+    0,
+    5,
+    "lincoln.mkz_2020",
+    98,
+    2,
+    84,
+    3
+   ],
+   [
+    2,
+    0,
+    5,
+    "mini.cooper_s",
+    0,
+    0,
+    100,
+    1
+   ],
+   [
+    2,
+    0,
+    5,
+    "nissan.micra",
+    0,
+    0,
+    95,
+    1
+   ],
+   [
+    2,
+    0,
+    5,
+    "nissan.patrol_2021",
+    0,
+    0,
+    82,
+    1
+   ],
+   [
+    2,
+    0,
+    5,
+    "tesla.model3",
+    66,
+    1,
+    0,
+    0
+   ],
+   [
+    2,
+    0,
+    5,
+    "volkswagen.t2",
+    0,
+    0,
+    100,
+    1
+   ],
+   [
+    2,
+    0,
+    5,
+    "volkswagen.t2_2021",
+    0,
+    0,
+    282,
+    3
+   ],
+   [
+    2,
+    0,
+    6,
+    "audi.a2",
+    0,
+    0,
+    247,
+    2
+   ],
+   [
+    2,
+    0,
+    6,
+    "audi.etron",
+    0,
+    0,
+    73,
+    1
+   ],
+   [
+    2,
+    0,
+    6,
+    "audi.tt",
+    77,
+    7,
+    0,
+    0
+   ],
+   [
+    2,
+    0,
+    6,
+    "chevrolet.impala",
+    0,
+    0,
+    88,
+    1
+   ],
+   [
+    2,
+    0,
+    6,
+    "dodge.charger_2020",
+    249,
+    9,
+    34,
+    2
+   ],
+   [
+    2,
+    0,
+    6,
+    "dodge.charger_police_2020",
+    0,
+    0,
+    73,
+    1
+   ],
+   [
+    2,
+    0,
+    6,
+    "ford.crown",
+    0,
+    0,
+    200,
+    1
+   ],
+   [
+    2,
+    0,
+    6,
+    "jeep.wrangler_rubicon",
+    0,
+    0,
+    70,
+    1
+   ],
+   [
+    2,
+    0,
+    6,
+    "lincoln.mkz_2020",
+    253,
+    9,
+    0,
+    0
+   ],
+   [
+    2,
+    0,
+    6,
+    "mercedes.coupe_2020",
+    0,
+    0,
+    73,
+    1
+   ],
+   [
+    2,
+    0,
+    6,
+    "mini.cooper_s",
+    0,
+    0,
+    269,
+    2
+   ],
+   [
+    2,
+    0,
+    6,
+    "tesla.model3",
+    282,
+    10,
+    0,
+    0
+   ],
+   [
+    2,
+    0,
+    6,
+    "toyota.prius",
+    0,
+    0,
+    150,
+    2
+   ],
+   [
+    2,
+    0,
+    6,
+    "volkswagen.t2",
+    0,
+    0,
+    146,
+    1
+   ],
+   [
+    2,
+    0,
+    6,
+    "volkswagen.t2_2021",
+    0,
+    0,
+    145,
+    2
+   ],
+   [
+    2,
+    0,
+    7,
+    "audi.etron",
+    0,
+    0,
+    73,
+    1
+   ],
+   [
+    2,
+    0,
+    7,
+    "audi.tt",
+    89,
+    6,
+    201,
+    2
+   ],
+   [
+    2,
+    0,
+    7,
+    "chevrolet.impala",
+    0,
+    0,
+    71,
+    1
+   ],
+   [
+    2,
+    0,
+    7,
+    "dodge.charger_2020",
+    95,
+    6,
+    0,
+    0
+   ],
+   [
+    2,
+    0,
+    7,
+    "ford.crown",
+    0,
+    0,
+    95,
+    1
+   ],
+   [
+    2,
+    0,
+    7,
+    "lincoln.mkz_2020",
+    80,
+    5,
+    200,
+    1
+   ],
+   [
+    2,
+    0,
+    7,
+    "mini.cooper_s_2021",
+    0,
+    0,
+    73,
+    1
+   ],
+   [
+    2,
+    0,
+    7,
+    "seat.leon",
+    0,
+    0,
+    139,
+    2
+   ],
+   [
+    2,
+    0,
+    7,
+    "tesla.model3",
+    106,
+    6,
+    0,
+    0
+   ],
+   [
+    2,
+    0,
+    7,
+    "toyota.prius",
+    0,
+    0,
+    200,
+    1
+   ]
+  ],
+  "blind": {
+   "met": {
+    "center": {
+     "observations": 363,
+     "clips": 5,
+     "common": 1164205,
+     "strong": 142503,
+     "parent": 26559,
+     "continued": 29932,
+     "per_frame_better": 310,
+     "per_frame_worse": 42
+    },
+    "side": {
+     "observations": 237,
+     "clips": 2,
+     "common": 3012055,
+     "strong": 382717,
+     "parent": 3652,
+     "continued": 9257,
+     "per_frame_better": 127,
+     "per_frame_worse": 28
+    }
+   },
+   "below": {
+    "center": {
+     "observations": 39,
+     "clips": 2,
+     "common": 218756,
+     "strong": 44938,
+     "parent": 5712,
+     "continued": 6715,
+     "per_frame_better": 35,
+     "per_frame_worse": 4
+    },
+    "side": {
+     "observations": 652,
+     "clips": 6,
+     "common": 11803218,
+     "strong": 1495784,
+     "parent": 14086,
+     "continued": 5396,
+     "per_frame_better": 79,
+     "per_frame_worse": 495
+    }
+   }
+  }
+ },
+ "by_clip": {
+  "e27blind15b0a0": {
+   "observations": 200,
+   "clips": 1,
+   "common": 2142454,
+   "strong": 401421,
+   "parent": 8445,
+   "continued": 15252,
+   "per_frame_better": 188,
+   "per_frame_worse": 8
+  },
+  "e27blind17b0a0": {
+   "observations": 34,
+   "clips": 1,
+   "common": 194343,
+   "strong": 42061,
+   "parent": 5167,
+   "continued": 6102,
+   "per_frame_better": 31,
+   "per_frame_worse": 3
+  },
+  "e27blind12b0a0": {
+   "observations": 167,
+   "clips": 1,
+   "common": 2407551,
+   "strong": 229726,
+   "parent": 1230,
+   "continued": 839,
+   "per_frame_better": 42,
+   "per_frame_worse": 83
+  },
+  "e27blind18b0a0": {
+   "observations": 0
+  },
+  "e27blind14b0a1": {
+   "observations": 126,
+   "clips": 1,
+   "common": 1605181,
+   "strong": 300454,
+   "parent": 5783,
+   "continued": 2034,
+   "per_frame_better": 7,
+   "per_frame_worse": 119
+  },
+  "e27blind16b0a1": {
+   "observations": 6,
+   "clips": 1,
+   "common": 25499,
+   "strong": 3704,
+   "parent": 1028,
+   "continued": 1082,
+   "per_frame_better": 4,
+   "per_frame_worse": 1
+  },
+  "e27blind10b0a1": {
+   "observations": 190,
+   "clips": 1,
+   "common": 1614004,
+   "strong": 176596,
+   "parent": 12592,
+   "continued": 12401,
+   "per_frame_better": 88,
+   "per_frame_worse": 95
+  },
+  "e27blind11b0a1": {
+   "observations": 200,
+   "clips": 1,
+   "common": 1479876,
+   "strong": 41524,
+   "parent": 505,
+   "continued": 1092,
+   "per_frame_better": 84,
+   "per_frame_worse": 31
+  },
+  "e27blind13b0a1": {
+   "observations": 168,
+   "clips": 1,
+   "common": 2087183,
+   "strong": 267863,
+   "parent": 3308,
+   "continued": 674,
+   "per_frame_better": 8,
+   "per_frame_worse": 129
+  },
+  "e27blind19b0a1": {
+   "observations": 200,
+   "clips": 1,
+   "common": 4642143,
+   "strong": 602593,
+   "parent": 11951,
+   "continued": 11824,
+   "per_frame_better": 99,
+   "per_frame_worse": 100
+  }
+ },
+ "inputs": {
+  "Sidewalks": {
+   "truth": 6305089403,
+   "routes": 464,
+   "empty": 329695842,
+   "same": 5474544495,
+   "drawn": 5802482293,
+   "mismatch": 327937798,
+   "sampled": [
+    850519.0,
+    850515.0,
+    811870.0,
+    1268885.0,
+    18377269.33458519
+   ],
+   "fish_rgb_error": 22.635729038620948
+  },
+  "Vegetation": {
+   "truth": 14577480244,
+   "routes": 743,
+   "empty": 3798527019,
+   "same": 9592078663,
+   "drawn": 10866132531,
+   "mismatch": 1274053868,
+   "sampled": [
+    1511911.0,
+    1511911.0,
+    1496140.0,
+    2762336.0,
+    45527207.67478746
+   ],
+   "fish_rgb_error": 30.429777744587714
+  },
+  "GuardRail": {
+   "truth": 2818884664,
+   "routes": 556,
+   "empty": 101741576,
+   "same": 2130903578,
+   "drawn": 2542900229,
+   "mismatch": 411996651,
+   "sampled": [
+    333316.0,
+    333316.0,
+    326596.0,
+    538840.0,
+    9362349.666233331
+   ],
+   "fish_rgb_error": 28.6664553951467
+  },
+  "Buildings": {
+   "truth": 6056846029,
+   "routes": 668,
+   "empty": 285241788,
+   "same": 5606757416,
+   "drawn": 6770915667,
+   "mismatch": 1164158251,
+   "sampled": [
+    894758.0,
+    894758.0,
+    883632.0,
+    1556653.0,
+    29080972.66712436
+   ],
+   "fish_rgb_error": 32.91072829766731
+  },
+  "Walls": {
+   "truth": 2445153466,
+   "routes": 696,
+   "empty": 144845358,
+   "same": 1879003387,
+   "drawn": 2115958191,
+   "mismatch": 236954804,
+   "sampled": [
+    293055.0,
+    293055.0,
+    290052.0,
+    487805.0,
+    6191273.335118085
+   ],
+   "fish_rgb_error": 21.34539094754763
+  },
+  "Fences": {
+   "truth": 660562067,
+   "routes": 388,
+   "empty": 9619441,
+   "same": 612262266,
+   "drawn": 786455668,
+   "mismatch": 174193402,
+   "sampled": [
+    96993.0,
+    96993.0,
+    96519.0,
+    160849.0,
+    4214242.001206696
+   ],
+   "fish_rgb_error": 43.6623048436753
+  },
+  "TrafficLight": {
+   "truth": 50787721,
+   "routes": 457,
+   "empty": 271244,
+   "same": 49733093,
+   "drawn": 72227086,
+   "mismatch": 22493993,
+   "sampled": [
+    8445.0,
+    8392.0,
+    7839.0,
+    10882.0,
+    383784.0002665818
+   ],
+   "fish_rgb_error": 48.958285529606044
+  },
+  "Signs": {
+   "truth": 8247887,
+   "routes": 607,
+   "empty": 474550,
+   "same": 7632716,
+   "drawn": 10147787,
+   "mismatch": 2515071,
+   "sampled": [
+    1200.0,
+    1200.0,
+    1196.0,
+    2140.0,
+    53645.999950796366
+   ],
+   "fish_rgb_error": 44.85451500902706
+  },
+  "Terrain": {
+   "truth": 4258597238,
+   "routes": 585,
+   "empty": 168519167,
+   "same": 3842922218,
+   "drawn": 4636184038,
+   "mismatch": 793261820,
+   "sampled": [
+    598099.0,
+    598099.0,
+    549935.0,
+    894910.0,
+    19672885.99884814
+   ],
+   "fish_rgb_error": 35.77311136561256
+  },
+  "Roads": {
+   "truth": 30205886223,
+   "routes": 760,
+   "empty": 165900794,
+   "same": 29519456821,
+   "drawn": 31354291457,
+   "mismatch": 1834834636,
+   "sampled": [
+    4603813.0,
+    4535140.0,
+    4414259.0,
+    6862129.0,
+    91354165.33096427
+   ],
+   "fish_rgb_error": 20.69524360282536
+  },
+  "Sky": {
+   "truth": 11593407974,
+   "routes": 754,
+   "empty": 10172883967,
+   "same": null,
+   "drawn": null,
+   "mismatch": null,
+   "sampled": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "fish_rgb_error": null
+  },
+  "Car": {
+   "truth": 2494065016,
+   "routes": 760,
+   "empty": 468470,
+   "same": 2329696638,
+   "drawn": 2565545290,
+   "mismatch": 235848652,
+   "sampled": [
+    361574.0,
+    151733.0,
+    149355.0,
+    206422.0,
+    6635404.33401981
+   ],
+   "fish_rgb_error": 44.42706527414422
+  },
+  "Bridge": {
+   "truth": 402997245,
+   "routes": 280,
+   "empty": 97549192,
+   "same": 157925800,
+   "drawn": 179529414,
+   "mismatch": 21603614,
+   "sampled": [
+    24628.0,
+    24322.0,
+    23192.0,
+    31488.0,
+    650441.6679442227
+   ],
+   "fish_rgb_error": 28.045949807874383
+  },
+  "Ground": {
+   "truth": 588452398,
+   "routes": 256,
+   "empty": 20523967,
+   "same": 424583143,
+   "drawn": 470622181,
+   "mismatch": 46039038,
+   "sampled": [
+    68171.0,
+    68144.0,
+    64569.0,
+    101467.0,
+    1579480.3333905935
+   ],
+   "fish_rgb_error": 24.461898641617395
+  },
+  "Pedestrian": {
+   "truth": 504945,
+   "routes": 20,
+   "empty": 24,
+   "same": 370435,
+   "drawn": 551944,
+   "mismatch": 181509,
+   "sampled": [
+    44.0,
+    44.0,
+    44.0,
+    70.0,
+    1235.6666735112667
+   ],
+   "fish_rgb_error": 28.083333488892425
+  },
+  "Rider": {
+   "truth": 1764756,
+   "routes": 20,
+   "empty": 0,
+   "same": 1484051,
+   "drawn": 3640322,
+   "mismatch": 2156271,
+   "sampled": [
+    257.0,
+    257.0,
+    257.0,
+    266.0,
+    11295.999969244003
+   ],
+   "fish_rgb_error": 43.95330727332297
+  },
+  "Bicycle": {
+   "truth": 382787,
+   "routes": 10,
+   "empty": 0,
+   "same": 358736,
+   "drawn": 3640322,
+   "mismatch": 3281586,
+   "sampled": [
+    67.0,
+    67.0,
+    67.0,
+    67.0,
+    3976.000024795532
+   ],
+   "fish_rgb_error": 59.34328395217212
+  },
+  "Motorcycle": {
+   "truth": 1238099,
+   "routes": 10,
+   "empty": 0,
+   "same": 1027299,
+   "drawn": 3640322,
+   "mismatch": 2613023,
+   "sampled": [
+    155.0,
+    155.0,
+    155.0,
+    160.0,
+    9475.333315849304
+   ],
+   "fish_rgb_error": 61.13118268289874
+  },
+  "Bus": {
+   "truth": 29402136,
+   "routes": 4,
+   "empty": 0,
+   "same": 29163368,
+   "drawn": 2565545290,
+   "mismatch": 2536381922,
+   "sampled": [
+    4756.0,
+    4756.0,
+    4752.0,
+    6675.0,
+    509741.66686168313
+   ],
+   "fish_rgb_error": 107.26886928907473
+  },
+  "Truck": {
+   "truth": 130430087,
+   "routes": 92,
+   "empty": 64979,
+   "same": 127861711,
+   "drawn": 2565545290,
+   "mismatch": 2437683579,
+   "sampled": [
+    18875.0,
+    18875.0,
+    18757.0,
+    24845.0,
+    1287918.6671319604
+   ],
+   "fish_rgb_error": 68.66336125883458
+  }
+ },
+ "input_audit": "aaf8ed081fdc11304a29fc281c328b6bb46724b73b68a2a7ad2324953bfbdf7e",
+ "paired": {
+  "m5r00": {
+   "split": "validation",
+   "sha": "5dd4dcea0a5213f5b3c4c25ee4fe8e87519dec43ee181e65dc753bfd8cf2417e",
+   "order": [
+    "reference",
+    "legacy",
+    "parent",
+    "continued"
+   ],
+   "rgb": {
+    "legacy": {
+     "ego": 6.21914,
+     "scripted": 16.60263,
+     "near_side": null,
+     "lead": 16.60263,
+     "far": null,
+     "rare": null,
+     "background": 14.91703,
+     "markings": 6.72771,
+     "sidewalk": 34.40971,
+     "building": 19.49302,
+     "vegetation": 20.97285,
+     "guardrail": 13.16164,
+     "wall": 37.11954
+    },
+    "parent": {
+     "ego": 6.60868,
+     "scripted": 17.62468,
+     "near_side": null,
+     "lead": 17.62468,
+     "far": null,
+     "rare": null,
+     "background": 14.56949,
+     "markings": 7.79953,
+     "sidewalk": 35.64133,
+     "building": 19.38223,
+     "vegetation": 22.66432,
+     "guardrail": 15.70874,
+     "wall": 32.78086
+    },
+    "continued": {
+     "ego": 8.59736,
+     "scripted": 15.09221,
+     "near_side": null,
+     "lead": 15.09221,
+     "far": null,
+     "rare": null,
+     "background": 13.29509,
+     "markings": 7.29943,
+     "sidewalk": 39.37468,
+     "building": 18.60667,
+     "vegetation": 20.92777,
+     "guardrail": 8.61129,
+     "wall": 27.32477
+    }
+   }
+  },
+  "m5r00_left": {
+   "split": "validation",
+   "sha": "a48297a00fb7105f8ff17c590fe8ce5862b626fd8feed22a84ed2b47b919b73f",
+   "order": [
+    "reference",
+    "legacy",
+    "parent",
+    "continued"
+   ],
+   "rgb": {
+    "legacy": {
+     "ego": 5.77095,
+     "scripted": 16.6854,
+     "near_side": null,
+     "lead": 16.6854,
+     "far": null,
+     "rare": null,
+     "background": 14.90769,
+     "markings": 6.76911,
+     "sidewalk": 34.31219,
+     "building": 19.68003,
+     "vegetation": 20.99365,
+     "guardrail": 13.14338,
+     "wall": 36.69641
+    },
+    "parent": {
+     "ego": 6.18808,
+     "scripted": 17.67096,
+     "near_side": null,
+     "lead": 17.67096,
+     "far": null,
+     "rare": null,
+     "background": 14.51987,
+     "markings": 7.86012,
+     "sidewalk": 35.53518,
+     "building": 19.5666,
+     "vegetation": 22.65669,
+     "guardrail": 15.26846,
+     "wall": 32.81441
+    },
+    "continued": {
+     "ego": 8.3668,
+     "scripted": 15.08497,
+     "near_side": null,
+     "lead": 15.08497,
+     "far": null,
+     "rare": null,
+     "background": 13.27402,
+     "markings": 7.31885,
+     "sidewalk": 39.42901,
+     "building": 18.68902,
+     "vegetation": 20.93184,
+     "guardrail": 8.41174,
+     "wall": 27.05533
+    }
+   }
+  },
+  "m5r01": {
+   "split": "validation",
+   "sha": "dc769eb883f27043f0fce0ad490fa302585aca230a0442fd8437f786bb289620",
+   "order": [
+    "reference",
+    "legacy",
+    "parent",
+    "continued"
+   ],
+   "rgb": {
+    "legacy": {
+     "ego": 9.99996,
+     "scripted": 14.3912,
+     "near_side": null,
+     "lead": 14.3912,
+     "far": null,
+     "rare": null,
+     "background": 16.01289,
+     "markings": 11.40084,
+     "sidewalk": 12.61339,
+     "building": 17.0968,
+     "vegetation": 11.51504,
+     "guardrail": 21.76185,
+     "wall": 10.12307
+    },
+    "parent": {
+     "ego": 13.35257,
+     "scripted": 14.42375,
+     "near_side": null,
+     "lead": 14.42375,
+     "far": null,
+     "rare": null,
+     "background": 11.2049,
+     "markings": 12.06078,
+     "sidewalk": 12.58952,
+     "building": 15.02567,
+     "vegetation": 11.15214,
+     "guardrail": 35.6343,
+     "wall": 11.59115
+    },
+    "continued": {
+     "ego": 11.39763,
+     "scripted": 13.5558,
+     "near_side": null,
+     "lead": 13.5558,
+     "far": null,
+     "rare": null,
+     "background": 11.88802,
+     "markings": 11.84541,
+     "sidewalk": 11.2168,
+     "building": 24.05097,
+     "vegetation": 11.03572,
+     "guardrail": 16.34596,
+     "wall": 11.12967
+    }
+   }
+  },
+  "m5r01_right": {
+   "split": "validation",
+   "sha": "630738446f83b99fe5115db42988a1990f57016fb4b60b138697ad13e5dad8f2",
+   "order": [
+    "reference",
+    "legacy",
+    "parent",
+    "continued"
+   ],
+   "rgb": {
+    "legacy": {
+     "ego": 9.91581,
+     "scripted": 14.52468,
+     "near_side": null,
+     "lead": 14.52468,
+     "far": null,
+     "rare": null,
+     "background": 15.9498,
+     "markings": 10.90249,
+     "sidewalk": 12.60535,
+     "building": 16.80498,
+     "vegetation": 11.53935,
+     "guardrail": 22.15428,
+     "wall": 10.44304
+    },
+    "parent": {
+     "ego": 12.66627,
+     "scripted": 14.46789,
+     "near_side": null,
+     "lead": 14.46789,
+     "far": null,
+     "rare": null,
+     "background": 11.18007,
+     "markings": 11.55679,
+     "sidewalk": 12.84167,
+     "building": 15.46369,
+     "vegetation": 11.14779,
+     "guardrail": 34.99428,
+     "wall": 11.68434
+    },
+    "continued": {
+     "ego": 11.52799,
+     "scripted": 13.59248,
+     "near_side": null,
+     "lead": 13.59248,
+     "far": null,
+     "rare": null,
+     "background": 11.84724,
+     "markings": 11.64817,
+     "sidewalk": 11.41249,
+     "building": 23.24126,
+     "vegetation": 11.04778,
+     "guardrail": 16.85858,
+     "wall": 11.40138
+    }
+   }
+  },
+  "m5r02": {
+   "split": "validation",
+   "sha": "f68056f0301c5214b79a411b23bd776d21f8b8c723d0ec8e29f46d11c297226c",
+   "order": [
+    "reference",
+    "legacy",
+    "parent",
+    "continued"
+   ],
+   "rgb": {
+    "legacy": {
+     "ego": 5.25626,
+     "scripted": 12.01916,
+     "near_side": null,
+     "lead": 11.4325,
+     "far": null,
+     "rare": null,
+     "background": 10.55294,
+     "markings": 8.69759,
+     "sidewalk": 24.05391,
+     "building": 18.34216,
+     "vegetation": 13.30343,
+     "guardrail": 10.68135,
+     "wall": 28.34411
+    },
+    "parent": {
+     "ego": 5.66478,
+     "scripted": 11.97836,
+     "near_side": null,
+     "lead": 11.3676,
+     "far": null,
+     "rare": null,
+     "background": 11.10285,
+     "markings": 11.84713,
+     "sidewalk": 28.5547,
+     "building": 18.02799,
+     "vegetation": 14.60812,
+     "guardrail": 10.52396,
+     "wall": 26.31792
+    },
+    "continued": {
+     "ego": 6.45884,
+     "scripted": 12.45134,
+     "near_side": null,
+     "lead": 11.57011,
+     "far": null,
+     "rare": null,
+     "background": 9.44481,
+     "markings": 9.26991,
+     "sidewalk": 26.69493,
+     "building": 17.95521,
+     "vegetation": 13.87272,
+     "guardrail": 5.95387,
+     "wall": 21.11221
+    }
+   }
+  },
+  "m5r03": {
+   "split": "validation",
+   "sha": "19511897566bdd5e69bed5e759461b1f31230014cf20345e26680be9feb8b338",
+   "order": [
+    "reference",
+    "legacy",
+    "parent",
+    "continued"
+   ],
+   "rgb": {
+    "legacy": {
+     "ego": 7.23433,
+     "scripted": 21.41522,
+     "near_side": null,
+     "lead": 21.41522,
+     "far": null,
+     "rare": null,
+     "background": 8.36575,
+     "markings": 4.61111,
+     "sidewalk": 28.21957,
+     "building": 15.61078,
+     "vegetation": 13.45803,
+     "guardrail": 15.04703,
+     "wall": 6.93337
+    },
+    "parent": {
+     "ego": 7.6528,
+     "scripted": 23.13512,
+     "near_side": null,
+     "lead": 23.13512,
+     "far": null,
+     "rare": null,
+     "background": 9.3163,
+     "markings": 5.07961,
+     "sidewalk": 27.2455,
+     "building": 16.17152,
+     "vegetation": 13.60867,
+     "guardrail": 15.60835,
+     "wall": 12.55885
+    },
+    "continued": {
+     "ego": 8.30868,
+     "scripted": 22.07423,
+     "near_side": null,
+     "lead": 22.07423,
+     "far": null,
+     "rare": null,
+     "background": 7.72359,
+     "markings": 5.29194,
+     "sidewalk": 25.41569,
+     "building": 14.49532,
+     "vegetation": 13.27919,
+     "guardrail": 10.4531,
+     "wall": 5.68827
+    }
+   }
+  },
+  "m5r04": {
+   "split": "validation",
+   "sha": "66651aec02f55dcd53f88cb0929bf0f68df8c42915443ed33514344862029c46",
+   "order": [
+    "reference",
+    "legacy",
+    "parent",
+    "continued"
+   ],
+   "rgb": {
+    "legacy": {
+     "ego": 11.3001,
+     "scripted": 9.45977,
+     "near_side": null,
+     "lead": 9.45977,
+     "far": null,
+     "rare": null,
+     "background": 11.69318,
+     "markings": 8.40004,
+     "sidewalk": 18.03313,
+     "building": 11.26109,
+     "vegetation": 14.68768,
+     "guardrail": 20.09791,
+     "wall": 7.59275
+    },
+    "parent": {
+     "ego": 11.93518,
+     "scripted": 9.81373,
+     "near_side": null,
+     "lead": 9.81373,
+     "far": null,
+     "rare": null,
+     "background": 12.06416,
+     "markings": 8.67875,
+     "sidewalk": 14.97618,
+     "building": 12.44596,
+     "vegetation": 15.6796,
+     "guardrail": 25.56098,
+     "wall": 9.77825
+    },
+    "continued": {
+     "ego": 10.5611,
+     "scripted": 10.33008,
+     "near_side": null,
+     "lead": 10.33008,
+     "far": null,
+     "rare": null,
+     "background": 10.77697,
+     "markings": 23.97959,
+     "sidewalk": 11.24008,
+     "building": 11.80442,
+     "vegetation": 13.87604,
+     "guardrail": 15.6862,
+     "wall": 8.12913
+    }
+   }
+  },
+  "m5r05": {
+   "split": "validation",
+   "sha": "086dfa38d966ada14cbd9f8435662b2997f0df984db1c2edd7b5b61f13749b56",
+   "order": [
+    "reference",
+    "legacy",
+    "parent",
+    "continued"
+   ],
+   "rgb": {
+    "legacy": {
+     "ego": 5.39051,
+     "scripted": 14.0979,
+     "near_side": null,
+     "lead": 14.0979,
+     "far": null,
+     "rare": null,
+     "background": 12.44654,
+     "markings": 7.76279,
+     "sidewalk": 27.9303,
+     "building": 19.88635,
+     "vegetation": 17.12817,
+     "guardrail": 15.44286,
+     "wall": 6.96325
+    },
+    "parent": {
+     "ego": 5.64635,
+     "scripted": 15.31528,
+     "near_side": null,
+     "lead": 15.31528,
+     "far": null,
+     "rare": null,
+     "background": 12.73366,
+     "markings": 8.70865,
+     "sidewalk": 29.22562,
+     "building": 20.18853,
+     "vegetation": 18.01967,
+     "guardrail": 19.34136,
+     "wall": 7.73697
+    },
+    "continued": {
+     "ego": 6.02403,
+     "scripted": 12.01559,
+     "near_side": null,
+     "lead": 12.01559,
+     "far": null,
+     "rare": null,
+     "background": 10.38818,
+     "markings": 8.89746,
+     "sidewalk": 25.16575,
+     "building": 18.38379,
+     "vegetation": 17.12388,
+     "guardrail": 8.3341,
+     "wall": 7.08678
+    }
+   }
+  },
+  "valcurve": {
+   "split": "validation",
+   "sha": "6feeaeec9efb04ea414668c2c605a291ffc2bc447644ad71d1cdc67d306089a5",
+   "order": [
+    "reference",
+    "legacy",
+    "parent",
+    "continued"
+   ],
+   "rgb": {
+    "legacy": {
+     "ego": 7.19683,
+     "scripted": 12.53635,
+     "near_side": null,
+     "lead": 12.53635,
+     "far": null,
+     "rare": null,
+     "background": 19.47615,
+     "markings": 10.79684,
+     "sidewalk": 26.80264,
+     "building": 25.46826,
+     "vegetation": 20.25855,
+     "guardrail": 38.64023,
+     "wall": 27.45298
+    },
+    "parent": {
+     "ego": 7.78405,
+     "scripted": 12.81372,
+     "near_side": null,
+     "lead": 12.81372,
+     "far": null,
+     "rare": null,
+     "background": 19.74207,
+     "markings": 10.87419,
+     "sidewalk": 22.71759,
+     "building": 25.25113,
+     "vegetation": 23.75314,
+     "guardrail": 42.6142,
+     "wall": 33.11397
+    },
+    "continued": {
+     "ego": 7.7897,
+     "scripted": 12.78874,
+     "near_side": null,
+     "lead": 12.78874,
+     "far": null,
+     "rare": null,
+     "background": 16.7861,
+     "markings": 12.33333,
+     "sidewalk": 18.4802,
+     "building": 24.25018,
+     "vegetation": 20.26562,
+     "guardrail": 39.1182,
+     "wall": 39.60821
+    }
+   }
+  },
+  "validation": {
+   "split": "validation",
+   "sha": "a07b030aabb44586d03130fc9e31b16e2ed1e9ce5044c6fbfcaf61b5cd43800c",
+   "order": [
+    "reference",
+    "legacy",
+    "parent",
+    "continued"
+   ],
+   "rgb": {
+    "legacy": {
+     "ego": 7.50141,
+     "scripted": 11.04333,
+     "near_side": null,
+     "lead": 11.04333,
+     "far": null,
+     "rare": null,
+     "background": 22.04525,
+     "markings": 10.86274,
+     "sidewalk": 24.5144,
+     "building": 41.85894,
+     "vegetation": 25.82836,
+     "guardrail": 16.41177,
+     "wall": 15.35009
+    },
+    "parent": {
+     "ego": 8.30939,
+     "scripted": 10.76677,
+     "near_side": null,
+     "lead": 10.76677,
+     "far": null,
+     "rare": null,
+     "background": 21.37727,
+     "markings": 10.93823,
+     "sidewalk": 20.42925,
+     "building": 42.21472,
+     "vegetation": 28.31274,
+     "guardrail": 17.12138,
+     "wall": 17.28313
+    },
+    "continued": {
+     "ego": 9.60322,
+     "scripted": 11.91944,
+     "near_side": null,
+     "lead": 11.91944,
+     "far": null,
+     "rare": null,
+     "background": 21.14321,
+     "markings": 11.54786,
+     "sidewalk": 16.89849,
+     "building": 43.63283,
+     "vegetation": 24.47702,
+     "guardrail": 15.96087,
+     "wall": 14.03141
+    }
+   }
+  },
+  "side4p059": {
+   "split": "development",
+   "sha": "1316245dee9cf5e6371b3f8931a665451a2729a5c42fd21dd54dbb9cfcd49333",
+   "order": [
+    "reference",
+    "legacy",
+    "parent",
+    "continued"
+   ],
+   "rgb": {
+    "legacy": {
+     "ego": 4.27799,
+     "scripted": 29.83744,
+     "near_side": 29.96052,
+     "lead": null,
+     "far": null,
+     "rare": null,
+     "background": 6.75784,
+     "markings": 7.93927,
+     "sidewalk": null,
+     "building": 13.24811,
+     "vegetation": 12.98473,
+     "guardrail": 9.00886,
+     "wall": 11.19183
+    },
+    "parent": {
+     "ego": 4.51397,
+     "scripted": 29.78025,
+     "near_side": 29.92405,
+     "lead": null,
+     "far": null,
+     "rare": null,
+     "background": 8.4869,
+     "markings": 8.82121,
+     "sidewalk": null,
+     "building": 12.62485,
+     "vegetation": 13.70319,
+     "guardrail": 15.4757,
+     "wall": 18.39137
+    },
+    "continued": {
+     "ego": 3.93155,
+     "scripted": 32.3654,
+     "near_side": 32.67425,
+     "lead": null,
+     "far": null,
+     "rare": null,
+     "background": 6.83073,
+     "markings": 8.24965,
+     "sidewalk": null,
+     "building": 12.13459,
+     "vegetation": 12.97912,
+     "guardrail": 9.5223,
+     "wall": 9.47951
+    }
+   }
+  },
+  "side4p069": {
+   "split": "development",
+   "sha": "e4df466a26a34b4a2a8ff307f216053d46250cb6e92398b4742e17c326b4d606",
+   "order": [
+    "reference",
+    "legacy",
+    "parent",
+    "continued"
+   ],
+   "rgb": {
+    "legacy": {
+     "ego": 5.89993,
+     "scripted": 26.31044,
+     "near_side": 26.91493,
+     "lead": null,
+     "far": null,
+     "rare": null,
+     "background": 9.45807,
+     "markings": 19.82961,
+     "sidewalk": 104.8922,
+     "building": 15.93324,
+     "vegetation": 14.72087,
+     "guardrail": 14.6808,
+     "wall": 8.2382
+    },
+    "parent": {
+     "ego": 6.10238,
+     "scripted": 26.74872,
+     "near_side": 27.36013,
+     "lead": null,
+     "far": null,
+     "rare": null,
+     "background": 10.19902,
+     "markings": 21.79373,
+     "sidewalk": 112.37729,
+     "building": 15.48809,
+     "vegetation": 14.65867,
+     "guardrail": 20.02986,
+     "wall": 9.35954
+    },
+    "continued": {
+     "ego": 5.57324,
+     "scripted": 30.37346,
+     "near_side": 31.23527,
+     "lead": null,
+     "far": null,
+     "rare": null,
+     "background": 8.70517,
+     "markings": 16.94731,
+     "sidewalk": 100.47771,
+     "building": 13.09111,
+     "vegetation": 13.89544,
+     "guardrail": 15.64686,
+     "wall": 8.65984
+    }
+   }
+  },
+  "e27blind15b0a0": {
+   "split": "blind",
+   "sha": "62a2c7ef5ff769fad2614af4fef1d5bac5bc302be07fe7f7abe6d2e1c8fc1f65",
+   "order": [
+    "reference",
+    "parent",
+    "continued"
+   ],
+   "rgb": {
+    "parent": {
+     "ego": 5.0481,
+     "scripted": 73.85825,
+     "near_side": 18.351,
+     "lead": 14.94253,
+     "far": null,
+     "rare": 86.40477,
+     "background": 10.56326,
+     "markings": 15.48407,
+     "sidewalk": null,
+     "building": 9.72356,
+     "vegetation": 12.28584,
+     "guardrail": 33.48238,
+     "wall": 23.43539
+    },
+    "continued": {
+     "ego": 4.59355,
+     "scripted": 35.73841,
+     "near_side": 20.06078,
+     "lead": 14.83253,
+     "far": null,
+     "rare": 39.82923,
+     "background": 8.75044,
+     "markings": 9.39756,
+     "sidewalk": null,
+     "building": 9.42364,
+     "vegetation": 10.97641,
+     "guardrail": 14.53402,
+     "wall": 15.04063
+    }
+   }
+  },
+  "e27blind17b0a0": {
+   "split": "blind",
+   "sha": "b38be22b15262916f42f17c1cc4436188c6bf720383ae611f12dc9d94d19133e",
+   "order": [
+    "reference",
+    "parent",
+    "continued"
+   ],
+   "rgb": {
+    "parent": {
+     "ego": 7.39332,
+     "scripted": 19.24141,
+     "near_side": null,
+     "lead": 15.737,
+     "far": null,
+     "rare": 39.31343,
+     "background": 10.87587,
+     "markings": 11.35475,
+     "sidewalk": null,
+     "building": 7.25193,
+     "vegetation": 18.29364,
+     "guardrail": 23.68564,
+     "wall": null
+    },
+    "continued": {
+     "ego": 6.03899,
+     "scripted": 18.39683,
+     "near_side": null,
+     "lead": 15.83766,
+     "far": null,
+     "rare": 33.05487,
+     "background": 8.8601,
+     "markings": 8.06368,
+     "sidewalk": null,
+     "building": 7.18142,
+     "vegetation": 15.90835,
+     "guardrail": 10.98988,
+     "wall": null
+    }
+   }
+  },
+  "e27blind12b0a0": {
+   "split": "blind",
+   "sha": "a3416e5f9aa3b2725ad50436ac5031c39b4ad3eacceb8cbf17cb19f6d83e9559",
+   "order": [
+    "reference",
+    "parent",
+    "continued"
+   ],
+   "rgb": {
+    "parent": {
+     "ego": 5.14481,
+     "scripted": 42.3887,
+     "near_side": 42.60963,
+     "lead": null,
+     "far": null,
+     "rare": null,
+     "background": 10.511,
+     "markings": 13.85571,
+     "sidewalk": null,
+     "building": 11.67665,
+     "vegetation": 16.10934,
+     "guardrail": 18.92118,
+     "wall": 14.71707
+    },
+    "continued": {
+     "ego": 4.51517,
+     "scripted": 41.38616,
+     "near_side": 41.65885,
+     "lead": null,
+     "far": null,
+     "rare": null,
+     "background": 8.78087,
+     "markings": 9.142,
+     "sidewalk": null,
+     "building": 9.62808,
+     "vegetation": 16.01801,
+     "guardrail": 13.95068,
+     "wall": 13.0071
+    }
+   }
+  },
+  "e27blind18b0a0": {
+   "split": "blind",
+   "sha": "01ebda568079c309d055a41068caab208052318615fed712157d358f0c43dee0",
+   "order": [
+    "reference",
+    "parent",
+    "continued"
+   ],
+   "rgb": {
+    "parent": {
+     "ego": 12.25896,
+     "scripted": 46.66832,
+     "near_side": null,
+     "lead": null,
+     "far": null,
+     "rare": 46.66832,
+     "background": 14.30469,
+     "markings": 33.62523,
+     "sidewalk": 14.86101,
+     "building": 22.33128,
+     "vegetation": 21.55567,
+     "guardrail": null,
+     "wall": 20.63227
+    },
+    "continued": {
+     "ego": 12.38121,
+     "scripted": 41.81726,
+     "near_side": null,
+     "lead": null,
+     "far": null,
+     "rare": 41.81726,
+     "background": 12.51498,
+     "markings": 42.86106,
+     "sidewalk": 9.86728,
+     "building": 20.61946,
+     "vegetation": 18.59383,
+     "guardrail": null,
+     "wall": 13.13273
+    }
+   }
+  },
+  "e27blind14b0a1": {
+   "split": "blind",
+   "sha": "cfebfa0b82ed8484665b3c66ec9409788f1135855bfd83adcea9e4ab2958366f",
+   "order": [
+    "reference",
+    "parent",
+    "continued"
+   ],
+   "rgb": {
+    "parent": {
+     "ego": 6.87337,
+     "scripted": 32.05239,
+     "near_side": 32.90255,
+     "lead": 25.12845,
+     "far": 23.50026,
+     "rare": null,
+     "background": 14.03325,
+     "markings": 15.49198,
+     "sidewalk": null,
+     "building": 23.88775,
+     "vegetation": 19.55459,
+     "guardrail": 12.74054,
+     "wall": 29.4237
+    },
+    "continued": {
+     "ego": 5.92324,
+     "scripted": 23.99987,
+     "near_side": 24.14439,
+     "lead": 23.24699,
+     "far": 19.84577,
+     "rare": null,
+     "background": 13.33648,
+     "markings": 10.51146,
+     "sidewalk": null,
+     "building": 31.67602,
+     "vegetation": 18.15877,
+     "guardrail": 10.5581,
+     "wall": 24.77914
+    }
+   }
+  },
+  "e27blind16b0a1": {
+   "split": "blind",
+   "sha": "e746868933d9a51d9f657dabec9cf46e5cac71d81ceff11901af20ddfe715060",
+   "order": [
+    "reference",
+    "parent",
+    "continued"
+   ],
+   "rgb": {
+    "parent": {
+     "ego": 6.1117,
+     "scripted": 29.19522,
+     "near_side": null,
+     "lead": 28.06578,
+     "far": 34.57576,
+     "rare": null,
+     "background": 8.24334,
+     "markings": 14.8327,
+     "sidewalk": null,
+     "building": 20.11377,
+     "vegetation": 11.80176,
+     "guardrail": 12.66555,
+     "wall": 9.19309
+    },
+    "continued": {
+     "ego": 5.19839,
+     "scripted": 26.26299,
+     "near_side": null,
+     "lead": 24.27397,
+     "far": 35.73845,
+     "rare": null,
+     "background": 6.81861,
+     "markings": 9.09132,
+     "sidewalk": null,
+     "building": 17.92275,
+     "vegetation": 10.83352,
+     "guardrail": 7.78236,
+     "wall": 7.35831
+    }
+   }
+  },
+  "e27blind10b0a1": {
+   "split": "blind",
+   "sha": "1e6bd3efcb9a4283259477f099efeb0495a0aa4969f353941c7e6fd88a74df6b",
+   "order": [
+    "reference",
+    "parent",
+    "continued"
+   ],
+   "rgb": {
+    "parent": {
+     "ego": 10.44892,
+     "scripted": 48.45751,
+     "near_side": 51.98921,
+     "lead": 32.8459,
+     "far": null,
+     "rare": null,
+     "background": 10.94663,
+     "markings": 10.0474,
+     "sidewalk": 24.98993,
+     "building": 14.09247,
+     "vegetation": 19.74419,
+     "guardrail": null,
+     "wall": 6.75896
+    },
+    "continued": {
+     "ego": 10.41178,
+     "scripted": 48.4433,
+     "near_side": 52.67951,
+     "lead": 30.06664,
+     "far": null,
+     "rare": null,
+     "background": 9.61628,
+     "markings": 9.42871,
+     "sidewalk": 19.66345,
+     "building": 12.72193,
+     "vegetation": 18.32457,
+     "guardrail": null,
+     "wall": 6.21045
+    }
+   }
+  },
+  "e27blind11b0a1": {
+   "split": "blind",
+   "sha": "6de31762d2f85131bf24a59399b79aa7a461672d791ee7c489d16c711edac157",
+   "order": [
+    "reference",
+    "parent",
+    "continued"
+   ],
+   "rgb": {
+    "parent": {
+     "ego": 6.41428,
+     "scripted": 16.0028,
+     "near_side": 15.71243,
+     "lead": 16.90936,
+     "far": null,
+     "rare": null,
+     "background": 8.0636,
+     "markings": 31.37053,
+     "sidewalk": 8.74184,
+     "building": 107.47715,
+     "vegetation": null,
+     "guardrail": null,
+     "wall": 8.56539
+    },
+    "continued": {
+     "ego": 6.93807,
+     "scripted": 14.40829,
+     "near_side": 15.15224,
+     "lead": 12.08564,
+     "far": null,
+     "rare": null,
+     "background": 12.53473,
+     "markings": 23.17277,
+     "sidewalk": 8.10878,
+     "building": 111.16984,
+     "vegetation": null,
+     "guardrail": null,
+     "wall": 8.10388
+    }
+   }
+  },
+  "e27blind13b0a1": {
+   "split": "blind",
+   "sha": "c0ab02cd739158cc073c6618c81447b72c3b6e3d9d8d44d4479c1cb2266d29ce",
+   "order": [
+    "reference",
+    "parent",
+    "continued"
+   ],
+   "rgb": {
+    "parent": {
+     "ego": 19.94226,
+     "scripted": 54.73807,
+     "near_side": 56.0592,
+     "lead": null,
+     "far": null,
+     "rare": null,
+     "background": 10.82237,
+     "markings": 49.76948,
+     "sidewalk": 17.01666,
+     "building": 19.00001,
+     "vegetation": 11.70282,
+     "guardrail": null,
+     "wall": 13.17774
+    },
+    "continued": {
+     "ego": 22.43807,
+     "scripted": 48.49674,
+     "near_side": 49.74101,
+     "lead": null,
+     "far": null,
+     "rare": null,
+     "background": 10.32446,
+     "markings": 53.46272,
+     "sidewalk": 12.29221,
+     "building": 16.60773,
+     "vegetation": 13.5868,
+     "guardrail": null,
+     "wall": 11.54698
+    }
+   }
+  },
+  "e27blind19b0a1": {
+   "split": "blind",
+   "sha": "15deb2d427a78a0d405ade9536a851cf9787eb6311d23ade591c1cf9ef2501aa",
+   "order": [
+    "reference",
+    "parent",
+    "continued"
+   ],
+   "rgb": {
+    "parent": {
+     "ego": 6.69436,
+     "scripted": 46.00895,
+     "near_side": null,
+     "lead": 21.19263,
+     "far": null,
+     "rare": 47.68393,
+     "background": 19.61562,
+     "markings": 9.06628,
+     "sidewalk": 20.9115,
+     "building": 31.68103,
+     "vegetation": 16.68818,
+     "guardrail": null,
+     "wall": 19.28715
+    },
+    "continued": {
+     "ego": 5.62489,
+     "scripted": 30.51119,
+     "near_side": null,
+     "lead": 18.82332,
+     "far": null,
+     "rare": 31.30007,
+     "background": 17.30065,
+     "markings": 12.43849,
+     "sidewalk": 11.86927,
+     "building": 34.41379,
+     "vegetation": 14.58785,
+     "guardrail": null,
+     "wall": 18.84776
+    }
+   }
+  }
+ }
+}
