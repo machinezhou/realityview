@@ -1,5 +1,4 @@
 """Find replacements with simulator collision and white-model visibility tests, before capture."""
-from collections import Counter
 import os
 from pathlib import Path
 import sys
@@ -13,6 +12,7 @@ from expand.inputs import template,ASSETS
 from expand.plan import (Planner,TOWNS,VEHICLES,LIGHTS,SURVEY,CONFIG_SHA,SEED,scenario,track,
                          pattern,category,separated,footprint,axis,FIRST)
 from geometry import snapshot
+from coverage23 import trace
 from rebuild.scene import SurveyRenderer
 
 ORIGINAL=Path('runs/s27plan02')
@@ -36,7 +36,6 @@ class Screen:
         self.rejected=[]
         self.selected=[]
         self.used=set()
-        self.exact=set()
 
     def remember(self,job,held=False):
         road,town=job['road'],job['town']
@@ -53,6 +52,10 @@ class Screen:
             item=self.plan.actors[name]
             fleet.append(dict(size=item['size'],base=item['base'],category=category(name,item)))
         moves=measure(world,job,fleet,poses)
+        if job['split']=='train':
+            path=trace([row[0].get_matrix() for row in moves])
+            if not self.plan.registry[job['town']].free(path,.27):
+                raise Unsuitable('actor-origin overlap')
         ref=template(job['town'])
         rig=dict(ref.rig,fleet=fleet[:1])
         # Only the ego and its static occluders. The full audit still covers every actor at 10 Hz.
@@ -80,11 +83,11 @@ class Screen:
             pts=track(*road)
             if not registry.free(pts,.27,5.5 if held else 0) or not reserved.free(pts,margin=9.):
                 continue
-            sign=1-2*((j//8+j)%2)
-            for direction in (sign,-sign):
-                key=(kind,j,direction,length)
+            sign=task.get('preferred_sign',1-2*((j//8+j)%2))
+            for direction in ((sign,) if task.get('strict_sign') else (sign,-sign)):
+                key=(kind,j,direction,length,str(task.get('layout')))
                 if key not in self.plan.cache:
-                    names,poses=pattern(*key)
+                    names,poses=pattern(kind,j,direction,length,task.get('layout'))
                     corners,basis=footprint(poses,[self.plan.actors[n]['size'] for n in names])
                     self.plan.cache[key]=corners[::3].reshape(-1,2) if separated(corners,basis) else None
                 if self.plan.cache[key] is None:
@@ -98,7 +101,7 @@ class Screen:
                            weather=[rng.choice([19,28,45,57,70]),rng.randrange(360),
                                     rng.choice([15,40,75]),rng.choice([0,0,20,45])])
                 attempts+=1
-                if attempts>=12:
+                if attempts>=(32 if town=='Town04' else 9):
                     return
 
     def find(self,client,tasks,towns):
@@ -112,7 +115,11 @@ class Screen:
             try:
                 for item in allowed:
                     base={k:v for k,v in item.items() if k!='maps'}
-                    for job in self.options(base,town,2600 if town=='Town04' else 210):
+                    if 'fixed' in base:
+                        options=[base['fixed']]
+                    else:
+                        options=self.options(base,town,3400 if town=='Town04' else 360)
+                    for job in options:
                         try:
                             self.test(w,renderer,job)
                         except Unsuitable as exc:
@@ -120,6 +127,8 @@ class Screen:
                             self.used.add((town,*job['road']))
                             continue
                         self.selected.append(job)
+                        if job.get('variant'):
+                            self.selected.append(variant(job))
                         self.remember(job,job['split']!='train')
                         pending.remove(item)
                         print(town,job['name'],len(self.selected),'accepted',len(self.rejected),'rejected',flush=True)
@@ -127,6 +136,19 @@ class Screen:
             finally:
                 renderer.ctx.release()
         return pending
+
+
+def variant(job):
+    other=dict(job,group=job['name'],name=job['name']+'v')
+    if job['variant']=='lamp':
+        other.update(lamp='off',paired_with=job['name'])
+    elif job['variant']=='empty':
+        other['vacant']=True
+    elif job['variant']=='sun':
+        other['weather']=[68 if job['weather'][0]<40 else 19,*job['weather'][1:]]
+    else:
+        raise ValueError(job)
+    return other
 
 
 def save(screen,pending):
@@ -155,7 +177,6 @@ def main():
 def pilot(previous):
     old=[]
     passed=set()
-    excluded=set()
     for d in previous:
         receipt=read(d/'receipt.json')
         for root in read(d/'plan.json')['batches']:

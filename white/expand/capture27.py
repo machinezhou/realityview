@@ -38,7 +38,7 @@ def measure(world,job,fleet,poses):
         hits = world.cast_ray(c.Location(x,y,z+4.45),c.Location(x,y,z-.6))
         road = [h.location.z for h in hits if str(h.label)=='Roads' and abs(h.location.z-z)<.18]
         if not road or any(h.location.z>max(road)+.14 for h in hits):
-            raise Unsuitable((x,y,'obstruction or road discontinuity'))
+            raise Unsuitable((x,y,'obstruction or road discontinuity',[(str(h.label),h.location.z) for h in hits]))
         cached[x,y] = max(road)
         return cached[x,y]
     result = []

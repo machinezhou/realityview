@@ -45,7 +45,7 @@ def category(model,info):
     return 'suv' if info['size'][2]>1.65 else 'sedan'
 
 
-def pattern(kind,j,sign,length):
+def pattern(kind,j,sign,length,layout=None):
     """Return local x,y,yaw [m,m,degrees], with +y to CARLA right."""
     u = np.linspace(0.,1.,100)
     x = length*u
@@ -98,7 +98,11 @@ def pattern(kind,j,sign,length):
         b = path(length+5.6,sign*(3.4-4.45*u),-sign*90.)
     else:
         raise ValueError(kind)
-    return [EGO,first,second],np.stack([ego,a,b],axis=1)
+    paths=np.stack([ego,a,b],axis=1)
+    if layout:
+        from expand.arrange import arrange
+        paths=arrange(layout,length,sign,paths)
+    return [EGO,first,second],paths
 
 
 def footprint(poses,sizes):
@@ -124,7 +128,7 @@ def separated(boxes,basis,margin=.3):
 
 def scenario(job):
     x,y,_,yaw,length = job['road']
-    names,poses = pattern(job['kind'],job['index'],job['sign'],length)
+    names,poses = pattern(job['kind'],job['index'],job['sign'],length,job.get('layout'))
     poses[:,:,:2] = poses[:,:,:2]@axis(yaw).T+[x,y]
     poses[:,:,2] += yaw
     return names,poses
