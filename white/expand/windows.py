@@ -1,8 +1,6 @@
 """Identical four-frame windows for all maps and both storage formats."""
 from collections import defaultdict
 from functools import lru_cache
-import io
-import json
 from pathlib import Path
 import random
 
@@ -40,7 +38,11 @@ def read_png(src,path,t,row):
             x,y,r,b=part['box']
             area=np.s_[int(y):int(np.ceil(b)),int(x):int(np.ceil(r))]
             lamp[area]|=(instance[area]==i+1).astype('i2')*bits
-    return rgb,instance,line,lamp,sem
+    eligible=np.zeros(4,bool)
+    for region in row['labels']:
+        eligible[region['actor']+1]=True
+    unknown=(instance>0)&~eligible[instance]
+    return rgb,instance,line,lamp,sem,unknown
 
 
 class Windows:
@@ -92,7 +94,7 @@ class Windows:
             else:
                 target=supervision(src,dst,t,row['labels'])
                 with np.load(path,allow_pickle=False) as data:
-                    item=(*target,data['semantic'])
+                    item=(*target,data['semantic'],np.zeros_like(target[1],dtype=bool))
             targets.append(item)
         return paired,stack(inputs),stack(targets)
 
@@ -102,7 +104,9 @@ def order(clips,epoch,seed=4127):
     rng=random.Random(seed+epoch)
     groups=defaultdict(list)
     for j,c in enumerate(clips):
-        groups[c['map']].extend(range(j*25,j*25+25))
+        # A parking tile with disabled props needs a distinct render context.
+        parking=Path(c.get('dst','')).parent==Path('runs/sideCap01/pairs')
+        groups[(c['map'],parking)].extend(range(j*25,j*25+25))
     names=sorted(groups)
     rng.shuffle(names)
     ids=[]
