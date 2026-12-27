@@ -22,17 +22,23 @@ def ratio(matrix, label):
 
 def reconcile(out):
     root = Path('runs')
-    folder = root / 's26geo04'
+    folder = root / 's26geo05'
     cfg = clips()
     meta = read(folder / 'metrics.json')
-    monitor = read(folder / 'monitor.json')
-    require(monitor['reason'] is None and monitor['ended'] < monitor['original_timeout']
-            and monitor['log'].splitlines()[-1].startswith('PASS 452 '), 'incomplete audit')
+    monitor = read(folder / 'execution.json')
+    require(monitor['exit_code'] == 0 and monitor['elapsed_s'] < monitor['timeout_s']
+            and (folder/'stdout.log').read_text().splitlines()[-1].startswith('PASS 452 '), 'incomplete audit')
     require(meta['config'] == CONFIG_SHA and not meta['sample'] and meta['code'] == sources(),
             'changed map or population')
     require(meta['diagnostic'] == digest(Path('white/diagnostics/geometry26.py').read_bytes()), 'audit code')
     rt2 = json.loads(checked(folder / 'rt2.json', meta['rt2']))
     require(len(rt2) == len(cfg) == 452 and all(len(rt2[s['name']]) == 100 for s in cfg), 'missing frames')
+    prior = root / 's26geo04'
+    prior_meta = read(prior / 'metrics.json')
+    prior_codes = json.loads(checked(prior / 'rt2.json', prior_meta['rt2']))
+    for spec in cfg:
+        if spec['map'] not in ('Town01', 'Town03'):
+            require(prior_codes[spec['name']] == rt2[spec['name']], 'changed unrelated map')
     checked(folder / 'pixels.npz', meta['measurement'])
     counts = np.load(folder / 'pixels.npz', allow_pickle=False)
     initial = np.load(root / 's26geo03/pixels.npz', allow_pickle=False)
@@ -78,14 +84,15 @@ def reconcile(out):
     require(proof['checked'] == receipt['checked'] == scope['check'] and
             receipt['preserved'] == scope['preserved'] and proof['count'] == receipt['files'] == 44000,
             'cache audit')
-    for name in ('s26reader04_1', 's26reader04_2', 's26windows04_1', 's26windows04_2', 's26timing01',
-                 's26coverage04', 's26packLog04', 's26storage01', 's26post01', 's26release01'):
+    for name in ('s26reader05_1', 's26reader05_2', 's26windows05_1', 's26windows05_2', 's26timing02',
+                 's26coverage05', 's26packLog05', 's26storage01', 's26post01', 's26release01'):
         require(read(root / name / 'execution.json')['exit_code'] == 0, name)
-    windows = [read(root / ('s26windows04_' + str(j)) / 'windows.json') for j in (1, 2)]
+    windows = [read(root / ('s26windows05_' + str(j)) / 'windows.json') for j in (1, 2)]
     require(windows[0] == windows[1], 'unstable torch batches')
-    timing = read(root / 's26timing01/timing.json')
+    timing = read(root / 's26timing02/timing.json')
     storage = read(root / 's26storage01/storage.json')
-    sample = read(root / 's26coverage04/coverage.json')
+    sample = read(root / 's26coverage05/coverage.json')
+    require(sample['geometry'] == meta['assets'] == timing['assets'], 'different assets')
     require([x[:2] for x in storage['samples']] == [x[:2] for x in sample['sample']], 'sampling mismatch')
     summary = dict(scope='CARLA only. Geometry and loader audit, no model run.', geometry=meta,
                    verification=proof, cleanup=receipt, observations=info, missing_vegetation=by_map,

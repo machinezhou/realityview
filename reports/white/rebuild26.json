@@ -1,0 +1,778 @@
+{
+  "scope": "CARLA only. Geometry and loader audit, no model run.",
+  "geometry": {
+    "config": "0ce2ee29977d860753aa59c8d72e945de185ac999332414ca93cd65976da8ee2",
+    "code": {
+      "scene": "b863d7e760f7b58aba0b2f0bd51aeada4cbb5fc9388322f32c479ec86dc0873e",
+      "actors": "c73f5b297efc79d8208b285e857fa5ab3303ac1e829c43f0db3a84380e4212e6",
+      "surfaces": "22bf171a71a0dd99a1508e76ffca324e38385ebf7a396b76d757f04784577ebf",
+      "objects": "ca55cf9574d349e1c99d06545d04607bf96a68101e398b5b5a8ba9d8f4f4bef6",
+      "replay": "5ed500db9c8eb3f9174e5cbcd3559ce8bc9e8e36f91748bde4835eef586d3364",
+      "survey": "1c74d59fcebf56242a809031ebf4b3ea0e6d5db8a301b722bd6dde32909e287a",
+      "sections": "512c98d20f57f1a960b49fc4df6d87bd0155e8b59e64adfbe6b212621691e873",
+      "landscape": "b50c60dd429f57b9a21e31993046a94a320ec3745205e71108fd862ed099e777"
+    },
+    "diagnostic": "dae2632f82ca5607f7363168205c2083d70c6dc9168d9b49c2176b1a746a890a",
+    "baseline": "1d51985ab35c5bfb48676abaff2e1401e372361a559e71db8e43a01710255443",
+    "assets": "runs/s26pack05",
+    "rt2": "c6f047ccf834c91e39dedee49b00ef7918d3e4eaf2f962ba58bdc8e7269e7637",
+    "measurement": "085f29599cafeda43a370e305ef4b49179d53347479b6bb260ef51b547e8dee9",
+    "sample": false,
+    "elapsed": 330.94069259900425,
+    "train": {
+      "frames": 44000,
+      "ego_iou": 0.9573483975345444,
+      "other_instance_recall": 0.8885532954302529,
+      "old": {
+        "Sidewalks": {
+          "total": 4811076143,
+          "empty": 0.6482487695684761
+        },
+        "Vegetation": {
+          "total": 6746690156,
+          "empty": 0.3421708367542231,
+          "recall": 0.5715548885212508,
+          "precision": 0.6258469262556177,
+          "iou": 0.42599451916343367
+        },
+        "GuardRail": {
+          "total": 711991630,
+          "empty": 0.5821513969202138,
+          "recall": 0.29319492281110104,
+          "precision": 0.8300254263670738,
+          "iou": 0.27658824614677757
+        },
+        "Buildings": {
+          "total": 4137519383,
+          "empty": 0.04404808778632373,
+          "recall": 0.9392557753245455,
+          "precision": 0.7682151028252397,
+          "iou": 0.7318546888107201
+        },
+        "Walls": {
+          "total": 1490745450,
+          "empty": 0.011257418226565776,
+          "recall": 0.9625036574822348,
+          "precision": 0.6784525277881285,
+          "iou": 0.6609824079145803
+        },
+        "Fences": {
+          "total": 473852969,
+          "empty": 0.30289757243243104,
+          "recall": 0.0922700729136932,
+          "precision": 0.618125748889447,
+          "iou": 0.08729397763218265
+        },
+        "TrafficLight": {
+          "total": 15586880,
+          "empty": 0.010296095177482601,
+          "recall": 0.9596556206245253,
+          "precision": 0.6128045015905921,
+          "iou": 0.5974135786362749
+        },
+        "Signs": {
+          "total": 6195614,
+          "empty": 0.07269771809541395,
+          "recall": 0.7849238186885109,
+          "precision": 0.7357162275769701,
+          "iou": 0.6122841210546262
+        },
+        "Terrain": {
+          "total": 1244787487,
+          "empty": 0.8817722418188157
+        },
+        "Roads": {
+          "total": 12848425931,
+          "empty": 0.23056378212466655,
+          "recall": 0.7500778495946018,
+          "precision": 0.9321983766116051,
+          "iou": 0.7112739820506407
+        },
+        "Sky": {
+          "total": 4357334208,
+          "empty": 0.8562328646148227
+        },
+        "Car": {
+          "total": 844544286,
+          "empty": 0.008162175879075216,
+          "recall": 0.9345471008254503,
+          "precision": 0.9907225087759055,
+          "iou": 0.9264394181648082
+        },
+        "Bridge": {
+          "total": 307084151,
+          "empty": 0.4171666808033997
+        },
+        "Ground": {
+          "total": 333689151,
+          "empty": 0.6858560139403513
+        }
+      },
+      "new": {
+        "Sidewalks": {
+          "total": 4811076143,
+          "empty": 0.06291218160003252,
+          "recall": 0.8559079793387506,
+          "precision": 0.9456755535365695,
+          "iou": 0.8157970826756625
+        },
+        "Vegetation": {
+          "total": 6746690156,
+          "empty": 0.28371886876970137,
+          "recall": 0.6127333272187696,
+          "precision": 0.9032096340251669,
+          "iou": 0.5749789738116096
+        },
+        "GuardRail": {
+          "total": 711991630,
+          "empty": 0.03420634031891639,
+          "recall": 0.8251054636695659,
+          "precision": 0.8577743237881661,
+          "iou": 0.725808397562279
+        },
+        "Buildings": {
+          "total": 4137519383,
+          "empty": 0.047056109706688956,
+          "recall": 0.9279907972820245,
+          "precision": 0.849122816345415,
+          "iou": 0.7966332173291797
+        },
+        "Walls": {
+          "total": 1490745450,
+          "empty": 0.058603107592916016,
+          "recall": 0.7551404527177997,
+          "precision": 0.8748576819304453,
+          "iou": 0.6815238792659298
+        },
+        "Fences": {
+          "total": 473852969,
+          "empty": 0.01773138832016055,
+          "recall": 0.9224859557648989,
+          "precision": 0.7751492125057172,
+          "iou": 0.7277482548189061
+        },
+        "TrafficLight": {
+          "total": 15586880,
+          "empty": 0.010357108029316964,
+          "recall": 0.9604021459073272,
+          "precision": 0.6168049776630962,
+          "iou": 0.601507925311255
+        },
+        "Signs": {
+          "total": 6195614,
+          "empty": 0.021257457291561418,
+          "recall": 0.9659885202661108,
+          "precision": 0.7531697882982108,
+          "iou": 0.7337129339558175
+        },
+        "Terrain": {
+          "total": 1244787487,
+          "empty": 0.037302921570901044,
+          "recall": 0.9051690290649588,
+          "precision": 0.7573333992769155,
+          "iou": 0.7016615913071947
+        },
+        "Roads": {
+          "total": 12848425931,
+          "empty": 0.005033292509704861,
+          "recall": 0.9789663710985828,
+          "precision": 0.9371637969743375,
+          "iou": 0.9186660178662005
+        },
+        "Sky": {
+          "total": 4357334208,
+          "empty": 0.8542841949478482
+        },
+        "Car": {
+          "total": 844544286,
+          "empty": 0.0001968623821818149,
+          "recall": 0.9444205084586884,
+          "precision": 0.9867304187556001,
+          "iou": 0.9325762342263033
+        },
+        "Bridge": {
+          "total": 307084151,
+          "empty": 0.1396842131393489,
+          "recall": 0.4483495046932591,
+          "precision": 0.8766698269121684,
+          "iou": 0.42174818409400044
+        },
+        "Ground": {
+          "total": 333689151,
+          "empty": 0.027744947572478914,
+          "recall": 0.7065126279757294,
+          "precision": 0.9219942301856785,
+          "iou": 0.666662953802743
+        }
+      },
+      "old_empty_excluding_sky_unlabeled": 0.32210964860623426,
+      "new_empty_excluding_sky_unlabeled": 0.09210839186840512
+    },
+    "validation": {
+      "frames": 1000,
+      "ego_iou": 0.9573744783339752,
+      "other_instance_recall": 0.9101382807000381,
+      "old": {
+        "Sidewalks": {
+          "total": 63466122,
+          "empty": 0.8882822555315417
+        },
+        "Vegetation": {
+          "total": 173076534,
+          "empty": 0.17245728412841915,
+          "recall": 0.7445261470281118,
+          "precision": 0.8416463817443184,
+          "iou": 0.6530468860127382
+        },
+        "GuardRail": {
+          "total": 41812462,
+          "empty": 0.42681504858527586,
+          "recall": 0.20499405177336844,
+          "precision": 0.9896867720285776,
+          "iou": 0.20455708075988466
+        },
+        "Buildings": {
+          "total": 48761779,
+          "empty": 0.013831734892199073,
+          "recall": 0.9223762939412035,
+          "precision": 0.6479616455857228,
+          "iou": 0.6144553898429568
+        },
+        "Walls": {
+          "total": 22625538,
+          "empty": 0.003506303363924429,
+          "recall": 0.9877817270024695,
+          "precision": 0.8794399105870407,
+          "iou": 0.8699761799808138
+        },
+        "Fences": {
+          "total": 42002151,
+          "empty": 0.7516100306386689,
+          "recall": 0.1353794713989767,
+          "precision": 0.5928544007813769,
+          "iou": 0.12386356596469103
+        },
+        "TrafficLight": {
+          "total": 223818,
+          "empty": 0.010361096962710774,
+          "recall": 0.9510629171916468,
+          "precision": 0.7233908788146537,
+          "iou": 0.6974309744342475
+        },
+        "Signs": {
+          "total": 64390,
+          "empty": 0.0013666718434539524,
+          "recall": 0.9941139928560335,
+          "precision": 0.7242701968771216,
+          "iou": 0.7211775707252223
+        },
+        "Terrain": {
+          "total": 48176253,
+          "empty": 0.908414068649133
+        },
+        "Roads": {
+          "total": 313476799,
+          "empty": 0.21406926513882132,
+          "recall": 0.7842564227536342,
+          "precision": 0.8861720810768923,
+          "iou": 0.7124830502265553
+        },
+        "Sky": {
+          "total": 114532704,
+          "empty": 0.8698278004507778
+        },
+        "Car": {
+          "total": 16308742,
+          "empty": 0.00021834915286537734,
+          "recall": 0.9595484434053835,
+          "precision": 0.99014118771807,
+          "iou": 0.9504674859496692
+        },
+        "Bridge": {
+          "total": 19176696,
+          "empty": 0.42504303139602356
+        },
+        "Ground": {
+          "total": 2060456,
+          "empty": 0.029866204374177367
+        }
+      },
+      "new": {
+        "Sidewalks": {
+          "total": 63466122,
+          "empty": 0.02278812623843631,
+          "recall": 0.8327044151208735,
+          "precision": 0.8144561461260006,
+          "iou": 0.6999274438998734
+        },
+        "Vegetation": {
+          "total": 173076534,
+          "empty": 0.07341496103683241,
+          "recall": 0.8289884462326937,
+          "precision": 0.8700023326235008,
+          "iou": 0.7376199879289763
+        },
+        "GuardRail": {
+          "total": 41812462,
+          "empty": 0.012237547743541148,
+          "recall": 0.6145385794311753,
+          "precision": 0.9606951077415504,
+          "iou": 0.5994664347503447
+        },
+        "Buildings": {
+          "total": 48761779,
+          "empty": 0.01533184422988341,
+          "recall": 0.9056046540057532,
+          "precision": 0.7832316753207716,
+          "iou": 0.7241150349822242
+        },
+        "Walls": {
+          "total": 22625538,
+          "empty": 0.0034822597367629446,
+          "recall": 0.9849250877481897,
+          "precision": 0.916764300213788,
+          "iou": 0.904078570287108
+        },
+        "Fences": {
+          "total": 42002151,
+          "empty": 0.007471831621194829,
+          "recall": 0.9774578925731685,
+          "precision": 0.6476267374549822,
+          "iou": 0.6380964163534754
+        },
+        "TrafficLight": {
+          "total": 223818,
+          "empty": 0.010030471186410386,
+          "recall": 0.9510807888552306,
+          "precision": 0.7233749728142671,
+          "iou": 0.6974257996664712
+        },
+        "Signs": {
+          "total": 64390,
+          "empty": 0.0013666718434539524,
+          "recall": 0.9225811461407051,
+          "precision": 0.7442556816758125,
+          "iou": 0.7005058783297761
+        },
+        "Terrain": {
+          "total": 48176253,
+          "empty": 0.017514355049571828,
+          "recall": 0.595111413085613,
+          "precision": 0.8269134530491409,
+          "iou": 0.5291918010689475
+        },
+        "Roads": {
+          "total": 313476799,
+          "empty": 0.007112848565229863,
+          "recall": 0.9848209595887828,
+          "precision": 0.8969845789185945,
+          "iou": 0.8847526796051953
+        },
+        "Sky": {
+          "total": 114532704,
+          "empty": 0.871677743677474
+        },
+        "Car": {
+          "total": 16308742,
+          "empty": 4.5374437832176144e-05,
+          "recall": 0.9600081968308776,
+          "precision": 0.9901478664314154,
+          "iou": 0.9509247365563553
+        },
+        "Bridge": {
+          "total": 19176696,
+          "empty": 0.10605450490532885,
+          "recall": 0.019936906753905886,
+          "precision": 0.9536095459726681,
+          "iou": 0.019917589180056882
+        },
+        "Ground": {
+          "total": 2060456,
+          "empty": 1.5045213292591543e-05,
+          "recall": 0.02508328253551641,
+          "precision": 0.3783085436552088,
+          "iou": 0.024090269876465294
+        }
+      },
+      "old_empty_excluding_sky_unlabeled": 0.32097334421044366,
+      "new_empty_excluding_sky_unlabeled": 0.02771488463336272
+    },
+    "development": {
+      "frames": 200,
+      "ego_iou": 0.9577097349993134,
+      "other_instance_recall": 0.9059597658287061,
+      "old": {
+        "Sidewalks": {
+          "total": 1509,
+          "empty": 0.9317428760768721
+        },
+        "Vegetation": {
+          "total": 26008758,
+          "empty": 0.35355494483819644,
+          "recall": 0.6278323632370296,
+          "precision": 0.8686409526891838,
+          "iou": 0.5733926865230874
+        },
+        "GuardRail": {
+          "total": 12889963,
+          "empty": 0.5835459729403413,
+          "recall": 0.2982120274511261,
+          "precision": 0.940534057193359,
+          "iou": 0.2926933901388403
+        },
+        "Buildings": {
+          "total": 43022,
+          "empty": 0.9371716796057831,
+          "recall": 0.0,
+          "precision": 0.0,
+          "iou": 0.0
+        },
+        "Walls": {
+          "total": 9346539,
+          "empty": 1.4978806593542272e-06,
+          "recall": 0.9998108390710186,
+          "precision": 0.871675983427583,
+          "iou": 0.871532251866962
+        },
+        "Signs": {
+          "total": 34070,
+          "empty": 0.15526856471969475,
+          "recall": 0.27563839154681535,
+          "precision": 0.7198926791874282,
+          "iou": 0.24893966705545542
+        },
+        "Terrain": {
+          "total": 5949771,
+          "empty": 0.9350511137319403
+        },
+        "Roads": {
+          "total": 81372103,
+          "empty": 0.2513272392628221,
+          "recall": 0.7468787552412158,
+          "precision": 0.9551719300499967,
+          "iou": 0.7215854062046346
+        },
+        "Sky": {
+          "total": 33618012,
+          "empty": 0.9363821989236009
+        },
+        "Car": {
+          "total": 8787946,
+          "empty": 0.009246074111060765,
+          "recall": 0.925960173173572,
+          "precision": 0.9937169805652593,
+          "iou": 0.9205705910222826
+        },
+        "Ground": {
+          "total": 37,
+          "empty": 0.8918918918918919
+        }
+      },
+      "new": {
+        "Sidewalks": {
+          "total": 1509,
+          "empty": 0.0013253810470510272,
+          "recall": 0.8767395626242545,
+          "precision": 0.05920522688624362,
+          "iou": 0.058716492100124265
+        },
+        "Vegetation": {
+          "total": 26008758,
+          "empty": 0.24394129085287347,
+          "recall": 0.6732956260348918,
+          "precision": 0.8624515592044592,
+          "iou": 0.6080072982056552
+        },
+        "GuardRail": {
+          "total": 12889963,
+          "empty": 0.014377077730944612,
+          "recall": 0.981085360757048,
+          "precision": 0.9080496406871367,
+          "iou": 0.8924263242094685
+        },
+        "Buildings": {
+          "total": 43022,
+          "empty": 0.9116498535632932,
+          "recall": 0.0,
+          "precision": 0.0,
+          "iou": 0.0
+        },
+        "Walls": {
+          "total": 9346539,
+          "empty": 1.069914756681591e-07,
+          "recall": 0.9593942741799932,
+          "precision": 0.9660344738057208,
+          "iou": 0.9280879569546805
+        },
+        "Signs": {
+          "total": 34070,
+          "empty": 0.010977399471675961,
+          "recall": 0.9878778984443792,
+          "precision": 0.8857338351009237,
+          "iou": 0.8762105592002499
+        },
+        "Terrain": {
+          "total": 5949771,
+          "empty": 0.04298837719972752,
+          "recall": 0.8974069758315067,
+          "precision": 0.7473703158532428,
+          "iou": 0.6885409696349616
+        },
+        "Roads": {
+          "total": 81372103,
+          "empty": 0.0017265376562776067,
+          "recall": 0.9905111214834893,
+          "precision": 0.9704082221006549,
+          "iou": 0.9614701102402196
+        },
+        "Sky": {
+          "total": 33618012,
+          "empty": 0.9220591330623595
+        },
+        "Car": {
+          "total": 8787946,
+          "empty": 0.0,
+          "recall": 0.925960173173572,
+          "precision": 0.9937169805652593,
+          "iou": 0.9205705910222826
+        },
+        "Ground": {
+          "total": 37,
+          "empty": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "iou": 0.0
+        }
+      },
+      "old_empty_excluding_sky_unlabeled": 0.31104734331706363,
+      "new_empty_excluding_sky_unlabeled": 0.0722037455803171
+    }
+  },
+  "verification": {
+    "status": "PASS",
+    "operation": "verify",
+    "config": "0ce2ee29977d860753aa59c8d72e945de185ac999332414ca93cd65976da8ee2",
+    "source": {
+      "white/rebuild/replay.py": "5ed500db9c8eb3f9174e5cbcd3559ce8bc9e8e36f91748bde4835eef586d3364",
+      "white/geometry.py": "d29699da7badfd840f1bef40f6cf07277f41c07cb2bef3280cc8ee0f5a458495",
+      "white/scenery.py": "7404ff2119a499a70bd1ff63346dfaecb7b81ac9792edf6cb467f7fc41ec6d4c",
+      "white/diagnostics/cache26.py": "17d433a3dae40efa5de99d934f133464a924ef64fb1b014cf031bacbc872135e"
+    },
+    "renderer": "NVIDIA GeForce RTX 5070 Ti/PCIe/SSE2",
+    "count": 44000,
+    "bytes": {
+      "s23": 239656960000,
+      "sideCap01": 12320997376,
+      "s24": 55871250432,
+      "s24r1": 49353322496
+    },
+    "total": 357202530304,
+    "checked": "ea3c8118444eecd2205ade1da52358edbba160ae9bde16d3c61a9c5e30963c9b",
+    "elapsed": 655.9418064950005
+  },
+  "cleanup": {
+    "status": "PASS",
+    "checked": "ea3c8118444eecd2205ade1da52358edbba160ae9bde16d3c61a9c5e30963c9b",
+    "files": 44000,
+    "allocated": 357202530304,
+    "before": 1148212203520,
+    "after": 791015157760,
+    "preserved": "e458f6675e8334be28120a6d2c8029b98d308031ef868f891411a74f893f2ecd",
+    "journal": "56c9f8fe8ad819b201c3cb3440f31fc759b741f765d19b86f5be526d23343aef"
+  },
+  "observations": {
+    "config": "0ce2ee29977d860753aa59c8d72e945de185ac999332414ca93cd65976da8ee2",
+    "reference": "c6f047ccf834c91e39dedee49b00ef7918d3e4eaf2f962ba58bdc8e7269e7637",
+    "summary": {
+      "ego": {
+        "observations": 44000,
+        "common_pixels": 613557562,
+        "visible": 44000,
+        "aligned": 43994,
+        "iou": 0.9573483975345444
+      },
+      "others": {
+        "observations": 43500,
+        "common_pixels": 175969578,
+        "visible": 41407,
+        "aligned": 41320,
+        "iou": 0.8914871642461409
+      },
+      "near": {
+        "observations": 5251,
+        "common_pixels": 104428791,
+        "visible": 5248,
+        "aligned": 5246,
+        "iou": 0.9062081338688404
+      },
+      "side_near": {
+        "observations": 4212,
+        "common_pixels": 99799885,
+        "visible": 4209,
+        "aligned": 4207,
+        "iou": 0.9064766194159886
+      },
+      "baseline_near": {
+        "observations": 1039,
+        "common_pixels": 4628906,
+        "visible": 1039,
+        "aligned": 1039,
+        "iou": 0.9004579804003919
+      }
+    },
+    "columns": [
+      "clip",
+      "frame",
+      "actor",
+      "x",
+      "y",
+      "yaw",
+      "gt",
+      "drawn",
+      "common"
+    ],
+    "data": "ecef4d276a5cbebac1dfeeb46b4f75ec486fde42d9ff999572003bfae7c98ea1",
+    "code": "ac705553286cc05a3b9fbff79336e77795c693a9f9dd97dca478b5baad8eac44"
+  },
+  "missing_vegetation": {
+    "Town01": 1372767853,
+    "Town02": 64531435,
+    "Town03": 39856700,
+    "Town04": 437007311
+  },
+  "setup_monitor": {
+    "command": [
+      "python3",
+      "-Bu",
+      "white/diagnostics/geometry26.py",
+      "runs/s26geo05",
+      "runs/s26pack05"
+    ],
+    "kind": "setup",
+    "started_unix": 1798345714.1682353,
+    "timeout_s": 1200,
+    "project_disk_limit_bytes": 1300000000000,
+    "gpu_measurement": "nvidia-smi whole-device used MiB, includes desktop; sampled every 2 s",
+    "exit_code": 0,
+    "elapsed_s": 332.35066090799955,
+    "stop_reason": null,
+    "last_project_disk_bytes": 796249264128
+  },
+  "raw_storage": {
+    "fields": [
+      "rgb_png",
+      "other",
+      "total",
+      "uncompressed",
+      "decode_s"
+    ],
+    "mean": [
+      3116180.9454545453,
+      165459.8749090911,
+      3281640.820363634,
+      7956610.420363647,
+      0.0454412830070148
+    ],
+    "p95": [
+      3379609.5999999996,
+      254545.91999999998,
+      3585816.576,
+      8094289.92,
+      0.048814520494488534
+    ],
+    "peak": [
+      3592192.0,
+      304496.64,
+      3822919.68,
+      8144240.64,
+      0.055499886999314185
+    ],
+    "config": "0ce2ee29977d860753aa59c8d72e945de185ac999332414ca93cd65976da8ee2",
+    "codec": "8247b1e950615a3b3c523494f378c248af9c833b0bb891843368f66d06dc8082"
+  },
+  "geometry_storage": {
+    "config": "0ce2ee29977d860753aa59c8d72e945de185ac999332414ca93cd65976da8ee2",
+    "geometry": "runs/s26pack05",
+    "labels": [
+      "ego",
+      "scripted",
+      "missing",
+      "sr_actors"
+    ],
+    "axes": [
+      "clip",
+      "left/centre/right",
+      "distance 0/8/20/40+ m",
+      "yaw 0..315 step 45",
+      "present / over 500 pixels / all pixels"
+    ],
+    "totals": [
+      634582448,
+      198040544,
+      1752845,
+      43500
+    ],
+    "summary": [
+      [
+        5251,
+        5248,
+        114783435
+      ],
+      [
+        36207,
+        36159,
+        81504264
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "bytes_mean": 4519614.965909091,
+    "bytes_p95": 5745220.399999999
+  },
+  "loader": {
+    "assets": "runs/s26pack05",
+    "names": [
+      "avenue",
+      "avenue_left",
+      "m4r00",
+      "t4r12"
+    ],
+    "seed": 4127,
+    "elapsed": 11.34186882400536,
+    "seconds_per_window": 0.11341868824005359,
+    "paired": 24,
+    "p95": 0.1672392727989063
+  },
+  "hashes": {
+    "white/diagnostics/cache26.py": "17d433a3dae40efa5de99d934f133464a924ef64fb1b014cf031bacbc872135e",
+    "white/diagnostics/coverage26.py": "99ba24fc93b160c5fe7364612c4833337354d2551edd0fa386acad088a96c5e9",
+    "white/diagnostics/geometry26.py": "dae2632f82ca5607f7363168205c2083d70c6dc9168d9b49c2176b1a746a890a",
+    "white/diagnostics/reader26.py": "36cef435cc066586cc749d7af2811c9f3350361053f266f1ae2039c1d96ed758",
+    "white/diagnostics/report26.py": "0f50639860144b10acaecd6b51744e261515dc41c8e1c4b7d2a182e886ccfe7f",
+    "white/diagnostics/storage26.py": "61438efbf9acfaf12612f57752f628dce4b9e96bbaa6a0bfa876c949bd9571e3",
+    "white/diagnostics/timing26.py": "fe4a98debe6d30ea24004c0c250d2e6006ed6d11b06dcabaffc8d08d11265093",
+    "white/diagnostics/visibility26.py": "ac705553286cc05a3b9fbff79336e77795c693a9f9dd97dca478b5baad8eac44",
+    "white/diagnostics/windows26.py": "880d395a474371806daa8fb657780b9fa376b93f9f1c6a95acc55c3082783b57",
+    "white/rebuild/actors.py": "c73f5b297efc79d8208b285e857fa5ab3303ac1e829c43f0db3a84380e4212e6",
+    "white/rebuild/codec.py": "8247b1e950615a3b3c523494f378c248af9c833b0bb891843368f66d06dc8082",
+    "white/rebuild/landscape.py": "b50c60dd429f57b9a21e31993046a94a320ec3745205e71108fd862ed099e777",
+    "white/rebuild/live.py": "b60ed7c6c4ebceb4fa274bd8b64ff798dd1a09daaad9f17a9c2a46701c3a2605",
+    "white/rebuild/objects.py": "ca55cf9574d349e1c99d06545d04607bf96a68101e398b5b5a8ba9d8f4f4bef6",
+    "white/rebuild/reader.py": "a1e24b0cdb93defd5fe1dff21203b2e05f9d3ccc4d45e6d09d4218c7a59bfc1b",
+    "white/rebuild/replay.py": "5ed500db9c8eb3f9174e5cbcd3559ce8bc9e8e36f91748bde4835eef586d3364",
+    "white/rebuild/scene.py": "b863d7e760f7b58aba0b2f0bd51aeada4cbb5fc9388322f32c479ec86dc0873e",
+    "white/rebuild/sections.py": "512c98d20f57f1a960b49fc4df6d87bd0155e8b59e64adfbe6b212621691e873",
+    "white/rebuild/surfaces.py": "22bf171a71a0dd99a1508e76ffca324e38385ebf7a396b76d757f04784577ebf",
+    "white/rebuild/survey.py": "1c74d59fcebf56242a809031ebf4b3ea0e6d5db8a301b722bd6dde32909e287a",
+    "white/rebuild/windows.py": "d9202b218097d9d39f32d25ce6f6c997cb5b853184079bea32137183d0b17af8",
+    "white/tests/test_rebuild.py": "aac36eeb1358919ae2edef938265408717c210844196592d4a658f005865554d"
+  }
+}

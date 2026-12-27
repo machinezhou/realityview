@@ -139,6 +139,15 @@ class RebuildTests(unittest.TestCase):
         self.assertGreater(radius.max(),.7)
         self.assertLess(radius.max(),1.)
 
+    def test_palm_has_open_space_under_fronds(self):
+        from rebuild.objects import palm
+        half = np.array([2.,3.,2.5])
+        p = palm(half) / half
+        self.assertEqual(len(p)%3,0)
+        self.assertGreater(p[:,2].min(),.25)
+        self.assertLessEqual(np.abs(p).max(),1.)
+        self.assertTrue(np.isfinite(p).all())
+
     def test_actor_intersection_counts(self):
         from diagnostics.visibility26 import compare
         ids = np.array([0,1,1,2,2,1024,0],dtype='u4')

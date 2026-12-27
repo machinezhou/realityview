@@ -86,6 +86,24 @@ def conifer(half):
                       for a, b in zip(rings, rings[1:])])
 
 
+def palm(half):
+    """Open fronds at the top of a palm. No solid hull between individual leaves."""
+    parts = []
+    for layer in range(2):
+        for i in range(10):
+            angle = (i + layer * .5) * np.pi / 5
+            axis = np.array([np.cos(angle), np.sin(angle), 0.])
+            across = np.array([-axis[1], axis[0], 0.])
+            distance = np.array([0., .24, .54, .96]) * (1. - .32 * layer)
+            height = [.55, .78, .74, .32] if layer == 0 else [.55, .86, .99, .84]
+            spine = distance[:,None] * axis
+            spine[:,2] = height
+            span = np.array([.012, .037, .084, .003])[:,None] * across
+            a,b = (spine - span) * half, (spine + span) * half
+            parts.append(np.stack([a[:-1],a[1:],b[1:],a[:-1],b[1:],b[:-1]],1).reshape(-1,3))
+    return np.vstack(parts)
+
+
 def vegetation(o, name):
     c,h,r,base = (np.asarray(o[k]) for k in ('center','half','rotation','anchor'))
     # Terrain and distant backdrop cards also have Vegetation labels.
@@ -103,6 +121,8 @@ def vegetation(o, name):
     bot = c-r[:,2]*h[2]
     if np.linalg.norm(base-bot)>.45*h[2]:
         base = bot
+    if 'palm' in name.lower():
+        return np.vstack([bar(base,c+.55*h[2]*r[:,2],trunk),c+palm(h)@r.T])
     if re.search('pine|spruce|conifer',name,re.I):
         canopy = conifer(h)
     else:
