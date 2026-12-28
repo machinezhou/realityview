@@ -80,10 +80,12 @@ def save(i, fish, gt, witness, sr, frame):
     return desc
 
 
-def render():
+def render(shot=None):
+    town = shot.town if shot else "Town05"
+    colors = shot.colors if shot else [color for _,_,color in LANES]
     client = c.Client("127.0.0.1",2200,worker_threads=2)
     client.set_timeout(90)
-    world = client.load_world("Town05")
+    world = client.load_world(town)
     settings = world.get_settings()
     settings.synchronous_mode = True
     settings.fixed_delta_seconds = .1
@@ -92,9 +94,11 @@ def render():
     weather.sun_altitude_angle = 48.
     weather.sun_azimuth_angle = 235.
     weather.cloudiness = 23.
+    if shot:
+        weather.sun_altitude_angle,weather.sun_azimuth_angle,weather.cloudiness = shot.sun
     world.set_weather(weather)
     cars,fleet = [],[]
-    for _,_,color in LANES:
+    for color in colors:
         bp = world.get_blueprint_library().find("vehicle.tesla.model3")
         bp.set_attribute("color",color)
         for spot in world.get_map().get_spawn_points():
@@ -108,16 +112,16 @@ def render():
         fleet.append(dict(model="tesla.model3",base=(xyz(box.location)-[0,0,box.extent.z]).tolist(),
                           size=(2*xyz(box.extent)).tolist(),color=color))
     world.tick()
-    path = make_path(world,fleet)
+    path = shot.path(world,fleet) if shot else make_path(world,fleet)
     # Only the ego needs a lamp witness. Reference is saved separately for visual QA.
     streams,spec = cameras(world,cars[:1],np.array(fleet[0]["base"]))
     rig = dict(sensors=spec,fleet=fleet,base=fleet[0]["base"],size=fleet[0]["size"],rig=RIG,
-               version=client.get_server_version(),map="Town05",split="display")
+               version=client.get_server_version(),map=town,split="display")
     write(out/"rig.json",rig)
     signals = []
     for lamp in world.get_actors().filter("traffic.traffic_light*"):
         p = lamp.get_location()
-        if np.hypot(p.x+49,p.y-1)>34:
+        if np.hypot(p.x+49,p.y-1)>34 and not shot:
             continue
         lanes = lamp.get_stop_waypoints()
         if lanes:
@@ -129,16 +133,28 @@ def render():
     frames,pending = [],deque()
     with ThreadPoolExecutor(4) as pool:
         for t in range(-12,201):
-            if t in (-12,52,64,78):
+            if shot:
+                if t==-12:
+                    for lamp,vertical in signals:
+                        lamp.set_state(c.TrafficLightState.Green if vertical==shot.vertical else c.TrafficLightState.Red)
+                requests = shot.lights(t)
+            elif t in (-12,52,64,78):
                 for lamp,vertical in signals:
                     state = (c.TrafficLightState.Green if (vertical and t>=78) or (not vertical and t<52)
                              else c.TrafficLightState.Yellow if not vertical and t==52 else c.TrafficLightState.Red)
                     lamp.set_state(state)
-            brake = [25<=t<85,20<=t<79,31<=t<82,False,False,10<=t<81]
+            if not shot:
+                brake = [25<=t<85,20<=t<79,31<=t<82,False,False,10<=t<81]
+                requests = [[on,False,False] for on in brake]
             cmds = []
-            for car,tr,on in zip(cars,path[max(0,t)],brake):
+            for car,tr,(brake,left,right) in zip(cars,path[max(0,t)],requests,strict=True):
+                flags = ctrl.Brake if brake else ctrl.NONE
+                if left:
+                    flags = ctrl(flags | ctrl.LeftBlinker)
+                if right:
+                    flags = ctrl(flags | ctrl.RightBlinker)
                 cmds.extend([c.command.ApplyTransform(car.id,tr),
-                             c.command.SetVehicleLightState(car.id,ctrl.Brake if on else ctrl.NONE)])
+                             c.command.SetVehicleLightState(car.id,flags)])
             assert not any(r.has_error() for r in client.apply_batch_sync(cmds,False))
             fid = world.tick(60)
             snap = world.get_snapshot()
@@ -162,7 +178,7 @@ def render():
                 assert fid==previous_id+1 and abs(times[0]-last_ns-10**8)<1000
             previous_id,last_ns = fid,times[0]
             frame = dict(frame=fid,ns=times[0],sensor_ns=times,ids=[car.id for car in cars],
-                         poses=poses,ego_request=[brake[0],False,False])
+                         poses=poses,ego_request=requests[0])
             sr,prev,_ = snapshot(frame,rig,prev)
             witness = imgs[21][140:200,180:460,::-1].copy()
             meter = sample(witness,frame["ego_request"],old)
@@ -178,9 +194,12 @@ def render():
         sensor.stop()
     files = [Path(__file__),Path("white/capture.py"),Path("white/side/capture_side.py"),
              Path("white/signals.py"),Path("white/geometry.py"),Path("white/rebuild/codec.py")]
+    if shot:
+        files.append(shot.source)
+        files.append(Path(__file__).with_name("city35_run.sh"))
     write(out/"take.json",dict(rig=digest(out/"rig.json"),frames=frames,render=200,endpoint=200,
           fps=10,signals=len(signals),source={str(p.relative_to(Path.cwd()) if p.is_absolute() else p):digest(p) for p in files}))
-    print("Town05 junction 1427",len(frames),"ticks",len(signals),"lights")
+    print(town,len(frames),"ticks",len(signals),"lights")
 
 
 if __name__=="__main__":

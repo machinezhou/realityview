@@ -117,7 +117,7 @@ def pipeline():
 
 
 @torch.no_grad()
-def run(out,base):
+def run(out,base,prompt=PROMPT):
     assert read(out/"execution.json")["kind"]=="model"
     guard(5_000_000_000)
     os.environ.update(DIFFSYNTH_SKIP_DOWNLOAD="True",HF_HUB_OFFLINE="1",TOKENIZERS_PARALLELISM="false")
@@ -128,7 +128,7 @@ def run(out,base):
     start = time.monotonic()
     models = verify_models()
     cfg = dict(models=models,revisions=MODELS,code=COMMIT,script=digest(Path(__file__)),
-               options=OPTIONS,prompt=PROMPT,negative=NEGATIVE,updates=0,dtype="bf16",base=str(base),
+               options=OPTIONS,prompt=prompt,negative=NEGATIVE,updates=0,dtype="bf16",base=str(base),
                input_sha=digest(base/"sealed.json"),geometry=data["geometry"],
                proxy=["M RGB","white 4m/Z","white normal right up back","zero","zero"],crop=[16,0,1264,720],
                versions={k:version(k) for k in ("torch","transformers","modelscope","safetensors","einops","Pillow")})
@@ -138,7 +138,7 @@ def run(out,base):
     videos = conditions(base,data,OPTIONS)
     write(out/"controls.json",{k:[hashlib.sha256(im.tobytes()).hexdigest() for im in v] for k,v in videos.items()})
     print("conditions ready",time.monotonic()-start,flush=True)
-    results = pipe(prompt=PROMPT,negative_prompt=NEGATIVE,**videos,**OPTIONS)
+    results = pipe(prompt=prompt,negative_prompt=NEGATIVE,**videos,**OPTIONS)
     assert len(results)==len(data["frames"])==201
     (out/"frames").mkdir()
     rows = []
@@ -151,4 +151,4 @@ def run(out,base):
 
 
 if __name__=="__main__":
-    run(*map(Path,sys.argv[1:]))
+    run(Path(sys.argv[1]),Path(sys.argv[2]),*sys.argv[3:])

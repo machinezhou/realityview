@@ -1,4 +1,4 @@
-"""Rasterize the existing Town05 white mesh. No RGB reference or CARLA labels."""
+"""Rasterize the existing display map white mesh. No RGB reference or CARLA labels."""
 import os
 from pathlib import Path
 import sys
@@ -20,7 +20,9 @@ def render(out, take):
     meta = read(take/"take.json")
     assert len(meta["frames"]) == 201 and meta["rig"] == digest(take/"rig.json")
     rig = read(take/"rig.json")
-    template = next(c for c in clips() if c["map"] == rig["map"] == "Town05")
+    town = rig["map"]
+    assert rig["split"]=="display" and town in ("Town01","Town03","Town05")
+    template = next(c for c in clips() if c["map"] == town and "sideCap01" not in c["dst"])
     clip = SurveyClip(template)
     assert rig["rig"] == clip.rig["rig"] and rig["version"] == clip.rig["version"]
     for name,(matrix,attrs) in rig["sensors"].items():
@@ -64,7 +66,7 @@ def render(out, take):
     finally:
         reader.close()
     write(out/"geometry.json",dict(take=str(take),input_sha=digest(take/"take.json"),
-          template=template["audit"],assets=digest(ASSETS/"Town05.json"),script=digest(Path(__file__)),
+          template=template["audit"],assets=digest(ASSETS/(town+".json")),script=digest(Path(__file__)),
           source=digest(Path("white/rebuild/source_views.py")),records=records))
     print("geometry sealed",len(records))
 

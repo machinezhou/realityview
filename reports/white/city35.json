@@ -1,0 +1,199 @@
+{
+ "script": "dadb0ad941dc8891ce554e5013b8ced6836345a7d7fe5e038b792459cae10d4f",
+ "clips": [
+  {
+   "town": "Town03",
+   "video": "runs/city35avenueCnsr/NeuralSRender.mp4",
+   "stages": {
+    "take": {
+     "sha256": "c8628fadb75a634e406dbd6719829f4cffa8c6a032bc471aa64497bb19cb70a5",
+     "seconds": 33.401,
+     "device_mib": 9664
+    },
+    "geometry": {
+     "sha256": "053b05c78acecd6cfeddc600dee8ac339323da862ae769dcdf2b6d0e46b43ae0",
+     "seconds": 17.259,
+     "device_mib": 1887
+    },
+    "M": {
+     "sha256": "8d47294a406aa60ec80f71375aabbf6f2ac5919704eccd282913733e84a6894a",
+     "seconds": 38.835,
+     "device_mib": 7014
+    },
+    "nsr": {
+     "sha256": "ba6ad901dde8b7065d1a152eb9cf3f9825b2eb4df73502fa43f926f3280b793b",
+     "seconds": 751.115,
+     "device_mib": 12729
+    }
+   },
+   "mp4": "ca5cbb6bcefd21fb6710f765a94c5fd0076014f591894aa8fa33b1bf34c3b72c",
+   "size": [
+    832,
+    480
+   ],
+   "fps": 10,
+   "frames": 200,
+   "max_encoding_mae": 2.0774,
+   "ns0": 3634243450,
+   "ns_endpoint": 23634243748,
+   "prompt": "Real continuous daytime driving footage, steady elevated rear chase camera following a dark sedan on a city street. A car overtakes on the right as the sedan drives straight along a multi-lane urban boulevard with oncoming traffic. Buildings, sidewalks, traffic lights, road markings, natural sunlight and shadows, realistic cars, asphalt and glass.",
+   "config": "fc1e2e64a003fad497abe3eca7199cb3dca80a5cc9e6e79a5c96146ca9f63edf",
+   "controls": "1bd1cb4177be9f06622cf002bef0113546a1b8921841df28a332f751ebeca598",
+   "source": {
+    "white/diagnostics/city34_scene.py": "1fdc69f9059351a46b3db1f1a94dd51c93ebbea8b96c9062a8927616278bb766",
+    "white/capture.py": "e7ac80dcb1d6bd6b956a1155474c825ae4631b388ab65de06654a34e3043d0e5",
+    "white/side/capture_side.py": "2ba20230c21d44c0496c7300826c7e7aec4e89f13bb7206646e6d9f222c67374",
+    "white/signals.py": "37c1f8b396ad7e3b2ae36c57b6cb761ab0591dec331d65e0a00749b585079e18",
+    "white/geometry.py": "d29699da7badfd840f1bef40f6cf07277f41c07cb2bef3280cc8ee0f5a458495",
+    "white/rebuild/codec.py": "8247b1e950615a3b3c523494f378c248af9c833b0bb891843368f66d06dc8082",
+    "white/diagnostics/city35_scene.py": "6b4fb4392e525548b6d54d353407197ba33bda5008598f3a525335cfeb35ac56",
+    "white/diagnostics/city35_run.sh": "7332a745c446e3b4fb1437df168f0c3c0a45222da31b4c449c77747038b47583"
+   },
+   "weights": "45b0295c3623bf3e69abadab7026ba040946e573c286ab8e12a251ecb143d97a",
+   "matching_config": "d86a2a6493455c078d3f3e1b20537762568f1f30743cfa1cf8e3717715eee848",
+   "options": {
+    "width": 832,
+    "height": 480,
+    "num_frames": 201,
+    "num_inference_steps": 30,
+    "cfg_scale": 5.0,
+    "sliding_window_size": 20,
+    "sliding_window_stride": 10,
+    "tiled": true,
+    "tile_size": [
+     30,
+     52
+    ],
+    "tile_stride": [
+     15,
+     26
+    ],
+    "seed": 1
+   },
+   "upstream": "52b9621dafd0f3fbfe89fae9b3e87ce33538e0c1",
+   "gray_mean": {
+    "reference": {
+     "min_frame": 102,
+     "max_frame": 45,
+     "min": 128.16,
+     "max": 144.98,
+     "largest_change": 5.93,
+     "at_frame": 103
+    },
+    "M": {
+     "min_frame": 99,
+     "max_frame": 44,
+     "min": 131.12,
+     "max": 145.5,
+     "largest_change": 2.86,
+     "at_frame": 103
+    },
+    "nsr": {
+     "min_frame": 63,
+     "max_frame": 37,
+     "min": 74.3,
+     "max": 92.05,
+     "largest_change": 4.17,
+     "at_frame": 55
+    }
+   }
+  },
+  {
+   "town": "Town01",
+   "video": "runs/city35turnCnsr/NeuralSRender.mp4",
+   "stages": {
+    "take": {
+     "sha256": "1c8a6e1ffc99222d6ccc10fda05bdd6a47176ad76a26213c9061286f489989fe",
+     "seconds": 33.405,
+     "device_mib": 9620
+    },
+    "geometry": {
+     "sha256": "089e579faed0bd7650db4e508a8356e830f20750cd31b8dead9bd49c0a50164b",
+     "seconds": 15.268,
+     "device_mib": 1608
+    },
+    "M": {
+     "sha256": "e08ec98b0e7e12521d49eb1fdeca785bf70279c803698b7530a90bde708cc04d",
+     "seconds": 38.973,
+     "device_mib": 6931
+    },
+    "nsr": {
+     "sha256": "478f1b136c6058c997ba70381262d858fd39e954e592079ad591cfdf0df8993f",
+     "seconds": 749.013,
+     "device_mib": 12703
+    }
+   },
+   "mp4": "fd44fbe27428bfc899c29f148df978b59cf960b987f6a2789ed41750be94cedb",
+   "size": [
+    832,
+    480
+   ],
+   "fps": 10,
+   "frames": 200,
+   "max_encoding_mae": 2.0716,
+   "ns0": 3219436894,
+   "ns_endpoint": 23219437192,
+   "prompt": "Real continuous daytime driving footage, steady elevated rear chase camera following a dark sedan on a city street. The sedan follows another car, slows down, turns right at a street corner and continues along a two-way urban street with oncoming cars. Buildings, sidewalks, traffic lights, road markings, natural sunlight and shadows, realistic cars, asphalt and glass.",
+   "config": "33f8ed3b2eb0f7f7153c4c9d95fcb320f076e231686f32bf23ad6f3a51c7e85b",
+   "controls": "0905bf5f5441dc4fc008c843e753c5680f24179deca0439929fb4efaeb1e5835",
+   "source": {
+    "white/diagnostics/city34_scene.py": "1fdc69f9059351a46b3db1f1a94dd51c93ebbea8b96c9062a8927616278bb766",
+    "white/capture.py": "e7ac80dcb1d6bd6b956a1155474c825ae4631b388ab65de06654a34e3043d0e5",
+    "white/side/capture_side.py": "2ba20230c21d44c0496c7300826c7e7aec4e89f13bb7206646e6d9f222c67374",
+    "white/signals.py": "37c1f8b396ad7e3b2ae36c57b6cb761ab0591dec331d65e0a00749b585079e18",
+    "white/geometry.py": "d29699da7badfd840f1bef40f6cf07277f41c07cb2bef3280cc8ee0f5a458495",
+    "white/rebuild/codec.py": "8247b1e950615a3b3c523494f378c248af9c833b0bb891843368f66d06dc8082",
+    "white/diagnostics/city35_scene.py": "6b4fb4392e525548b6d54d353407197ba33bda5008598f3a525335cfeb35ac56",
+    "white/diagnostics/city35_run.sh": "7332a745c446e3b4fb1437df168f0c3c0a45222da31b4c449c77747038b47583"
+   },
+   "weights": "45b0295c3623bf3e69abadab7026ba040946e573c286ab8e12a251ecb143d97a",
+   "matching_config": "d86a2a6493455c078d3f3e1b20537762568f1f30743cfa1cf8e3717715eee848",
+   "options": {
+    "width": 832,
+    "height": 480,
+    "num_frames": 201,
+    "num_inference_steps": 30,
+    "cfg_scale": 5.0,
+    "sliding_window_size": 20,
+    "sliding_window_stride": 10,
+    "tiled": true,
+    "tile_size": [
+     30,
+     52
+    ],
+    "tile_stride": [
+     15,
+     26
+    ],
+    "seed": 1
+   },
+   "upstream": "52b9621dafd0f3fbfe89fae9b3e87ce33538e0c1",
+   "gray_mean": {
+    "reference": {
+     "min_frame": 21,
+     "max_frame": 101,
+     "min": 77.71,
+     "max": 106.38,
+     "largest_change": 6.86,
+     "at_frame": 43
+    },
+    "M": {
+     "min_frame": 20,
+     "max_frame": 103,
+     "min": 79.43,
+     "max": 111.39,
+     "largest_change": 7.32,
+     "at_frame": 43
+    },
+    "nsr": {
+     "min_frame": 93,
+     "max_frame": 174,
+     "min": 64.39,
+     "max": 119.64,
+     "largest_change": 4.76,
+     "at_frame": 43
+    }
+   }
+  }
+ ]
+}
