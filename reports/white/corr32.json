@@ -1,0 +1,8297 @@
+{
+ "base": "a1f84d2",
+ "receipts": {
+  "runs/corr32ev0/scores.json": {
+   "sha256": "d2fc24eded291e65de6c371ce3749a675bb989fe5a9ea07d14d7940c2e713be4",
+   "seconds": 70.915,
+   "device_mib": 13574
+  },
+  "runs/corr32safe/audit.json": {
+   "sha256": "62a97be27a9af55afd7f28fdc6146d7691c093a9ab413cc72469826c57d60602",
+   "seconds": 126.264,
+   "device_mib": 9097
+  },
+  "runs/corr32pick/audit.json": {
+   "sha256": "9b35d8508eaa057b8f75ea4265034112409bdc605862b72364b48eb73f30d275",
+   "seconds": 113.154,
+   "device_mib": 9334
+  },
+  "runs/corr32ev1/scores.json": {
+   "sha256": "31091435e60c7b58f582689df3721e17e05799d6651ca97b9b9d749ce7e3bb75",
+   "seconds": 55.672,
+   "device_mib": 13629
+  },
+  "runs/corr32safe_e27dev08b0a1/audit.json": {
+   "sha256": "e19babe6bc7b3d154311791ee05e4facb6a3a3131ab2b2514f6be930b4214ec8",
+   "seconds": 27.33,
+   "device_mib": 7113
+  },
+  "runs/corr32pick_e27dev08b0a1/audit.json": {
+   "sha256": "b24826d0c6d0ccbfabe525619c8c20c7a6173244e63c657555200e69402a0c14",
+   "seconds": 29.398,
+   "device_mib": 13574
+  },
+  "runs/corr32safe_e27dev09b0a0/audit.json": {
+   "sha256": "14280350e4bcb2ab8130d5043331d34afb0e51ea6606421ab0f9c57ac7b8f86e",
+   "seconds": 27.321,
+   "device_mib": 6837
+  },
+  "runs/corr32pick_e27dev09b0a0/audit.json": {
+   "sha256": "39b76b960901840bfd6182d30036bb3f450e3abc21d1d1cf78d18de7bb0c62ae",
+   "seconds": 29.456,
+   "device_mib": 13332
+  },
+  "runs/corr32safe_e27dev06b0a0/audit.json": {
+   "sha256": "12f28a0fc66ca03302cef89a74da2d6c77b299b0de50c912597e66e8dd10a6c5",
+   "seconds": 27.333,
+   "device_mib": 7156
+  },
+  "runs/corr32pick_e27dev06b0a0/audit.json": {
+   "sha256": "4d26d1dc6249add7a4c172d947b9450454563dc60d0f77fa3e51f369a114b9c0",
+   "seconds": 29.464,
+   "device_mib": 12965
+  },
+  "runs/corr32ev2/scores.json": {
+   "sha256": "841c514c62b3cbca41f4f5a0eb3a626c93ddf84518fdace8c097fa66b9f1b388",
+   "seconds": 74.974,
+   "device_mib": 12592
+  },
+  "runs/corr32safe_e27dev03b0a1/audit.json": {
+   "sha256": "b8a86ddcc4625f39166ca281d369da3307149793aefdcc95981576ee80142564",
+   "seconds": 27.292,
+   "device_mib": 7125
+  },
+  "runs/corr32pick_e27dev03b0a1/audit.json": {
+   "sha256": "58980698ed0b192dce8c1c9d5049ae1b0bdfcbb0a78b805a171ce20cc353a699",
+   "seconds": 27.367,
+   "device_mib": 13577
+  },
+  "runs/corr32safe_e27dev04b0a0/audit.json": {
+   "sha256": "c2570b15615173f611450097b0aeb22330b83241e248ef56b6bcf4a53a62d846",
+   "seconds": 29.354,
+   "device_mib": 7192
+  },
+  "runs/corr32pick_e27dev04b0a0/audit.json": {
+   "sha256": "19d9fed76b9fc82efa7d8ab14c669712a286370ae37d8f13f02207fbc3c17606",
+   "seconds": 31.458,
+   "device_mib": 13629
+  },
+  "runs/corr32safe_e27dev02b0a1/audit.json": {
+   "sha256": "b25b5d418d9e42bbb67ed22a0720d34eb1d15d1f56903dee8473150df9fbeee1",
+   "seconds": 27.329,
+   "device_mib": 11586
+  },
+  "runs/corr32pick_e27dev02b0a1/audit.json": {
+   "sha256": "f27abd65e9e10a1ae53a63c21dd09cbb394ada915d85904e594e1a98677535ce",
+   "seconds": 25.319,
+   "device_mib": 12556
+  },
+  "runs/corr32safe_e27dev00b0a1/audit.json": {
+   "sha256": "fdf89921049c550a24361a752fa2c4b935177dceb9e521519ea0b6b57812fef3",
+   "seconds": 33.382,
+   "device_mib": 12110
+  },
+  "runs/corr32pick_e27dev00b0a1/audit.json": {
+   "sha256": "bc660662ba7d93632cbd8389fb117bb0151dbd14f9035dda5edf3d07fa655310",
+   "seconds": 29.368,
+   "device_mib": 15721
+  },
+  "runs/corr32ev3/scores.json": {
+   "sha256": "7318c33a123c68bc43cbea2eab7a5ec17b56b2da01a3df0c8ae0b31828c3121b",
+   "seconds": 55.563,
+   "device_mib": 8570
+  },
+  "runs/corr32safe_e27dev07b0a1/audit.json": {
+   "sha256": "3ec8baba2640badc3ef4a5c3cb23b755ef3b41dfd27e37745e6654c2eac564ef",
+   "seconds": 27.369,
+   "device_mib": 6842
+  },
+  "runs/corr32pick_e27dev07b0a1/audit.json": {
+   "sha256": "90547ca793e51f070f3aaa7fa777a327f3e75e92dd56226e849d8c98a9ea0051",
+   "seconds": 23.271,
+   "device_mib": 7029
+  },
+  "runs/corr32safe_e27dev01b0a1/audit.json": {
+   "sha256": "37c63623d1d55d368d52176aadb490d87bba03c5971c44932911ff8086980422",
+   "seconds": 27.384,
+   "device_mib": 7176
+  },
+  "runs/corr32pick_e27dev01b0a1/audit.json": {
+   "sha256": "717ca70b99190cede916991f245181435e270cd49bc40b4ecc40ffa4f7307f34",
+   "seconds": 25.349,
+   "device_mib": 7285
+  },
+  "runs/corr32safe_e27dev05b0a1/audit.json": {
+   "sha256": "a832b3e6101c28e31f603ff41a252a7333fa3587c4d871b99a90ef56b68ca2c9",
+   "seconds": 31.397,
+   "device_mib": 12260
+  },
+  "runs/corr32pick_e27dev05b0a1/audit.json": {
+   "sha256": "035cd535b51b62192c8354eb2c0fbd08250d4f41ac22f734d366e92a1d3640c0",
+   "seconds": 29.392,
+   "device_mib": 12927
+  },
+  "runs/corr32abScore/scores.json": {
+   "sha256": "0ae122bac05c66e68b46cad6f085b49538cf9bbd7eaec4c2d8d4e650ef7b2db7",
+   "seconds": 37.419,
+   "device_mib": 1198
+  },
+  "runs/corr32controlScore/scores.json": {
+   "sha256": "ee62f14491ad19cf2ac8e40b8bd77e06b16ea2521f10ac97f7af1d2e41e39a6c",
+   "seconds": 35.436,
+   "device_mib": 7653
+  },
+  "runs/corr32dScore/scores.json": {
+   "sha256": "9534ba9b0ac0cce34d8ee3ec3a591958a6303010a9d86a84efe59aefc76c55b9",
+   "seconds": 33.44,
+   "device_mib": 6823
+  },
+  "runs/corr32eScore/scores.json": {
+   "sha256": "bbc70f2d94b6e91a117c90b1b32260a3e6d25637a897e1dc287bb4df346ac4de",
+   "seconds": 27.318,
+   "device_mib": 1179
+  },
+  "runs/corr32rimScore/scores.json": {
+   "sha256": "1c7b03d712c7d6548c13f17ce2b39319486fab49c371a3daf3ec66db5af4adc6",
+   "seconds": 25.282,
+   "device_mib": 1183
+  },
+  "runs/corr32hardScore/scores.json": {
+   "sha256": "9a1fcfdd4d3cbfd32b9a24579f123523ea24cf36318aa249f9448b9c051f65d8",
+   "seconds": 33.378,
+   "device_mib": 7102
+  },
+  "runs/corr32preferScore/scores.json": {
+   "sha256": "95c5b13ce5431cb699dc68747bc385457feff73edb38998b62e5336fcdf0a3a0",
+   "seconds": 33.441,
+   "device_mib": 6709
+  },
+  "runs/corr32spreadScore/scores.json": {
+   "sha256": "99f8c52dc2699a2a67e9fee7054524ca05b03a832141e0ac65a30e3dcccad54c",
+   "seconds": 53.572,
+   "device_mib": 6431
+  },
+  "runs/corr32headScore/scores.json": {
+   "sha256": "d97348fb74668b6cb943d3c451a56adf34947793c769e3d5bd63cb67e9ac73d5",
+   "seconds": 70.881,
+   "device_mib": 7356
+  },
+  "runs/corr32auxScore/aux.json": {
+   "sha256": "bb07fd83f7be654336a9a5e5bd72b11ed9ffec454262df41c0bb754f341c0f86",
+   "seconds": 3.329,
+   "device_mib": 1044
+  },
+  "runs/corr32fixedLockScore/result.json": {
+   "sha256": "1293fc0168fc0b18ee85bcd4c176227d4c040143aab619b69b19f11b18985180",
+   "seconds": 15.235,
+   "device_mib": 7300
+  },
+  "runs/corr32area/regions.json": {
+   "sha256": "ac0730a6b5c2977d2be5bb54db8c72281adeb8830d50d8fe4632625dcfcab789",
+   "seconds": 27.475,
+   "device_mib": 13312
+  },
+  "runs/corr32pickVerify/verify.json": {
+   "sha256": "9563e05285ac9a8e303d2b95ed9eab30bda9701537194e9bb4dda571ef5f20e2",
+   "seconds": 49.605,
+   "device_mib": 13574
+  },
+  "runs/corr32aux/audit.json": {
+   "sha256": "20727d7874c4993a9859b7719306f69d943b4700c8fd7cf7375284dc49dc5505",
+   "seconds": 17.37,
+   "device_mib": 11235
+  },
+  "runs/corr32fixedLock/audit.json": {
+   "sha256": "d0316ba6431b63df137f3ce2e4a8c0763ff885e473d1ba31bf045646e0b5007d",
+   "seconds": 76.981,
+   "device_mib": 13629
+  },
+  "runs/corr32depScore/result.json": {
+   "sha256": "f5a5f80b6ec8a4a6b5c1ecb8758a40485866b374d91be20bdd8e95f5efe25774",
+   "seconds": 3.164,
+   "device_mib": 7025
+  },
+  "runs/corr32support/support.json": {
+   "sha256": "4e33318f4debd4b0f371768c126c32a8f0618a0cffa0ce54372f8e149a63e26d",
+   "seconds": 15.277,
+   "device_mib": 1761
+  },
+  "runs/corr32verifiedSupport/support.json": {
+   "sha256": "6fc4c1192d4f01f663fc07203567fc9db72096cb0cb7d90203002a7f74066486",
+   "seconds": 15.245,
+   "device_mib": 6669
+  },
+  "runs/corr32pickSupport/support.json": {
+   "sha256": "739374525f0d16cefd5e0f967c9bdadf6d76b46b4a381bed866d6c6a6e26d753",
+   "seconds": 15.295,
+   "device_mib": 7020
+  },
+  "runs/corr32sensorMain/sensor.json": {
+   "sha256": "873e0a7def6269dde60cbbdf2ab5a3d86478d89a1d15db94eb8c95d188e6e0de",
+   "seconds": 21.299,
+   "device_mib": 12057
+  },
+  "runs/corr32sensorTown/sensor.json": {
+   "sha256": "5741a92c94406df45aa83dfc96adb89d2fe75248c37d1e1ae97d68069da0e4b3",
+   "seconds": 17.283,
+   "device_mib": 6636
+  },
+  "runs/corr32s1/sensor.json": {
+   "sha256": "b3a170ad3fb087f168c9b5ec6271dfca56a942166f6a7f89364d8e7d52bab792",
+   "seconds": 19.312,
+   "device_mib": 7024
+  },
+  "runs/corr32s2/sensor.json": {
+   "sha256": "b0476e6eec1f49a0b0461d105e303c359fd18509b39b9fdea594ebab242aaac4",
+   "seconds": 17.254,
+   "device_mib": 6965
+  },
+  "runs/corr32p1/sensor.json": {
+   "sha256": "5c2336bfa8361484faf0e06efe837ee3d61f17b67f0dee48bea1c503dd9eec2f",
+   "seconds": 23.371,
+   "device_mib": 12965
+  },
+  "runs/corr32p2/sensor.json": {
+   "sha256": "ab8f13edc8e7fb7f6c2ef1002f60365d536e90c2ed812ae64097317e28ee4f6c",
+   "seconds": 21.337,
+   "device_mib": 12950
+  },
+  "runs/corr32strict/evidence.json": {
+   "sha256": "b8b167b2c2cad52cde0dd558f37bd2047174ca33a75e58215efbd94f28590e40",
+   "seconds": 3.156,
+   "device_mib": 8974
+  },
+  "runs/corr32video/review.json": {
+   "sha256": "c2666ad59113bd54ea6892286d13f13cf68b1c7537db86b0efa25452cdda4469",
+   "seconds": 35.485,
+   "device_mib": 13574
+  },
+  "runs/corr32windows/review.json": {
+   "sha256": "788d1bd3a46e2de5a76b17f54fbe4f4c0a5fa01621b97202272e079a5071b493",
+   "seconds": 19.329,
+   "device_mib": 12928
+  },
+  "runs/corr32classesFull/classes.json": {
+   "sha256": "2dabd5f6f75b35a5e510ad55487c7edd66c5ea12c4ecd2b450549ffdab66779a",
+   "seconds": 11.287,
+   "device_mib": 13310
+  },
+  "runs/corr32remaining/result.json": {
+   "sha256": "eba49d8fd4ebb907fff2cdd4f01dcfd063345052751ae3a5fefee6e076d86c0b",
+   "seconds": 23.343,
+   "device_mib": 15721
+  },
+  "runs/corr32pulse/audit.json": {
+   "sha256": "697b054e71d645cd77e558edcf00cd46bd6e1342b5a3c788e02eb32885387b67",
+   "seconds": 35.438,
+   "device_mib": 8587
+  },
+  "runs/corr32passage/result.json": {
+   "sha256": "768a8b8c10268492e5d811affcdfae96d3c3e95e978b83707c802b9de5f9fbcd",
+   "seconds": 19.291,
+   "device_mib": 1044
+  },
+  "runs/corr32testFinal/stdout.log": {
+   "sha256": "ad39f88b9135037ee1034d97bf9598e54452a85db3a4ae9518567f3182858867",
+   "seconds": 7.346,
+   "device_mib": 13574
+  },
+  "runs/corr32testFinalGL/stdout.log": {
+   "sha256": "fe389a03ba4205844ccad39ea5128013d22f332db4884ce7cb7a2ec09559df89",
+   "seconds": 3.213,
+   "device_mib": 7373
+  },
+  "runs/corr32coverage/coverage.json": {
+   "sha256": "08c00daea4154db4bd43605d7786c5ef101e6723544fec44abea39a6f83c6421",
+   "seconds": 3.103,
+   "device_mib": 8032
+  },
+  "runs/corr32depF/audit.json": {
+   "sha256": "3eef5db967a4071dc4ddb213954d9bf67053db82d118cf06a6b5a774ffd78f3f",
+   "seconds": 17.27,
+   "device_mib": 11148
+  },
+  "runs/corr32dep1/audit.json": {
+   "sha256": "0312a4c022521bf73430f9ecddbda1abde31ec40cf27889629aa84a3f5c9f0e4",
+   "seconds": 15.251,
+   "device_mib": 11418
+  },
+  "runs/corr32dep2/audit.json": {
+   "sha256": "48411431ca7831189b65c7d21b09ac8bc3cc4949b5f37e587b0132de9787c0c6",
+   "seconds": 15.254,
+   "device_mib": 11151
+  },
+  "runs/corr32head/audit.json": {
+   "sha256": "bba4576f1354e0bc4817211b40634aef53297cad5a74a9df5df13077b27bfe1a",
+   "seconds": 27.366,
+   "device_mib": 14722
+  },
+  "runs/corr32headPark/audit.json": {
+   "sha256": "767e47b8a01ed3229fe3bec5d9a2f6b953f62a5102bbc3a9fb5bdae7145c5cf9",
+   "seconds": 27.373,
+   "device_mib": 14397
+  },
+  "runs/corr32headPark2/audit.json": {
+   "sha256": "4b73e604d161c5d80817235edd6ab38abf9054966a6fe00f70a39a83ab894006",
+   "seconds": 25.362,
+   "device_mib": 14720
+  },
+  "runs/corr32spread3/audit.json": {
+   "sha256": "9718ea2975e948aa2f669b66b69c0676a89a5dcc015e9b2c4377a931595af069",
+   "seconds": 109.092,
+   "device_mib": 11603
+  }
+ },
+ "profile": {
+  "config": "29538f251473f1b512a131d65ead46e6cb9ab387c198f72b9b072378ee1076d0",
+  "seed": 4127,
+  "torch": "2.11.0+cu130",
+  "weights": "45b0295c3623bf3e69abadab7026ba040946e573c286ab8e12a251ecb143d97a",
+  "entry": "observation_choice.ChoiceGenerator",
+  "times": [
+   [
+    32,
+    3262041803
+   ],
+   [
+    33,
+    3362041804
+   ],
+   [
+    34,
+    3462041806
+   ],
+   [
+    35,
+    3562041807
+   ],
+   [
+    36,
+    3662041809
+   ],
+   [
+    37,
+    3762041810
+   ],
+   [
+    38,
+    3862041812
+   ],
+   [
+    39,
+    3962041813
+   ],
+   [
+    40,
+    4062041815
+   ],
+   [
+    41,
+    4162041816
+   ],
+   [
+    42,
+    4262041818
+   ],
+   [
+    43,
+    4362041819
+   ],
+   [
+    44,
+    4462041821
+   ],
+   [
+    45,
+    4562041822
+   ],
+   [
+    46,
+    4662041824
+   ],
+   [
+    47,
+    4762041825
+   ],
+   [
+    48,
+    4862041827
+   ],
+   [
+    49,
+    4962041828
+   ],
+   [
+    50,
+    5062041830
+   ],
+   [
+    51,
+    5162041831
+   ],
+   [
+    52,
+    5262041833
+   ],
+   [
+    53,
+    5362041834
+   ],
+   [
+    54,
+    5462041836
+   ],
+   [
+    55,
+    5562041837
+   ],
+   [
+    56,
+    5662041839
+   ],
+   [
+    57,
+    5762041840
+   ],
+   [
+    58,
+    5862041842
+   ],
+   [
+    59,
+    5962041843
+   ],
+   [
+    60,
+    6062041845
+   ],
+   [
+    61,
+    6162041846
+   ],
+   [
+    62,
+    6262041848
+   ],
+   [
+    63,
+    6362041849
+   ],
+   [
+    64,
+    6462041851
+   ],
+   [
+    65,
+    6562041852
+   ],
+   [
+    66,
+    6662041854
+   ],
+   [
+    67,
+    6762041855
+   ],
+   [
+    68,
+    6862041857
+   ],
+   [
+    69,
+    6962041858
+   ],
+   [
+    70,
+    7062041859
+   ],
+   [
+    71,
+    7162041861
+   ],
+   [
+    72,
+    7262041862
+   ],
+   [
+    73,
+    7362041864
+   ],
+   [
+    74,
+    7462041865
+   ],
+   [
+    75,
+    7562041867
+   ],
+   [
+    76,
+    7662041868
+   ],
+   [
+    77,
+    7762041870
+   ],
+   [
+    78,
+    7862041871
+   ],
+   [
+    79,
+    7962041873
+   ],
+   [
+    80,
+    8062041874
+   ],
+   [
+    81,
+    8162041876
+   ],
+   [
+    82,
+    8262041877
+   ],
+   [
+    83,
+    8362041879
+   ],
+   [
+    84,
+    8462041880
+   ],
+   [
+    85,
+    8562041882
+   ],
+   [
+    86,
+    8662041883
+   ],
+   [
+    87,
+    8762041885
+   ],
+   [
+    88,
+    8862041886
+   ],
+   [
+    89,
+    8962041888
+   ],
+   [
+    90,
+    9062041889
+   ],
+   [
+    91,
+    9162041891
+   ],
+   [
+    92,
+    9262041892
+   ],
+   [
+    93,
+    9362041894
+   ],
+   [
+    94,
+    9462041895
+   ],
+   [
+    95,
+    9562041897
+   ],
+   [
+    96,
+    9662041898
+   ],
+   [
+    97,
+    9762041900
+   ],
+   [
+    98,
+    9862041901
+   ],
+   [
+    99,
+    9962041903
+   ],
+   [
+    100,
+    10062041904
+   ],
+   [
+    101,
+    10162041906
+   ],
+   [
+    102,
+    10262041907
+   ],
+   [
+    103,
+    10362041909
+   ],
+   [
+    104,
+    10462041910
+   ],
+   [
+    105,
+    10562041912
+   ],
+   [
+    106,
+    10662041913
+   ],
+   [
+    107,
+    10762041915
+   ],
+   [
+    108,
+    10862041916
+   ],
+   [
+    109,
+    10962041918
+   ],
+   [
+    110,
+    11062041919
+   ],
+   [
+    111,
+    11162041921
+   ],
+   [
+    112,
+    11262041922
+   ],
+   [
+    113,
+    11362041924
+   ],
+   [
+    114,
+    11462041925
+   ],
+   [
+    115,
+    11562041927
+   ],
+   [
+    116,
+    11662041928
+   ],
+   [
+    117,
+    11762041930
+   ],
+   [
+    118,
+    11862041931
+   ],
+   [
+    119,
+    11962041933
+   ],
+   [
+    120,
+    12062041934
+   ],
+   [
+    121,
+    12162041935
+   ],
+   [
+    122,
+    12262041937
+   ],
+   [
+    123,
+    12362041938
+   ],
+   [
+    124,
+    12462041940
+   ],
+   [
+    125,
+    12562041941
+   ],
+   [
+    126,
+    12662041943
+   ],
+   [
+    127,
+    12762041944
+   ],
+   [
+    128,
+    12862041946
+   ],
+   [
+    129,
+    12962041947
+   ],
+   [
+    130,
+    13062041949
+   ],
+   [
+    131,
+    13162041950
+   ]
+  ],
+  "source": {
+   "white/diagnostics/trail30.py": "b80ffa6cd82c9daae066e9d061c6c21a30613d6104cadbcc55b3039e8b017a68",
+   "white/history_visibility.py": "061b6dd2d4e08a4af99013e2b945971348e1c72d7a919200a51072aadb7a68d5",
+   "white/source_visibility.py": "4738d103b3481e74636cccaff38049bd44a7dd04e800a8405b71d38db2e59c6e",
+   "white/diagnostics/layer_readout.py": "1f5d7ba2edbf9baa6c15fbd06890de6c815aea8569738646c3ab28bc075c282f",
+   "white/diagnostics/occlusion29.py": "f640596b48e2c88facd0f9b9895db00fde10f5b4ed1101e7e530fb1b19fe3ff4",
+   "white/bearing_recall.py": "dec2d29cd8e070dd957d4f313b5e46cfd0ad7c4ac3ab6605f4dec10a276a4755",
+   "white/generator.py": "5b064a5852f27ccb38474348dcbee31089dfb31dc8afba9d897ef837a5c1d133",
+   "white/volume_visibility.py": "3ae11c31e6b2a5738e8cbf9814326aba2552d554e5bd9e3a93bcf075cade8851",
+   "white/temporal.py": "54e9dad62530b473854d68642f40077f563cea7bfbc4b192bc61b5eb89bb20d8",
+   "white/motion_visibility.py": "cb4e0601198a850d4e41c611a2338de7a3c4f40df665b7ee5937caca2873db22",
+   "white/diagnostics/echo31_trace.py": "094254c77e3b138d0a897ced8a3c59f75bbb7b30ff2d1ee17d522be51d52f3a7",
+   "white/background_visibility.py": "4761f8a07dbc62ba44512fef32d8dbd4452c64c06e9ecc61d5503309b9a4eae0",
+   "white/fine_recall.py": "53d375d2447375a87812ce59170943a9be3300ea2bf42699e8497de185e36eb0",
+   "white/static_recall.py": "1da9ab66ce9b7b47a67d94b6496d3bd227819d1b124498704a4d360a1d967d9e",
+   "white/diagnostics/echo31.py": "d15f47cdbdc34f936eca0c9c65ea0805ebc22f31d40fe13b44edd0bf5c0fa0de",
+   "white/diagnostics/corr32.py": "3a9075688dea5f31bd595d2c6e3a636440eccef7b142a3b396783b61d5b17ecc",
+   "white/diagnostics/corr32_spread.py": "6339de70263956c66bafe445bde7cb92711e467b8c4c76d824e446aab8779269",
+   "white/diagnostics/corr32_pair.py": "ef1ab8bf0bc874234d43abca0ff05dff5fbee35876c2c0c0831bb80372eb2653",
+   "white/observation_choice.py": "b9fbc55d392d214feff299e0f364064594caadd5dd328a3e6f35608731731496",
+   "white/diagnostics/corr32_boundary.py": "9040e7768cb5dddbfa3c0b562aa163e565bb9d2c367cc6f63684c9a01a7ccc2d",
+   "white/diagnostics/corr32_fallback.py": "bd34b12113f5571e96062da0773320d81c2716d774c501c515367ba8c7fd1c28",
+   "white/diagnostics/corr32_after.py": "5a5a6e26159fb169fa880e6abd3e7c7805b80d76b62cbcf280a2d39c1a700da8",
+   "white/diagnostics/corr32_aperture.py": "b003f7161d3c16198fc22171972bcadbfd14baf9ed9ca110180ddc10e6d71645",
+   "white/diagnostics/corr32_aux.py": "068c988bfd56eaec57ebd9ba21c6120eb765616cddca3be37fef9e20315578bf",
+   "white/diagnostics/corr32_class_video.py": "d30298da8b027166050789ebd08a6b585f2b25ef05d24a24f36e54b2917769c2",
+   "white/diagnostics/corr32_conservative.py": "c8a388b7be6674310b628f4bac565d7ce8c13abbf1108bb80c4e2fd35b94a6c3",
+   "white/diagnostics/corr32_controls.py": "08b480293ad1cc8b34a45e552d1d586d17efe92bc673a0e5b5c98a3df4b21409",
+   "white/diagnostics/corr32_dep.py": "473c07b5569674aa4d4e040161f94dcee7382cc72471732a1a71a3c0d37cc738",
+   "white/diagnostics/corr32_evidence.py": "a4399baf3d53d0a46d6465e2e3e93befd26e8744142dc481dc1d0dc5352da536",
+   "white/diagnostics/corr32_learned.py": "25b4f95b627589d0a088b20ab89dd773c9694dc0e06dfc58e9bcfd6e4b6631f3",
+   "white/diagnostics/corr32_lock.py": "516b14e8fa855c68677be2f4a5aed998d64cf49063377ddcf5cb14c81974f921",
+   "white/diagnostics/corr32_mass.py": "ab45af788b1f2867d6fe12c231ee8722f75c2c67f6780f9066027ede2f686a57",
+   "white/diagnostics/corr32_pulse.py": "ffd074283adf17c7d0c5c3af89a9cc5740cfbe86b76dfc7400ba9f4efc0754f5",
+   "white/diagnostics/corr32_regions.py": "218eacf0072f4b7de0e5b4d30a3b06cb63f948c54cd6058335c0b8be809f9f4e",
+   "white/diagnostics/corr32_remaining.py": "233b13e160a54d9947e0fbe8034c73b84b9e14592a3deb684593ed15ac2109d6",
+   "white/diagnostics/corr32_review.py": "cee3614477a6e122b890e1fa0d93c85630d82a726ced52e74e6c543025901fac",
+   "white/diagnostics/corr32_score.py": "2c51a8bb82f590c0326fa3017f2620bb4719cc416fe3322174aaa0d27f7a49c3",
+   "white/diagnostics/corr32_sensor.py": "516e7e9ef0f4083c72a70662c48c9a508f28fecbb1d7b3691f1fa7a69a3fed65",
+   "white/diagnostics/corr32_verify.py": "4f7be0405903cba83032e7085cfa00f97bbb6f04ec6ccf70aee5a96110d401e4",
+   "white/diagnostics/echo31_coverage.py": "ec2e973fd2a8dec8cd3fdad814f2b6fdbdb7cbeb4ed456b17d866bf345cf96a8",
+   "white/tests/test_corr32.py": "8ff4777fcd164eb9e2596f1684d1545dc3f820a307e6ffa3f62fb10eaae83ec6",
+   "work/configs/resource_limits.json": "e01854e8c8defabe7bbc8e423c52a298035ae932d5a6c04a17fd9e8d7af5ece8"
+  },
+  "red_delta": [
+   39.795555555555545,
+   20.490854700854705,
+   20.79536324786325,
+   20.729017094017124,
+   20.76807692307696,
+   20.76807692307696
+  ]
+ },
+ "versions": [
+  "contact",
+  "volume",
+  "motion",
+  "surface",
+  "guarded",
+  "verified",
+  "boundary"
+ ],
+ "clips": {
+  "e27blind14b0a1": {
+   "map": "Town04",
+   "group": "e27blind14b0a1",
+   "kind": "change",
+   "split": "blind",
+   "input_sha": "70429c63c929d05f11b1797889a16e9bef7036ad7b7494e1091db55cfe03114e",
+   "labels": "17de77a3b568d1ee413b57e69e6ead3f235a1ad562141cdefe5ba709495a3274",
+   "sources": "79874b6a96773e12cc97cda6eeaa79468b14d5a341ecd6d4041b42b1b30ba0a6",
+   "ns": [
+    3262041803,
+    13162041950
+   ],
+   "audits": [
+    "5a3ddd77d50b6f5288e929b1d045400bd2a34394a8d5e479434d3a0e49adb221",
+    "d9951aee242d0636dbdc60cb8a3afaa1e9e5ad2d61b652cf3eb183e37844b7e0",
+    "62a97be27a9af55afd7f28fdc6146d7691c093a9ab413cc72469826c57d60602",
+    "9b35d8508eaa057b8f75ea4265034112409bdc605862b72364b48eb73f30d275"
+   ],
+   "peak_mib": 6312.7,
+   "decisions": {
+    "risk_count0_count1_count2_blocked": [
+     2266931,
+     124562,
+     300957,
+     450275,
+     2077948
+    ],
+    "samples": [
+     [
+      3,
+      301,
+      316,
+      3,
+      0.640625,
+      0.59814453125,
+      true
+     ],
+     [
+      3,
+      299,
+      310,
+      3,
+      0.395263671875,
+      0.634765625,
+      true
+     ],
+     [
+      2,
+      312,
+      558,
+      3,
+      0.3232421875,
+      0.447021484375,
+      true
+     ]
+    ]
+   },
+   "score": {
+    "adjacent": {
+     "n": 1090307,
+     "valid": 100,
+     "better": 14,
+     "worse": 86,
+     "means": [
+      7.598025,
+      6.785457,
+      6.866411,
+      6.970664,
+      6.970664,
+      6.634521,
+      6.727697
+     ]
+    },
+    "all": {
+     "n": 92160000,
+     "valid": 100,
+     "better": 58,
+     "worse": 42,
+     "means": [
+      10.4281,
+      10.029207,
+      9.973611,
+      9.888337,
+      9.908878,
+      10.005761,
+      9.92365
+     ]
+    },
+    "building": {
+     "n": 11539,
+     "valid": 27,
+     "better": 0,
+     "worse": 27,
+     "means": [
+      33.982235,
+      32.987406,
+      33.667188,
+      33.983362,
+      33.983362,
+      33.581392,
+      33.892077
+     ]
+    },
+    "crown": {
+     "n": 997920,
+     "valid": 100,
+     "better": 100,
+     "worse": 0,
+     "means": [
+      15.679179,
+      11.652005,
+      10.478691,
+      10.434627,
+      10.434627,
+      10.431823,
+      10.381662
+     ]
+    },
+    "ego": {
+     "n": 1442800,
+     "valid": 100,
+     "better": 57,
+     "worse": 43,
+     "means": [
+      5.779885,
+      5.777358,
+      5.760137,
+      5.758388,
+      5.760136,
+      5.777118,
+      5.776846
+     ]
+    },
+    "lead": {
+     "n": 382888,
+     "valid": 100,
+     "better": 81,
+     "worse": 19,
+     "means": [
+      26.58908,
+      26.574236,
+      26.608711,
+      26.224421,
+      26.608677,
+      26.545835,
+      26.4164
+     ]
+    },
+    "leadBand": {
+     "n": 958033,
+     "valid": 100,
+     "better": 95,
+     "worse": 5,
+     "means": [
+      8.412587,
+      8.58786,
+      8.378145,
+      7.977941,
+      8.340126,
+      8.39169,
+      8.024894
+     ]
+    },
+    "leadOuter": {
+     "n": 685735,
+     "valid": 100,
+     "better": 82,
+     "worse": 18,
+     "means": [
+      7.429408,
+      7.592069,
+      7.366486,
+      7.367695,
+      7.327999,
+      7.391569,
+      7.387927
+     ]
+    },
+    "leadReveal": {
+     "n": 9991,
+     "valid": 99,
+     "better": 95,
+     "worse": 4,
+     "means": [
+      20.499617,
+      22.953092,
+      20.322457,
+      16.48437,
+      20.319488,
+      20.343543,
+      17.162947
+     ]
+    },
+    "near": {
+     "n": 2620323,
+     "valid": 100,
+     "better": 83,
+     "worse": 17,
+     "means": [
+      10.344041,
+      10.259261,
+      9.93731,
+      9.240261,
+      10.018921,
+      10.107844,
+      9.549015
+     ]
+    },
+    "others": {
+     "n": 1850770,
+     "valid": 100,
+     "better": 15,
+     "worse": 85,
+     "means": [
+      24.743124,
+      24.675622,
+      24.80377,
+      24.872591,
+      24.803765,
+      24.684226,
+      24.750569
+     ]
+    },
+    "paint": {
+     "n": 879552,
+     "valid": 100,
+     "better": 89,
+     "worse": 11,
+     "means": [
+      19.837344,
+      19.912479,
+      19.842313,
+      19.126977,
+      19.262044,
+      19.938439,
+      19.248684
+     ]
+    },
+    "pole": {
+     "n": 475000,
+     "valid": 100,
+     "better": 51,
+     "worse": 49,
+     "means": [
+      17.775435,
+      17.848253,
+      17.8137,
+      17.811132,
+      17.811132,
+      17.841083,
+      17.846259
+     ]
+    },
+    "rail": {
+     "n": 4026286,
+     "valid": 100,
+     "better": 61,
+     "worse": 39,
+     "means": [
+      8.217025,
+      8.145759,
+      8.176048,
+      8.165403,
+      8.165403,
+      8.141311,
+      8.137656
+     ]
+    },
+    "road": {
+     "n": 44580440,
+     "valid": 100,
+     "better": 63,
+     "worse": 37,
+     "means": [
+      7.077338,
+      6.641795,
+      6.595284,
+      6.405681,
+      6.448282,
+      6.63825,
+      6.45714
+     ]
+    },
+    "rock": {
+     "n": 847000,
+     "valid": 100,
+     "better": 59,
+     "worse": 41,
+     "means": [
+      11.423009,
+      11.39146,
+      11.438779,
+      11.430515,
+      11.430515,
+      11.397568,
+      11.38527
+     ]
+    },
+    "side": {
+     "n": 1467882,
+     "valid": 100,
+     "better": 6,
+     "worse": 94,
+     "means": [
+      24.261618,
+      24.18038,
+      24.332962,
+      24.519975,
+      24.332964,
+      24.198637,
+      24.316047
+     ]
+    },
+    "sideBand": {
+     "n": 1662290,
+     "valid": 100,
+     "better": 70,
+     "worse": 30,
+     "means": [
+      11.457202,
+      11.222545,
+      10.835908,
+      9.967778,
+      10.986466,
+      11.096921,
+      10.427417
+     ]
+    },
+    "sideOuter": {
+     "n": 1158400,
+     "valid": 100,
+     "better": 20,
+     "worse": 80,
+     "means": [
+      8.840052,
+      8.621437,
+      8.275633,
+      9.520289,
+      8.574935,
+      8.512362,
+      9.583932
+     ]
+    },
+    "sideReveal": {
+     "n": 38679,
+     "valid": 99,
+     "better": 99,
+     "worse": 0,
+     "means": [
+      24.818136,
+      24.682076,
+      24.519938,
+      16.618769,
+      24.518689,
+      24.634565,
+      20.150418
+     ]
+    },
+    "trail": {
+     "n": 1275616,
+     "valid": 100,
+     "better": 31,
+     "worse": 69,
+     "means": [
+      9.103276,
+      6.500594,
+      6.614904,
+      4.699704,
+      4.701148,
+      6.636343,
+      4.78124
+     ]
+    },
+    "wall": {
+     "n": 2707614,
+     "valid": 100,
+     "better": 100,
+     "worse": 0,
+     "means": [
+      19.694474,
+      13.950151,
+      13.336499,
+      13.30879,
+      13.30879,
+      13.430557,
+      13.398557
+     ]
+    }
+   },
+   "time": {
+    "adjacent": {
+     "n": 1065659,
+     "valid": 99,
+     "better": 85,
+     "worse": 14,
+     "means": [
+      2.041832,
+      2.142659,
+      1.977145,
+      1.97441,
+      1.97441,
+      2.114303,
+      2.110517
+     ]
+    },
+    "all": {
+     "n": 72208447,
+     "valid": 99,
+     "better": 86,
+     "worse": 13,
+     "means": [
+      2.288848,
+      2.182807,
+      2.167816,
+      2.148145,
+      2.167401,
+      2.164867,
+      2.149678
+     ]
+    },
+    "building": {
+     "n": 10214,
+     "valid": 26,
+     "better": 15,
+     "worse": 11,
+     "means": [
+      9.205274,
+      9.197214,
+      9.200311,
+      9.201081,
+      9.201081,
+      9.197641,
+      9.196245
+     ]
+    },
+    "crown": {
+     "n": 985592,
+     "valid": 99,
+     "better": 81,
+     "worse": 18,
+     "means": [
+      8.134117,
+      1.86251,
+      2.671961,
+      2.674228,
+      2.674228,
+      1.803905,
+      1.80401
+     ]
+    },
+    "ego": {
+     "n": 1403034,
+     "valid": 99,
+     "better": 53,
+     "worse": 46,
+     "means": [
+      1.790033,
+      1.79057,
+      1.789471,
+      1.788285,
+      1.78947,
+      1.789801,
+      1.789632
+     ]
+    },
+    "lead": {
+     "n": 365249,
+     "valid": 99,
+     "better": 36,
+     "worse": 63,
+     "means": [
+      6.854164,
+      6.851988,
+      6.837309,
+      6.679754,
+      6.837323,
+      6.852198,
+      6.866681
+     ]
+    },
+    "leadBand": {
+     "n": 947292,
+     "valid": 99,
+     "better": 74,
+     "worse": 25,
+     "means": [
+      2.690476,
+      2.797527,
+      2.587775,
+      2.466805,
+      2.577975,
+      2.619865,
+      2.530422
+     ]
+    },
+    "leadOuter": {
+     "n": 678608,
+     "valid": 99,
+     "better": 81,
+     "worse": 18,
+     "means": [
+      1.941623,
+      2.025098,
+      1.819744,
+      1.78496,
+      1.807961,
+      1.848541,
+      1.814521
+     ]
+    },
+    "leadReveal": {
+     "n": 8826,
+     "valid": 99,
+     "better": 45,
+     "worse": 54,
+     "means": [
+      17.137422,
+      17.4469,
+      17.12324,
+      16.388132,
+      17.123447,
+      17.139655,
+      17.172584
+     ]
+    },
+    "near": {
+     "n": 2508414,
+     "valid": 99,
+     "better": 99,
+     "worse": 0,
+     "means": [
+      3.513004,
+      3.645486,
+      3.461084,
+      3.199669,
+      3.762521,
+      3.54642,
+      3.399262
+     ]
+    },
+    "others": {
+     "n": 1811689,
+     "valid": 99,
+     "better": 0,
+     "worse": 99,
+     "means": [
+      3.30038,
+      3.286531,
+      3.292617,
+      3.316625,
+      3.292025,
+      3.288238,
+      3.358586
+     ]
+    },
+    "paint": {
+     "n": 856045,
+     "valid": 99,
+     "better": 67,
+     "worse": 32,
+     "means": [
+      3.831247,
+      3.865361,
+      3.838543,
+      3.831213,
+      3.82518,
+      3.835046,
+      3.831256
+     ]
+    },
+    "pole": {
+     "n": 44486,
+     "valid": 99,
+     "better": 62,
+     "worse": 37,
+     "means": [
+      1.422605,
+      1.250138,
+      1.243166,
+      1.244723,
+      1.244723,
+      1.19101,
+      1.190038
+     ]
+    },
+    "rail": {
+     "n": 3938470,
+     "valid": 99,
+     "better": 97,
+     "worse": 2,
+     "means": [
+      2.006593,
+      1.954633,
+      1.959706,
+      1.950484,
+      1.950484,
+      1.940462,
+      1.933095
+     ]
+    },
+    "road": {
+     "n": 43776940,
+     "valid": 99,
+     "better": 99,
+     "worse": 0,
+     "means": [
+      1.579481,
+      1.579522,
+      1.545142,
+      1.512871,
+      1.545731,
+      1.558475,
+      1.531454
+     ]
+    },
+    "rock": {
+     "n": 414815,
+     "valid": 99,
+     "better": 67,
+     "worse": 32,
+     "means": [
+      1.698371,
+      1.187029,
+      1.338703,
+      1.336123,
+      1.336123,
+      1.157271,
+      1.15524
+     ]
+    },
+    "side": {
+     "n": 1446440,
+     "valid": 99,
+     "better": 0,
+     "worse": 99,
+     "means": [
+      2.402994,
+      2.386196,
+      2.397527,
+      2.467382,
+      2.396781,
+      2.388282,
+      2.472737
+     ]
+    },
+    "sideBand": {
+     "n": 1561122,
+     "valid": 99,
+     "better": 97,
+     "worse": 2,
+     "means": [
+      4.012116,
+      4.16003,
+      3.99101,
+      3.644373,
+      4.481306,
+      4.108655,
+      3.926475
+     ]
+    },
+    "sideOuter": {
+     "n": 1137602,
+     "valid": 99,
+     "better": 97,
+     "worse": 2,
+     "means": [
+      3.945899,
+      4.102302,
+      3.906859,
+      3.64402,
+      4.547832,
+      4.03993,
+      3.843083
+     ]
+    },
+    "sideReveal": {
+     "n": 6327,
+     "valid": 99,
+     "better": 99,
+     "worse": 0,
+     "means": [
+      19.174757,
+      18.988218,
+      18.895454,
+      16.670277,
+      18.892732,
+      18.96014,
+      15.795865
+     ]
+    },
+    "trail": {
+     "n": 1257290,
+     "valid": 99,
+     "better": 94,
+     "worse": 5,
+     "means": [
+      1.330997,
+      1.219627,
+      1.080532,
+      0.968892,
+      0.966285,
+      1.070223,
+      0.962272
+     ]
+    },
+    "wall": {
+     "n": 2669875,
+     "valid": 99,
+     "better": 81,
+     "worse": 18,
+     "means": [
+      4.543886,
+      1.868046,
+      2.069197,
+      2.069641,
+      2.069641,
+      1.763279,
+      1.76335
+     ]
+    }
+   },
+   "screen": {
+    "crown": {
+     "n": 986846,
+     "valid": 99,
+     "better": 90,
+     "worse": 9,
+     "means": [
+      5.147444,
+      4.899857,
+      4.803155,
+      4.800701,
+      4.800701,
+      4.741802,
+      4.738535
+     ]
+    },
+    "leadBand": {
+     "n": 891870,
+     "valid": 99,
+     "better": 76,
+     "worse": 23,
+     "means": [
+      3.615279,
+      3.719329,
+      3.520411,
+      3.405053,
+      3.520072,
+      3.555578,
+      3.469999
+     ]
+    },
+    "pole": {
+     "n": 470250,
+     "valid": 99,
+     "better": 53,
+     "worse": 46,
+     "means": [
+      0.954791,
+      0.915165,
+      0.924601,
+      0.924688,
+      0.924688,
+      0.908401,
+      0.908291
+     ]
+    },
+    "rock": {
+     "n": 838530,
+     "valid": 99,
+     "better": 61,
+     "worse": 38,
+     "means": [
+      1.835631,
+      1.528462,
+      1.634524,
+      1.632917,
+      1.632917,
+      1.515681,
+      1.514417
+     ]
+    },
+    "sideBand": {
+     "n": 1645628,
+     "valid": 99,
+     "better": 87,
+     "worse": 12,
+     "means": [
+      2.470846,
+      2.490862,
+      2.481217,
+      2.446452,
+      2.462097,
+      2.483723,
+      2.450912
+     ]
+    },
+    "wall": {
+     "n": 2675381,
+     "valid": 99,
+     "better": 89,
+     "worse": 10,
+     "means": [
+      5.304087,
+      5.193405,
+      5.097704,
+      5.094634,
+      5.094634,
+      5.090362,
+      5.086527
+     ]
+    }
+   },
+   "colour": {
+    "leadBand": {
+     "n": 958033,
+     "valid": 100,
+     "better": 99,
+     "worse": 1,
+     "means": [
+      4.421044,
+      4.440362,
+      4.345738,
+      3.722056,
+      4.247474,
+      4.34972,
+      3.751988
+     ]
+    },
+    "pole": {
+     "n": 475000,
+     "valid": 100,
+     "better": 58,
+     "worse": 42,
+     "means": [
+      2.817576,
+      2.828907,
+      2.826327,
+      2.825874,
+      2.825874,
+      2.830007,
+      2.830131
+     ]
+    },
+    "rock": {
+     "n": 847000,
+     "valid": 100,
+     "better": 70,
+     "worse": 30,
+     "means": [
+      3.421782,
+      3.430806,
+      3.418577,
+      3.415076,
+      3.415076,
+      3.431053,
+      3.427946
+     ]
+    }
+   },
+   "edge": {
+    "1": [
+     1395000,
+     146725,
+     105205,
+     105351,
+     105237,
+     105211,
+     105237,
+     105279,
+     105279
+    ],
+    "2": [
+     348947,
+     46014,
+     7711,
+     7477,
+     7706,
+     7695,
+     7706,
+     7631,
+     7631
+    ],
+    "3": [
+     1412372,
+     281345,
+     383,
+     354,
+     361,
+     429,
+     361,
+     363,
+     363
+    ]
+   },
+   "probe": {
+    "car2contact_leadBand": 2.886857,
+    "car2contact_sideBand": 0.137877,
+    "car2contact_wall": 0.104938,
+    "car2contact_rail": 0.292193,
+    "car2contact_rock": 0.408671,
+    "car2contact_pole": 0.382981,
+    "car2contact_crown": 0.131205,
+    "car2contact_trail": 0.06752,
+    "car3contact_leadBand": 0.252245,
+    "car3contact_sideBand": 7.313341,
+    "car3contact_wall": 1.157231,
+    "car3contact_rail": 0.248748,
+    "car3contact_rock": 0.23837,
+    "car3contact_pole": 0.327945,
+    "car3contact_crown": 1.354093,
+    "car3contact_trail": 3.299181,
+    "car2volume_leadBand": 2.99725,
+    "car2volume_sideBand": 0.131305,
+    "car2volume_wall": 0.081587,
+    "car2volume_rail": 0.26492,
+    "car2volume_rock": 0.388793,
+    "car2volume_pole": 0.372571,
+    "car2volume_crown": 0.084455,
+    "car2volume_trail": 0.059896,
+    "car3volume_leadBand": 0.256838,
+    "car3volume_sideBand": 7.229307,
+    "car3volume_wall": 0.714328,
+    "car3volume_rail": 0.234395,
+    "car3volume_rock": 0.227945,
+    "car3volume_pole": 0.326895,
+    "car3volume_crown": 0.685016,
+    "car3volume_trail": 2.39847,
+    "ring2volume_leadBand": 8.859937,
+    "ring2volume_sideBand": 0.338896,
+    "ring2volume_wall": 0.092728,
+    "ring2volume_rail": 0.214802,
+    "ring2volume_rock": 0.276715,
+    "ring2volume_pole": 0.5011,
+    "ring2volume_crown": 0.08892,
+    "ring2volume_trail": 0.078791,
+    "ring3volume_leadBand": 0.09303,
+    "ring3volume_sideBand": 2.436627,
+    "ring3volume_wall": 0.273983,
+    "ring3volume_rail": 0.090662,
+    "ring3volume_rock": 0.116061,
+    "ring3volume_pole": 0.141145,
+    "ring3volume_crown": 0.307112,
+    "ring3volume_trail": 0.886519,
+    "car2motion_leadBand": 2.918078,
+    "car2motion_sideBand": 0.138483,
+    "car2motion_wall": 0.085758,
+    "car2motion_rail": 0.28639,
+    "car2motion_rock": 0.42996,
+    "car2motion_pole": 0.392517,
+    "car2motion_crown": 0.097389,
+    "car2motion_trail": 0.063678,
+    "car3motion_leadBand": 0.254379,
+    "car3motion_sideBand": 7.237486,
+    "car3motion_wall": 0.818202,
+    "car3motion_rail": 0.244861,
+    "car3motion_rock": 0.234183,
+    "car3motion_pole": 0.330772,
+    "car3motion_crown": 0.840842,
+    "car3motion_trail": 2.479218,
+    "ring2motion_leadBand": 9.394795,
+    "ring2motion_sideBand": 0.345535,
+    "ring2motion_wall": 0.099079,
+    "ring2motion_rail": 0.382321,
+    "ring2motion_rock": 0.668873,
+    "ring2motion_pole": 0.570126,
+    "ring2motion_crown": 0.099366,
+    "ring2motion_trail": 0.088297,
+    "ring3motion_leadBand": 0.097896,
+    "ring3motion_sideBand": 2.591624,
+    "ring3motion_wall": 1.261226,
+    "ring3motion_rail": 0.096671,
+    "ring3motion_rock": 0.128311,
+    "ring3motion_pole": 0.146933,
+    "ring3motion_crown": 2.065383,
+    "ring3motion_trail": 1.133161,
+    "car2surface_leadBand": 1.306008,
+    "car2surface_sideBand": 0.100024,
+    "car2surface_wall": 0.082223,
+    "car2surface_rail": 0.277625,
+    "car2surface_rock": 0.421157,
+    "car2surface_pole": 0.38719,
+    "car2surface_crown": 0.092521,
+    "car2surface_trail": 0.054046,
+    "car3surface_leadBand": 0.198571,
+    "car3surface_sideBand": 2.017206,
+    "car3surface_wall": 0.856937,
+    "car3surface_rail": 0.210567,
+    "car3surface_rock": 0.206288,
+    "car3surface_pole": 0.318534,
+    "car3surface_crown": 0.875331,
+    "car3surface_trail": 0.387867,
+    "ring2surface_leadBand": 8.674339,
+    "ring2surface_sideBand": 0.301612,
+    "ring2surface_wall": 0.094769,
+    "ring2surface_rail": 0.376731,
+    "ring2surface_rock": 0.662906,
+    "ring2surface_pole": 0.56961,
+    "ring2surface_crown": 0.097164,
+    "ring2surface_trail": 0.078683,
+    "ring3surface_leadBand": 0.087811,
+    "ring3surface_sideBand": 2.078652,
+    "ring3surface_wall": 1.262349,
+    "ring3surface_rail": 0.091012,
+    "ring3surface_rock": 0.124921,
+    "ring3surface_pole": 0.144734,
+    "ring3surface_crown": 2.069429,
+    "ring3surface_trail": 0.839183,
+    "car2guarded_leadBand": 2.587932,
+    "car2guarded_sideBand": 0.116216,
+    "car2guarded_wall": 0.082223,
+    "car2guarded_rail": 0.277625,
+    "car2guarded_rock": 0.421157,
+    "car2guarded_pole": 0.38719,
+    "car2guarded_crown": 0.092521,
+    "car2guarded_trail": 0.054047,
+    "car3guarded_leadBand": 0.219421,
+    "car3guarded_sideBand": 5.526827,
+    "car3guarded_wall": 0.856937,
+    "car3guarded_rail": 0.210567,
+    "car3guarded_rock": 0.206288,
+    "car3guarded_pole": 0.318534,
+    "car3guarded_crown": 0.875331,
+    "car3guarded_trail": 0.3898,
+    "ring2guarded_leadBand": 9.187666,
+    "ring2guarded_sideBand": 0.333538,
+    "ring2guarded_wall": 0.094769,
+    "ring2guarded_rail": 0.376731,
+    "ring2guarded_rock": 0.662906,
+    "ring2guarded_pole": 0.56961,
+    "ring2guarded_crown": 0.097164,
+    "ring2guarded_trail": 0.078679,
+    "ring3guarded_leadBand": 0.092864,
+    "ring3guarded_sideBand": 2.32188,
+    "ring3guarded_wall": 1.262349,
+    "ring3guarded_rail": 0.091012,
+    "ring3guarded_rock": 0.124921,
+    "ring3guarded_pole": 0.144734,
+    "ring3guarded_crown": 2.069429,
+    "ring3guarded_trail": 0.839004,
+    "car2verified_leadBand": 2.907342,
+    "car2verified_sideBand": 0.136419,
+    "car2verified_wall": 0.083595,
+    "car2verified_rail": 0.264601,
+    "car2verified_rock": 0.394527,
+    "car2verified_pole": 0.374661,
+    "car2verified_crown": 0.087971,
+    "car2verified_trail": 0.061799,
+    "car3verified_leadBand": 0.259326,
+    "car3verified_sideBand": 7.220464,
+    "car3verified_wall": 0.754892,
+    "car3verified_rail": 0.235038,
+    "car3verified_rock": 0.230356,
+    "car3verified_pole": 0.327126,
+    "car3verified_crown": 0.735809,
+    "car3verified_trail": 2.382908,
+    "ring2verified_leadBand": 9.068081,
+    "ring2verified_sideBand": 0.346187,
+    "ring2verified_wall": 0.097752,
+    "ring2verified_rail": 0.217798,
+    "ring2verified_rock": 0.278555,
+    "ring2verified_pole": 0.499668,
+    "ring2verified_crown": 0.095099,
+    "ring2verified_trail": 0.086768,
+    "ring3verified_leadBand": 0.09411,
+    "ring3verified_sideBand": 2.497036,
+    "ring3verified_wall": 0.704121,
+    "ring3verified_rail": 0.092068,
+    "ring3verified_rock": 0.11857,
+    "ring3verified_pole": 0.139973,
+    "ring3verified_crown": 0.919976,
+    "ring3verified_trail": 0.951073,
+    "car2boundary_leadBand": 1.361182,
+    "car2boundary_sideBand": 0.102359,
+    "car2boundary_wall": 0.079542,
+    "car2boundary_rail": 0.258058,
+    "car2boundary_rock": 0.385871,
+    "car2boundary_pole": 0.372092,
+    "car2boundary_crown": 0.082192,
+    "car2boundary_trail": 0.051251,
+    "car3boundary_leadBand": 0.200509,
+    "car3boundary_sideBand": 2.515839,
+    "car3boundary_wall": 0.790735,
+    "car3boundary_rail": 0.197777,
+    "car3boundary_rock": 0.207195,
+    "car3boundary_pole": 0.319551,
+    "car3boundary_crown": 0.764204,
+    "car3boundary_trail": 0.395908,
+    "ring2boundary_leadBand": 8.433151,
+    "ring2boundary_sideBand": 0.305217,
+    "ring2boundary_wall": 0.093309,
+    "ring2boundary_rail": 0.214083,
+    "ring2boundary_rock": 0.275091,
+    "ring2boundary_pole": 0.500679,
+    "ring2boundary_crown": 0.093277,
+    "ring2boundary_trail": 0.078639,
+    "ring3boundary_leadBand": 0.082562,
+    "ring3boundary_sideBand": 1.940698,
+    "ring3boundary_wall": 0.699073,
+    "ring3boundary_rail": 0.086435,
+    "ring3boundary_rock": 0.11542,
+    "ring3boundary_pole": 0.139199,
+    "ring3boundary_crown": 0.915728,
+    "ring3boundary_trail": 0.718669,
+    "car2contact_leadReveal": 23.558537,
+    "car2contact_sideReveal": 0.170256,
+    "car3contact_leadReveal": 0.520268,
+    "car3contact_sideReveal": 24.488069,
+    "car2volume_leadReveal": 24.8878,
+    "car2volume_sideReveal": 0.15221,
+    "car3volume_leadReveal": 0.541854,
+    "car3volume_sideReveal": 24.372278,
+    "ring2volume_leadReveal": 14.668235,
+    "ring2volume_sideReveal": 0.327327,
+    "ring3volume_leadReveal": 0.227805,
+    "ring3volume_sideReveal": 2.740583,
+    "car2motion_leadReveal": 23.788644,
+    "car2motion_sideReveal": 0.168265,
+    "car3motion_leadReveal": 0.535148,
+    "car3motion_sideReveal": 24.217371,
+    "ring2motion_leadReveal": 16.383312,
+    "ring2motion_sideReveal": 0.340952,
+    "ring3motion_leadReveal": 0.244687,
+    "ring3motion_sideReveal": 2.729086,
+    "car2surface_leadReveal": 12.646015,
+    "car2surface_sideReveal": 0.163862,
+    "car3surface_leadReveal": 0.263604,
+    "car3surface_sideReveal": 11.388299,
+    "ring2surface_leadReveal": 12.174791,
+    "ring2surface_sideReveal": 0.321708,
+    "ring3surface_leadReveal": 0.193874,
+    "ring3surface_sideReveal": 2.978852,
+    "car2guarded_leadReveal": 23.787309,
+    "car2guarded_sideReveal": 0.168214,
+    "car3guarded_leadReveal": 0.53378,
+    "car3guarded_sideReveal": 24.216552,
+    "ring2guarded_leadReveal": 16.382545,
+    "ring2guarded_sideReveal": 0.340659,
+    "ring3guarded_leadReveal": 0.243886,
+    "ring3guarded_sideReveal": 2.728656,
+    "car2verified_leadReveal": 23.878591,
+    "car2verified_sideReveal": 0.158441,
+    "car3verified_leadReveal": 0.558302,
+    "car3verified_sideReveal": 24.395452,
+    "ring2verified_leadReveal": 16.422247,
+    "ring2verified_sideReveal": 0.331765,
+    "ring3verified_leadReveal": 0.23728,
+    "ring3verified_sideReveal": 2.744263,
+    "car2boundary_leadReveal": 15.52951,
+    "car2boundary_sideReveal": 0.151503,
+    "car3boundary_leadReveal": 0.304941,
+    "car3boundary_sideReveal": 15.964658,
+    "ring2boundary_leadReveal": 13.270077,
+    "ring2boundary_sideReveal": 0.295613,
+    "ring3boundary_leadReveal": 0.192774,
+    "ring3boundary_sideReveal": 2.897895
+   },
+   "opening": {
+    "n": 554672,
+    "valid": 20,
+    "better": 20,
+    "worse": 0,
+    "means": [
+     27.353801,
+     29.33088,
+     27.618795,
+     27.567938,
+     27.567938,
+     27.710346,
+     27.648749
+    ]
+   },
+   "later": {
+    "n": 2152942,
+    "valid": 80,
+    "better": 80,
+    "worse": 0,
+    "means": [
+     17.721168,
+     9.987545,
+     9.656887,
+     9.635142,
+     9.635142,
+     9.751591,
+     9.727217
+    ]
+   },
+   "shot85": {
+    "n": 4750,
+    "valid": 1,
+    "better": 0,
+    "worse": 1,
+    "means": [
+     2.319263,
+     2.373263,
+     2.396316,
+     2.399263,
+     2.399263,
+     2.394737,
+     2.395684
+    ]
+   },
+   "event": {
+    "n": 67760,
+    "valid": 8,
+    "better": 6,
+    "worse": 2,
+    "means": [
+     13.439591,
+     11.647437,
+     12.407291,
+     12.372462,
+     12.372462,
+     11.662033,
+     11.623465
+    ]
+   }
+  },
+  "e27dev08b0a1": {
+   "map": "Town03",
+   "group": "e27dev08b0a1",
+   "kind": "vru",
+   "split": "dev",
+   "input_sha": "1a32d823747c20595f6c1176743a92a211d9468542e6002ffb89e5e044a943c2",
+   "labels": "465e8a57647a304344febb761aa327eb211895664bc3b99e7cfee39a524dddc4",
+   "sources": "1ccf69f3295c31d19841637bd14637ec050d73bc3446c0f5c929dc72cc4b098f",
+   "ns": [
+    15232539961,
+    25132540109
+   ],
+   "audits": [
+    "ae016e7768b39c06f236e532e1201d2ee5f39daf709325860f52bfe7defa710f",
+    "e19babe6bc7b3d154311791ee05e4facb6a3a3131ab2b2514f6be930b4214ec8",
+    "b24826d0c6d0ccbfabe525619c8c20c7a6173244e63c657555200e69402a0c14"
+   ],
+   "peak_mib": 4652.9,
+   "decisions": {
+    "risk_count0_count1_count2_blocked": [
+     2421144,
+     136269,
+     284856,
+     398190,
+     2370453
+    ],
+    "samples": []
+   },
+   "score": {
+    "all": {
+     "n": 92160000,
+     "valid": 100,
+     "better": 87,
+     "worse": 13,
+     "means": [
+      7.403046,
+      7.38606,
+      7.383479,
+      7.377722,
+      7.377945,
+      7.379826,
+      7.375287
+     ]
+    },
+    "near": {
+     "n": 1321028,
+     "valid": 100,
+     "better": 81,
+     "worse": 19,
+     "means": [
+      6.311497,
+      6.850872,
+      6.275992,
+      6.153738,
+      6.238844,
+      6.713163,
+      6.665373
+     ]
+    },
+    "others": {
+     "n": 152218,
+     "valid": 100,
+     "better": 64,
+     "worse": 36,
+     "means": [
+      34.485071,
+      34.881482,
+      34.494793,
+      34.987234,
+      34.489198,
+      34.803414,
+      34.730392
+     ]
+    },
+    "building": {
+     "n": 3841241,
+     "valid": 100,
+     "better": 63,
+     "worse": 37,
+     "means": [
+      15.126479,
+      15.138387,
+      15.128136,
+      15.128155,
+      15.128155,
+      15.136847,
+      15.136181
+     ]
+    },
+    "road": {
+     "n": 25090719,
+     "valid": 100,
+     "better": 90,
+     "worse": 10,
+     "means": [
+      4.335775,
+      4.406775,
+      4.340949,
+      4.325423,
+      4.329139,
+      4.390272,
+      4.380645
+     ]
+    }
+   },
+   "time": {
+    "all": {
+     "n": 82505607,
+     "valid": 99,
+     "better": 92,
+     "worse": 7,
+     "means": [
+      1.847835,
+      1.824116,
+      1.830155,
+      1.829086,
+      1.830468,
+      1.821452,
+      1.82076
+     ]
+    },
+    "near": {
+     "n": 1272664,
+     "valid": 99,
+     "better": 86,
+     "worse": 13,
+     "means": [
+      2.113373,
+      2.071094,
+      2.066866,
+      2.000211,
+      2.065813,
+      2.036813,
+      2.004786
+     ]
+    },
+    "others": {
+     "n": 139545,
+     "valid": 99,
+     "better": 67,
+     "worse": 32,
+     "means": [
+      8.548771,
+      8.640422,
+      8.552088,
+      8.327337,
+      8.552506,
+      8.621239,
+      8.598882
+     ]
+    },
+    "building": {
+     "n": 2207649,
+     "valid": 99,
+     "better": 50,
+     "worse": 49,
+     "means": [
+      1.954385,
+      1.953824,
+      1.953738,
+      1.953363,
+      1.953363,
+      1.953678,
+      1.954117
+     ]
+    },
+    "road": {
+     "n": 24637578,
+     "valid": 99,
+     "better": 87,
+     "worse": 12,
+     "means": [
+      1.231984,
+      1.227166,
+      1.227059,
+      1.22389,
+      1.22723,
+      1.22415,
+      1.222105
+     ]
+    }
+   }
+  },
+  "e27dev09b0a0": {
+   "map": "Town01",
+   "group": "e27dev09b0a0",
+   "kind": "large",
+   "split": "dev",
+   "input_sha": "62bf1976d350bd4de3ff1a6054fa3fef2a96fa3a8b5f7fd712da8c30bc66919c",
+   "labels": "8d049fa5596734171017ee03f86af42d9a5569f8a9d19dffb6fbf8bb8f324a49",
+   "sources": "4a934703b661f4c2f565ca11086fc0c3418dcf0578975ef7eee4ef71ed3189ca",
+   "ns": [
+    3227728320,
+    13127728468
+   ],
+   "audits": [
+    "b8142604e98e593144dd56d336a8c0c39e3a79d4f3a10931a3cc1d8fbfde574e",
+    "14280350e4bcb2ab8130d5043331d34afb0e51ea6606421ab0f9c57ac7b8f86e",
+    "39b76b960901840bfd6182d30036bb3f450e3abc21d1d1cf78d18de7bb0c62ae"
+   ],
+   "peak_mib": 4652.0,
+   "decisions": {
+    "risk_count0_count1_count2_blocked": [
+     1397497,
+     524974,
+     204100,
+     302988,
+     646198
+    ],
+    "samples": []
+   },
+   "score": {
+    "all": {
+     "n": 92160000,
+     "valid": 100,
+     "better": 100,
+     "worse": 0,
+     "means": [
+      17.309698,
+      17.647584,
+      17.343486,
+      17.141456,
+      17.154979,
+      17.339079,
+      17.140155
+     ]
+    },
+    "near": {
+     "n": 3153347,
+     "valid": 100,
+     "better": 100,
+     "worse": 0,
+     "means": [
+      24.55053,
+      25.025078,
+      24.498446,
+      22.792768,
+      23.309092,
+      24.548664,
+      22.951238
+     ]
+    },
+    "others": {
+     "n": 3036240,
+     "valid": 100,
+     "better": 38,
+     "worse": 62,
+     "means": [
+      32.247947,
+      32.512247,
+      32.261503,
+      32.750914,
+      32.265966,
+      32.295716,
+      32.621548
+     ]
+    },
+    "building": {
+     "n": 6522337,
+     "valid": 100,
+     "better": 0,
+     "worse": 100,
+     "means": [
+      45.511023,
+      45.397622,
+      45.653815,
+      46.075309,
+      46.075308,
+      45.676661,
+      46.092207
+     ]
+    },
+    "road": {
+     "n": 12930214,
+     "valid": 100,
+     "better": 100,
+     "worse": 0,
+     "means": [
+      12.613887,
+      13.834356,
+      12.730689,
+      11.573045,
+      11.709605,
+      12.680108,
+      11.530113
+     ]
+    }
+   },
+   "time": {
+    "all": {
+     "n": 74008182,
+     "valid": 99,
+     "better": 97,
+     "worse": 2,
+     "means": [
+      2.370666,
+      2.400408,
+      2.36612,
+      2.348163,
+      2.362405,
+      2.369876,
+      2.356578
+     ]
+    },
+    "near": {
+     "n": 3059622,
+     "valid": 99,
+     "better": 5,
+     "worse": 94,
+     "means": [
+      5.145513,
+      5.176337,
+      5.140131,
+      5.297889,
+      5.191397,
+      5.149482,
+      5.344815
+     ]
+    },
+    "others": {
+     "n": 2917564,
+     "valid": 99,
+     "better": 29,
+     "worse": 70,
+     "means": [
+      3.446624,
+      3.455314,
+      3.446853,
+      3.456204,
+      3.444918,
+      3.451695,
+      3.497214
+     ]
+    },
+    "building": {
+     "n": 6380733,
+     "valid": 99,
+     "better": 79,
+     "worse": 20,
+     "means": [
+      2.767356,
+      2.740519,
+      2.713379,
+      2.706004,
+      2.706004,
+      2.714166,
+      2.706647
+     ]
+    },
+    "road": {
+     "n": 12710170,
+     "valid": 99,
+     "better": 98,
+     "worse": 1,
+     "means": [
+      2.62435,
+      2.806215,
+      2.627991,
+      2.581485,
+      2.591334,
+      2.638869,
+      2.59428
+     ]
+    }
+   }
+  },
+  "e27dev06b0a0": {
+   "map": "Town04",
+   "group": "e27dev06b0a0",
+   "kind": "far",
+   "split": "dev",
+   "input_sha": "7c37d1e2f188f7c5704b96a0ed592c204903b5515cfc0f9949ddcef6ad792057",
+   "labels": "0e26eb957b0eccafeaef379c966c95995b11996dbff5ab734ea9e851ea7f9014",
+   "sources": "38c27e0e275909f4e38ceb468f9505204af1107d120d8a331f07ef82e4ceb3d7",
+   "ns": [
+    26061577514,
+    35961577662
+   ],
+   "audits": [
+    "d59438ed590a80766271c2e4c736806dd4274f8b4f4a76c7c77b018fbf59e0ca",
+    "12f28a0fc66ca03302cef89a74da2d6c77b299b0de50c912597e66e8dd10a6c5",
+    "4d26d1dc6249add7a4c172d947b9450454563dc60d0f77fa3e51f369a114b9c0"
+   ],
+   "peak_mib": 4650.6,
+   "decisions": {
+    "risk_count0_count1_count2_blocked": [
+     296081,
+     61522,
+     46266,
+     93990,
+     170178
+    ],
+    "samples": []
+   },
+   "score": {
+    "all": {
+     "n": 92160000,
+     "valid": 100,
+     "better": 85,
+     "worse": 15,
+     "means": [
+      9.121785,
+      9.125106,
+      9.120703,
+      9.115106,
+      9.114509,
+      9.116805,
+      9.111078
+     ]
+    },
+    "near": {
+     "n": 1454366,
+     "valid": 100,
+     "better": 66,
+     "worse": 34,
+     "means": [
+      5.791399,
+      6.054646,
+      5.792971,
+      5.658118,
+      5.673523,
+      5.789387,
+      5.700845
+     ]
+    },
+    "others": {
+     "n": 436132,
+     "valid": 100,
+     "better": 64,
+     "worse": 36,
+     "means": [
+      13.363283,
+      13.346125,
+      13.362239,
+      13.556096,
+      13.362206,
+      13.365293,
+      13.332019
+     ]
+    },
+    "building": {
+     "n": 42822,
+     "valid": 100,
+     "better": 24,
+     "worse": 76,
+     "means": [
+      15.420688,
+      15.417076,
+      15.301138,
+      15.502756,
+      15.502756,
+      15.289649,
+      15.497362
+     ]
+    },
+    "road": {
+     "n": 24720031,
+     "valid": 100,
+     "better": 71,
+     "worse": 29,
+     "means": [
+      3.771112,
+      3.789408,
+      3.770915,
+      3.755134,
+      3.755781,
+      3.771281,
+      3.759401
+     ]
+    }
+   },
+   "time": {
+    "all": {
+     "n": 65513654,
+     "valid": 99,
+     "better": 59,
+     "worse": 40,
+     "means": [
+      2.14068,
+      2.141261,
+      2.140655,
+      2.13925,
+      2.140267,
+      2.141132,
+      2.140896
+     ]
+    },
+    "near": {
+     "n": 1314548,
+     "valid": 99,
+     "better": 64,
+     "worse": 35,
+     "means": [
+      1.198453,
+      1.207025,
+      1.198694,
+      1.160121,
+      1.192288,
+      1.198874,
+      1.189353
+     ]
+    },
+    "others": {
+     "n": 418161,
+     "valid": 99,
+     "better": 6,
+     "worse": 93,
+     "means": [
+      3.546546,
+      3.534758,
+      3.546921,
+      3.493588,
+      3.546914,
+      3.547171,
+      3.556937
+     ]
+    },
+    "building": {
+     "n": 41058,
+     "valid": 99,
+     "better": 55,
+     "worse": 44,
+     "means": [
+      1.533147,
+      1.534404,
+      1.551451,
+      1.540726,
+      1.540726,
+      1.544653,
+      1.533033
+     ]
+    },
+    "road": {
+     "n": 24118089,
+     "valid": 99,
+     "better": 70,
+     "worse": 29,
+     "means": [
+      1.263012,
+      1.263923,
+      1.263077,
+      1.260587,
+      1.26239,
+      1.263255,
+      1.2624
+     ]
+    }
+   }
+  },
+  "e27dev03b0a1": {
+   "map": "Town03",
+   "group": "e27dev03b0a1",
+   "kind": "parking",
+   "split": "dev",
+   "input_sha": "9755164ce4577defedcd8feb0b7dc17f8790cb69526c67f0cb285238079ef2df",
+   "labels": "05c7f0f87a2d9650c1171434228067427258da7362d03aa2596328966d297581",
+   "sources": "de1fcbb56ba149422ab6a64ca10799cbdd4b74069a0c73e209362e1e4e9c757b",
+   "ns": [
+    38032540301,
+    47932540448
+   ],
+   "audits": [
+    "01011b7021cc105ffba2145b0b1c3ae087c78e15c94dd9d600b0b30b8d1b08be",
+    "b8a86ddcc4625f39166ca281d369da3307149793aefdcc95981576ee80142564",
+    "58980698ed0b192dce8c1c9d5049ae1b0bdfcbb0a78b805a171ce20cc353a699"
+   ],
+   "peak_mib": 4654.7,
+   "decisions": {
+    "risk_count0_count1_count2_blocked": [
+     2864378,
+     174832,
+     307933,
+     481015,
+     1846366
+    ],
+    "samples": []
+   },
+   "score": {
+    "all": {
+     "n": 92160000,
+     "valid": 100,
+     "better": 99,
+     "worse": 1,
+     "means": [
+      12.963657,
+      13.277772,
+      12.966895,
+      12.930577,
+      12.889948,
+      13.002154,
+      12.959935
+     ]
+    },
+    "near": {
+     "n": 2742537,
+     "valid": 100,
+     "better": 94,
+     "worse": 6,
+     "means": [
+      23.739482,
+      24.466853,
+      23.844876,
+      21.731187,
+      23.457415,
+      23.96249,
+      22.732498
+     ]
+    },
+    "others": {
+     "n": 3443274,
+     "valid": 100,
+     "better": 0,
+     "worse": 100,
+     "means": [
+      42.259776,
+      42.126142,
+      42.1821,
+      44.668268,
+      42.201729,
+      42.206143,
+      43.754636
+     ]
+    },
+    "building": {
+     "n": 3850729,
+     "valid": 100,
+     "better": 96,
+     "worse": 4,
+     "means": [
+      14.00811,
+      15.858024,
+      14.022211,
+      14.120466,
+      14.120466,
+      14.148063,
+      14.256083
+     ]
+    },
+    "road": {
+     "n": 23030269,
+     "valid": 100,
+     "better": 100,
+     "worse": 0,
+     "means": [
+      5.672633,
+      5.91971,
+      5.697205,
+      5.451964,
+      5.618415,
+      5.66427,
+      5.485499
+     ]
+    }
+   },
+   "time": {
+    "all": {
+     "n": 82764879,
+     "valid": 99,
+     "better": 75,
+     "worse": 24,
+     "means": [
+      2.307653,
+      2.309932,
+      2.30465,
+      2.289948,
+      2.299093,
+      2.305111,
+      2.294507
+     ]
+    },
+    "near": {
+     "n": 2559542,
+     "valid": 99,
+     "better": 91,
+     "worse": 8,
+     "means": [
+      2.379026,
+      2.510394,
+      2.399516,
+      2.090528,
+      2.319609,
+      2.432737,
+      2.150237
+     ]
+    },
+    "others": {
+     "n": 3323508,
+     "valid": 99,
+     "better": 52,
+     "worse": 47,
+     "means": [
+      4.912428,
+      4.95358,
+      4.919535,
+      4.875007,
+      4.923274,
+      4.926246,
+      4.95653
+     ]
+    },
+    "building": {
+     "n": 1750514,
+     "valid": 99,
+     "better": 26,
+     "worse": 73,
+     "means": [
+      2.005868,
+      1.970172,
+      1.96345,
+      1.962965,
+      1.962965,
+      2.049033,
+      2.045945
+     ]
+    },
+    "road": {
+     "n": 22490501,
+     "valid": 99,
+     "better": 87,
+     "worse": 12,
+     "means": [
+      1.36079,
+      1.376836,
+      1.363908,
+      1.338974,
+      1.357636,
+      1.363461,
+      1.341877
+     ]
+    }
+   }
+  },
+  "e27dev04b0a0": {
+   "map": "Town04",
+   "group": "e27dev04b0a0",
+   "kind": "change",
+   "split": "dev",
+   "input_sha": "1d59f6956ccd4606065226450f5c1fe37473c7d64062232a04c2548488d31b33",
+   "labels": "1903d44be19ffa2fee4baec9125be9f8ba2605856ab7a7b7659046dd924b62c9",
+   "sources": "83ca0309cf63e3bd0d26b6e09325ff74a5136325bcf5c747a3b2bff0d93a35b3",
+   "ns": [
+    14661577344,
+    24561577492
+   ],
+   "audits": [
+    "0a55922da7506f417b33c8c028b3afbbef3a4d21f5c3786e72de46734ad794e4",
+    "c2570b15615173f611450097b0aeb22330b83241e248ef56b6bcf4a53a62d846",
+    "19d9fed76b9fc82efa7d8ab14c669712a286370ae37d8f13f02207fbc3c17606"
+   ],
+   "peak_mib": 4651.4,
+   "decisions": {
+    "risk_count0_count1_count2_blocked": [
+     804957,
+     88586,
+     113861,
+     134078,
+     433565
+    ],
+    "samples": []
+   },
+   "score": {
+    "all": {
+     "n": 92160000,
+     "valid": 100,
+     "better": 100,
+     "worse": 0,
+     "means": [
+      9.989031,
+      10.175662,
+      9.944057,
+      9.792369,
+      9.861896,
+      9.955568,
+      9.821576
+     ]
+    },
+    "near": {
+     "n": 2379109,
+     "valid": 100,
+     "better": 100,
+     "worse": 0,
+     "means": [
+      28.784389,
+      28.496669,
+      28.169595,
+      25.841158,
+      27.824518,
+      28.245468,
+      26.55529
+     ]
+    },
+    "others": {
+     "n": 2201199,
+     "valid": 100,
+     "better": 43,
+     "worse": 57,
+     "means": [
+      39.939302,
+      40.172768,
+      40.269567,
+      40.291854,
+      40.269566,
+      40.222867,
+      40.225001
+     ]
+    },
+    "building": {
+     "n": 6005,
+     "valid": 100,
+     "better": 61,
+     "worse": 39,
+     "means": [
+      25.294866,
+      24.007938,
+      25.739939,
+      25.759867,
+      25.759867,
+      24.019151,
+      24.028033
+     ]
+    },
+    "road": {
+     "n": 46380894,
+     "valid": 100,
+     "better": 100,
+     "worse": 0,
+     "means": [
+      6.168704,
+      6.020158,
+      6.032169,
+      5.7225,
+      5.861284,
+      6.051387,
+      5.777377
+     ]
+    }
+   },
+   "time": {
+    "all": {
+     "n": 66348426,
+     "valid": 99,
+     "better": 97,
+     "worse": 2,
+     "means": [
+      1.814639,
+      1.818923,
+      1.807127,
+      1.775205,
+      1.789933,
+      1.815376,
+      1.788031
+     ]
+    },
+    "near": {
+     "n": 2258703,
+     "valid": 99,
+     "better": 93,
+     "worse": 6,
+     "means": [
+      4.191905,
+      4.339716,
+      4.258769,
+      3.970979,
+      4.057884,
+      4.276934,
+      4.094703
+     ]
+    },
+    "others": {
+     "n": 2168760,
+     "valid": 99,
+     "better": 45,
+     "worse": 54,
+     "means": [
+      2.268038,
+      2.277002,
+      2.275095,
+      2.270709,
+      2.275093,
+      2.282947,
+      2.282132
+     ]
+    },
+    "building": {
+     "n": 1495,
+     "valid": 99,
+     "better": 48,
+     "worse": 51,
+     "means": [
+      1.139275,
+      1.446235,
+      1.136891,
+      1.116749,
+      1.116749,
+      1.469026,
+      1.468268
+     ]
+    },
+    "road": {
+     "n": 45421513,
+     "valid": 99,
+     "better": 99,
+     "worse": 0,
+     "means": [
+      1.49356,
+      1.505985,
+      1.482199,
+      1.44008,
+      1.461204,
+      1.492154,
+      1.456098
+     ]
+    }
+   }
+  },
+  "e27dev02b0a1": {
+   "map": "Town03",
+   "group": "e27dev02b0a1",
+   "kind": "parking",
+   "split": "dev",
+   "input_sha": "4fc09596e57888b439dd4f22d346088b8495a65366424f1beaa1d83ae0d7789b",
+   "labels": "2e12ec8fb2a0a5d21e8d0ae627424cb95fb7fe713ba6ba2a32d66263425cff26",
+   "sources": "81e6fefa8ca8eca4fb74d4209f9f7f5350ec07fb241e6376f59857a1cf6a3219",
+   "ns": [
+    49432540471,
+    59332540618
+   ],
+   "audits": [
+    "e6edfc8e5dc5a8d25dcc86cc0a816dea9983f2a6a54bb4b9ae53436165212c37",
+    "b25b5d418d9e42bbb67ed22a0720d34eb1d15d1f56903dee8473150df9fbeee1",
+    "f27abd65e9e10a1ae53a63c21dd09cbb394ada915d85904e594e1a98677535ce"
+   ],
+   "peak_mib": 4651.4,
+   "decisions": {
+    "risk_count0_count1_count2_blocked": [
+     1430312,
+     119379,
+     183919,
+     239566,
+     917873
+    ],
+    "samples": []
+   },
+   "score": {
+    "all": {
+     "n": 92160000,
+     "valid": 100,
+     "better": 56,
+     "worse": 44,
+     "means": [
+      14.16585,
+      14.143293,
+      14.151747,
+      14.132025,
+      14.08367,
+      14.141975,
+      14.109357
+     ]
+    },
+    "near": {
+     "n": 2745444,
+     "valid": 100,
+     "better": 10,
+     "worse": 90,
+     "means": [
+      7.915447,
+      8.030044,
+      7.936218,
+      8.616609,
+      8.250716,
+      7.936869,
+      8.708501
+     ]
+    },
+    "others": {
+     "n": 3238265,
+     "valid": 100,
+     "better": 13,
+     "worse": 87,
+     "means": [
+      41.692665,
+      41.641397,
+      41.68714,
+      42.775648,
+      41.699237,
+      41.680034,
+      42.309105
+     ]
+    },
+    "building": {
+     "n": 2826933,
+     "valid": 100,
+     "better": 50,
+     "worse": 50,
+     "means": [
+      20.053925,
+      20.097882,
+      20.067155,
+      20.284825,
+      20.284825,
+      20.077205,
+      20.292043
+     ]
+    },
+    "road": {
+     "n": 19196331,
+     "valid": 100,
+     "better": 45,
+     "worse": 55,
+     "means": [
+      5.898009,
+      5.942434,
+      5.898302,
+      6.00605,
+      5.945302,
+      5.907914,
+      6.018156
+     ]
+    }
+   },
+   "time": {
+    "all": {
+     "n": 78581859,
+     "valid": 99,
+     "better": 69,
+     "worse": 30,
+     "means": [
+      2.603918,
+      2.597907,
+      2.595164,
+      2.579131,
+      2.58221,
+      2.593957,
+      2.579699
+     ]
+    },
+    "near": {
+     "n": 2699674,
+     "valid": 99,
+     "better": 61,
+     "worse": 38,
+     "means": [
+      2.54053,
+      2.552047,
+      2.541862,
+      2.430772,
+      2.550649,
+      2.546022,
+      2.464844
+     ]
+    },
+    "others": {
+     "n": 3160834,
+     "valid": 99,
+     "better": 39,
+     "worse": 60,
+     "means": [
+      7.024813,
+      7.055922,
+      7.032562,
+      7.069757,
+      7.033914,
+      7.030829,
+      7.088466
+     ]
+    },
+    "building": {
+     "n": 1904282,
+     "valid": 99,
+     "better": 58,
+     "worse": 41,
+     "means": [
+      2.363205,
+      2.367602,
+      2.363306,
+      2.363011,
+      2.363011,
+      2.366005,
+      2.364313
+     ]
+    },
+    "road": {
+     "n": 18613162,
+     "valid": 99,
+     "better": 64,
+     "worse": 35,
+     "means": [
+      1.641135,
+      1.644296,
+      1.639962,
+      1.625296,
+      1.644452,
+      1.640653,
+      1.629838
+     ]
+    }
+   }
+  },
+  "e27dev00b0a1": {
+   "map": "Town03",
+   "group": "e27dev00b0a1",
+   "kind": "traffic",
+   "split": "dev",
+   "input_sha": "267fe7e6dca6344541b888584949c44f635fe842992656cbe2874fc446201742",
+   "labels": "2e3354a663b98f66abdc9545841504f62959bd61239df170c6f6cbdeb287922b",
+   "sources": "a9d72dbfc8f1d2d77b2fc7777c8c3e8bc33a9daa708053e17f30370e8cfa9823",
+   "ns": [
+    60832540641,
+    70732540788
+   ],
+   "audits": [
+    "659e792800302ab0202da2c386f72bd99a959e25c005a2e03e2bae71ce663419",
+    "fdf89921049c550a24361a752fa2c4b935177dceb9e521519ea0b6b57812fef3",
+    "bc660662ba7d93632cbd8389fb117bb0151dbd14f9035dda5edf3d07fa655310"
+   ],
+   "peak_mib": 4655.6,
+   "decisions": {
+    "risk_count0_count1_count2_blocked": [
+     3649236,
+     496942,
+     533726,
+     862535,
+     3447710
+    ],
+    "samples": []
+   },
+   "score": {
+    "all": {
+     "n": 92160000,
+     "valid": 100,
+     "better": 100,
+     "worse": 0,
+     "means": [
+      13.050725,
+      12.969893,
+      13.031704,
+      12.894411,
+      12.888875,
+      12.958138,
+      12.818036
+     ]
+    },
+    "near": {
+     "n": 2287009,
+     "valid": 100,
+     "better": 65,
+     "worse": 35,
+     "means": [
+      11.799332,
+      11.708024,
+      11.762917,
+      11.073852,
+      11.763462,
+      11.702861,
+      11.09262
+     ]
+    },
+    "others": {
+     "n": 1970700,
+     "valid": 100,
+     "better": 7,
+     "worse": 93,
+     "means": [
+      26.267987,
+      26.430228,
+      26.313287,
+      27.331801,
+      26.311333,
+      26.360803,
+      26.734673
+     ]
+    },
+    "building": {
+     "n": 3516464,
+     "valid": 100,
+     "better": 100,
+     "worse": 0,
+     "means": [
+      16.957763,
+      17.079564,
+      16.899805,
+      16.871417,
+      16.871417,
+      16.818785,
+      16.791653
+     ]
+    },
+    "road": {
+     "n": 26680634,
+     "valid": 100,
+     "better": 100,
+     "worse": 0,
+     "means": [
+      7.948807,
+      7.748223,
+      7.93131,
+      7.435664,
+      7.496122,
+      7.727182,
+      7.274067
+     ]
+    }
+   },
+   "time": {
+    "all": {
+     "n": 80756975,
+     "valid": 99,
+     "better": 95,
+     "worse": 4,
+     "means": [
+      2.600909,
+      2.566381,
+      2.582937,
+      2.569953,
+      2.579065,
+      2.560478,
+      2.547983
+     ]
+    },
+    "near": {
+     "n": 2196347,
+     "valid": 99,
+     "better": 82,
+     "worse": 17,
+     "means": [
+      3.265508,
+      3.236,
+      3.246532,
+      2.986587,
+      3.318784,
+      3.229889,
+      2.988214
+     ]
+    },
+    "others": {
+     "n": 1850904,
+     "valid": 99,
+     "better": 32,
+     "worse": 67,
+     "means": [
+      5.269002,
+      5.30024,
+      5.298285,
+      5.311268,
+      5.29739,
+      5.296102,
+      5.298346
+     ]
+    },
+    "building": {
+     "n": 2756060,
+     "valid": 99,
+     "better": 52,
+     "worse": 47,
+     "means": [
+      1.983678,
+      1.835181,
+      1.92846,
+      1.930489,
+      1.930489,
+      1.832939,
+      1.834534
+     ]
+    },
+    "road": {
+     "n": 26183750,
+     "valid": 99,
+     "better": 91,
+     "worse": 8,
+     "means": [
+      1.486694,
+      1.468537,
+      1.475589,
+      1.437173,
+      1.465594,
+      1.460991,
+      1.424119
+     ]
+    }
+   }
+  },
+  "e27dev07b0a1": {
+   "map": "Town01",
+   "group": "e27dev07b0a1",
+   "kind": "far",
+   "split": "dev",
+   "input_sha": "06f8fca7c9495a85fddb95d1ce839aac6039b4f64122d4ee7734a44fad37e495",
+   "labels": "f052609f0f5465ed2a919af19ccf26fb4ed276222f9ff965acc08e7709fb6b59",
+   "sources": "85d3c3fad9eabba0fe57558bca29628962d19513be1e109512de13f043953e86",
+   "ns": [
+    3190777573,
+    13090777721
+   ],
+   "audits": [
+    "22024c95f4fb8cfb618c1bf5c6fec88fbc1be0a12d99cbd0bd746c49138e97ae",
+    "3ec8baba2640badc3ef4a5c3cb23b755ef3b41dfd27e37745e6654c2eac564ef",
+    "90547ca793e51f070f3aaa7fa777a327f3e75e92dd56226e849d8c98a9ea0051"
+   ],
+   "peak_mib": 4650.3,
+   "decisions": {
+    "risk_count0_count1_count2_blocked": [
+     179274,
+     47421,
+     54692,
+     74156,
+     49232
+    ],
+    "samples": []
+   },
+   "score": {
+    "all": {
+     "n": 92160000,
+     "valid": 100,
+     "better": 100,
+     "worse": 0,
+     "means": [
+      18.692202,
+      18.716828,
+      18.692351,
+      18.685984,
+      18.687552,
+      18.692241,
+      18.683874
+     ]
+    },
+    "near": {
+     "n": 1304298,
+     "valid": 100,
+     "better": 100,
+     "worse": 0,
+     "means": [
+      9.29476,
+      9.488512,
+      9.301811,
+      8.924625,
+      9.211689,
+      9.290209,
+      8.917344
+     ]
+    },
+    "others": {
+     "n": 334848,
+     "valid": 100,
+     "better": 93,
+     "worse": 7,
+     "means": [
+      18.373812,
+      18.712704,
+      18.372509,
+      19.100174,
+      18.372472,
+      18.415203,
+      18.423927
+     ]
+    },
+    "building": {
+     "n": 12320184,
+     "valid": 100,
+     "better": 66,
+     "worse": 34,
+     "means": [
+      16.026097,
+      16.057411,
+      16.026364,
+      16.015969,
+      16.015969,
+      16.030379,
+      16.019333
+     ]
+    },
+    "road": {
+     "n": 16386673,
+     "valid": 100,
+     "better": 100,
+     "worse": 0,
+     "means": [
+      8.435125,
+      8.468964,
+      8.435211,
+      8.41986,
+      8.430261,
+      8.434161,
+      8.420313
+     ]
+    }
+   },
+   "time": {
+    "all": {
+     "n": 74935646,
+     "valid": 99,
+     "better": 52,
+     "worse": 47,
+     "means": [
+      3.282322,
+      3.283867,
+      3.282704,
+      3.282363,
+      3.282647,
+      3.283829,
+      3.283619
+     ]
+    },
+    "near": {
+     "n": 1289873,
+     "valid": 99,
+     "better": 62,
+     "worse": 37,
+     "means": [
+      1.136656,
+      1.142742,
+      1.136475,
+      1.127432,
+      1.135291,
+      1.137128,
+      1.131162
+     ]
+    },
+    "others": {
+     "n": 317003,
+     "valid": 99,
+     "better": 48,
+     "worse": 51,
+     "means": [
+      3.174475,
+      3.179562,
+      3.175413,
+      3.134668,
+      3.175389,
+      3.173543,
+      3.168053
+     ]
+    },
+    "building": {
+     "n": 11998489,
+     "valid": 99,
+     "better": 56,
+     "worse": 43,
+     "means": [
+      3.426628,
+      3.429162,
+      3.427065,
+      3.426487,
+      3.426487,
+      3.427867,
+      3.42726
+     ]
+    },
+    "road": {
+     "n": 15598238,
+     "valid": 99,
+     "better": 53,
+     "worse": 46,
+     "means": [
+      1.218267,
+      1.219096,
+      1.218568,
+      1.218343,
+      1.218698,
+      1.218595,
+      1.218913
+     ]
+    }
+   }
+  },
+  "e27dev01b0a1": {
+   "map": "Town03",
+   "group": "e27dev01b0a1",
+   "kind": "traffic",
+   "split": "dev",
+   "input_sha": "5337c154c504aeab3c11207b5420119b2aea9ae42ad840fb5a1a2ae4b4550dd1",
+   "labels": "870546929c161ab93c60d4c0f015bdc289b003d1ffc7f6a026ac200d32c02976",
+   "sources": "b9f9751900b9d3e2ac4dac8c3e5d9edf916afbe14ed97e6c4415d4a1f1e6ca7e",
+   "ns": [
+    3832539791,
+    13732539939
+   ],
+   "audits": [
+    "e1f1998e9aa448ca24ae986ca43662c391ec2d87e32aceeb86b9dfcb744c4888",
+    "37c63623d1d55d368d52176aadb490d87bba03c5971c44932911ff8086980422",
+    "717ca70b99190cede916991f245181435e270cd49bc40b4ecc40ffa4f7307f34"
+   ],
+   "peak_mib": 4653.4,
+   "decisions": {
+    "risk_count0_count1_count2_blocked": [
+     2532077,
+     268589,
+     296646,
+     485758,
+     1984631
+    ],
+    "samples": []
+   },
+   "score": {
+    "all": {
+     "n": 92160000,
+     "valid": 100,
+     "better": 100,
+     "worse": 0,
+     "means": [
+      7.967145,
+      8.877371,
+      7.970661,
+      7.973715,
+      7.961634,
+      8.002414,
+      7.997263
+     ]
+    },
+    "near": {
+     "n": 2285970,
+     "valid": 100,
+     "better": 100,
+     "worse": 0,
+     "means": [
+      8.391749,
+      8.464597,
+      8.34128,
+      7.541244,
+      8.009682,
+      8.315426,
+      7.6112
+     ]
+    },
+    "others": {
+     "n": 1758519,
+     "valid": 100,
+     "better": 9,
+     "worse": 91,
+     "means": [
+      21.587381,
+      21.881815,
+      21.577143,
+      22.821431,
+      21.580263,
+      21.599323,
+      22.250469
+     ]
+    },
+    "building": {
+     "n": 23821773,
+     "valid": 100,
+     "better": 100,
+     "worse": 0,
+     "means": [
+      11.438575,
+      14.635956,
+      11.461452,
+      11.413594,
+      11.413594,
+      11.560813,
+      11.513224
+     ]
+    },
+    "road": {
+     "n": 31876174,
+     "valid": 100,
+     "better": 84,
+     "worse": 16,
+     "means": [
+      4.25811,
+      4.330721,
+      4.251033,
+      4.267489,
+      4.287899,
+      4.260258,
+      4.281836
+     ]
+    }
+   },
+   "time": {
+    "all": {
+     "n": 77618424,
+     "valid": 99,
+     "better": 68,
+     "worse": 31,
+     "means": [
+      1.488638,
+      1.479032,
+      1.478659,
+      1.470195,
+      1.474516,
+      1.483362,
+      1.475051
+     ]
+    },
+    "near": {
+     "n": 2263215,
+     "valid": 99,
+     "better": 97,
+     "worse": 2,
+     "means": [
+      1.880027,
+      1.887288,
+      1.87255,
+      1.634015,
+      1.77647,
+      1.865332,
+      1.62904
+     ]
+    },
+    "others": {
+     "n": 1710838,
+     "valid": 99,
+     "better": 61,
+     "worse": 38,
+     "means": [
+      4.323939,
+      4.352224,
+      4.33243,
+      4.325227,
+      4.330754,
+      4.335549,
+      4.326996
+     ]
+    },
+    "building": {
+     "n": 22581649,
+     "valid": 99,
+     "better": 39,
+     "worse": 60,
+     "means": [
+      1.824776,
+      1.781593,
+      1.795062,
+      1.796234,
+      1.796234,
+      1.810688,
+      1.811915
+     ]
+    },
+    "road": {
+     "n": 31422073,
+     "valid": 99,
+     "better": 96,
+     "worse": 3,
+     "means": [
+      1.098538,
+      1.098453,
+      1.094777,
+      1.074159,
+      1.083528,
+      1.093976,
+      1.073645
+     ]
+    }
+   }
+  },
+  "e27dev05b0a1": {
+   "map": "Town01",
+   "group": "e27dev05b0a1",
+   "kind": "change",
+   "split": "dev",
+   "input_sha": "179301fa382f1913d06cb914700c36a17f6977d4ba0790b61e6ddef2c68ff672",
+   "labels": "71f07937ce6f7384695b0a37ce0276230008535077e5e989a0aaebe203eb839b",
+   "sources": "5319d8a1bd37fe3f9a98763a918c33b7ed01a4f522d2cbf9e60fcd94503c3b8e",
+   "ns": [
+    14590777743,
+    24490777890
+   ],
+   "audits": [
+    "c539b30d64f3e6d2fee9cfaaa043ff4f12b6d8ed6debaaab719b0b4c9770e049",
+    "a832b3e6101c28e31f603ff41a252a7333fa3587c4d871b99a90ef56b68ca2c9",
+    "035cd535b51b62192c8354eb2c0fbd08250d4f41ac22f734d366e92a1d3640c0"
+   ],
+   "peak_mib": 4653.6,
+   "decisions": {
+    "risk_count0_count1_count2_blocked": [
+     2594441,
+     192598,
+     310936,
+     591492,
+     2366011
+    ],
+    "samples": []
+   },
+   "score": {
+    "all": {
+     "n": 92160000,
+     "valid": 100,
+     "better": 100,
+     "worse": 0,
+     "means": [
+      11.742868,
+      11.728654,
+      11.628308,
+      11.611752,
+      11.604287,
+      11.653644,
+      11.621786
+     ]
+    },
+    "near": {
+     "n": 2323981,
+     "valid": 100,
+     "better": 100,
+     "worse": 0,
+     "means": [
+      10.693927,
+      9.811694,
+      9.870592,
+      8.954155,
+      9.787468,
+      9.608107,
+      8.775892
+     ]
+    },
+    "others": {
+     "n": 1662650,
+     "valid": 100,
+     "better": 0,
+     "worse": 100,
+     "means": [
+      21.165769,
+      21.09349,
+      21.292452,
+      22.86155,
+      21.291651,
+      21.125823,
+      21.999857
+     ]
+    },
+    "building": {
+     "n": 4393601,
+     "valid": 100,
+     "better": 91,
+     "worse": 9,
+     "means": [
+      21.731201,
+      22.466598,
+      21.73932,
+      21.75844,
+      21.75844,
+      22.318462,
+      22.335101
+     ]
+    },
+    "road": {
+     "n": 13924664,
+     "valid": 100,
+     "better": 100,
+     "worse": 0,
+     "means": [
+      7.0375,
+      6.65873,
+      6.664431,
+      6.284755,
+      6.434506,
+      6.583638,
+      6.18605
+     ]
+    }
+   },
+   "time": {
+    "all": {
+     "n": 68198560,
+     "valid": 99,
+     "better": 90,
+     "worse": 9,
+     "means": [
+      2.581111,
+      2.576179,
+      2.560234,
+      2.558523,
+      2.558121,
+      2.55736,
+      2.551355
+     ]
+    },
+    "near": {
+     "n": 2261361,
+     "valid": 99,
+     "better": 84,
+     "worse": 15,
+     "means": [
+      3.945285,
+      3.941582,
+      3.905858,
+      3.921988,
+      3.885123,
+      3.862604,
+      3.798043
+     ]
+    },
+    "others": {
+     "n": 1567988,
+     "valid": 99,
+     "better": 34,
+     "worse": 65,
+     "means": [
+      3.810373,
+      3.854767,
+      3.859494,
+      3.833456,
+      3.85994,
+      3.854253,
+      3.862039
+     ]
+    },
+    "building": {
+     "n": 4182371,
+     "valid": 99,
+     "better": 73,
+     "worse": 26,
+     "means": [
+      3.131321,
+      3.259991,
+      3.135582,
+      3.134729,
+      3.134729,
+      3.196666,
+      3.195754
+     ]
+    },
+    "road": {
+     "n": 13630903,
+     "valid": 99,
+     "better": 86,
+     "worse": 13,
+     "means": [
+      1.953493,
+      1.920815,
+      1.919502,
+      1.924135,
+      1.92172,
+      1.904008,
+      1.881727
+     ]
+    }
+   }
+  }
+ },
+ "dev": {
+  "score": {
+   "all": {
+    "n": 921600000,
+    "valid": 1000,
+    "better": 927,
+    "worse": 73,
+    "means": [
+     12.240601,
+     12.404823,
+     12.223339,
+     12.165512,
+     12.162529,
+     12.224184,
+     12.163835
+    ],
+    "clips": 10,
+    "vs_volume": 10,
+    "vs_contact": 9,
+    "macro": [
+     12.240601,
+     12.404823,
+     12.223339,
+     12.165512,
+     12.162529,
+     12.224184,
+     12.163835
+    ]
+   },
+   "near": {
+    "n": 21997089,
+    "valid": 1000,
+    "better": 816,
+    "worse": 184,
+    "means": [
+     15.121997,
+     15.230051,
+     14.966144,
+     14.000961,
+     14.690612,
+     14.984962,
+     14.260732
+    ],
+    "clips": 10,
+    "vs_volume": 9,
+    "vs_contact": 8,
+    "macro": [
+     13.727251,
+     13.839699,
+     13.57947,
+     12.728745,
+     13.352641,
+     13.611264,
+     12.97108
+    ]
+   },
+   "others": {
+    "n": 18234045,
+    "valid": 1000,
+    "better": 331,
+    "worse": 669,
+    "means": [
+     33.37164,
+     33.457956,
+     33.41361,
+     34.555856,
+     33.420176,
+     33.412461,
+     34.052765
+    ],
+    "clips": 10,
+    "vs_volume": 3,
+    "vs_contact": 1,
+    "macro": [
+     29.138299,
+     29.27984,
+     29.181273,
+     30.114497,
+     29.184362,
+     29.207462,
+     29.638163
+    ]
+   },
+   "building": {
+    "n": 61142089,
+    "valid": 1000,
+    "better": 651,
+    "worse": 349,
+    "means": [
+     17.850693,
+     19.269657,
+     17.873706,
+     17.914066,
+     17.914066,
+     17.961383,
+     18.00142
+    ],
+    "clips": 10,
+    "vs_volume": 6,
+    "vs_contact": 3,
+    "macro": [
+     20.156873,
+     20.615646,
+     20.203934,
+     20.29308,
+     20.29308,
+     20.107602,
+     20.196122
+    ]
+   },
+   "wall": {
+    "n": 115809508,
+    "valid": 1000,
+    "better": 817,
+    "worse": 183,
+    "means": [
+     12.468903,
+     12.451021,
+     12.430793,
+     12.367428,
+     12.367397,
+     12.404678,
+     12.342429
+    ],
+    "clips": 10,
+    "vs_volume": 10,
+    "vs_contact": 7,
+    "macro": [
+     18.030988,
+     18.265446,
+     18.003141,
+     18.015202,
+     18.014938,
+     17.983068,
+     17.996833
+    ]
+   },
+   "rail": {
+    "n": 7315224,
+    "valid": 500,
+    "better": 333,
+    "worse": 167,
+    "means": [
+     17.048942,
+     17.078257,
+     17.046434,
+     17.025846,
+     17.026178,
+     17.042817,
+     17.019692
+    ],
+    "clips": 5,
+    "vs_volume": 4,
+    "vs_contact": 3,
+    "macro": [
+     29.60079,
+     29.254458,
+     29.598625,
+     29.567238,
+     29.567438,
+     29.63213,
+     29.581146
+    ]
+   },
+   "paint": {
+    "n": 9072850,
+    "valid": 1000,
+    "better": 711,
+    "worse": 289,
+    "means": [
+     16.676348,
+     16.685419,
+     16.629575,
+     16.471417,
+     16.484582,
+     16.612733,
+     16.467495
+    ],
+    "clips": 10,
+    "vs_volume": 8,
+    "vs_contact": 8,
+    "macro": [
+     16.33001,
+     16.336563,
+     16.283261,
+     16.145859,
+     16.147421,
+     16.265396,
+     16.139054
+    ]
+   },
+   "road": {
+    "n": 240216603,
+    "valid": 1000,
+    "better": 890,
+    "worse": 110,
+    "means": [
+     6.157411,
+     6.19867,
+     6.115733,
+     5.899559,
+     5.964078,
+     6.093318,
+     5.896498
+    ],
+    "clips": 10,
+    "vs_volume": 9,
+    "vs_contact": 7,
+    "macro": [
+     6.613966,
+     6.711948,
+     6.575221,
+     6.324188,
+     6.386831,
+     6.547047,
+     6.311346
+    ]
+   },
+   "ego": {
+    "n": 14428000,
+    "valid": 1000,
+    "better": 736,
+    "worse": 264,
+    "means": [
+     9.980666,
+     10.001806,
+     9.982929,
+     9.987606,
+     9.98293,
+     9.985811,
+     9.985494
+    ],
+    "clips": 10,
+    "vs_volume": 8,
+    "vs_contact": 5,
+    "macro": [
+     9.980666,
+     10.001806,
+     9.982929,
+     9.987606,
+     9.98293,
+     9.985811,
+     9.985494
+    ]
+   }
+  },
+  "time": {
+   "all": {
+    "n": 751232212,
+    "valid": 990,
+    "better": 794,
+    "worse": 196,
+    "means": [
+     2.305198,
+     2.300577,
+     2.296076,
+     2.285492,
+     2.291183,
+     2.294108,
+     2.284859
+    ],
+    "clips": 10,
+    "vs_volume": 10,
+    "vs_contact": 8,
+    "macro": [
+     2.303837,
+     2.299801,
+     2.294841,
+     2.284182,
+     2.289873,
+     2.293193,
+     2.283848
+    ]
+   },
+   "near": {
+    "n": 21175549,
+    "valid": 990,
+    "better": 725,
+    "worse": 265,
+    "means": [
+     3.033659,
+     3.066908,
+     3.032891,
+     2.915792,
+     3.00481,
+     3.031854,
+     2.936048
+    ],
+    "clips": 10,
+    "vs_volume": 9,
+    "vs_contact": 9,
+    "macro": [
+     2.779628,
+     2.806422,
+     2.776725,
+     2.662052,
+     2.749331,
+     2.773582,
+     2.67952
+    ]
+   },
+   "others": {
+    "n": 17575105,
+    "valid": 990,
+    "better": 413,
+    "worse": 577,
+    "means": [
+     4.569658,
+     4.596126,
+     4.581649,
+     4.575484,
+     4.582063,
+     4.584507,
+     4.60811
+    ],
+    "clips": 10,
+    "vs_volume": 4,
+    "vs_contact": 1,
+    "macro": [
+     4.632501,
+     4.660379,
+     4.643867,
+     4.609722,
+     4.644009,
+     4.651958,
+     4.66356
+    ]
+   },
+   "building": {
+    "n": 53804300,
+    "valid": 990,
+    "better": 536,
+    "worse": 454,
+    "means": [
+     2.433501,
+     2.414135,
+     2.41084,
+     2.410315,
+     2.410315,
+     2.420407,
+     2.419754
+    ],
+    "clips": 10,
+    "vs_volume": 6,
+    "vs_contact": 5,
+    "macro": [
+     2.212964,
+     2.231868,
+     2.196838,
+     2.193076,
+     2.193076,
+     2.236472,
+     2.234179
+    ]
+   },
+   "wall": {
+    "n": 113029641,
+    "valid": 990,
+    "better": 581,
+    "worse": 409,
+    "means": [
+     2.1116,
+     2.082177,
+     2.085439,
+     2.078154,
+     2.07823,
+     2.079124,
+     2.071685
+    ],
+    "clips": 10,
+    "vs_volume": 5,
+    "vs_contact": 7,
+    "macro": [
+     2.961878,
+     2.925959,
+     2.930673,
+     2.929987,
+     2.93064,
+     2.923083,
+     2.922786
+    ]
+   },
+   "rail": {
+    "n": 6659536,
+    "valid": 441,
+    "better": 293,
+    "worse": 135,
+    "means": [
+     3.321218,
+     3.326371,
+     3.321339,
+     3.311047,
+     3.31107,
+     3.321946,
+     3.312854
+    ],
+    "clips": 5,
+    "vs_volume": 4,
+    "vs_contact": 3,
+    "macro": [
+     5.517206,
+     5.526027,
+     5.517975,
+     5.510778,
+     5.510793,
+     5.522631,
+     5.518231
+    ]
+   },
+   "paint": {
+    "n": 8894647,
+    "valid": 990,
+    "better": 618,
+    "worse": 372,
+    "means": [
+     3.397339,
+     3.427876,
+     3.386404,
+     3.377574,
+     3.377458,
+     3.388759,
+     3.383628
+    ],
+    "clips": 10,
+    "vs_volume": 8,
+    "vs_contact": 7,
+    "macro": [
+     3.405052,
+     3.434385,
+     3.393458,
+     3.385607,
+     3.384786,
+     3.395489,
+     3.391363
+    ]
+   },
+   "road": {
+    "n": 234825977,
+    "valid": 990,
+    "better": 831,
+    "worse": 159,
+    "means": [
+     1.457411,
+     1.467156,
+     1.451412,
+     1.429821,
+     1.442587,
+     1.451019,
+     1.4303
+    ],
+    "clips": 10,
+    "vs_volume": 10,
+    "vs_contact": 9,
+    "macro": [
+     1.537182,
+     1.553132,
+     1.531263,
+     1.512412,
+     1.523378,
+     1.530011,
+     1.5105
+    ]
+   },
+   "ego": {
+    "n": 14098397,
+    "valid": 990,
+    "better": 473,
+    "worse": 517,
+    "means": [
+     1.969677,
+     1.969716,
+     1.970021,
+     1.96982,
+     1.970021,
+     1.969841,
+     1.97013
+    ],
+    "clips": 10,
+    "vs_volume": 4,
+    "vs_contact": 5,
+    "macro": [
+     1.968757,
+     1.968797,
+     1.9691,
+     1.968899,
+     1.9691,
+     1.968921,
+     1.96921
+    ]
+   }
+  }
+ },
+ "checks": {
+  "permutation": {
+   "compared": 100,
+   "changed": {
+    "verified": [],
+    "boundary": []
+   }
+  },
+  "future": {
+   "compared": 88,
+   "changed": {
+    "verified": [
+     86,
+     87
+    ],
+    "boundary": [
+     86,
+     87
+    ]
+   }
+  }
+ },
+ "auxiliary": {
+  "valid": [
+   [
+    88433874,
+    2937,
+    60017,
+    369602
+   ],
+   [
+    4,
+    1442774,
+    22,
+    0
+   ],
+   [
+    263,
+    0,
+    382613,
+    12
+   ],
+   [
+    0,
+    0,
+    128,
+    1467754
+   ]
+  ],
+  "near": [
+   [
+    2191169,
+    121,
+    59431,
+    369602
+   ],
+   [
+    0,
+    6867,
+    6,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0
+   ]
+  ],
+  "body": [
+   [
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    263,
+    0,
+    382613,
+    12
+   ],
+   [
+    0,
+    0,
+    128,
+    1467754
+   ]
+  ],
+  "missed": [
+   [
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    241,
+    0,
+    33700,
+    0
+   ],
+   [
+    0,
+    0,
+    27,
+    55483
+   ]
+  ],
+  "extra": [
+   [
+    15,
+    0,
+    1445,
+    59701
+   ],
+   [
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0
+   ]
+  ],
+  "crown": [
+   [
+    997920,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0
+   ]
+  ],
+  "rock": [
+   [
+    847000,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0
+   ]
+  ],
+  "pole": [
+   [
+    475000,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0
+   ]
+  ]
+ },
+ "dependency": {
+  "e27blind14b0a1": {
+   "counts": [
+    1850770,
+    2280148,
+    2019639,
+    1850507,
+    1835708,
+    268277
+   ],
+   "measured": 198,
+   "min": 0.9708581740130593,
+   "max": 1.5507802282669392
+  },
+  "e27dev02b0a1": {
+   "counts": [
+    3238265,
+    3551144,
+    3312278,
+    3198015,
+    3116095,
+    307852
+   ],
+   "measured": 198,
+   "min": 0.0,
+   "max": 0.0
+  },
+  "e27dev03b0a1": {
+   "counts": [
+    3443274,
+    3773789,
+    3422935,
+    3421664,
+    3313613,
+    391154
+   ],
+   "measured": 198,
+   "min": 0.0,
+   "max": 0.0
+  }
+ },
+ "locked": {
+  "background": [
+   88866430,
+   58403,
+   114375,
+   27,
+   11535,
+   0.2627276839334419,
+   0.10532162707560101,
+   0.08790639690000678
+  ],
+  "wall": [
+   2707614,
+   23846,
+   34641,
+   0,
+   1142,
+   2.4229843446419377,
+   0.16578163160135334,
+   0.1635582718462331
+  ],
+  "rail": [
+   4026286,
+   680,
+   1937,
+   0,
+   18,
+   0.12422614786927703,
+   0.0783905233425213,
+   0.0704110438255007
+  ],
+  "crown": [
+   997920,
+   22569,
+   32163,
+   0,
+   1025,
+   5.867472342472343,
+   0.24880317727539955,
+   0.24488335738335743
+  ],
+  "rock": [
+   847000,
+   125,
+   426,
+   0,
+   0,
+   0.260797323888233,
+   0.10154978354978357,
+   0.09845454545454543
+  ],
+  "pole": [
+   475000,
+   5,
+   31,
+   0,
+   0,
+   0.16934175438596494,
+   0.11338947368421054,
+   0.11279578947368425
+  ]
+ },
+ "regions": {
+  "dark": [
+   1589816,
+   8.656771391574035,
+   13.269034487848495,
+   14.360357005674455,
+   15.618894052309619,
+   14.229289427204156,
+   12.086942346367968,
+   15.104459048510432,
+   15.180660319600925,
+   17.592526221063746
+  ],
+  "lit": [
+   3978387,
+   12.154401017296708,
+   7.939070532856658,
+   6.529426875766488,
+   6.111008473199481,
+   6.192221789048343,
+   8.399493144667256,
+   5.930227501748826,
+   6.147570108187062,
+   5.382117509767987
+  ],
+  "fp": [
+   429033,
+   28.16085864412916,
+   26.433794913988745,
+   21.41093031693754,
+   21.045096764118384,
+   20.535752883033865,
+   25.352736658174692,
+   23.761904872896324,
+   20.778278127789704,
+   15.073908844618792
+  ],
+  "bg": [
+   2191290,
+   10.586618840956696,
+   10.15648468862329,
+   8.177252972754252,
+   8.147500026620541,
+   7.90448046584432,
+   10.071971000339218,
+   7.67277448443611,
+   8.018678038963351,
+   8.467295063638314
+  ]
+ },
+ "region_order": [
+  "raw",
+  "base",
+  "contact",
+  "volume",
+  "patch",
+  "nocache",
+  "zero",
+  "verified",
+  "boundary"
+ ],
+ "wall_stats": [
+  [
+   8733,
+   7690,
+   552,
+   23,
+   214,
+   254,
+   1560
+  ],
+  [
+   33899,
+   32236,
+   28283,
+   21468,
+   4556,
+   68300,
+   36232
+  ]
+ ],
+ "recovery": {
+  "support": {
+   "e27blind14b0a1": {
+    "lost": [
+     95931.0,
+     79972.0,
+     69130.0,
+     5995.0,
+     1459134.3333333335,
+     1266666.3333333335,
+     1161819.3333333335
+    ],
+    "new_loss": [
+     15959.0,
+     0.0,
+     0.0,
+     5995.0,
+     430276.66666666657,
+     190903.66666666657,
+     184147.33333333326
+    ],
+    "road": [
+     15173.0,
+     14347.0,
+     7719.0,
+     752.0,
+     81623.00000000001,
+     91966.0,
+     83757.00000000004
+    ],
+    "similar": [
+     30984.0,
+     29230.0,
+     27671.0,
+     1071.0,
+     284128.0,
+     306061.00000000006,
+     251843.6666666667
+    ],
+    "wall": [
+     41375.0,
+     27260.0,
+     26091.0,
+     4863.0,
+     619227.6666666667,
+     430433.66666666674,
+     333803.3333333333
+    ]
+   },
+   "e27dev01b0a1": {
+    "building": [
+     86084.0,
+     81919.0,
+     81300.0,
+     4146.0,
+     952347.6666666666,
+     3464915.333333333,
+     962493.9999999999
+    ],
+    "lost": [
+     136426.0,
+     127207.0,
+     107947.0,
+     7819.0,
+     1414848.6666666663,
+     4006329.3333333326,
+     1416405.3333333337
+    ],
+    "new_loss": [
+     9220.0,
+     0.0,
+     0.0,
+     7820.0,
+     133681.33333333328,
+     311559.33333333343,
+     134688.33333333337
+    ],
+    "road": [
+     37893.0,
+     33379.0,
+     20938.0,
+     3290.0,
+     202495.6666666667,
+     221163.0,
+     197523.66666666666
+    ],
+    "similar": [
+     42181.0,
+     40553.0,
+     33031.0,
+     1591.0,
+     375681.0,
+     1113568.6666666663,
+     380186.6666666667
+    ],
+    "wall": [
+     880.0,
+     850.0,
+     823.0,
+     30.0,
+     7652.000000000003,
+     8879.333333333332,
+     7637.666666666666
+    ]
+   }
+  },
+  "verifiedSupport": {
+   "e27blind14b0a1": {
+    "lost": [
+     95931.0,
+     6161.0,
+     3767.0,
+     11985.0,
+     1459134.3333333335,
+     1266666.3333333335,
+     1199199.6666666665
+    ],
+    "new_loss": [
+     89808.0,
+     0.0,
+     0.0,
+     12023.0,
+     1402150.666666667,
+     1163323.333333333,
+     1143857.0000000002
+    ],
+    "road": [
+     15173.0,
+     2595.0,
+     783.0,
+     3490.0,
+     81623.00000000001,
+     91966.0,
+     86784.0
+    ],
+    "similar": [
+     30984.0,
+     2145.0,
+     1780.0,
+     2869.0,
+     284128.0,
+     306061.00000000006,
+     277676.33333333326
+    ],
+    "wall": [
+     41375.0,
+     3094.0,
+     2810.0,
+     5138.0,
+     619227.6666666667,
+     430433.66666666674,
+     367505.0
+    ]
+   },
+   "e27dev01b0a1": {
+    "building": [
+     86084.0,
+     72354.0,
+     71762.0,
+     10968.0,
+     952347.6666666666,
+     3464915.333333333,
+     1662458.0
+    ],
+    "lost": [
+     136426.0,
+     98519.0,
+     85404.0,
+     24989.0,
+     1414848.6666666663,
+     4006329.3333333326,
+     2146946.999999999
+    ],
+    "new_loss": [
+     37928.0,
+     0.0,
+     0.0,
+     25010.0,
+     424598.0000000001,
+     797088.9999999995,
+     688112.0000000001
+    ],
+    "road": [
+     37893.0,
+     17772.0,
+     9792.0,
+     10678.0,
+     202495.6666666667,
+     221163.0,
+     213672.33333333337
+    ],
+    "similar": [
+     42181.0,
+     33385.0,
+     27402.0,
+     7007.0,
+     375681.0,
+     1113568.6666666663,
+     570001.3333333331
+    ],
+    "wall": [
+     880.0,
+     709.0,
+     680.0,
+     164.0,
+     7652.000000000003,
+     8879.333333333332,
+     8028.33333333333
+    ]
+   }
+  },
+  "pickSupport": {
+   "e27blind14b0a1": {
+    "lost": [
+     95931.0,
+     7424.0,
+     4464.0,
+     10940.0,
+     1459134.3333333335,
+     1266666.3333333335,
+     1180682.0000000005
+    ],
+    "new_loss": [
+     88545.0,
+     0.0,
+     0.0,
+     10978.0,
+     1389585.6666666663,
+     1143674.3333333333,
+     1115859.333333333
+    ],
+    "road": [
+     15173.0,
+     3287.0,
+     1015.0,
+     2822.0,
+     81623.00000000001,
+     91966.0,
+     84988.33333333333
+    ],
+    "similar": [
+     30984.0,
+     2563.0,
+     2026.0,
+     2549.0,
+     284128.0,
+     306061.00000000006,
+     272328.99999999994
+    ],
+    "wall": [
+     41375.0,
+     3590.0,
+     3218.0,
+     4831.0,
+     619227.6666666667,
+     430433.66666666674,
+     351647.33333333326
+    ]
+   },
+   "e27dev01b0a1": {
+    "building": [
+     86084.0,
+     76450.0,
+     75897.0,
+     6872.0,
+     952347.6666666666,
+     3464915.333333333,
+     1003578.6666666665
+    ],
+    "lost": [
+     136426.0,
+     110142.0,
+     93847.0,
+     13421.0,
+     1414848.6666666663,
+     4006329.3333333326,
+     1454494.9999999995
+    ],
+    "new_loss": [
+     26300.0,
+     0.0,
+     0.0,
+     13437.0,
+     298015.3333333333,
+     523656.00000000006,
+     324996.33333333326
+    ],
+    "road": [
+     37893.0,
+     23462.0,
+     13201.0,
+     5026.0,
+     202495.6666666667,
+     221163.0,
+     197275.3333333333
+    ],
+    "similar": [
+     42181.0,
+     36913.0,
+     29649.0,
+     3486.0,
+     375681.0,
+     1113568.6666666663,
+     407121.99999999994
+    ],
+    "wall": [
+     880.0,
+     838.0,
+     811.0,
+     35.0,
+     7652.000000000003,
+     8879.333333333332,
+     7624.666666666667
+    ]
+   }
+  }
+ },
+ "coverage": [
+  {
+   "actor": 3,
+   "cell": [
+    "lincoln.mkz_2017",
+    2,
+    0,
+    0
+   ],
+   "target": 100,
+   "train": 600,
+   "groups": 4
+  },
+  {
+   "actor": 2,
+   "cell": [
+    "dodge.charger_2020",
+    1,
+    1,
+    3
+   ],
+   "target": 53,
+   "train": 76,
+   "groups": 1
+  },
+  {
+   "actor": 2,
+   "cell": [
+    "dodge.charger_2020",
+    0,
+    0,
+    3
+   ],
+   "target": 21,
+   "train": 98,
+   "groups": 2
+  },
+  {
+   "actor": 2,
+   "cell": [
+    "dodge.charger_2020",
+    2,
+    2,
+    3
+   ],
+   "target": 20,
+   "train": 0,
+   "groups": 0
+  },
+  {
+   "actor": 2,
+   "cell": [
+    "dodge.charger_2020",
+    1,
+    0,
+    3
+   ],
+   "target": 5,
+   "train": 40,
+   "groups": 1
+  },
+  {
+   "actor": 2,
+   "cell": [
+    "dodge.charger_2020",
+    2,
+    1,
+    3
+   ],
+   "target": 1,
+   "train": 42,
+   "groups": 1
+  }
+ ],
+ "studies": {
+  "ab": [
+   {
+    "name": "e27dev01b0a1",
+    "order": [
+     "contact",
+     "volume",
+     "temporal",
+     "patch"
+    ],
+    "score": {
+     "wall": [
+      16.44764,
+      17.54431,
+      16.7397,
+      16.67812
+     ],
+     "others": [
+      21.58738,
+      21.88182,
+      21.56327,
+      21.57778
+     ],
+     "building": [
+      11.43857,
+      14.63596,
+      11.56162,
+      11.45921
+     ],
+     "near": [
+      8.39175,
+      8.4646,
+      8.34688,
+      8.3413
+     ]
+    },
+    "time": {
+     "wall": [
+      2.40845,
+      2.36997,
+      2.42418,
+      2.41535
+     ],
+     "others": [
+      4.32394,
+      4.35222,
+      4.3367,
+      4.33247
+     ],
+     "building": [
+      1.82478,
+      1.78159,
+      1.80542,
+      1.79393
+     ],
+     "near": [
+      1.88003,
+      1.88729,
+      1.87152,
+      1.87291
+     ]
+    }
+   },
+   {
+    "name": "e27blind14b0a1",
+    "order": [
+     "contact",
+     "volume",
+     "temporal",
+     "patch"
+    ],
+    "score": {
+     "wall": [
+      19.69447,
+      13.95015,
+      13.47015,
+      13.44095
+     ],
+     "rock": [
+      11.42301,
+      11.39146,
+      11.41782,
+      11.43769
+     ],
+     "crown": [
+      15.67918,
+      11.65201,
+      10.71676,
+      10.66632
+     ],
+     "others": [
+      24.74312,
+      24.67562,
+      24.76996,
+      24.79602
+     ],
+     "building": [
+      33.98224,
+      32.98741,
+      33.59893,
+      33.67094
+     ],
+     "near": [
+      10.34404,
+      10.25926,
+      10.04086,
+      9.97264
+     ],
+     "leadReveal": [
+      20.49962,
+      22.95309,
+      21.26481,
+      20.40817
+     ],
+     "sideReveal": [
+      24.81814,
+      24.68208,
+      24.55831,
+      24.55127
+     ]
+    },
+    "time": {
+     "leadReveal": [
+      17.13742,
+      17.4469,
+      17.24566,
+      17.10134
+     ],
+     "sideReveal": [
+      19.17476,
+      18.98822,
+      18.9459,
+      18.90929
+     ],
+     "wall": [
+      4.54389,
+      1.86805,
+      2.21193,
+      2.23056
+     ],
+     "rock": [
+      1.69837,
+      1.18703,
+      1.28485,
+      1.3477
+     ],
+     "crown": [
+      8.13412,
+      1.86251,
+      2.83301,
+      2.88868
+     ],
+     "others": [
+      3.30038,
+      3.28653,
+      3.29703,
+      3.2939
+     ],
+     "building": [
+      9.20527,
+      9.19721,
+      9.19936,
+      9.20039
+     ],
+     "near": [
+      3.513,
+      3.64549,
+      3.5467,
+      3.51025
+     ]
+    }
+   }
+  ],
+  "control": [
+   {
+    "name": "e27blind14b0a1",
+    "order": [
+     "contact",
+     "volume",
+     "patch",
+     "detail",
+     "alternate",
+     "same",
+     "nocache",
+     "zero"
+    ],
+    "score": {
+     "wall": [
+      19.69447,
+      13.95015,
+      13.44095,
+      13.68387,
+      14.36551,
+      22.59206,
+      24.25418,
+      13.77567
+     ],
+     "rock": [
+      11.42301,
+      11.39146,
+      11.43769,
+      11.42124,
+      11.54265,
+      11.27162,
+      11.49362,
+      11.31323
+     ],
+     "crown": [
+      15.67918,
+      11.65201,
+      10.66632,
+      11.24303,
+      14.57419,
+      16.87373,
+      18.65874,
+      12.13659
+     ],
+     "others": [
+      24.74312,
+      24.67562,
+      24.79602,
+      24.79377,
+      24.82662,
+      24.61918,
+      24.44889,
+      24.31803
+     ],
+     "building": [
+      33.98224,
+      32.98741,
+      33.67094,
+      33.67216,
+      33.98587,
+      33.67094,
+      33.66063,
+      34.83624
+     ],
+     "near": [
+      10.34404,
+      10.25926,
+      9.97264,
+      10.00527,
+      9.93517,
+      10.70604,
+      12.57393,
+      10.30709
+     ],
+     "leadReveal": [
+      20.49962,
+      22.95309,
+      20.40817,
+      20.82528,
+      20.51763,
+      20.38161,
+      18.57352,
+      20.26394
+     ],
+     "sideReveal": [
+      24.81814,
+      24.68208,
+      24.55127,
+      24.5625,
+      24.01194,
+      26.08058,
+      27.1834,
+      28.30025
+     ]
+    },
+    "time": {
+     "leadReveal": [
+      17.13742,
+      17.4469,
+      17.10134,
+      17.14641,
+      17.12436,
+      17.13689,
+      16.61339,
+      16.49222
+     ],
+     "sideReveal": [
+      19.17476,
+      18.98822,
+      18.90929,
+      18.90577,
+      18.93774,
+      19.44634,
+      19.89176,
+      20.76758
+     ],
+     "wall": [
+      4.54389,
+      1.86805,
+      2.23056,
+      2.21083,
+      4.43893,
+      2.24804,
+      2.0784,
+      2.20299
+     ],
+     "rock": [
+      1.69837,
+      1.18703,
+      1.3477,
+      1.28045,
+      1.68802,
+      1.35787,
+      1.3634,
+      1.39971
+     ],
+     "crown": [
+      8.13412,
+      1.86251,
+      2.88868,
+      2.82469,
+      7.71271,
+      2.88173,
+      2.80103,
+      2.90563
+     ],
+     "others": [
+      3.30038,
+      3.28653,
+      3.2939,
+      3.29471,
+      3.2915,
+      3.31607,
+      3.31926,
+      3.34012
+     ],
+     "building": [
+      9.20527,
+      9.19721,
+      9.20039,
+      9.19914,
+      9.2054,
+      9.20003,
+      9.19862,
+      9.25314
+     ],
+     "near": [
+      3.513,
+      3.64549,
+      3.51025,
+      3.52323,
+      3.49955,
+      3.53799,
+      3.43108,
+      3.83007
+     ]
+    }
+   }
+  ],
+  "d": [
+   {
+    "name": "e27dev01b0a1",
+    "order": [
+     "contact",
+     "volume",
+     "fine"
+    ],
+    "score": {
+     "wall": [
+      16.44764,
+      17.54431,
+      16.68336
+     ],
+     "others": [
+      21.58738,
+      21.88182,
+      21.57844
+     ],
+     "building": [
+      11.43857,
+      14.63596,
+      11.46108
+     ],
+     "near": [
+      8.39175,
+      8.4646,
+      8.34167
+     ]
+    },
+    "time": {
+     "wall": [
+      2.40845,
+      2.36997,
+      2.41426
+     ],
+     "others": [
+      4.32394,
+      4.35222,
+      4.33259
+     ],
+     "building": [
+      1.82478,
+      1.78159,
+      1.79403
+     ],
+     "near": [
+      1.88003,
+      1.88729,
+      1.87282
+     ]
+    }
+   },
+   {
+    "name": "e27blind14b0a1",
+    "order": [
+     "contact",
+     "volume",
+     "fine"
+    ],
+    "score": {
+     "wall": [
+      19.69447,
+      13.95015,
+      13.33715
+     ],
+     "rock": [
+      11.42301,
+      11.39146,
+      11.43868
+     ],
+     "crown": [
+      15.67918,
+      11.65201,
+      10.4794
+     ],
+     "others": [
+      24.74312,
+      24.67562,
+      24.80384
+     ],
+     "building": [
+      33.98224,
+      32.98741,
+      33.67285
+     ],
+     "near": [
+      10.34404,
+      10.25926,
+      9.93629
+     ],
+     "leadReveal": [
+      20.49962,
+      22.95309,
+      20.32162
+     ],
+     "sideReveal": [
+      24.81814,
+      24.68208,
+      24.51759
+     ]
+    },
+    "time": {
+     "leadReveal": [
+      17.13742,
+      17.4469,
+      17.11929
+     ],
+     "sideReveal": [
+      19.17476,
+      18.98822,
+      18.896
+     ],
+     "wall": [
+      4.54389,
+      1.86805,
+      2.06953
+     ],
+     "rock": [
+      1.69837,
+      1.18703,
+      1.33876
+     ],
+     "crown": [
+      8.13412,
+      1.86251,
+      2.67229
+     ],
+     "others": [
+      3.30038,
+      3.28653,
+      3.2935
+     ],
+     "building": [
+      9.20527,
+      9.19721,
+      9.20086
+     ],
+     "near": [
+      3.513,
+      3.64549,
+      3.461
+     ]
+    }
+   }
+  ],
+  "e": [
+   {
+    "name": "e27blind14b0a1",
+    "order": [
+     "contact",
+     "volume",
+     "fine",
+     "normalized"
+    ],
+    "score": {
+     "wall": [
+      19.69447,
+      13.95015,
+      13.33715,
+      13.33205
+     ],
+     "rock": [
+      11.42301,
+      11.39146,
+      11.43868,
+      11.44637
+     ],
+     "crown": [
+      15.67918,
+      11.65201,
+      10.4794,
+      10.4674
+     ],
+     "others": [
+      24.74312,
+      24.67562,
+      24.80384,
+      24.8047
+     ],
+     "building": [
+      33.98224,
+      32.98741,
+      33.67285,
+      33.67172
+     ],
+     "near": [
+      10.34404,
+      10.25926,
+      9.93629,
+      9.93383
+     ],
+     "leadReveal": [
+      20.49962,
+      22.95309,
+      20.32162,
+      20.31899
+     ],
+     "sideReveal": [
+      24.81814,
+      24.68208,
+      24.51759,
+      24.51278
+     ]
+    },
+    "time": {
+     "leadReveal": [
+      17.13742,
+      17.4469,
+      17.11929,
+      17.1216
+     ],
+     "sideReveal": [
+      19.17476,
+      18.98822,
+      18.896,
+      18.89514
+     ],
+     "wall": [
+      4.54389,
+      1.86805,
+      2.06953,
+      2.0733
+     ],
+     "rock": [
+      1.69837,
+      1.18703,
+      1.33876,
+      1.33973
+     ],
+     "crown": [
+      8.13412,
+      1.86251,
+      2.67229,
+      2.6837
+     ],
+     "others": [
+      3.30038,
+      3.28653,
+      3.2935,
+      3.29346
+     ],
+     "building": [
+      9.20527,
+      9.19721,
+      9.20086,
+      9.20048
+     ],
+     "near": [
+      3.513,
+      3.64549,
+      3.461,
+      3.4606
+     ]
+    }
+   }
+  ],
+  "rim": [
+   {
+    "name": "e27blind14b0a1",
+    "order": [
+     "contact",
+     "volume",
+     "rim"
+    ],
+    "score": {
+     "wall": [
+      19.69447,
+      13.95015,
+      13.58277
+     ],
+     "rock": [
+      11.42301,
+      11.39146,
+      11.46082
+     ],
+     "crown": [
+      15.67918,
+      11.65201,
+      10.88243
+     ],
+     "others": [
+      24.74312,
+      24.67562,
+      24.87587
+     ],
+     "building": [
+      33.98224,
+      32.98741,
+      33.68747
+     ],
+     "near": [
+      10.34404,
+      10.25926,
+      10.09799
+     ],
+     "leadReveal": [
+      20.49962,
+      22.95309,
+      20.67221
+     ],
+     "sideReveal": [
+      24.81814,
+      24.68208,
+      24.12945
+     ]
+    },
+    "time": {
+     "leadReveal": [
+      17.13742,
+      17.4469,
+      17.17144
+     ],
+     "sideReveal": [
+      19.17476,
+      18.98822,
+      18.94012
+     ],
+     "wall": [
+      4.54389,
+      1.86805,
+      1.99414
+     ],
+     "rock": [
+      1.69837,
+      1.18703,
+      1.33985
+     ],
+     "crown": [
+      8.13412,
+      1.86251,
+      2.53792
+     ],
+     "others": [
+      3.30038,
+      3.28653,
+      3.29847
+     ],
+     "building": [
+      9.20527,
+      9.19721,
+      9.20162
+     ],
+     "near": [
+      3.513,
+      3.64549,
+      3.49345
+     ]
+    }
+   }
+  ],
+  "hard": [
+   {
+    "name": "e27blind14b0a1",
+    "order": [
+     "contact",
+     "volume",
+     "hard"
+    ],
+    "score": {
+     "wall": [
+      19.69447,
+      13.95015,
+      13.42066
+     ],
+     "rock": [
+      11.42301,
+      11.39146,
+      11.3949
+     ],
+     "crown": [
+      15.67918,
+      11.65201,
+      10.87156
+     ],
+     "others": [
+      24.74312,
+      24.67562,
+      24.7006
+     ],
+     "building": [
+      33.98224,
+      32.98741,
+      33.06618
+     ],
+     "near": [
+      10.34404,
+      10.25926,
+      10.2142
+     ],
+     "leadReveal": [
+      20.49962,
+      22.95309,
+      22.75932
+     ],
+     "sideReveal": [
+      24.81814,
+      24.68208,
+      24.55414
+     ]
+    },
+    "time": {
+     "leadReveal": [
+      17.13742,
+      17.4469,
+      17.48319
+     ],
+     "sideReveal": [
+      19.17476,
+      18.98822,
+      18.97157
+     ],
+     "wall": [
+      4.54389,
+      1.86805,
+      1.953
+     ],
+     "rock": [
+      1.69837,
+      1.18703,
+      1.21363
+     ],
+     "crown": [
+      8.13412,
+      1.86251,
+      2.36977
+     ],
+     "others": [
+      3.30038,
+      3.28653,
+      3.28674
+     ],
+     "building": [
+      9.20527,
+      9.19721,
+      9.20307
+     ],
+     "near": [
+      3.513,
+      3.64549,
+      3.57869
+     ]
+    }
+   },
+   {
+    "name": "e27dev01b0a1",
+    "order": [
+     "contact",
+     "volume",
+     "hard"
+    ],
+    "score": {
+     "wall": [
+      16.44764,
+      17.54431,
+      17.72349
+     ],
+     "others": [
+      21.58738,
+      21.88182,
+      21.83339
+     ],
+     "building": [
+      11.43857,
+      14.63596,
+      13.43424
+     ],
+     "near": [
+      8.39175,
+      8.4646,
+      8.46187
+     ]
+    },
+    "time": {
+     "wall": [
+      2.40845,
+      2.36997,
+      2.44233
+     ],
+     "others": [
+      4.32394,
+      4.35222,
+      4.34894
+     ],
+     "building": [
+      1.82478,
+      1.78159,
+      1.84735
+     ],
+     "near": [
+      1.88003,
+      1.88729,
+      1.88735
+     ]
+    }
+   }
+  ],
+  "prefer": [
+   {
+    "name": "e27blind14b0a1",
+    "order": [
+     "contact",
+     "volume",
+     "prefer"
+    ],
+    "score": {
+     "wall": [
+      19.69447,
+      13.95015,
+      13.43056
+     ],
+     "rock": [
+      11.42301,
+      11.39146,
+      11.39757
+     ],
+     "crown": [
+      15.67918,
+      11.65201,
+      10.43182
+     ],
+     "others": [
+      24.74312,
+      24.67562,
+      24.68423
+     ],
+     "building": [
+      33.98224,
+      32.98741,
+      33.58139
+     ],
+     "near": [
+      10.34404,
+      10.25926,
+      10.10784
+     ],
+     "leadReveal": [
+      20.49962,
+      22.95309,
+      20.34354
+     ],
+     "sideReveal": [
+      24.81814,
+      24.68208,
+      24.63457
+     ]
+    },
+    "time": {
+     "leadReveal": [
+      17.13742,
+      17.4469,
+      17.13965
+     ],
+     "sideReveal": [
+      19.17476,
+      18.98822,
+      18.96014
+     ],
+     "wall": [
+      4.54389,
+      1.86805,
+      1.76328
+     ],
+     "rock": [
+      1.69837,
+      1.18703,
+      1.15727
+     ],
+     "crown": [
+      8.13412,
+      1.86251,
+      1.80391
+     ],
+     "others": [
+      3.30038,
+      3.28653,
+      3.28824
+     ],
+     "building": [
+      9.20527,
+      9.19721,
+      9.19764
+     ],
+     "near": [
+      3.513,
+      3.64549,
+      3.54642
+     ]
+    }
+   },
+   {
+    "name": "e27dev01b0a1",
+    "order": [
+     "contact",
+     "volume",
+     "prefer"
+    ],
+    "score": {
+     "wall": [
+      16.44764,
+      17.54431,
+      16.67806
+     ],
+     "others": [
+      21.58738,
+      21.88182,
+      21.59932
+     ],
+     "building": [
+      11.43857,
+      14.63596,
+      11.56081
+     ],
+     "near": [
+      8.39175,
+      8.4646,
+      8.31543
+     ]
+    },
+    "time": {
+     "wall": [
+      2.40845,
+      2.36997,
+      2.40668
+     ],
+     "others": [
+      4.32394,
+      4.35222,
+      4.33555
+     ],
+     "building": [
+      1.82478,
+      1.78159,
+      1.81069
+     ],
+     "near": [
+      1.88003,
+      1.88729,
+      1.86533
+     ]
+    }
+   }
+  ],
+  "head": [
+   {
+    "name": "e27blind14b0a1",
+    "order": [
+     "contact",
+     "volume",
+     "verified",
+     "boundary",
+     "learned"
+    ],
+    "score": {
+     "wall": [
+      19.69447,
+      13.95015,
+      13.40294,
+      13.37255,
+      13.37255
+     ],
+     "rock": [
+      11.42301,
+      11.39146,
+      11.39705,
+      11.38441,
+      11.38441
+     ],
+     "crown": [
+      15.67918,
+      11.65201,
+      10.67949,
+      10.62803,
+      10.62803
+     ],
+     "others": [
+      24.74312,
+      24.67562,
+      24.6736,
+      24.73765,
+      24.67369
+     ],
+     "building": [
+      33.98224,
+      32.98741,
+      33.14687,
+      33.49444,
+      33.49444
+     ],
+     "near": [
+      10.34404,
+      10.25926,
+      10.14858,
+      9.56453,
+      10.40182
+     ],
+     "leadReveal": [
+      20.49962,
+      22.95309,
+      20.38391,
+      17.16959,
+      20.37864
+     ],
+     "sideReveal": [
+      24.81814,
+      24.68208,
+      24.66424,
+      20.22806,
+      24.64176
+     ]
+    },
+    "time": {
+     "leadReveal": [
+      17.13742,
+      17.4469,
+      17.13985,
+      17.15587,
+      17.14317
+     ],
+     "sideReveal": [
+      19.17476,
+      18.98822,
+      18.9553,
+      15.77488,
+      18.97931
+     ],
+     "wall": [
+      4.54389,
+      1.86805,
+      1.7485,
+      1.74883,
+      1.74883
+     ],
+     "rock": [
+      1.69837,
+      1.18703,
+      1.15786,
+      1.15571,
+      1.15571
+     ],
+     "crown": [
+      8.13412,
+      1.86251,
+      1.7923,
+      1.79394,
+      1.79394
+     ],
+     "others": [
+      3.30038,
+      3.28653,
+      3.2906,
+      3.36094,
+      3.29028
+     ],
+     "building": [
+      9.20527,
+      9.19721,
+      9.19973,
+      9.2008,
+      9.2008
+     ],
+     "near": [
+      3.513,
+      3.64549,
+      3.55343,
+      3.40271,
+      3.87756
+     ]
+    }
+   },
+   {
+    "name": "e27dev03b0a1",
+    "order": [
+     "contact",
+     "volume",
+     "verified",
+     "boundary",
+     "learned"
+    ],
+    "score": {
+     "wall": [
+      10.9289,
+      11.00113,
+      10.91745,
+      10.84267,
+      10.84267
+     ],
+     "others": [
+      42.25978,
+      42.12614,
+      42.27125,
+      43.81789,
+      42.28412
+     ],
+     "building": [
+      14.00811,
+      15.85802,
+      15.08078,
+      15.1918,
+      15.1918
+     ],
+     "near": [
+      23.73948,
+      24.46685,
+      24.15427,
+      23.04363,
+      24.21423
+     ]
+    },
+    "time": {
+     "wall": [
+      1.45394,
+      1.43259,
+      1.43269,
+      1.44297,
+      1.44297
+     ],
+     "others": [
+      4.91243,
+      4.95358,
+      4.93902,
+      4.96886,
+      4.95486
+     ],
+     "building": [
+      2.00587,
+      1.97017,
+      2.06375,
+      2.05905,
+      2.05905
+     ],
+     "near": [
+      2.37903,
+      2.51039,
+      2.45096,
+      2.15529,
+      2.52707
+     ]
+    }
+   },
+   {
+    "name": "e27dev02b0a1",
+    "order": [
+     "contact",
+     "volume",
+     "verified",
+     "boundary",
+     "learned"
+    ],
+    "score": {
+     "wall": [
+      15.78496,
+      15.73852,
+      15.67726,
+      15.55427,
+      15.55428
+     ],
+     "others": [
+      41.69266,
+      41.6414,
+      41.6722,
+      42.30656,
+      41.71115
+     ],
+     "building": [
+      20.05392,
+      20.09788,
+      20.09168,
+      20.30615,
+      20.30601
+     ],
+     "near": [
+      7.91545,
+      8.03004,
+      7.92026,
+      8.75678,
+      8.70138
+     ]
+    },
+    "time": {
+     "wall": [
+      2.72343,
+      2.71686,
+      2.7161,
+      2.69266,
+      2.69266
+     ],
+     "others": [
+      7.02481,
+      7.05592,
+      7.04045,
+      7.09873,
+      7.05598
+     ],
+     "building": [
+      2.3632,
+      2.3676,
+      2.36729,
+      2.36588,
+      2.36594
+     ],
+     "near": [
+      2.54053,
+      2.55205,
+      2.55025,
+      2.47232,
+      2.65634
+     ]
+    }
+   }
+  ],
+  "strict": {
+   "dev": {
+    "score": {
+     "all": {
+      "n": 921600000,
+      "valid": 1000,
+      "better": 944,
+      "worse": 56,
+      "means": [
+       12.240601,
+       12.404823,
+       12.223339,
+       12.165512,
+       12.162529,
+       12.300708,
+       12.242947
+      ],
+      "clips": 10,
+      "vs_volume": 10,
+      "vs_contact": 7,
+      "macro": [
+       12.240601,
+       12.404823,
+       12.223339,
+       12.165512,
+       12.162529,
+       12.300708,
+       12.242947
+      ]
+     },
+     "near": {
+      "n": 21997089,
+      "valid": 1000,
+      "better": 803,
+      "worse": 197,
+      "means": [
+       15.121997,
+       15.230051,
+       14.966144,
+       14.000961,
+       14.690612,
+       15.05358,
+       14.364482
+      ],
+      "clips": 10,
+      "vs_volume": 9,
+      "vs_contact": 8,
+      "macro": [
+       13.727251,
+       13.839699,
+       13.57947,
+       12.728745,
+       13.352641,
+       13.678163,
+       13.062613
+      ]
+     },
+     "others": {
+      "n": 18234045,
+      "valid": 1000,
+      "better": 264,
+      "worse": 736,
+      "means": [
+       33.37164,
+       33.457956,
+       33.41361,
+       34.555856,
+       33.420176,
+       33.508124,
+       34.150259
+      ],
+      "clips": 10,
+      "vs_volume": 3,
+      "vs_contact": 1,
+      "macro": [
+       29.138299,
+       29.27984,
+       29.181273,
+       30.114497,
+       29.184362,
+       29.294077,
+       29.72497
+      ]
+     },
+     "building": {
+      "n": 61142089,
+      "valid": 1000,
+      "better": 639,
+      "worse": 361,
+      "means": [
+       17.850693,
+       19.269657,
+       17.873706,
+       17.914066,
+       17.914066,
+       18.640786,
+       18.684362
+      ],
+      "clips": 10,
+      "vs_volume": 6,
+      "vs_contact": 3,
+      "macro": [
+       20.156873,
+       20.615646,
+       20.203934,
+       20.29308,
+       20.29308,
+       20.369981,
+       20.461475
+      ]
+     },
+     "wall": {
+      "n": 115809508,
+      "valid": 1000,
+      "better": 770,
+      "worse": 230,
+      "means": [
+       12.468903,
+       12.451021,
+       12.430793,
+       12.367428,
+       12.367397,
+       12.394527,
+       12.332361
+      ],
+      "clips": 10,
+      "vs_volume": 8,
+      "vs_contact": 6,
+      "macro": [
+       18.030988,
+       18.265446,
+       18.003141,
+       18.015202,
+       18.014938,
+       18.149989,
+       18.184848
+      ]
+     },
+     "rail": {
+      "n": 7315224,
+      "valid": 500,
+      "better": 365,
+      "worse": 132,
+      "means": [
+       17.048942,
+       17.078257,
+       17.046434,
+       17.025846,
+       17.026178,
+       17.04787,
+       17.025993
+      ],
+      "clips": 5,
+      "vs_volume": 4,
+      "vs_contact": 4,
+      "macro": [
+       29.60079,
+       29.254458,
+       29.598625,
+       29.567238,
+       29.567438,
+       29.238428,
+       29.187262
+      ]
+     },
+     "paint": {
+      "n": 9072850,
+      "valid": 1000,
+      "better": 705,
+      "worse": 295,
+      "means": [
+       16.676348,
+       16.685419,
+       16.629575,
+       16.471417,
+       16.484582,
+       16.62411,
+       16.482859
+      ],
+      "clips": 10,
+      "vs_volume": 8,
+      "vs_contact": 7,
+      "macro": [
+       16.33001,
+       16.336563,
+       16.283261,
+       16.145859,
+       16.147421,
+       16.274393,
+       16.151875
+      ]
+     },
+     "road": {
+      "n": 240216603,
+      "valid": 1000,
+      "better": 802,
+      "worse": 198,
+      "means": [
+       6.157411,
+       6.19867,
+       6.115733,
+       5.899559,
+       5.964078,
+       6.109483,
+       5.91389
+      ],
+      "clips": 10,
+      "vs_volume": 8,
+      "vs_contact": 6,
+      "macro": [
+       6.613966,
+       6.711948,
+       6.575221,
+       6.324188,
+       6.386831,
+       6.562718,
+       6.328903
+      ]
+     },
+     "ego": {
+      "n": 14428000,
+      "valid": 1000,
+      "better": 671,
+      "worse": 329,
+      "means": [
+       9.980666,
+       10.001806,
+       9.982929,
+       9.987606,
+       9.98293,
+       9.990082,
+       9.989753
+      ],
+      "clips": 10,
+      "vs_volume": 7,
+      "vs_contact": 3,
+      "macro": [
+       9.980666,
+       10.001806,
+       9.982929,
+       9.987606,
+       9.98293,
+       9.990082,
+       9.989753
+      ]
+     }
+    },
+    "time": {
+     "all": {
+      "n": 751232212,
+      "valid": 990,
+      "better": 782,
+      "worse": 208,
+      "means": [
+       2.305198,
+       2.300577,
+       2.296076,
+       2.285492,
+       2.291183,
+       2.296551,
+       2.287076
+      ],
+      "clips": 10,
+      "vs_volume": 8,
+      "vs_contact": 7,
+      "macro": [
+       2.303837,
+       2.299801,
+       2.294841,
+       2.284182,
+       2.289873,
+       2.295687,
+       2.286116
+      ]
+     },
+     "near": {
+      "n": 21175549,
+      "valid": 990,
+      "better": 705,
+      "worse": 285,
+      "means": [
+       3.033659,
+       3.066908,
+       3.032891,
+       2.915792,
+       3.00481,
+       3.040871,
+       2.943758
+      ],
+      "clips": 10,
+      "vs_volume": 9,
+      "vs_contact": 9,
+      "macro": [
+       2.779628,
+       2.806422,
+       2.776725,
+       2.662052,
+       2.749331,
+       2.781518,
+       2.686011
+      ]
+     },
+     "others": {
+      "n": 17575105,
+      "valid": 990,
+      "better": 403,
+      "worse": 587,
+      "means": [
+       4.569658,
+       4.596126,
+       4.581649,
+       4.575484,
+       4.582063,
+       4.591853,
+       4.615545
+      ],
+      "clips": 10,
+      "vs_volume": 4,
+      "vs_contact": 1,
+      "macro": [
+       4.632501,
+       4.660379,
+       4.643867,
+       4.609722,
+       4.644009,
+       4.657219,
+       4.668965
+      ]
+     },
+     "building": {
+      "n": 53804300,
+      "valid": 990,
+      "better": 523,
+      "worse": 466,
+      "means": [
+       2.433501,
+       2.414135,
+       2.41084,
+       2.410315,
+       2.410315,
+       2.435747,
+       2.434363
+      ],
+      "clips": 10,
+      "vs_volume": 6,
+      "vs_contact": 3,
+      "macro": [
+       2.212964,
+       2.231868,
+       2.196838,
+       2.193076,
+       2.193076,
+       2.243014,
+       2.24077
+      ]
+     },
+     "wall": {
+      "n": 113029641,
+      "valid": 990,
+      "better": 588,
+      "worse": 402,
+      "means": [
+       2.1116,
+       2.082177,
+       2.085439,
+       2.078154,
+       2.07823,
+       2.079655,
+       2.072082
+      ],
+      "clips": 10,
+      "vs_volume": 5,
+      "vs_contact": 5,
+      "macro": [
+       2.961878,
+       2.925959,
+       2.930673,
+       2.929987,
+       2.93064,
+       2.925574,
+       2.925757
+      ]
+     },
+     "rail": {
+      "n": 6659536,
+      "valid": 441,
+      "better": 286,
+      "worse": 140,
+      "means": [
+       3.321218,
+       3.326371,
+       3.321339,
+       3.311047,
+       3.31107,
+       3.322007,
+       3.312304
+      ],
+      "clips": 5,
+      "vs_volume": 4,
+      "vs_contact": 4,
+      "macro": [
+       5.517206,
+       5.526027,
+       5.517975,
+       5.510778,
+       5.510793,
+       5.520963,
+       5.51926
+      ]
+     },
+     "paint": {
+      "n": 8894647,
+      "valid": 990,
+      "better": 616,
+      "worse": 374,
+      "means": [
+       3.397339,
+       3.427876,
+       3.386404,
+       3.377574,
+       3.377458,
+       3.391728,
+       3.386088
+      ],
+      "clips": 10,
+      "vs_volume": 8,
+      "vs_contact": 7,
+      "macro": [
+       3.405052,
+       3.434385,
+       3.393458,
+       3.385607,
+       3.384786,
+       3.398059,
+       3.393465
+      ]
+     },
+     "road": {
+      "n": 234825977,
+      "valid": 990,
+      "better": 825,
+      "worse": 165,
+      "means": [
+       1.457411,
+       1.467156,
+       1.451412,
+       1.429821,
+       1.442587,
+       1.452362,
+       1.431319
+      ],
+      "clips": 10,
+      "vs_volume": 10,
+      "vs_contact": 9,
+      "macro": [
+       1.537182,
+       1.553132,
+       1.531263,
+       1.512412,
+       1.523378,
+       1.531201,
+       1.511544
+      ]
+     },
+     "ego": {
+      "n": 14098397,
+      "valid": 990,
+      "better": 472,
+      "worse": 518,
+      "means": [
+       1.969677,
+       1.969716,
+       1.970021,
+       1.96982,
+       1.970021,
+       1.969839,
+       1.970138
+      ],
+      "clips": 10,
+      "vs_volume": 4,
+      "vs_contact": 4,
+      "macro": [
+       1.968757,
+       1.968797,
+       1.9691,
+       1.968899,
+       1.9691,
+       1.968919,
+       1.969217
+      ]
+     }
+    }
+   },
+   "main": {
+    "adjacent": {
+     "n": 1090307,
+     "valid": 100,
+     "better": 12,
+     "worse": 88,
+     "means": [
+      7.598025,
+      6.785457,
+      6.866411,
+      6.970664,
+      6.970664,
+      6.667231,
+      6.759322
+     ]
+    },
+    "all": {
+     "n": 92160000,
+     "valid": 100,
+     "better": 53,
+     "worse": 47,
+     "means": [
+      10.4281,
+      10.029207,
+      9.973611,
+      9.888337,
+      9.908878,
+      10.010871,
+      9.926862
+     ]
+    },
+    "building": {
+     "n": 11539,
+     "valid": 27,
+     "better": 0,
+     "worse": 27,
+     "means": [
+      33.982235,
+      32.987406,
+      33.667188,
+      33.983362,
+      33.983362,
+      33.146865,
+      33.49444
+     ]
+    },
+    "crown": {
+     "n": 997920,
+     "valid": 100,
+     "better": 100,
+     "worse": 0,
+     "means": [
+      15.679179,
+      11.652005,
+      10.478691,
+      10.434627,
+      10.434627,
+      10.679491,
+      10.628031
+     ]
+    },
+    "ego": {
+     "n": 1442800,
+     "valid": 100,
+     "better": 77,
+     "worse": 23,
+     "means": [
+      5.779885,
+      5.777358,
+      5.760137,
+      5.758388,
+      5.760136,
+      5.772639,
+      5.772326
+     ]
+    },
+    "lead": {
+     "n": 382888,
+     "valid": 100,
+     "better": 86,
+     "worse": 14,
+     "means": [
+      26.58908,
+      26.574236,
+      26.608711,
+      26.224421,
+      26.608677,
+      26.529065,
+      26.398384
+     ]
+    },
+    "leadBand": {
+     "n": 958033,
+     "valid": 100,
+     "better": 95,
+     "worse": 5,
+     "means": [
+      8.412587,
+      8.58786,
+      8.378145,
+      7.977941,
+      8.340126,
+      8.408131,
+      8.033526
+     ]
+    },
+    "leadOuter": {
+     "n": 685735,
+     "valid": 100,
+     "better": 83,
+     "worse": 17,
+     "means": [
+      7.429408,
+      7.592069,
+      7.366486,
+      7.367695,
+      7.327999,
+      7.400638,
+      7.390747
+     ]
+    },
+    "leadReveal": {
+     "n": 9991,
+     "valid": 99,
+     "better": 98,
+     "worse": 1,
+     "means": [
+      20.499617,
+      22.953092,
+      20.322457,
+      16.48437,
+      20.319488,
+      20.383913,
+      17.169586
+     ]
+    },
+    "near": {
+     "n": 2620323,
+     "valid": 100,
+     "better": 83,
+     "worse": 17,
+     "means": [
+      10.344041,
+      10.259261,
+      9.93731,
+      9.240261,
+      10.018921,
+      10.148577,
+      9.564527
+     ]
+    },
+    "others": {
+     "n": 1850770,
+     "valid": 100,
+     "better": 14,
+     "worse": 86,
+     "means": [
+      24.743124,
+      24.675622,
+      24.80377,
+      24.872591,
+      24.803765,
+      24.673597,
+      24.737652
+     ]
+    },
+    "paint": {
+     "n": 879552,
+     "valid": 100,
+     "better": 88,
+     "worse": 12,
+     "means": [
+      19.837344,
+      19.912479,
+      19.842313,
+      19.126977,
+      19.262044,
+      19.964578,
+      19.272186
+     ]
+    },
+    "pole": {
+     "n": 475000,
+     "valid": 100,
+     "better": 30,
+     "worse": 70,
+     "means": [
+      17.775435,
+      17.848253,
+      17.8137,
+      17.811132,
+      17.811132,
+      17.845619,
+      17.850671
+     ]
+    },
+    "rail": {
+     "n": 4026286,
+     "valid": 100,
+     "better": 61,
+     "worse": 39,
+     "means": [
+      8.217025,
+      8.145759,
+      8.176048,
+      8.165403,
+      8.165403,
+      8.140677,
+      8.137397
+     ]
+    },
+    "road": {
+     "n": 44580440,
+     "valid": 100,
+     "better": 57,
+     "worse": 43,
+     "means": [
+      7.077338,
+      6.641795,
+      6.595284,
+      6.405681,
+      6.448282,
+      6.645291,
+      6.459634
+     ]
+    },
+    "rock": {
+     "n": 847000,
+     "valid": 100,
+     "better": 68,
+     "worse": 32,
+     "means": [
+      11.423009,
+      11.39146,
+      11.438779,
+      11.430515,
+      11.430515,
+      11.397055,
+      11.384413
+     ]
+    },
+    "side": {
+     "n": 1467882,
+     "valid": 100,
+     "better": 6,
+     "worse": 94,
+     "means": [
+      24.261618,
+      24.18038,
+      24.332962,
+      24.519975,
+      24.332964,
+      24.189609,
+      24.304461
+     ]
+    },
+    "sideBand": {
+     "n": 1662290,
+     "valid": 100,
+     "better": 70,
+     "worse": 30,
+     "means": [
+      11.457202,
+      11.222545,
+      10.835908,
+      9.967778,
+      10.986466,
+      11.151654,
+      10.446895
+     ]
+    },
+    "sideOuter": {
+     "n": 1158400,
+     "valid": 100,
+     "better": 20,
+     "worse": 80,
+     "means": [
+      8.840052,
+      8.621437,
+      8.275633,
+      9.520289,
+      8.574935,
+      8.560454,
+      9.591224
+     ]
+    },
+    "sideReveal": {
+     "n": 38679,
+     "valid": 99,
+     "better": 99,
+     "worse": 0,
+     "means": [
+      24.818136,
+      24.682076,
+      24.519938,
+      16.618769,
+      24.518689,
+      24.664237,
+      20.228057
+     ]
+    },
+    "trail": {
+     "n": 1275616,
+     "valid": 100,
+     "better": 31,
+     "worse": 69,
+     "means": [
+      9.103276,
+      6.500594,
+      6.614904,
+      4.699704,
+      4.701148,
+      6.683883,
+      4.817999
+     ]
+    },
+    "wall": {
+     "n": 2707614,
+     "valid": 100,
+     "better": 100,
+     "worse": 0,
+     "means": [
+      19.694474,
+      13.950151,
+      13.336499,
+      13.30879,
+      13.30879,
+      13.402942,
+      13.372549
+     ]
+    }
+   },
+   "shots": {
+    "background": [
+     88866430,
+     58403,
+     114375,
+     27,
+     10736,
+     0.2627276839334419,
+     0.10468575516461433,
+     0.08697594055858136
+    ],
+    "wall": [
+     2707614,
+     23846,
+     34641,
+     0,
+     1131,
+     2.4229843446419377,
+     0.15843198722811547,
+     0.15552167578785853
+    ],
+    "rail": [
+     4026286,
+     680,
+     1937,
+     0,
+     18,
+     0.12422614786927703,
+     0.07801350094520525,
+     0.0704526868351296
+    ],
+    "crown": [
+     997920,
+     22569,
+     32163,
+     0,
+     1014,
+     5.867472342472343,
+     0.2408649991983326,
+     0.23618493132382015
+    ],
+    "rock": [
+     847000,
+     125,
+     426,
+     0,
+     0,
+     0.260797323888233,
+     0.099745769382133,
+     0.09653364817001181
+    ],
+    "pole": [
+     475000,
+     5,
+     31,
+     0,
+     0,
+     0.16934175438596494,
+     0.11240982456140347,
+     0.11169333333333333
+    ]
+   },
+   "town": {
+    "all": {
+     "n": 92160000,
+     "valid": 100,
+     "better": 100,
+     "worse": 0,
+     "means": [
+      7.967145,
+      8.877371,
+      7.970661,
+      7.973715,
+      7.961634,
+      8.46701,
+      8.466127
+     ]
+    },
+    "near": {
+     "n": 2285970,
+     "valid": 100,
+     "better": 100,
+     "worse": 0,
+     "means": [
+      8.391749,
+      8.464597,
+      8.34128,
+      7.541244,
+      8.009682,
+      8.425821,
+      7.700791
+     ]
+    },
+    "others": {
+     "n": 1758519,
+     "valid": 100,
+     "better": 0,
+     "worse": 100,
+     "means": [
+      21.587381,
+      21.881815,
+      21.577143,
+      22.821431,
+      21.580263,
+      21.803396,
+      22.43534
+     ]
+    },
+    "building": {
+     "n": 23821773,
+     "valid": 100,
+     "better": 100,
+     "worse": 0,
+     "means": [
+      11.438575,
+      14.635956,
+      11.461452,
+      11.413594,
+      11.413594,
+      13.144357,
+      13.10144
+     ]
+    },
+    "road": {
+     "n": 31876174,
+     "valid": 100,
+     "better": 29,
+     "worse": 71,
+     "means": [
+      4.25811,
+      4.330721,
+      4.251033,
+      4.267489,
+      4.287899,
+      4.315482,
+      4.344094
+     ]
+    }
+   }
+  },
+  "centres": {
+   "hits": 32,
+   "closer": 22,
+   "violation": 0
+  },
+  "decay": {
+   "versions": [
+    "volume",
+    "verified",
+    "boundary"
+   ],
+   "exposed": {
+    "2-1": [
+     99,
+     9991,
+     22.953091115337145,
+     20.343542521602775,
+     17.16294665198679,
+     2.7765989390451407,
+     2.7416675007506766,
+     1.9168918693490813
+    ],
+    "2-2": [
+     98,
+     9165,
+     17.266703036915803,
+     14.585742862338607,
+     13.584760865611928,
+     2.186506637570468,
+     2.1145299145299137,
+     1.2039279869067105
+    ],
+    "2-3": [
+     97,
+     8725,
+     13.27977077363897,
+     12.105176695319958,
+     11.50647564469914,
+     1.5384527220630375,
+     1.5180897803247375,
+     0.7649665711556827
+    ],
+    "2-4": [
+     96,
+     8449,
+     12.25924172485896,
+     11.57762259833511,
+     11.130271827040678,
+     1.5476387738193869,
+     1.539945555687065,
+     0.7308557225707185
+    ],
+    "2-5": [
+     95,
+     8183,
+     11.746792130025659,
+     10.995559900606947,
+     10.710090024033564,
+     1.4410362947574242,
+     1.4223797303352483,
+     0.5734653142694206
+    ],
+    "3-1": [
+     99,
+     38679,
+     24.68207554486931,
+     24.634564837077832,
+     20.15041753923317,
+     3.9928901988158962,
+     3.9798340184596315,
+     2.537974956263951
+    ],
+    "3-2": [
+     98,
+     95557,
+     15.06619085990561,
+     15.006177813591188,
+     18.14151065158317,
+     3.5465394127763177,
+     3.565955398348629,
+     0.9471031251853173
+    ],
+    "3-3": [
+     97,
+     93087,
+     20.45931941803546,
+     20.232968441708653,
+     27.873519753921954,
+     2.291659057297654,
+     2.3497158572088477,
+     0.3256809937656887
+    ],
+    "3-4": [
+     96,
+     101330,
+     25.19030889173986,
+     24.733971512220798,
+     29.826967992368164,
+     1.5683969867429848,
+     1.6504950820750692,
+     0.22301720451330642
+    ],
+    "3-5": [
+     95,
+     109872,
+     27.410784063880396,
+     26.57793007620989,
+     30.100080093199356,
+     1.1971415222562012,
+     1.2406921994077957,
+     0.1794087665647297
+    ]
+   },
+   "after": {
+    "near": [
+     [
+      257507,
+      4.025403840154507,
+      3.993777515433237,
+      1.6537556907838102
+     ],
+     [
+      258498,
+      1.1635241536362626,
+      1.1635602596538464,
+      0.343435281252982
+     ],
+     [
+      259445,
+      1.0084693608793127,
+      1.0107498699146253,
+      0.29863619135719194
+     ],
+     [
+      260396,
+      0.9341272523387456,
+      0.9348773918698188,
+      0.28100278038065096
+     ],
+     [
+      261482,
+      0.9075755373856199,
+      0.9114853030036485,
+      0.27543769743232804
+     ],
+     [
+      262297,
+      0.8820967580007903,
+      0.8897471187241943,
+      0.2676609593959011
+     ],
+     [
+      263370,
+      0.858256445305084,
+      0.8635531761400312,
+      0.2612205895381655
+     ],
+     [
+      264541,
+      0.8225492456745835,
+      0.831615263166516,
+      0.2553441621525586
+     ],
+     [
+      265852,
+      0.8003550847840151,
+      0.806748366258921,
+      0.25005642237034137
+     ],
+     [
+      266935,
+      0.7741085532682738,
+      0.7818819812563608,
+      0.24410187249080614
+     ]
+    ],
+    "wall": [
+     [
+      271752,
+      0.5251221702140186,
+      0.6173054844122582,
+      0.6405276379444004
+     ],
+     [
+      271509,
+      0.23988646171336248,
+      0.30268487109696796,
+      0.30859013881676106
+     ],
+     [
+      271271,
+      0.222704724549743,
+      0.290608530460929,
+      0.29651406404173936
+     ],
+     [
+      271054,
+      0.21528920436518187,
+      0.2762094146061916,
+      0.2821344332371655
+     ],
+     [
+      270878,
+      0.2072199784897014,
+      0.26477725519729667,
+      0.2726971797881949
+     ],
+     [
+      270641,
+      0.1958621691958474,
+      0.2567571062773194,
+      0.25800106660360644
+     ],
+     [
+      270425,
+      0.1888028103910511,
+      0.24548889094326828,
+      0.2498215771470833
+     ],
+     [
+      270242,
+      0.18306924904344998,
+      0.23466867967722757,
+      0.23884394974380987
+     ],
+     [
+      270036,
+      0.17501863949004332,
+      0.2259587610540817,
+      0.2280054017489026
+     ],
+     [
+      269806,
+      0.16858162284505657,
+      0.21421317539268953,
+      0.22078827009036123
+     ]
+    ],
+    "rock": [
+     [
+      84700,
+      0.39559228650137745,
+      0.3976544667453758,
+      0.3724006296733569
+     ],
+     [
+      84700,
+      0.09937426210153483,
+      0.09871704053522236,
+      0.09281385281385282
+     ],
+     [
+      84700,
+      0.09401416765053128,
+      0.1001495474222747,
+      0.09540338449429357
+     ],
+     [
+      84700,
+      0.09326643053915781,
+      0.09542306178669814,
+      0.09197560015741833
+     ],
+     [
+      84700,
+      0.09541125541125539,
+      0.09651711924439198,
+      0.09193624557260921
+     ],
+     [
+      84700,
+      0.09517512790240062,
+      0.0936560409287682,
+      0.08871704053522236
+     ],
+     [
+      84700,
+      0.09402597402597404,
+      0.09388429752066114,
+      0.0906650924832743
+     ],
+     [
+      84700,
+      0.09347894529712711,
+      0.0966430539157812,
+      0.08889807162534435
+     ],
+     [
+      84700,
+      0.0924478551751279,
+      0.09418339236521055,
+      0.08961038961038961
+     ],
+     [
+      84700,
+      0.0943841007477371,
+      0.0959228650137741,
+      0.09004722550177095
+     ]
+    ],
+    "pole": [
+     [
+      47500,
+      0.36490526315789473,
+      0.37211929824561396,
+      0.36514385964912277
+     ],
+     [
+      47500,
+      0.1420421052631579,
+      0.14832280701754388,
+      0.14723508771929825
+     ],
+     [
+      47500,
+      0.13331929824561403,
+      0.13174736842105264,
+      0.13122105263157896
+     ],
+     [
+      47500,
+      0.13393684210526316,
+      0.13980350877192982,
+      0.13870175438596494
+     ],
+     [
+      47500,
+      0.13829473684210528,
+      0.13724912280701754,
+      0.13739649122807016
+     ],
+     [
+      47500,
+      0.13127017543859648,
+      0.1338666666666667,
+      0.13196491228070176
+     ],
+     [
+      47500,
+      0.12882105263157895,
+      0.13705263157894737,
+      0.13558596491228067
+     ],
+     [
+      47500,
+      0.13409824561403508,
+      0.13353684210526315,
+      0.13254736842105264
+     ],
+     [
+      47500,
+      0.12795087719298245,
+      0.13381052631578946,
+      0.13201403508771928
+     ],
+     [
+      47500,
+      0.13303157894736842,
+      0.13628070175438595,
+      0.1347859649122807
+     ]
+    ],
+    "body": [
+     [
+      179907,
+      21.19585489539966,
+      21.363145032340785,
+      21.20958976952907
+     ],
+     [
+      180906,
+      5.821769316661691,
+      5.879353550094157,
+      5.812261616530131
+     ],
+     [
+      181952,
+      5.410835458435924,
+      5.431716423379059,
+      5.373274270137179
+     ],
+     [
+      183052,
+      5.1408251935697695,
+      5.159938159648624,
+      5.104059684315567
+     ],
+     [
+      184221,
+      4.941423616200108,
+      4.963677684230715,
+      4.911209905493944
+     ],
+     [
+      185433,
+      4.790130846900677,
+      4.817634042124828,
+      4.7676824872955015
+     ],
+     [
+      186711,
+      4.66449932426763,
+      4.6877455889940425,
+      4.639344584232673
+     ],
+     [
+      188078,
+      4.554126479439381,
+      4.5745807590467775,
+      4.528202837829695
+     ],
+     [
+      189485,
+      4.478723909544292,
+      4.491884142104476,
+      4.446789983375993
+     ],
+     [
+      191025,
+      4.402959473018366,
+      4.432688566069014,
+      4.388544256859923
+     ]
+    ]
+   },
+   "road": {
+    "2-1-else": [
+     9991,
+     22.953091115337145,
+     20.343542521602775,
+     17.16294665198679
+    ],
+    "2-2-else": [
+     9165,
+     17.266703036915803,
+     14.585742862338607,
+     13.584760865611928
+    ],
+    "2-3-else": [
+     8725,
+     13.27977077363897,
+     12.105176695319958,
+     11.50647564469914
+    ],
+    "2-4-else": [
+     8449,
+     12.25924172485896,
+     11.57762259833511,
+     11.130271827040678
+    ],
+    "2-5-else": [
+     8183,
+     11.746792130025659,
+     10.995559900606947,
+     10.710090024033564
+    ],
+    "3-1-dark": [
+     30227,
+     21.65576030259922,
+     21.609488205908633,
+     19.368180765540757
+    ],
+    "3-1-else": [
+     7524,
+     37.559188374977836,
+     37.48737373737373,
+     24.444090023037383
+    ],
+    "3-1-lit": [
+     928,
+     18.851293103448267,
+     18.960488505747126,
+     10.817528735632179
+    ],
+    "3-2-dark": [
+     80331,
+     11.516438236795254,
+     11.441809513139386,
+     17.436518903038678
+    ],
+    "3-2-else": [
+     13876,
+     36.16657057749592,
+     36.18744594984146,
+     22.576222734697783
+    ],
+    "3-2-lit": [
+     1350,
+     9.411604938271607,
+     9.389876543209875,
+     14.50938271604939
+    ],
+    "3-3-dark": [
+     79693,
+     19.094583798660697,
+     18.831206421308437,
+     29.239460596706525
+    ],
+    "3-3-else": [
+     10880,
+     33.01148897058825,
+     33.000888480392156,
+     21.96409313725491
+    ],
+    "3-3-lit": [
+     2514,
+     9.39817024661893,
+     9.411827101564569,
+     10.148236542031297
+    ],
+    "3-4-dark": [
+     84897,
+     25.029349289923857,
+     24.486126325625953,
+     32.487826424962016
+    ],
+    "3-4-else": [
+     10033,
+     35.36446393567891,
+     35.32416359347488,
+     20.669391009668093
+    ],
+    "3-4-lit": [
+     6400,
+     11.37588541666667,
+     11.419895833333333,
+     8.886197916666667
+    ],
+    "3-5-dark": [
+     90618,
+     28.396201637643745,
+     27.392011888734384,
+     33.46312358839671
+    ],
+    "3-5-else": [
+     9545,
+     34.989418543740186,
+     34.864955474070186,
+     21.116850008730573
+    ],
+    "3-5-lit": [
+     9709,
+     10.762866069282799,
+     10.832732516222064,
+     7.5429326741511336
+    ]
+   }
+  },
+  "spreadFailure": {
+   "exit_code": 1,
+   "log": "41244dabb45e8676530b10023d51405132c1db84ff9d7f96c662f4c4850c82a8"
+  },
+  "spread2Failure": {
+   "exit_code": 1,
+   "log": "43a35ce333f381ca84f8cfac7cffd926f145e3d8f11f75539a7ed61ec887d0c7"
+  },
+  "dep0Failure": {
+   "exit_code": 1,
+   "log": "d1f2e3cbe84af386c89fedae32726f458f68f34101bbd0f1abf2e13bd92607ba"
+  },
+  "spreadResults": [
+   {
+    "name": "e27blind14b0a1",
+    "order": [
+     "contact",
+     "volume",
+     "patch",
+     "F6",
+     "G1",
+     "G4",
+     "noD6",
+     "noE5"
+    ],
+    "score": {
+     "wall": [
+      19.69447,
+      13.95015,
+      13.44095,
+      13.4061,
+      13.41988,
+      13.41243,
+      20.78216,
+      13.77567
+     ],
+     "rock": [
+      11.42301,
+      11.39146,
+      11.43769,
+      11.44395,
+      11.44144,
+      11.4293,
+      11.44913,
+      11.31323
+     ],
+     "crown": [
+      15.67918,
+      11.65201,
+      10.66632,
+      10.62169,
+      10.62856,
+      10.62165,
+      17.62468,
+      12.13659
+     ],
+     "others": [
+      24.74312,
+      24.67562,
+      24.79602,
+      24.8346,
+      24.9383,
+      24.94256,
+      30.39697,
+      24.31803
+     ],
+     "building": [
+      33.98224,
+      32.98741,
+      33.67094,
+      33.95317,
+      33.97802,
+      33.99448,
+      33.65254,
+      34.83624
+     ],
+     "near": [
+      10.34404,
+      10.25926,
+      9.97264,
+      9.53035,
+      9.21728,
+      9.30631,
+      15.074,
+      10.30709
+     ],
+     "leadReveal": [
+      20.49962,
+      22.95309,
+      20.40817,
+      19.50933,
+      17.84419,
+      16.59113,
+      24.81397,
+      20.26394
+     ],
+     "sideReveal": [
+      24.81814,
+      24.68208,
+      24.55127,
+      24.64503,
+      15.72185,
+      15.49452,
+      22.0354,
+      28.30025
+     ]
+    },
+    "time": {
+     "leadReveal": [
+      17.13742,
+      17.4469,
+      17.10134,
+      17.1167,
+      17.15875,
+      16.59841,
+      17.10678,
+      16.49222
+     ],
+     "sideReveal": [
+      19.17476,
+      18.98822,
+      18.90929,
+      19.63035,
+      17.68053,
+      17.09135,
+      19.35991,
+      20.76758
+     ],
+     "wall": [
+      4.54389,
+      1.86805,
+      2.23056,
+      2.23116,
+      2.23078,
+      2.23047,
+      1.43597,
+      2.20299
+     ],
+     "rock": [
+      1.69837,
+      1.18703,
+      1.3477,
+      1.34709,
+      1.34607,
+      1.3457,
+      1.02237,
+      1.39971
+     ],
+     "crown": [
+      8.13412,
+      1.86251,
+      2.88868,
+      2.8927,
+      2.89299,
+      2.8915,
+      1.35116,
+      2.90563
+     ],
+     "others": [
+      3.30038,
+      3.28653,
+      3.2939,
+      3.32038,
+      3.36197,
+      3.36778,
+      3.07612,
+      3.34012
+     ],
+     "building": [
+      9.20527,
+      9.19721,
+      9.20039,
+      9.20394,
+      9.20353,
+      9.20122,
+      9.20162,
+      9.25314
+     ],
+     "near": [
+      3.513,
+      3.64549,
+      3.51025,
+      3.57162,
+      3.28265,
+      3.25823,
+      3.36655,
+      3.83007
+     ]
+    },
+    "probe": {
+     "car2contact_trail": 0.06752,
+     "car3contact_trail": 3.299181,
+     "car2volume_trail": 0.059896,
+     "car3volume_trail": 2.39847,
+     "ring2volume_trail": 0.078791,
+     "ring3volume_trail": 0.886519,
+     "car2F6_trail": 0.048747,
+     "car3F6_trail": 0.455448,
+     "car2G1_trail": 0.049618,
+     "car3G1_trail": 0.416237,
+     "car2G4_trail": 0.052441,
+     "car3G4_trail": 0.402679,
+     "car2noD6_trail": 0.070561,
+     "car3noD6_trail": 2.761791,
+     "car2noE5_trail": 0.080838,
+     "car3noE5_trail": 2.376971,
+     "car2contact_leadReveal": 23.558537,
+     "car2contact_sideReveal": 0.170256,
+     "car3contact_leadReveal": 0.520268,
+     "car3contact_sideReveal": 24.488069,
+     "car2volume_leadReveal": 24.8878,
+     "car2volume_sideReveal": 0.15221,
+     "car3volume_leadReveal": 0.541854,
+     "car3volume_sideReveal": 24.372278,
+     "ring2volume_leadReveal": 14.668235,
+     "ring2volume_sideReveal": 0.327327,
+     "ring3volume_leadReveal": 0.227805,
+     "ring3volume_sideReveal": 2.740583,
+     "car2F6_leadReveal": 20.764856,
+     "car2F6_sideReveal": 0.179615,
+     "car3F6_leadReveal": 0.356721,
+     "car3F6_sideReveal": 23.35094,
+     "car2G1_leadReveal": 16.81113,
+     "car2G1_sideReveal": 0.200729,
+     "car3G1_leadReveal": 0.279985,
+     "car3G1_sideReveal": 12.030663,
+     "car2G4_leadReveal": 13.055517,
+     "car2G4_sideReveal": 0.175892,
+     "car3G4_leadReveal": 0.275214,
+     "car3G4_sideReveal": 9.945604,
+     "car2noD6_leadReveal": 23.2216,
+     "car2noD6_sideReveal": 0.197041,
+     "car3noD6_leadReveal": 0.532846,
+     "car3noD6_sideReveal": 23.328473,
+     "car2noE5_leadReveal": 21.399894,
+     "car2noE5_sideReveal": 0.155959,
+     "car3noE5_leadReveal": 0.411103,
+     "car3noE5_sideReveal": 22.791515
+    }
+   }
+  ]
+ },
+ "videos": {
+  "runs/corr32video/M.mp4": {
+   "codec_name": "h264",
+   "width": 1280,
+   "height": 720,
+   "avg_frame_rate": "10/1",
+   "duration": "10.000000",
+   "sha256": "5dc33acab3a7108cd3b85594bd46bee7f8f3f4e2f7fdc39f916caa785d0aa600",
+   "mae": {
+    "0": 1.3642567274305555,
+    "25": 1.3458528645833334,
+    "49": 1.3761845341435186,
+    "85": 1.372435619212963,
+    "86": 1.371558521412037
+   }
+  },
+  "runs/corr32video/verified.mp4": {
+   "codec_name": "h264",
+   "width": 1280,
+   "height": 720,
+   "avg_frame_rate": "10/1",
+   "duration": "10.000000",
+   "sha256": "657f358bd97cb69feeeb5e05038a73f5e1334b310b46d81eb45f135b6979e4fc",
+   "mae": {
+    "0": 1.3588462094907408,
+    "25": 1.3418883825231482,
+    "49": 1.3731065538194445,
+    "85": 1.3726989293981482,
+    "86": 1.3693659577546295
+   }
+  },
+  "runs/corr32video/compare.mp4": {
+   "codec_name": "h264",
+   "width": 3840,
+   "height": 1560,
+   "avg_frame_rate": "10/1",
+   "duration": "10.000000",
+   "sha256": "0cd8e4d0a5fb8a622b6040dd4337a3d34feef2731fb46a201f31435b15b45ab5",
+   "mae": {
+    "0": 1.400417612624644,
+    "25": 1.3892517472400285,
+    "49": 1.3973016826923077,
+    "85": 1.3961601339921652,
+    "86": 1.3987670828881766
+   }
+  },
+  "runs/corr32video/detail.mp4": {
+   "codec_name": "h264",
+   "width": 1920,
+   "height": 600,
+   "avg_frame_rate": "10/1",
+   "duration": "10.000000",
+   "sha256": "22cab1dc25f296ec700a05eabdcaba76b6a1c47d3027818c26e603a4baff8ed5",
+   "mae": {
+    "0": 1.312663773148148,
+    "25": 1.3418480902777778,
+    "49": 1.4016831597222221,
+    "85": 1.3886461226851852,
+    "86": 1.3923671875
+   }
+  },
+  "runs/corr32video/sides.mp4": {
+   "codec_name": "h264",
+   "width": 2240,
+   "height": 1100,
+   "avg_frame_rate": "10/1",
+   "duration": "10.000000",
+   "sha256": "677918c56e1f671da84671dd498eaa7a6fd4bdce8a4ce5124110021f1e8c48ab",
+   "mae": {
+    "0": 1.4084237012987013,
+    "25": 1.3937107683982684,
+    "49": 1.449000405844156,
+    "85": 1.4539458874458875,
+    "86": 1.4531049783549783
+   }
+  },
+  "runs/corr32windows/windows.mp4": {
+   "codec_name": "h264",
+   "width": 1920,
+   "height": 396,
+   "avg_frame_rate": "10/1",
+   "duration": "10.000000",
+   "sha256": "19cc992ac860913a09e65275bfa3df93d04e734d6e0e8eb8f17dc83d558d6e06",
+   "mae": {
+    "0": 1.5004050925925927,
+    "25": 1.51281653338945,
+    "49": 1.5360782302188551,
+    "85": 1.5117555765993267,
+    "86": 1.52449757996633
+   }
+  },
+  "runs/corr32windows/regression.mp4": {
+   "codec_name": "h264",
+   "width": 2560,
+   "height": 1560,
+   "avg_frame_rate": "10/1",
+   "duration": "10.000000",
+   "sha256": "ac4cfa9f35558495761e62a332358289df0c30efc1c96bc042d118bfdb725e5a",
+   "mae": {
+    "0": 1.257051282051282,
+    "25": 1.2786115284455128,
+    "49": 1.276468516292735,
+    "85": 1.2668888555021367,
+    "86": 1.2668175747863248
+   }
+  },
+  "runs/corr32classesFull/classes.mp4": {
+   "codec_name": "h264",
+   "width": 2800,
+   "height": 856,
+   "avg_frame_rate": "10/1",
+   "duration": "10.000000",
+   "sha256": "e949177b75c96857ea9b5ab300a5049f60a399cb5edfd69c563d71b80f9fea81"
+  }
+ }
+}
