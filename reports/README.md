@@ -26,5 +26,6 @@
 |2.13 固定片后处理|[Difix 与 nuScenes](white/style33.md)|直接处理、串联和[冻结回执](white/style33.json)|
 |2.14 城市路口 20 秒|[冻结 M 与写实化展示](white/city34.md)|Town05 连续回放、独立单帧模型与视频扩散|
 |2.15 城市道路两段回放|[NeuralSRender 主路与右转](white/city35.md)|Town03、Town01 各 20 秒和[运行摘要](white/city35.json)|
+|2.16 周车细节与历史残留|[固定片取样、细节门控与历史位置](white/path36.md)|同条件训练片回放、Town03 反例与[冻结回执](white/path36.json)|
 
 V1.1 报告和轻量证据集中在 [white/](white/)。报告中的实现、行号和结论对应各自记录的版本，实验建议不构成执行授权。现行方案查[设计总目录](../docs/design/README.md)。旧路线证据保留原路径，见[历史归档](../docs/archive/README.md)。
