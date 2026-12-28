@@ -15,13 +15,19 @@
 
 ## 架构与数据流图册
 
-**[像素短片《一滴蓝，去了哪里？》](architecture/story.html) · [从左到右的数据全景](architecture/flow.html) · [逐层回放《还能看见车轮吗？》](architecture/layers.html)**
+**[像素短片《一滴蓝，去了哪里？》](architecture/story.html) · [模型外的数据流](architecture/scene.html) · [从左到右的数据全景](architecture/flow.html) · [逐层回放《还能看见车轮吗？》](architecture/layers.html)**
 
 用本地浏览器打开，整个目录可离线使用。短片从右鱼眼的一个像素出发，依次看邻域编码、第三人称几何查询、取样权重、历史记忆和像素重排。可按空格暂停，按方向键快进或后退，点「拆开这一段」跳到对应内部模块。
 
+模型外的数据流用 9 个环节、40 组对照追踪 CARLA 的四路鱼眼、场景记录、白模、网络输入和视频编码。主例沿用 4.4 万帧侧方补训 M 和当时的白模。类别清单与画面只描述该版本，当前覆盖见[9.6 万帧报告](../../reports/white/expand27.md)。在「视频与核验」中，近远分区单独取自 Town05 验证集。
+
+建议从「白模投影」中的车轮与玻璃开始，接着看「冻结 M」的前轮落点、车下白线和去轮对照。右鱼眼看到蓝车右前轮，跟车机位看到左前轮。两边裁剪都对准前轮区域，不能逐像素相减。可复核[仿真输入](../../white/diagnostics/scene_evidence.py)、[类别统计](../../white/diagnostics/scene_classes.py)、[车轮分组](../../white/diagnostics/vehicle_parts.py)、[几何变更](../../white/diagnostics/wheel_geometry.py)、[冻结响应](../../white/diagnostics/wheel_response.py)和[近远配对](../../white/diagnostics/distance_pairs.py)。
+
+离线页面随仓库提供仿真素材。[输入图导出](../../white/diagnostics/scene_views.py)与[对照图导出](../../white/diagnostics/scene_examples.py)从封存记录生成图像和摘要。[实景输入核验](../../white/diagnostics/observed_inputs.py)及可选实景图册仅在[本地隔离目录](../../AGENTS.md#实车数据隐私)处理。缺少本地实景素材时仍可浏览全部仿真对照。
+
 全景里的光点表示流向。悬停看预览，点击展开模块，再选缩略图看内部运算和张量尺寸。沿输入和去向可跨组跟踪。右下方「在车上选一点」可对照五处的取样落点、补训结果、四万帧基线和仿真参考。「独立修复器」使用[历史同帧对照](../../reports/white/fixer01.md)的三份仿真 PNG，内部只列代码路径与尺寸。
 
-逐层回放覆盖 A1 到 H2 共 44 个模块。先选「前轮」，对照 A3 和 A4，再用「细节融合」对照 G3 和 G4。左边可固定任意一层，右边沿编号或实际连线切换。九个模块还能在左侧菜单选择「同一层 · 单格与邻域」。鱼眼和第三人称的裁剪各自对准同一部位，视角不同，不能逐像素相减。全景与回放共用[图例和读图说明](architecture/readout.js)，可切回原始通道。
+逐层回放覆盖 A1 到 H2 共 44 个模块。先选「前轮」，对照 A3 和 A4，再用「细节融合」对照 G3 和 G4。左边可固定任意一层，右边沿编号或实际连线切换。九个模块还能在左侧菜单选择「同一层 · 单格与邻域」。全景与回放共用[图例和读图说明](architecture/readout.js)，可切回原始通道。
 
 只有标明原始输入、精确还原或真实输出的画面能直接核对 RGB。其他画面展示线性估计、几何着色或信号的作用。看不到某个细节，可能是换算方法没有读出来。各层换算、核验范围和局限见[逐层读图实验](../../reports/white/layers.md)和[逐片指标与摘要](architecture/readout/evidence.json)。
 

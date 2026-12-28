@@ -1,0 +1,187 @@
+{
+  "summary": {
+    "config": "0ce2ee29977d860753aa59c8d72e945de185ac999332414ca93cd65976da8ee2",
+    "clips": 452,
+    "assets": {
+      "ebee0b15f33ea53442b8f0b803cceacba636f935bdc89b78220f4d18671b408c": 452
+    },
+    "maps": {
+      "928059cb3bf2e97c05b4e3a5a827ba504104e131a3e3cf3a7951e1ccca502b35": {
+        "town": "Town01",
+        "forms": {
+          "vegetation/bush": 2825,
+          "wall/box": 869,
+          "fence/fence": 1218,
+          "vegetation/tree": 2248,
+          "building/box": 407,
+          "streetlamp/arm": 132,
+          "sign/box": 21,
+          "guardrail/rail": 95,
+          "pole/post": 57,
+          "signal/box": 36,
+          "streetlamp/double": 13
+        }
+      },
+      "e383cb9181010a5dffe365e5b7ac88216b691638ed8e26f6b59a70ef4122a1a4": {
+        "town": "Town03",
+        "forms": {
+          "fence/fence": 794,
+          "vegetation/bush": 711,
+          "wall/box": 1050,
+          "streetlamp/double": 110,
+          "streetlamp/arm": 186,
+          "building/box": 783,
+          "vegetation/tree": 153,
+          "signal/box": 107,
+          "pole/post": 118,
+          "sign/box": 6
+        }
+      },
+      "a9a41524f518a0830f447802a193d3faef0e7965cafe86872bd7ab52bd5a3808": {
+        "town": "Town02",
+        "forms": {
+          "vegetation/tree": 454,
+          "fence/fence": 153,
+          "building/box": 446,
+          "streetlamp/arm": 64,
+          "wall/box": 206,
+          "pole/post": 117,
+          "signal/box": 24,
+          "streetlamp/double": 49,
+          "guardrail/rail": 15,
+          "sign/box": 21,
+          "vegetation/bush": 3
+        }
+      },
+      "a3497edf8eda4a3c855327884755e8b5e92abc1a4e6a3a02cc9ededa13c9e4c7": {
+        "town": "Town04",
+        "forms": {
+          "vegetation/tree": 9086,
+          "guardrail/rail": 3503,
+          "fence/fence": 462,
+          "wall/box": 321,
+          "vegetation/bush": 1793,
+          "pole/post": 465,
+          "signal/box": 49,
+          "building/box": 143,
+          "streetlamp/arm": 99,
+          "sign/box": 53,
+          "streetlamp/double": 161
+        }
+      },
+      "db42e00b1252ccb3bd8095a1f37554d64046fa91425599028284d820e809db9e": {
+        "town": "Town05",
+        "forms": {
+          "vegetation/tree": 3877,
+          "vegetation/bush": 1017,
+          "pole/post": 156,
+          "streetlamp/double": 116,
+          "building/box": 870,
+          "fence/fence": 1536,
+          "wall/box": 244,
+          "signal/box": 210,
+          "guardrail/rail": 463,
+          "streetlamp/arm": 97,
+          "sign/box": 19
+        }
+      }
+    },
+    "splits": {
+      "train": {
+        "frames": 44000,
+        "ego": {
+          "sedan": 44000
+        },
+        "others": {
+          "sedan": 43500
+        },
+        "visible": {
+          "building": 32100,
+          "streetlamp": 43849,
+          "signal": 22396,
+          "sign": 21982,
+          "vegetation": 40377,
+          "wall": 34769,
+          "fence": 21744,
+          "guardrail": 21450,
+          "pole": 36312
+        },
+        "pixels": {
+          "building": 5058725039,
+          "streetlamp": 279065242,
+          "signal": 24409150,
+          "sign": 6610001,
+          "vegetation": 6161416759,
+          "wall": 2114883340,
+          "fence": 70733905,
+          "guardrail": 251501128,
+          "pole": 56470729
+        }
+      },
+      "validation": {
+        "frames": 1000,
+        "ego": {
+          "sedan": 1000
+        },
+        "others": {
+          "sedan": 1000
+        },
+        "visible": {
+          "building": 974,
+          "streetlamp": 1000,
+          "signal": 230,
+          "sign": 356,
+          "vegetation": 1000,
+          "wall": 800,
+          "fence": 978,
+          "guardrail": 862,
+          "pole": 606
+        },
+        "pixels": {
+          "building": 69412610,
+          "streetlamp": 2635849,
+          "signal": 294260,
+          "sign": 88380,
+          "vegetation": 153104686,
+          "wall": 25412871,
+          "fence": 9591274,
+          "guardrail": 8660625,
+          "pole": 498890
+        }
+      },
+      "development": {
+        "frames": 200,
+        "ego": {
+          "sedan": 200
+        },
+        "others": {
+          "sedan": 400
+        },
+        "visible": {
+          "building": 84,
+          "streetlamp": 200,
+          "signal": 0,
+          "sign": 199,
+          "vegetation": 200,
+          "wall": 200,
+          "fence": 0,
+          "guardrail": 200,
+          "pole": 200
+        },
+        "pixels": {
+          "building": 20535,
+          "streetlamp": 487799,
+          "signal": 0,
+          "sign": 13045,
+          "vegetation": 18798492,
+          "wall": 10720464,
+          "fence": 0,
+          "guardrail": 4086978,
+          "pole": 21800
+        }
+      }
+    }
+  },
+  "source": "030203f05da221eddc07b739c82e781011d18ee99da6afbd40457df1477ee370",
+  "scenery": "7404ff2119a499a70bd1ff63346dfaecb7b81ac9792edf6cb467f7fc41ec6d4c"
+}

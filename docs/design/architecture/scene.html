@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN" data-field="../../../runs/publicScenes02/">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>模型到底看到了什么？ · RealityView</title>
+<link href="flow.css" rel="stylesheet"><link href="scene.css" rel="stylesheet">
+</head>
+<body>
+<header>
+  <a class="logo" href="flow.html"><i></i>RealityView</a><span class="slash">/</span><strong>模型外的数据流</strong>
+  <nav><button id="how">如何核对</button><a href="flow.html">模型内部 ↗</a><a href="layers.html">逐层回放 ↗</a></nav>
+</header>
+<main id="scene">
+  <div class="lead">
+    <h1>模型到底<em>看到了什么？</em></h1>
+    <div id="cases"><button data-case="sim">CARLA · 蓝车</button><button data-case="park14" hidden>ParkOcc 14</button><button data-case="park19" hidden>ParkOcc 19</button></div>
+  </div>
+  <div id="track">
+    <div id="chain" aria-label="两路输入与输出流程">
+      <svg preserveAspectRatio="none" viewBox="0 0 1200 132" aria-hidden="true">
+        <path d="M100,32H530 Q567,32 586,57 Q594,66 610,66H700"/>
+        <path d="M100,100H530 Q567,100 586,75 Q594,66 610,66H700"/>
+        <path d="M700,66H1100"/>
+      </svg>
+    </div>
+  </div>
+  <div id="switcher">
+    <div id="topics"></div>
+    <div class="rightTools"><button id="magnify">放大局部</button><button id="full">全屏 ⤢</button></div>
+  </div>
+  <div id="desk">
+    <div class="pair">
+      <section><div class="caption"><b id="leftLabel"></b><span id="leftTag"></span></div>
+        <canvas width="1280" height="720" id="source" aria-label="本环节的输入或对照"></canvas></section>
+      <section><div class="caption"><b id="rightLabel"></b><span id="rightTag"></span></div>
+        <canvas width="1280" height="720" id="output" aria-label="本环节的输出或诊断"></canvas></section>
+    </div>
+    <div id="failure" hidden></div>
+    <div class="reading"><div><small id="context"></small><h2 id="headline"></h2><p id="explanation"></p></div>
+      <div class="finding"><strong id="metric"></strong><span id="definition"></span></div>
+    </div>
+  </div>
+  <div class="bottom">
+    <div class="movement"><button id="back" aria-label="上一项">←</button><button id="play">▶ 顺序看</button><button id="next" aria-label="下一项">→</button><span id="count"></span></div>
+    <span id="code"></span><a id="inside" href="flow.html">展开模型 ↗</a>
+  </div>
+  <div class="tail"><span>悬停预览 · 单击固定 · 点击画面放大 · 方向键切换</span><span id="scope"></span></div>
+</main>
+<dialog id="guide"><button id="close" aria-label="关闭">×</button>
+  <h2>如何核对这一帧</h2>
+  <p>上排是相机，下排是场景几何。两条线在模型入口汇合。点一个节点，下方会摆出这一步的输入和输出。横条上的按钮切换镜头、通道或对照。</p>
+  <p>先看「鱼眼换算」和「有效视野」，再点「六组缓冲」看深度、法线、类别、物体编号、运动和属性。选择「冻结 M」可直接检查蓝车前轮和白线。</p>
+  <p>照片、灰色几何着色、俯视图和伪彩图分开标明。点击同视角画面会同步放大。不同视角的同一辆车可能露出不同的面。黑底既可能表示缺测，也可能是暗像素，须对照有效范围。</p>
+  <p>这里使用 4.4 万帧侧方补训 M 和当时的白模。每个案例锁定同一时刻和自己的历史。「视频与核验」另列 Town05 的距离对照，已标明场景。仿真真值仅供评估。实景没有第三人称真值，无法验证的部分留作未知。网络内部逐层图仅对应蓝车案例。</p>
+</dialog>
+<script src="scene/catalog.js"></script><script src="scene/examples/catalog.js"></script><script src="scene_steps.js"></script><script src="scene.js"></script>
+</body></html>

@@ -357,7 +357,7 @@ load().then(ims=>{
 // Five recorded samples, never arbitrary queries or nearest-neighbour attributions.
 function setupProbe(){
   const points=data.trace.points, order=[0,1,3,2,4];
-  const names=['前轮','引擎盖','车门','车顶','侧窗'];
+  const names=['左前轮','引擎盖','车门','车顶','侧窗'];
   const cameraColors=['#66b4ef','#c3a5ff','#fda28a','#62e0d3','#8491ab'];
   const pos=p=>[(p.xy[0]+.5-747)*4/3,(p.xy[1]+.5-357)*4/3];
   function marker(c,x,y,r,selected){

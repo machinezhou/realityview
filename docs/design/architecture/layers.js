@@ -106,6 +106,7 @@ function controls(){
   $('words').textContent=mode&&current==='A3'
     ?'把本格与周围八格的特征一起读成 2 × 2 个像素。和只读本格相比，车窗边线更清楚了吗？'
     :explanation;
+  if(zoom==='wheel')$('words').textContent+=' 右鱼眼露出右前轮，目标机位露出左前轮。';
   $('near').disabled=pin==='method'||(!neighbourhood.has(left)&&!neighbourhood.has(current));
   $('near').textContent=pin==='method'?'单格和邻域':$('near').disabled?'无邻域读法':neighbours?'邻域 3 × 3　⇄':'只读本格　⇄';
   $('near').classList.toggle('on',neighbours&&!$('near').disabled);

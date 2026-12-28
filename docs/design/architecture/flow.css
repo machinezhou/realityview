@@ -150,4 +150,6 @@ dialog::backdrop{background:#010610dc}
   #mode{font-size:12px}header .logo{font-size:0;gap:0}
   nav{gap:11px}header strong,.slash{display:none}
 }
-@media(max-width:470px){#overview .tools{width:100%;justify-content:end}header nav a:last-child{display:none}}
+@media(max-width:470px){#overview .tools{width:100%;justify-content:end}body:has(#overview) header nav a:last-child{display:none}}
+@media(max-width:620px){body:has(#overview) nav{gap:8px}body:has(#overview) nav>*{white-space:nowrap}}
+@media(max-width:380px){header nav{gap:7px}body:has(#overview) nav a[href="story.html"]{display:none}}
