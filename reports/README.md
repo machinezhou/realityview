@@ -23,5 +23,6 @@
 |2.10 两侧车辆拖影|[远景错投、历史回采和遮挡区](white/trail30.md)|固定片逐支路扰动、两段开发片、[冻结回执](white/trail30.json)|
 |2.11 轮廓外残影|[车窗错投、主干扩散与误挡](white/echo31.md)|固定片逐层干预、10 段开发片、[冻结回执](white/echo31.json)|
 |2.12 跨帧几何与特征归属|[误挡、车身扩散与分类反证](white/corr32.md)|固定片冻结干预、10 段开发片、[冻结回执](white/corr32.json)|
+|2.13 固定片后处理|[Difix 与 nuScenes](white/style33.md)|直接处理、串联和[冻结回执](white/style33.json)|
 
 V1.1 报告和轻量证据集中在 [white/](white/)。报告中的实现、行号和结论对应各自记录的版本，实验建议不构成执行授权。现行方案查[设计总目录](../docs/design/README.md)。旧路线证据保留原路径，见[历史归档](../docs/archive/README.md)。
